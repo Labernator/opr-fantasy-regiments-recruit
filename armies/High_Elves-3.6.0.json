@@ -1,7 +1,13 @@
 {
   "uid": "bPAtRGFrpFfyAjLW",
   "userId": "1is8a3JZYgw",
-  "enabledGameSystems": [4, 5, 6, 7, 8],
+  "enabledGameSystems": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
   "gameEngine": 1,
   "name": "High Elves",
   "genericName": "High Elves||Highborn Republics||Highborn Republics",
@@ -1680,7 +1686,7 @@
       "hint": "High Noble",
       "sections": [
         {
-          "id": "oYJH2HV",
+          "id": "Dl2gkpJ",
           "uid": "qVuil7YekR",
           "label": "Replace Dual Hand Weapons",
           "options": [
@@ -1941,7 +1947,7 @@
           ]
         },
         {
-          "id": "dfy-nVN",
+          "id": "gsfBodM",
           "uid": "rh9jPpC8S4",
           "label": "Replace Dual Hand Weapons",
           "options": [
@@ -2108,7 +2114,7 @@
           ]
         },
         {
-          "id": "V_0A3z_",
+          "id": "1-_d9ja",
           "uid": "9-AyrxdB",
           "label": "Replace Lion Axe",
           "options": [
@@ -2316,7 +2322,7 @@
           ]
         },
         {
-          "id": "JI40dCT",
+          "id": "mzsNb3l",
           "uid": "BjXHL6avk4",
           "label": "Replace Magic Bolt",
           "options": [
@@ -2369,7 +2375,7 @@
           ]
         },
         {
-          "id": "nCy7K1a",
+          "id": "rV1D0xb",
           "uid": "jCHAX7913d",
           "label": "Replace Fire Blast",
           "options": [
@@ -2495,7 +2501,7 @@
           ]
         },
         {
-          "id": "y491Oya",
+          "id": "DMg2moo",
           "uid": "2_E_Q0i",
           "label": "Upgrade with one",
           "options": [
@@ -3090,7 +3096,7 @@
       "hint": "Champion",
       "sections": [
         {
-          "id": "iPCejbZ",
+          "id": "2iMUvzy",
           "uid": "0kPBPVG8lh",
           "label": "Replace Dual Hand Weapons",
           "options": [
@@ -3310,7 +3316,7 @@
           ]
         },
         {
-          "id": "Oy23y2A",
+          "id": "jKP1Klr",
           "uid": "nWTHnwQK9O",
           "label": "Replace Dual Hand Weapons",
           "options": [
@@ -3458,7 +3464,7 @@
           ]
         },
         {
-          "id": "tT6Fgw_",
+          "id": "ZvK7Vl7",
           "uid": "DL_vLs_",
           "label": "Replace Hand Weapon",
           "options": [
@@ -3630,7 +3636,7 @@
           ]
         },
         {
-          "id": "veljEzV",
+          "id": "-MXBXaq",
           "uid": "igEjrm35nJ",
           "label": "Replace Magic Bolt",
           "options": [
@@ -3683,7 +3689,7 @@
           ]
         },
         {
-          "id": "f_yyBOj",
+          "id": "CFR9WDS",
           "uid": "1XLW-Jh",
           "label": "Replace Rapid Bow",
           "options": [
@@ -3894,7 +3900,7 @@
           ]
         },
         {
-          "id": "UIq0PaG",
+          "id": "Mu4zRS8",
           "uid": "VpnooFN",
           "label": "Upgrade with one",
           "options": [
@@ -4207,7 +4213,7 @@
       "hint": "Command Group",
       "sections": [
         {
-          "id": "s3m2AOa",
+          "id": "BTZJx3K",
           "uid": "1E77oC9",
           "label": "Upgrade up to three models with one",
           "options": [
@@ -4460,7 +4466,7 @@
       "hint": "Warriors",
       "sections": [
         {
-          "id": "yqHKWRH",
+          "id": "XH-sIQB",
           "uid": "Nvi-W50",
           "label": "Replace all Hand Weapons",
           "options": [
@@ -4566,7 +4572,7 @@
       "hint": "Weapon Masters",
       "sections": [
         {
-          "id": "m0AfGkv",
+          "id": "yvrEFxo",
           "uid": "coYmoAjJDK",
           "label": "Replace all Halberds",
           "options": [
@@ -4618,7 +4624,7 @@
           ]
         },
         {
-          "id": "A8DHwE8",
+          "id": "VSol6t5",
           "uid": "Yu6OcUq",
           "label": "Replace one Halberd",
           "options": [
@@ -4709,7 +4715,7 @@
           ]
         },
         {
-          "id": "-nphMO5",
+          "id": "jwImqOz",
           "uid": "WVd1R",
           "label": "Upgrade one model with",
           "options": [
@@ -4767,7 +4773,7 @@
       "hint": "Reaver Cavalry",
       "sections": [
         {
-          "id": "5BWrIkK",
+          "id": "nPuZV99",
           "uid": "wqJ6irvcFU",
           "label": "Replace all Bows",
           "options": [
@@ -4818,7 +4824,7 @@
           ]
         },
         {
-          "id": "LgRswgg",
+          "id": "69J9eVl",
           "uid": "dqPQ97cPiC",
           "label": "Replace all Hand Weapons",
           "options": [
@@ -4869,7 +4875,7 @@
           ]
         },
         {
-          "id": "YEHFm0t",
+          "id": "8BulPqG",
           "uid": "fIw9UIv",
           "label": "Replace all Reaver Steeds",
           "options": [
@@ -4969,7 +4975,7 @@
       "hint": "Bull Giant",
       "sections": [
         {
-          "id": "lfEmmeB",
+          "id": "sNzN99w",
           "uid": "9nCItuA",
           "label": "Replace Dual Bull-Hammers",
           "options": [
@@ -5027,7 +5033,7 @@
           ]
         },
         {
-          "id": "6Yvh45B",
+          "id": "dWDbeXj",
           "uid": "3IIB1-pabq",
           "label": "Upgrade with one",
           "options": [
@@ -5131,7 +5137,7 @@
       "hint": "War Chariot",
       "sections": [
         {
-          "id": "IZMPj4G",
+          "id": "SZJTmK-",
           "uid": "o37sAZm",
           "label": "Replace Spear Crew and Chariot Shock",
           "options": [
@@ -5220,7 +5226,7 @@
       "hint": "Eagle Chariot",
       "sections": [
         {
-          "id": "YchPgck",
+          "id": "NtD8YLO",
           "uid": "a6uFb35",
           "label": "Replace Spear Crew and Chariot Shock",
           "options": [
@@ -5354,7 +5360,7 @@
       "hint": "High Elf Artillery",
       "sections": [
         {
-          "id": "EhD0Mup",
+          "id": "7LqJVuZ",
           "uid": "_qfOJ",
           "label": "Replace Repeater Realm-Bolt Thrower",
           "options": [
@@ -5456,7 +5462,7 @@
       "hint": "Specialists - Noble",
       "sections": [
         {
-          "id": "5fD7krh",
+          "id": "nz1fezo",
           "uid": "TTOKZQQ7",
           "label": "Upgrade with one",
           "options": [
@@ -5714,7 +5720,7 @@
       "hint": "Light-Beacon Conjurer",
       "sections": [
         {
-          "id": "i69g771",
+          "id": "aXjT5BK",
           "uid": "6ULoLqW6q4",
           "label": "Upgrade one model with",
           "options": [
@@ -5788,7 +5794,7 @@
       "hint": "Lion Chariot",
       "sections": [
         {
-          "id": "KLKo6Qy",
+          "id": "6Q0E9fM",
           "uid": "9GX9rA4DIS",
           "label": "Replace Lion Axe Crew",
           "options": [
@@ -5845,7 +5851,7 @@
       "hint": "Archers",
       "sections": [
         {
-          "id": "k7o9pt-",
+          "id": "9MaRfJX",
           "uid": "pPiCrlZxnN",
           "label": "Replace all Realm-Bows",
           "options": [
@@ -5896,7 +5902,7 @@
           ]
         },
         {
-          "id": "gES4Zda",
+          "id": "8k56y9m",
           "uid": "RHtudVDkHQ",
           "label": "Upgrade all models with",
           "options": [
@@ -5949,7 +5955,7 @@
       "hint": "Coast Guard",
       "sections": [
         {
-          "id": "K1Wmzg1",
+          "id": "9FykTNH",
           "uid": "jZm6Rec9Za",
           "label": "Replace all Bows",
           "options": [
@@ -6000,7 +6006,7 @@
           ]
         },
         {
-          "id": "5dUMSX4",
+          "id": "kl_F1jY",
           "uid": "rzH8JD5on2",
           "label": "Replace all Hand Weapons",
           "options": [
@@ -6065,7 +6071,7 @@
       "hint": "Specialists - Champion",
       "sections": [
         {
-          "id": "JLC4KmZ",
+          "id": "KYQvl2h",
           "uid": "757Q2Fb0",
           "label": "Upgrade with one",
           "options": [
@@ -6322,7 +6328,7 @@
       "hint": "Phoenix Warriors",
       "sections": [
         {
-          "id": "hIq4dwy",
+          "id": "6YyhVdz",
           "uid": "tcswbq78_y",
           "label": "Replace all Halberds",
           "options": [
@@ -6379,7 +6385,7 @@
           ]
         },
         {
-          "id": "TZxjeUX",
+          "id": "K88j2Nz",
           "uid": "f3ycWWgnZM",
           "label": "Upgrade one model with one",
           "options": [
@@ -6499,7 +6505,7 @@
       "hint": "Lion Warriors",
       "sections": [
         {
-          "id": "BUBXlCl",
+          "id": "TrR7poj",
           "uid": "0B1lSrc5qu",
           "label": "Replace all Lion Axes",
           "options": [
@@ -6551,7 +6557,7 @@
           ]
         },
         {
-          "id": "96l-B2U",
+          "id": "szYGYhQ",
           "uid": "8dUTn8DnEI",
           "label": "Replace one Lion Axe",
           "options": [
@@ -6664,7 +6670,7 @@
       "hint": "Shadow Brothers",
       "sections": [
         {
-          "id": "EL_QvIJ",
+          "id": "Os6bKe8",
           "uid": "KQMLvBqbmg",
           "label": "Replace all Dual Daggers",
           "options": [
@@ -6768,7 +6774,7 @@
           ]
         },
         {
-          "id": "UNdmKaY",
+          "id": "2Hv8m_C",
           "uid": "N_XGbuqTHB",
           "label": "Replace all Daggers",
           "options": [
@@ -6861,7 +6867,7 @@
           ]
         },
         {
-          "id": "PShWPl5",
+          "id": "X4CjafN",
           "uid": "EKcmdy9ld8",
           "label": "Replace one Shortbow",
           "options": [
@@ -6957,7 +6963,7 @@
       "hint": "Shadow Sisters",
       "sections": [
         {
-          "id": "urkvF8t",
+          "id": "p7cbeKZ",
           "uid": "a8660ZFEZi",
           "label": "Replace all Magic Shortbows",
           "options": [
@@ -7086,7 +7092,7 @@
       "hint": "Silver Cavalry",
       "sections": [
         {
-          "id": "kQNvYv1",
+          "id": "slNR0KM",
           "uid": "B6P_1aMN3w",
           "label": "Replace all Hand Weapons",
           "options": [
@@ -7172,7 +7178,7 @@
           ]
         },
         {
-          "id": "Q9tfXbj",
+          "id": "PFdtz-E",
           "uid": "HtdPH1UI",
           "label": "Replace all Beast Mounts",
           "options": [
@@ -7237,7 +7243,7 @@
       "hint": "Dragon Cavalry",
       "sections": [
         {
-          "id": "ZWWkpr8",
+          "id": "cFbb1vQ",
           "uid": "zzyXnmUNJF",
           "label": "Replace all Lances",
           "options": [
@@ -7289,7 +7295,7 @@
           ]
         },
         {
-          "id": "zNXKo8Z",
+          "id": "6XW8AcQ",
           "uid": "CjyNYmEIJH",
           "label": "Replace one Lance",
           "options": [
@@ -7389,7 +7395,7 @@
           ]
         },
         {
-          "id": "KyGAKds",
+          "id": "73CNV-Z",
           "uid": "XoamSyBA",
           "label": "Replace all Beast Mounts",
           "options": [
@@ -7454,7 +7460,7 @@
       "hint": "Giant Eagles",
       "sections": [
         {
-          "id": "Iqz6DXu",
+          "id": "cidTG8r",
           "uid": "40N55lQNiO",
           "label": "Replace all Razor Claws",
           "options": [
@@ -7513,7 +7519,7 @@
       "hint": "Fire Phoenix",
       "sections": [
         {
-          "id": "zJmvzcP",
+          "id": "SeU7Zg7",
           "uid": "JDh8kFlif0",
           "label": "Replace Ember Storm",
           "options": [
@@ -7580,7 +7586,7 @@
       "hint": "Ice Phoenix",
       "sections": [
         {
-          "id": "LSpeZPC",
+          "id": "w-xwMt3",
           "uid": "e-qzjgl-px",
           "label": "Replace Frost Blizzard",
           "options": [
@@ -7648,7 +7654,7 @@
       "hint": "Coastal Warding",
       "sections": [
         {
-          "id": "DZmgALr",
+          "id": "COgFM9H",
           "uid": "4dwUznJB",
           "label": "Upgrade with",
           "options": [
@@ -7711,7 +7717,7 @@
       "hint": "Deer-Avatar Hunter",
       "sections": [
         {
-          "id": "dc94PXp",
+          "id": "uIBqTEX",
           "uid": "kqubML8VVQ",
           "label": "Replace Lunar Great Glaive",
           "options": [
@@ -7837,7 +7843,7 @@
           ]
         },
         {
-          "id": "NzZJ_Uo",
+          "id": "AlNTize",
           "uid": "rpt-yVlj-O",
           "label": "Upgrade with any",
           "options": [
@@ -8101,11 +8107,11 @@
                 "name": "enemy"
               }
             },
-            "multiplier": 0.99,
+            "multiplier": 0.9900000000000001,
             "thisUnitAura": false,
             "otherUnitAura": false
           },
-          "multiplier": 0.99
+          "multiplier": 0.9900000000000001
         }
       ],
       "spellbookId": "6LaIv",
@@ -8199,11 +8205,11 @@
                 "name": "enemy"
               }
             },
-            "multiplier": 1.98,
+            "multiplier": 1.9800000000000002,
             "thisUnitAura": false,
             "otherUnitAura": true
           },
-          "multiplier": 1.98
+          "multiplier": 1.9800000000000002
         }
       ],
       "spellbookId": "sbSJb",
@@ -8377,11 +8383,11 @@
                 "name": "friendly"
               }
             },
-            "multiplier": 3.3,
+            "multiplier": 3.3000000000000003,
             "thisUnitAura": false,
             "otherUnitAura": true
           },
-          "multiplier": 3.3
+          "multiplier": 3.3000000000000003
         },
         {
           "type": "applyRuleCostWeapon",
@@ -8417,11 +8423,11 @@
                 "name": "friendly"
               }
             },
-            "multiplier": 3.3,
+            "multiplier": 3.3000000000000003,
             "thisUnitAura": false,
             "otherUnitAura": true
           },
-          "multiplier": 3.3
+          "multiplier": 3.3000000000000003
         }
       ],
       "spellbookId": "YKUHf",
@@ -8534,7 +8540,7 @@
     }
   ],
   "transforms": [],
-  "modifiedAt": "2026-10-29T22:00:36.606Z",
+  "modifiedAt": "2026-11-04T19:18:33.057Z",
   "editedAt": "2026-09-30T12:39:43.146Z",
   "official": true,
   "versionString": "3.6.0",
@@ -8571,25 +8577,6 @@
       "originalName": "Extra Reach"
     },
     {
-      "id": "ZW_Zv-kkBt2q",
-      "name": "Shielded Aura",
-      "aliasedRuleId": null,
-      "description": "This model and its unit get Shielded.",
-      "hasRating": false,
-      "coreType": null,
-      "targetType": 1
-    },
-    {
-      "id": "6Nn0oPQN3TZc",
-      "name": "Enhanced Highborn",
-      "aliasedRuleId": "NX1-Y1zS-oUD",
-      "description": "If this model has Highborn, it gets +8\"/+4\" range when shooting/charging from Highborn (instead of only +4\"/+2\").",
-      "hasRating": false,
-      "coreType": null,
-      "targetType": 1,
-      "originalName": "Enhanced Extra Reach"
-    },
-    {
       "id": "r8OBuam8nRXP",
       "name": "Vanguard",
       "aliasedRuleId": null,
@@ -8623,15 +8610,6 @@
       "description": "This model gets Bane on its weapons when shooting.",
       "hasRating": false,
       "coreType": 5,
-      "targetType": 1
-    },
-    {
-      "id": "UVyi54SgbOoz",
-      "name": "Enhanced Highborn Aura",
-      "aliasedRuleId": null,
-      "description": "This model and its unit get Enhanced Highborn.",
-      "hasRating": false,
-      "coreType": null,
       "targetType": 1
     },
     {
@@ -8689,6 +8667,51 @@
       "targetType": 1
     },
     {
+      "id": "WNMH1ZiQXSz-",
+      "name": "Spell Conduit",
+      "aliasedRuleId": null,
+      "description": "Casters within 12\" that are from other friendly units may cast spells as if they were in this model's position, and get +1 to casting rolls when doing so. Friendly casters may only use this rule if this unit isn't Shaken.",
+      "hasRating": false,
+      "coreType": null,
+      "targetType": 1
+    },
+    {
+      "id": "JSnFcm3SCiMD",
+      "name": "Fracture",
+      "aliasedRuleId": null,
+      "description": "For each unmodified result of 6 to hit, those hits get AP(+2).",
+      "hasRating": false,
+      "coreType": null,
+      "targetType": 2
+    },
+    {
+      "id": "Hdm9ry6kJvzb",
+      "name": "Crossing Strike",
+      "aliasedRuleId": null,
+      "description": "Once per activation, when this model moves through enemy units, pick one of them and attack it with this weapon as if it was shooting. This weapon may only be used in this way.",
+      "hasRating": false,
+      "coreType": null,
+      "targetType": 2
+    },
+    {
+      "id": "QXyt-zV_bjpg",
+      "name": "Unstoppable",
+      "aliasedRuleId": null,
+      "description": "This weapon ignores Regeneration, and ignores all negative modifiers which are not from this model's special rules.",
+      "hasRating": false,
+      "coreType": null,
+      "targetType": 2
+    },
+    {
+      "id": "1elLRhGK7ETb",
+      "name": "Precision Debuff",
+      "aliasedRuleId": null,
+      "description": "Once per activation, before attacking, pick one enemy unit within 18\" in line of sight, which gets -1 to hit rolls when attacking once (next time the effect would apply).",
+      "hasRating": false,
+      "coreType": null,
+      "targetType": 1
+    },
+    {
       "id": "ykPufsAeq8Kw",
       "name": "Quick Shot",
       "aliasedRuleId": null,
@@ -8707,10 +8730,29 @@
       "targetType": 2
     },
     {
-      "id": "WNMH1ZiQXSz-",
-      "name": "Spell Conduit",
+      "id": "ZW_Zv-kkBt2q",
+      "name": "Shielded Aura",
       "aliasedRuleId": null,
-      "description": "Casters within 12\" that are from other friendly units may cast spells as if they were in this model's position, and get +1 to casting rolls when doing so. Friendly casters may only use this rule if this unit isn't Shaken.",
+      "description": "This model and its unit get Shielded.",
+      "hasRating": false,
+      "coreType": null,
+      "targetType": 1
+    },
+    {
+      "id": "6Nn0oPQN3TZc",
+      "name": "Enhanced Highborn",
+      "aliasedRuleId": "NX1-Y1zS-oUD",
+      "description": "If this model has Highborn, it gets +8\"/+4\" range when shooting/charging from Highborn (instead of only +4\"/+2\").",
+      "hasRating": false,
+      "coreType": null,
+      "targetType": 1,
+      "originalName": "Enhanced Extra Reach"
+    },
+    {
+      "id": "UVyi54SgbOoz",
+      "name": "Enhanced Highborn Aura",
+      "aliasedRuleId": null,
+      "description": "This model and its unit get Enhanced Highborn.",
       "hasRating": false,
       "coreType": null,
       "targetType": 1
@@ -8743,42 +8785,6 @@
       "targetType": 1
     },
     {
-      "id": "JSnFcm3SCiMD",
-      "name": "Fracture",
-      "aliasedRuleId": null,
-      "description": "For each unmodified result of 6 to hit, those hits get AP(+2).",
-      "hasRating": false,
-      "coreType": null,
-      "targetType": 2
-    },
-    {
-      "id": "1elLRhGK7ETb",
-      "name": "Precision Debuff",
-      "aliasedRuleId": null,
-      "description": "Once per activation, before attacking, pick one enemy unit within 18\" in line of sight, which gets -1 to hit rolls when attacking once (next time the effect would apply).",
-      "hasRating": false,
-      "coreType": null,
-      "targetType": 1
-    },
-    {
-      "id": "Hdm9ry6kJvzb",
-      "name": "Crossing Strike",
-      "aliasedRuleId": null,
-      "description": "Once per activation, when this model moves through enemy units, pick one of them and attack it with this weapon as if it was shooting. This weapon may only be used in this way.",
-      "hasRating": false,
-      "coreType": null,
-      "targetType": 2
-    },
-    {
-      "id": "QXyt-zV_bjpg",
-      "name": "Unstoppable",
-      "aliasedRuleId": null,
-      "description": "This weapon ignores Regeneration, and ignores all negative modifiers which are not from this model's special rules.",
-      "hasRating": false,
-      "coreType": null,
-      "targetType": 2
-    },
-    {
       "id": "EJ349mpTVrP5",
       "name": "Precision Shooting Mark",
       "aliasedRuleId": null,
@@ -8801,15 +8807,6 @@
       "name": "Enhanced Extra Reach",
       "aliasedRuleId": null,
       "description": "If this model has Extra Reach, it gets +8\"/+4\" range when shooting/charging from Extra Reach (instead of only +4\"/+2\").",
-      "hasRating": false,
-      "coreType": null,
-      "targetType": 1
-    },
-    {
-      "id": "wsqfB0fq69eG",
-      "name": "Shielded",
-      "aliasedRuleId": null,
-      "description": "Units where most models have this rule get +1 to Defense rolls against hits that are not from spells.",
       "hasRating": false,
       "coreType": null,
       "targetType": 1
@@ -8905,11 +8902,20 @@
       "targetType": 1
     },
     {
-      "id": "w_vX0mi58KKt",
+      "id": "wsqfB0fq69eG",
+      "name": "Shielded",
+      "aliasedRuleId": null,
+      "description": "Units where most models have this rule get +1 to Defense rolls against hits that are not from spells.",
+      "hasRating": false,
+      "coreType": null,
+      "targetType": 1
+    },
+    {
+      "id": "cU3RtuBXHyq4",
       "name": "Blast",
       "aliasedRuleId": null,
-      "description": "Ignores Cover, and after resolving other special rules, each hit is multiplied by X, where X is up to as many hits as models in the target unit.",
-      "hasRating": true,
+      "description": "If the target is hit all models within 4“ of it are also hit by this weapon.",
+      "hasRating": false,
       "coreType": 1,
       "targetType": 2
     }

@@ -1,0 +1,26 @@
+{
+  "name": "opr-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js utilities for working with OPR army and library data",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "extract-army-categories": "tsx src/extract-army-categories.ts",
+    "fetch-armies": "tsx src/fetch-armies.ts",
+    "extract-common-rules": "tsx src/extract-common-rules.ts",
+    "extract-spells": "tsx src/extract-spells.ts",
+    "extract-weapons": "tsx src/extract-weapons.ts",
+    "extract-mounts": "tsx src/extract-mounts.ts",
+    "extract-upgrades": "tsx src/extract-upgrades.ts",
+    "extract-units": "tsx src/extract-units.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "tsx": "^4.20.6",
+    "typescript": "^7.0.2"
+  }
+}

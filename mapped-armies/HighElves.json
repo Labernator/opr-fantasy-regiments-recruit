@@ -2,6 +2,9 @@
   "catalogue": {
     "name": "High Elves",
     "id": "b3d9-cdad-2ee9-3b10",
+    "authorContact": "Discord: marius_42123",
+    "authorName": "Marius",
+    "authorUrl": "www.newrecruit.eu",
     "battleScribeVersion": "2.03",
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
@@ -10,7 +13,8 @@
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Weapons", "id": "3ec3-7345-dddc-b633", "targetId": "5af6-fd51-15f7-6e43", "type": "catalogue"},
-      {"name": "Special Rules", "id": "aadf-84f9-dbb1-3c89", "targetId": "3cd5-2770-e624-13d1", "type": "catalogue"}
+      {"name": "Special Rules", "id": "aadf-84f9-dbb1-3c89", "targetId": "3cd5-2770-e624-13d1", "type": "catalogue"},
+      {"name": "Mounts", "id": "f525-f271-70c1-5a46", "targetId": "4b7e-8b3a-2f2e-e3f7", "type": "catalogue"}
     ],
     "entryLinks": [
       {"name": "High Noble", "id": "8714-2e5d-e9bd-f845", "hidden": false, "targetId": "441f-3ac2-5bd6-bba7", "type": "selectionEntry"},
@@ -183,216 +187,6 @@
       }
     ],
     "sharedSelectionEntries": [
-      {
-        "name": "Combat Steed (Fast, Impact(1))",
-        "id": "fe84-1057-2660-f87b",
-        "hidden": false,
-        "import": true,
-        "sortIndex": 23,
-        "type": "upgrade",
-        "infoLinks": [
-          {"name": "Fast", "id": "296f-5605-bcad-00af", "hidden": false, "targetId": "KdgwlPb8LuD2", "type": "profile"},
-          {"name": "Impact (1)", "id": "c121-4990-3aa2-ac28", "hidden": false, "targetId": "d1c2-855d-0ed3-cf7d", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Beast Mount (Bounding, Vanguard)",
-        "id": "3521-3a17-96f4-afac",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {"name": "Bounding", "id": "82d5-c456-221c-4840", "hidden": false, "targetId": "8f3d-e73f-55b5-5227", "type": "profile"},
-          {"name": "Vanguard", "id": "b1d7-156e-d80a-3af6", "hidden": false, "targetId": "ead9-4c4a-cfae-964e", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Dragon Steed (Armor(3+), Fast, Fearless, Impact(1))",
-        "id": "938c-30af-00e0-460c",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {"name": "Armour (3+)", "id": "1160-1225-709e-1ad6", "hidden": false, "targetId": "ef19-c6a5-1da3-7326", "type": "profile"},
-          {"name": "Fast", "id": "c5ee-83ab-0e8d-cd8c", "hidden": false, "targetId": "KdgwlPb8LuD2", "type": "profile"},
-          {"name": "Fearless", "id": "dbfb-cd6b-5e2f-3875", "hidden": false, "targetId": "2atvlmICQSCV", "type": "profile"},
-          {"name": "Impact (1)", "id": "372b-0a97-fe59-e4a1", "hidden": false, "targetId": "d1c2-855d-0ed3-cf7d", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Ice Phoenix (Armor(3+), Fear(1), Flying, Regeneration, Tough(+6))",
-        "id": "3b11-9584-db7c-a61a",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "entryLinks": [
-          {
-            "name": "Ice Claws (A6, AP(1))",
-            "id": "5130-4353-6dfb-720b",
-            "hidden": false,
-            "import": true,
-            "targetId": "ccc4-2022-e417-5569",
-            "type": "selectionEntry",
-            "constraints": [{"id": "5639-ce9f-b4d4-e852", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}]
-          }
-        ],
-        "infoLinks": [
-          {"name": "Flying", "id": "60bf-9ab6-81f3-2c46", "hidden": false, "targetId": "-QJdqJEKjIpE", "type": "profile"},
-          {"name": "Fear", "id": "7d9a-355a-1ec9-4933", "hidden": false, "targetId": "dIQ3SGl2J2Ew", "type": "profile"},
-          {"name": "Regeneration", "id": "138e-32b0-0bde-cd16", "hidden": false, "targetId": "8KujvrTG8k9p", "type": "profile"},
-          {"name": "Tough (+6)", "id": "13dd-fe07-a373-70f2", "hidden": false, "targetId": "7430-8da5-d855-b627", "type": "profile"},
-          {"name": "Armour (3+)", "id": "f57b-9515-b32e-882f", "hidden": false, "targetId": "ef19-c6a5-1da3-7326", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Fire Phoenix (Armor(3+), Fear(1), Flying, Furious, Regeneration, Tough(+6))",
-        "id": "fc3a-3fff-4c9e-dfde",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "entryLinks": [
-          {
-            "name": "Flame Claws (A6, Rending)",
-            "id": "7808-aa94-0835-f1b2",
-            "hidden": false,
-            "import": true,
-            "targetId": "d47c-6c70-4a94-a815",
-            "type": "selectionEntry",
-            "constraints": [{"id": "5e5e-f0e0-d3b1-6ab7", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}]
-          }
-        ],
-        "infoLinks": [
-          {"name": "Flying", "id": "dc6b-6b87-8f91-6b8f", "hidden": false, "targetId": "-QJdqJEKjIpE", "type": "profile"},
-          {"name": "Fear", "id": "0fbd-ee9b-67b1-5dd7", "hidden": false, "targetId": "dIQ3SGl2J2Ew", "type": "profile"},
-          {"name": "Regeneration", "id": "6f95-368e-47c6-0f43", "hidden": false, "targetId": "8KujvrTG8k9p", "type": "profile"},
-          {"name": "Tough (+6)", "id": "2616-df85-8dd4-cfa8", "hidden": false, "targetId": "7430-8da5-d855-b627", "type": "profile"},
-          {"name": "Armour (3+)", "id": "4830-9ed4-e1d4-fea8", "hidden": false, "targetId": "ef19-c6a5-1da3-7326", "type": "profile"},
-          {"name": "Furious", "id": "c2e6-c41d-16b2-079d", "hidden": false, "targetId": "JoOCVPx1xT1G", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Griffon (Armor(3+), Fear(1), Flying, Tough(+6))",
-        "id": "4042-b4c0-3cfb-eace",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "entryLinks": [
-          {
-            "name": "Razor Claws (A8)",
-            "id": "2694-3cec-ee66-97b5",
-            "hidden": false,
-            "import": true,
-            "targetId": "0cb2-22f8-5a7b-5c91",
-            "type": "selectionEntry",
-            "constraints": [{"id": "cadb-4ee8-23c9-b53c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}]
-          }
-        ],
-        "infoLinks": [
-          {"name": "Flying", "id": "2e0c-38fb-e667-7a1a", "hidden": false, "targetId": "-QJdqJEKjIpE", "type": "profile"},
-          {"name": "Fear", "id": "cf65-e01d-0fe2-a9f1", "hidden": false, "targetId": "dIQ3SGl2J2Ew", "type": "profile"},
-          {"name": "Regeneration", "id": "8218-26f0-279d-8040", "hidden": false, "targetId": "8KujvrTG8k9p", "type": "profile"},
-          {"name": "Tough (+6)", "id": "2156-5af2-7339-1962", "hidden": false, "targetId": "7430-8da5-d855-b627", "type": "profile"},
-          {"name": "Armour (3+)", "id": "6fc5-8293-e0db-2860", "hidden": false, "targetId": "ef19-c6a5-1da3-7326", "type": "profile"},
-          {"name": "Furious", "id": "2043-cf61-c322-bd03", "hidden": false, "targetId": "JoOCVPx1xT1G", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Royal Dragon (Armor(3+), Fear(2), Flying, Tough(+12))",
-        "id": "9b52-7f2f-7144-fe10",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "entryLinks": [
-          {
-            "name": "Rapid Claws (A8, AP(1), Surge)",
-            "id": "4545-956b-0d06-126a",
-            "hidden": false,
-            "import": true,
-            "targetId": "5908-5013-63a0-3d9e",
-            "type": "selectionEntry",
-            "constraints": [{"id": "e7dc-3ec2-a4a8-acb8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}]
-          },
-          {
-            "name": "Flame Breath (6\", A1, Assault, Blast(3), Reliable)",
-            "id": "43af-0563-657c-c741",
-            "hidden": false,
-            "import": true,
-            "targetId": "9569-42b1-bf5c-0b61",
-            "type": "selectionEntry",
-            "constraints": [{"id": "c2df-a690-bfc6-919c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}]
-          },
-          {
-            "name": "Stomp (A4, AP(1))",
-            "id": "5eae-fcb4-6839-4114",
-            "hidden": false,
-            "import": true,
-            "targetId": "7ae0-0f18-d46a-d8c3",
-            "type": "selectionEntry",
-            "constraints": [{"id": "3f3f-6dfe-8209-2d17", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}]
-          }
-        ],
-        "infoLinks": [
-          {"name": "Flying", "id": "ffd2-095e-f0ea-0fac", "hidden": false, "targetId": "-QJdqJEKjIpE", "type": "profile"},
-          {"name": "Fear", "id": "3b18-9c6f-7e23-3735", "hidden": false, "targetId": "dIQ3SGl2J2Ew", "type": "profile"},
-          {"name": "Regeneration", "id": "4fe0-8520-c3d5-0695", "hidden": false, "targetId": "8KujvrTG8k9p", "type": "profile"},
-          {"name": "Tough (+6)", "id": "8b04-ef1d-c9b4-d624", "hidden": false, "targetId": "7430-8da5-d855-b627", "type": "profile"},
-          {"name": "Armour (3+)", "id": "4087-d46e-3591-bd3c", "hidden": false, "targetId": "ef19-c6a5-1da3-7326", "type": "profile"},
-          {"name": "Furious", "id": "0b90-a53d-4ae0-d435", "hidden": false, "targetId": "JoOCVPx1xT1G", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Silver Steed (Armor(4+), Fast, Impact(1))",
-        "id": "bc55-51de-9ac0-56d9",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {"name": "Fast", "id": "ebff-e994-254f-d108", "hidden": false, "targetId": "KdgwlPb8LuD2", "type": "profile"},
-          {"name": "Impact (1)", "id": "bc26-5c31-e4f6-4fd6", "hidden": false, "targetId": "d1c2-855d-0ed3-cf7d", "type": "profile"},
-          {"name": "Armour (4+)", "id": "62a2-b3b7-5b4e-5d80", "hidden": false, "targetId": "add8-949e-f1c5-05c8", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Great Beast (Armor(4+), Fast, Fear(1), Impact(3), Tough(+3))",
-        "id": "5b0b-f8f2-b291-3098",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {"name": "Fast", "id": "fbe3-20c6-1133-aeff", "hidden": false, "targetId": "KdgwlPb8LuD2", "type": "profile"},
-          {"name": "Impact (1)", "id": "6226-fe85-c8c4-3ac1", "hidden": false, "targetId": "d1c2-855d-0ed3-cf7d", "type": "profile"},
-          {"name": "Armour (4+)", "id": "5712-bbcf-0157-9482", "hidden": false, "targetId": "add8-949e-f1c5-05c8", "type": "profile"},
-          {"name": "Fear (1)", "id": "7bdc-fcee-5098-bbe0", "hidden": false, "targetId": "e881-07f4-2314-3e22", "type": "profile"},
-          {"name": "Tough (+3)", "id": "3e2d-d569-71d0-2c84", "hidden": false, "targetId": "8d31-03c5-361a-3006", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Giant Eagle (Armor(4+), Fear(1), Flying, Tough(+3))",
-        "id": "ca57-bd1c-1e35-11f4",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "entryLinks": [
-          {
-            "name": "Eagle Claws (A3, Rending)",
-            "id": "66b5-a5c6-ab17-0c1f",
-            "hidden": false,
-            "import": true,
-            "targetId": "35d1-3970-e189-2108",
-            "type": "selectionEntry",
-            "constraints": [
-              {"id": "3dca-aa7b-2d3f-fc21", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "6f5d-32f9-a1ac-c8d1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-            ]
-          }
-        ],
-        "infoLinks": [
-          {"name": "Flying", "id": "1982-884c-27dc-52cd", "hidden": false, "targetId": "-QJdqJEKjIpE", "type": "profile"},
-          {"name": "Fear", "id": "74ad-05d3-f8d8-d1d4", "hidden": false, "targetId": "dIQ3SGl2J2Ew", "type": "profile"},
-          {"name": "Tough (+3)", "id": "c4b0-e817-4b9b-ad71", "hidden": false, "targetId": "8d31-03c5-361a-3006", "type": "profile"},
-          {"name": "Armour (4+)", "id": "795a-c05c-2bc7-6bab", "hidden": false, "targetId": "add8-949e-f1c5-05c8", "type": "profile"}
-        ]
-      },
       {
         "name": "High Noble",
         "id": "441f-3ac2-5bd6-bba7",
@@ -6320,47 +6114,6 @@
               }
             ]
           }
-        ]
-      },
-      {
-        "name": "Silver Steed (Fast, Impact(1))",
-        "id": "5665-cae3-9b30-cfd2",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {"name": "Fast", "id": "255b-02e1-5462-a8cb", "hidden": false, "targetId": "KdgwlPb8LuD2", "type": "profile"},
-          {"name": "Impact (1)", "id": "2c83-9732-8088-fcba", "hidden": false, "targetId": "d1c2-855d-0ed3-cf7d", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Reaver Steed (Fast)",
-        "id": "ed37-311d-9e4e-373c",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [{"name": "Fast", "id": "87f9-f598-1350-f845", "hidden": false, "targetId": "KdgwlPb8LuD2", "type": "profile"}]
-      },
-      {
-        "name": "Combat Steed (Fast, Impact(1))",
-        "id": "8856-911c-31e1-74ca",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {"name": "Fast", "id": "5027-340e-b7cc-53b4", "hidden": false, "targetId": "KdgwlPb8LuD2", "type": "profile"},
-          {"name": "Impact (1)", "id": "d23b-0207-e946-609a", "hidden": false, "targetId": "d1c2-855d-0ed3-cf7d", "type": "profile"}
-        ]
-      },
-      {
-        "name": "Dragon Steed (Fast, Impact(1))",
-        "id": "6e1b-f30f-a348-3d4d",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {"name": "Fast", "id": "a954-9865-f9f3-f0ff", "hidden": false, "targetId": "KdgwlPb8LuD2", "type": "profile"},
-          {"name": "Impact (1)", "id": "5dd6-55c7-ffb6-1650", "hidden": false, "targetId": "d1c2-855d-0ed3-cf7d", "type": "profile"}
         ]
       }
     ],

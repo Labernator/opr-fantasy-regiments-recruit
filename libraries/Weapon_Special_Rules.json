@@ -1,0 +1,450 @@
+{
+  "catalogue": {
+    "name": "Weapon Special Rules",
+    "id": "d222-6746-940f-b95a",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-1c44-ba44-55bb-92fa",
+    "gameSystemRevision": 1,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "sharedProfiles": [
+      {
+        "name": "Counter",
+        "id": "f6d5-2d45-1419-a503",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "May strike first with this weapon when charged, unless this unit is Fatigued.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Bane",
+        "id": "c0d7-1643-9364-82fa",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Ignores Regeneration, and when attacking, the target must re-roll unmodified Defense results of 6.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Rending",
+        "id": "4524-1f73-84c8-8176",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "Ignores Regeneration, and for each unmodified result of 6 to hit, those hits get AP(+4).", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Lacerate",
+        "id": "0526-2c78-eaec-7788",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "When attacking, the target must re-roll unmodified Defense results of 6.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Thrust",
+        "id": "33cc-26b7-0a76-9dd7",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "When charging, gets +1 to hit rolls and AP(+1) in melee.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Takedown",
+        "id": "14bf-7029-2ae2-c7f6",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "This model may pick any model in the target unit as its individual target for this weapon's attacks, which is resolved as if it was a unit of [1]. Takedown attacks must be resolved before other weapons.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Reliable",
+        "id": "0119-d0a1-8d2b-a6d3",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "Attacks at Quality 2+", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Deadly(3)",
+        "id": "4e1d-e49a-c8f4-e8e1",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Assign each wound to one model, and multiply it by 3. Hits from Deadly must be resolved first, and these wounds don’t carry over to other models if the original target is killed.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Deadly(6)",
+        "id": "fa5d-e127-a22d-8822",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Assign each wound to one model, and multiply it by 6. Hits from Deadly must be resolved first, and these wounds don’t carry over to other models if the original target is killed.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Brace(1)",
+        "id": "5ec7-526b-5795-68d1",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Enemies charging this unit get -1 total 'Impact' rolls per model with this rule in the two front rows if charging in the front, unless this unit is Fatigued.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Assault",
+        "id": "6749-451f-74f8-d6e3",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "Counts as both a ranged weapon and a melee weapon.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Blast(3)",
+        "id": "25ef-0cf0-ab2a-04f6",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Ignores Cover, and after resolving other special rules, each hit is multiplied by 3, where 3 is up to as many hits as models in the target unit.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Anti-Cover",
+        "id": "199a-59b0-49a2-a716",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "This weapon ignores Cover.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Fracture",
+        "id": "481e-efc9-3574-5c06",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "For each unmodified result of 6 to hit, those hits get AP(+2).", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Indirect",
+        "id": "d3f4-97c0-ddc1-90cb",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "When using Hold actions and shooting, may target enemies that are not in line of sight as if in line of sight, and ignores Cover from Sight Blockers.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Surge",
+        "id": "740c-3721-deed-59ab",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "For each unmodified result of 6 to hit, this weapon deals 1 extra hit (only the original hit counts as a 6 for special rules).",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Parry(3)",
+        "id": "ba3d-18b0-e459-941f",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "When this unit takes hits in melee from enemies charging it in the front, roll 3 dice per model with this rule in it, or up to as many dice as hits taken. For each 6+ one hit is ignored (defender picks which).\n\n\n\n",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Unstoppable",
+        "id": "c236-cbd6-4c11-ca4d",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "This weapon ignores Regeneration, and ignores all negative modifiers which are not from this model's special rules.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Spell Amplifier",
+        "id": "9f1c-7423-bfdc-39cc",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "Gets +1 to casting rolls.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Shred",
+        "id": "3407-ffc6-6801-51d3",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "For each unmodified result of 1 to block hits, this weapon deals 1 extra wound.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Parry(1)",
+        "id": "700d-7659-79a1-5cf3",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "When this unit takes hits in melee from enemies charging it in the front, roll 1 dice per model with this rule in it, or up to as many dice as hits taken. For each 6+ one hit is ignored (defender picks which).\n\n\n\n",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Crossing Strike",
+        "id": "acc3-3ae1-cffa-68cc",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Once per activation, when this model moves through enemy units, pick one of them and attack it with this weapon as if it was shooting. This weapon may only be used in this way.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Limited",
+        "id": "e8db-75e5-699b-fd9f",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "May only be used once per game.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Anti-Regen",
+        "id": "0TfnG5G4JEv0",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "This weapon ignores Regeneration.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Disintegrate",
+        "id": "xeJDKejG4QZN",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Ignores Regeneration, and when attacking units where most models have Tough(3) or higher, this weapon gets AP(+2).",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "AP",
+        "id": "CQes0mDvF4bV",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "AP", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Obliterate",
+        "id": "7F4391rzKx2g",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Ignores Regeneration, and when attacking units where most models have Tough(3) or higher, the target must re-roll successful unmodified Defense results of 4-6.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Brace",
+        "id": "0bcGY4Xr4NE0",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Enemies charging this unit get -X total Impact rolls per model with this rule in the two front rows if charging in the front, unless this unit is Fatigued.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Deadly",
+        "id": "_mrPya5SXSqW",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Assign each wound to one model, and multiply it by X. Hits from Deadly must be resolved first, and these wounds don’t carry over to other models if the original target is killed.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Blast",
+        "id": "cU3RtuBXHyq4",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "If the target is hit all models within 4“ of it are also hit by this weapon.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Precise",
+        "id": "09SoiR1HuW7u",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "Gets +1 to hit when attacking.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Demolish",
+        "id": "8cqDBbHGSA4m",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Ignores Cover, and when attacking units with most models within 1\" of terrain, this weapon gets AP(+1).",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Unwieldy",
+        "id": "GgPKQ4tKFRIC",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "Strikes last when charging.", "typeId": "6fe7-c31b-ee10-2876"}]
+      },
+      {
+        "name": "Scourge",
+        "id": "Ww4ehASqnek0",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "For each unmodified result of 1 to block hits, enemies count as having taken 2 extra wounds when checking who won melee, or if shooting wounds would trigger Morale Tests.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Pierce",
+        "id": "ad6BHtI2eeX0",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Ignores all positive Defense modifiers on the target, and when attacking units over half of this weapon's range away, this weapon gets AP(+1).",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Puncture",
+        "id": "1qiGNqpxKb24",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Ignores Regeneration, and when attacking units where most models have Defense 2+ to Defense 3+, this weapon gets AP(+2).",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Fragment",
+        "id": "RHkw66BqDjUp",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "When attacking units where most models have Defense 4+ to Defense 6+, the target must re-roll successful unmodified Defense results of 4-6.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Blast(6)",
+        "id": "d481-d665-3709-eef4",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Ignores Cover, and after resolving other special rules, each hit is multiplied by 6, where 6 is up to as many hits as models in the target unit.",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      }
+    ]
+  }
+}

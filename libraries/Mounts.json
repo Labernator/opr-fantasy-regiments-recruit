@@ -1,0 +1,2871 @@
+{
+  "catalogue": {
+    "name": "Mounts",
+    "id": "4b7e-8b3a-2f2e-e3f7",
+    "authorContact": "Discord: marius_42123",
+    "authorName": "Marius",
+    "authorUrl": "www.newrecruit.eu",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-1c44-ba44-55bb-92fa",
+    "gameSystemRevision": 1,
+    "library": true,
+    "revision": 1,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {
+        "name": "Special Rules",
+        "id": "d882-c2fb-b256-59e9",
+        "targetId": "3cd5-2770-e624-13d1",
+        "type": "catalogue"
+      },
+      {
+        "name": "Weapons",
+        "id": "2c20-9102-ab44-5e76",
+        "targetId": "5af6-fd51-15f7-6e43",
+        "type": "catalogue"
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Heavy Chariot (Jagged Tusks (A2, Shred), Fast, Impact(4), Tough(6), Unpredictable Fighter)",
+        "id": "5695-9bf9-b0f4-b545",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "639f-327d-ed36-f4ae",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (4)",
+            "id": "6f0b-f863-c175-d66d",
+            "hidden": false,
+            "targetId": "c75b-616a-6ec9-818a",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "b297-953c-c3d4-0e29",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          },
+          {
+            "name": "Unpredictable Fighter",
+            "id": "536a-dc8b-db18-f43b",
+            "hidden": false,
+            "targetId": "3c56-1e99-8606-9686",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Jagged Tusks (A2, Shred)",
+            "id": "c7f2-cfc1-ab15-e5eb",
+            "hidden": false,
+            "targetId": "8f17-a0b8-4285-a85f",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Light Chariot (Tusks (A2, AP(1)), Armor(4), Fast, Impact(4), Tough(6))",
+        "id": "7062-317a-fa60-4fad",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (4+)",
+            "id": "5d4c-b7ce-6d3d-413b",
+            "hidden": false,
+            "targetId": "add8-949e-f1c5-05c8",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "0081-185a-877f-d7a7",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (4)",
+            "id": "49ed-d566-820d-d55a",
+            "hidden": false,
+            "targetId": "c75b-616a-6ec9-818a",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "368e-9883-c167-175a",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Tusks (A2, AP(1))",
+            "id": "845c-34eb-6b78-f50f",
+            "hidden": false,
+            "targetId": "be2e-5d22-8d70-d8ed",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vale Knight (Fast, Impact(1))",
+        "id": "98d2-0437-5b4b-d871",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "3659-0a1a-0a38-22e3",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "5b59-03d6-3409-a57f",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Pledge Knight (Fast, Impact(1), Spell Resistance)",
+        "id": "ebbc-6c48-0118-3e8f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "9682-3875-83a1-7a3a",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "6c9a-b5fa-1caf-4e73",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          },
+          {
+            "name": "Spell Resistance",
+            "id": "27f7-601d-3f22-3810",
+            "hidden": false,
+            "targetId": "6496-56bd-6e9e-4678",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Grail Knight (Armor(3), Fast, Impact(1), Versatile Warrior)",
+        "id": "5a7c-65f1-5960-afc6",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "6acc-7a18-e629-a6d3",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "1b63-d3f9-7fe4-cbdf",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "76ff-9543-d39e-1a73",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          },
+          {
+            "name": "Versatile Warrior",
+            "id": "523a-d70c-d92d-b9ca",
+            "hidden": false,
+            "targetId": "9Te72f48wJyw",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Quest Knight (Armor(3), Fast, Impact(1), Melee Slayer)",
+        "id": "8bf8-0964-d9a1-b965",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "b81c-2959-afb4-1e9e",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "22d6-58c9-3365-61ee",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "d617-d9da-5042-c3c6",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          },
+          {
+            "name": "Melee Slayer",
+            "id": "59e9-6192-7786-72cf",
+            "hidden": false,
+            "targetId": "4d46-1a1c-32b9-1b5a",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Mythical Beast Knight (Fast, Heavy Impact(3), Tough(3))",
+        "id": "b754-cb95-a3b8-a902",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "4f4a-b7ce-aa5a-207d",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Heavy Impact (3)",
+            "id": "5d80-3240-422b-696d",
+            "hidden": false,
+            "targetId": "b5d8-76c4-cebf-0758",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "71be-33a4-d257-7c50",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Pegasus Knight (Fast, Flying, Impact(3), Tough(3))",
+        "id": "9d18-adf0-7e3e-0af0",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "da96-adbd-c034-cb8b",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "603a-e444-2544-c3d1",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (3)",
+            "id": "5ad6-9b9d-ef2a-f934",
+            "hidden": false,
+            "targetId": "92dd-b939-f85a-9915",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "65e7-1a81-120d-2d6c",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Hippogryph Knight (Sharp Claws (A6, Rending), Armor(3), Fast, Fear(1), Flying, Tough(6))",
+        "id": "289c-a564-29ef-8040",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "aefc-15d7-7729-f25a",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "8a84-0010-1df0-fe57",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (1)",
+            "id": "cf58-03eb-c0c8-4a07",
+            "hidden": false,
+            "targetId": "e881-07f4-2314-3e22",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "a780-7e37-eca9-937b",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "5672-7ecb-ed2c-be23",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Sharp Claws (A6, Rending)",
+            "id": "0496-619f-e0f7-8fc4",
+            "hidden": false,
+            "targetId": "97c4-b9cb-4d4a-3a67",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Horse (Fast, Impact(1))",
+        "id": "985a-c694-8810-7174",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "641b-ce4a-5ce5-1ef1",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "955b-c80b-08bd-9106",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Errant Horse (Fast, Impact(1), Vanguard)",
+        "id": "62e1-7dd1-7a01-f425",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "47ff-bf46-46bc-37f4",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "c2a3-3393-390c-f779",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          },
+          {
+            "name": "Vanguard",
+            "id": "5beb-422c-e18a-ea2e",
+            "hidden": false,
+            "targetId": "ead9-4c4a-cfae-964e",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Mythical Beast (Fast, Heavy Impact(3), Tough(3))",
+        "id": "31d3-d306-92fe-760b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "4d28-f4c5-560d-0c7a",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Heavy Impact (3)",
+            "id": "0444-16b5-a981-f24a",
+            "hidden": false,
+            "targetId": "b5d8-76c4-cebf-0758",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "fcc5-e80f-fef5-92f1",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Dark Horse (Fast, Impact(1))",
+        "id": "4d93-8218-4728-89ca",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "87e1-7a2c-9b35-6901",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "c430-cda9-455f-1a9d",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Raptor (Fast, Impact(3), Tough(3))",
+        "id": "64ac-8a70-43bb-6abc",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "c508-7adf-0224-eae2",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (3)",
+            "id": "a129-f4bc-5853-46bf",
+            "hidden": false,
+            "targetId": "92dd-b939-f85a-9915",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "be39-ef45-e67d-b55a",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Black Pegasus (Fast, Flying, Heavy Impact(3), Tough(3))",
+        "id": "ee81-2b02-013a-5308",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "198a-70b2-169c-adef",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "d691-dd9d-83cf-cd93",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Heavy Impact (3)",
+            "id": "99ed-30bc-0859-6d1f",
+            "hidden": false,
+            "targetId": "b5d8-76c4-cebf-0758",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "10b2-6dfc-1d81-0871",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Manticore (Sharp Claws (A6, Rending), Armor(3), Fear(1), Flying, Tough(6))",
+        "id": "1922-4c8a-29a0-4227",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "e39d-5793-33c3-c5f2",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (1)",
+            "id": "5332-8109-a717-35d7",
+            "hidden": false,
+            "targetId": "e881-07f4-2314-3e22",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "331c-7869-f0d9-3949",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "9ce9-7634-0253-5e6a",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Sharp Claws (A6, Rending)",
+            "id": "29f8-a447-4689-7983",
+            "hidden": false,
+            "targetId": "97c4-b9cb-4d4a-3a67",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cauldron Wagon (Witch Crew (A6, Bane), Armor(3), Fear(1), Piercing Charge Buff, Regeneration, Tough(6))",
+        "id": "b10b-cab5-f04b-bf18",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "363a-64fb-7024-1431",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (1)",
+            "id": "c9be-8ee3-5b36-cc04",
+            "hidden": false,
+            "targetId": "e881-07f4-2314-3e22",
+            "type": "profile"
+          },
+          {
+            "name": "Piercing Charge Buff",
+            "id": "6ed6-2cb5-3db3-05d6",
+            "hidden": false,
+            "targetId": "ce77-0022-1b0a-2819",
+            "type": "profile"
+          },
+          {
+            "name": "Regeneration",
+            "id": "8858-b407-a28c-febe",
+            "hidden": false,
+            "targetId": "8KujvrTG8k9p",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "aaef-926b-e919-ffd7",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Witch Crew (A6, Bane)",
+            "id": "4bc0-8cf5-b2e7-e04c",
+            "hidden": false,
+            "targetId": "fcb7-ca19-f40a-17de",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Black Dragon (Flame Breath (6\", A1, Blast(3), Reliable, Assault), Jagged Claws (A8, Shred), Stomp (A4, AP(1)), Armor(3), Fear(2), Flying, Tough(12))",
+        "id": "0c59-dc23-2535-789b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "c1fc-c8f1-175f-3378",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (2)",
+            "id": "d63f-832c-425a-cc46",
+            "hidden": false,
+            "targetId": "3b38-2e1b-a282-bf0f",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "f712-85c9-0c37-ee44",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+12)",
+            "id": "85fb-eca3-5cf8-f560",
+            "hidden": false,
+            "targetId": "2b1e-b896-2e9d-1b2b",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Flame Breath (6\", A1, Blast(3), Reliable, Assault)",
+            "id": "a80c-e72b-482c-13e7",
+            "hidden": false,
+            "targetId": "277a-e8c3-f756-6a87",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Jagged Claws (A8, Shred)",
+            "id": "e2f8-dc37-11d6-df2a",
+            "hidden": false,
+            "targetId": "a212-e143-d4b9-9e07",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "979d-8368-ae2c-3e6a",
+            "hidden": false,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Black Pegasus (Armor(4), Fast, Flying, Heavy Impact(3), Tough(3))",
+        "id": "39fe-c067-5440-7002",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (4+)",
+            "id": "483b-a23a-9e94-c7e7",
+            "hidden": false,
+            "targetId": "add8-949e-f1c5-05c8",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "7636-29a0-bed4-d742",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "b8dc-51a2-8e64-322c",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Heavy Impact (3)",
+            "id": "d88c-09cd-1f6b-ff33",
+            "hidden": false,
+            "targetId": "b5d8-76c4-cebf-0758",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "fb34-e354-ede7-81a7",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Pavise Shield (Shielded)",
+        "id": "fe3e-5141-4ad2-56c1",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Shielded",
+            "id": "06a7-4089-f34e-0177",
+            "hidden": false,
+            "targetId": "wsqfB0fq69eG",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Myth-Steed (Fast, Flying, Impact(3), Tough(3))",
+        "id": "3b4b-0609-5161-e9ef",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "3f07-f363-c2fe-f8ff",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "fd99-dd42-f085-254f",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (3)",
+            "id": "3e04-0125-95bc-cabc",
+            "hidden": false,
+            "targetId": "92dd-b939-f85a-9915",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "c7c9-2e75-1e99-186c",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Great Tiger (Heavy Claws (A6, AP(1)), Fear(1), Strider, Tough(6))",
+        "id": "3549-228b-ebb0-3256",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (1)",
+            "id": "fa2c-7884-81ac-65b8",
+            "hidden": false,
+            "targetId": "e881-07f4-2314-3e22",
+            "type": "profile"
+          },
+          {
+            "name": "Strider",
+            "id": "c1d1-d930-6c60-acd1",
+            "hidden": false,
+            "targetId": "JSKVyurtWIyW",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "fc75-4461-9b53-f16a",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Claws (A6, AP(1))",
+            "id": "e8a3-936e-33d1-a0bf",
+            "hidden": false,
+            "targetId": "66ee-69b7-3d80-6625",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Royal Dragon (Heavy Flame Breath (6\", A1, AP(1), Blast(6), Reliable, Assault), Sharp Claws (A12, Rending), Stomp (A6, AP(2)), Fear(3), Flying, Tough(18))",
+        "id": "e0d2-39cd-b011-84ab",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (3)",
+            "id": "46f6-4f57-05b5-6093",
+            "hidden": false,
+            "targetId": "6a8a-e8c0-64de-0fd0",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "ae25-1a36-20ce-0c03",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+18)",
+            "id": "85db-ec8e-bc00-76ce",
+            "hidden": false,
+            "targetId": "e561-e951-34aa-dd57",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Flame Breath (6\", A1, AP(1), Blast(6), Reliable, Assault)",
+            "id": "c1d0-61ad-272c-dfe2",
+            "hidden": false,
+            "targetId": "a579-d066-dbe4-618c",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Sharp Claws (A12, Rending)",
+            "id": "4105-78eb-8129-ffd0",
+            "hidden": false,
+            "targetId": "8f92-b17a-4b38-4901",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Stomp (A6, AP(2))",
+            "id": "76ee-1a30-6942-cf90",
+            "hidden": false,
+            "targetId": "dccf-7eed-bd9a-ae00",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Coal Beast (Ravage(1), Swift)",
+        "id": "bd59-f231-fcb9-4288",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Ravage (1)",
+            "id": "74de-09df-5a5e-e41c",
+            "hidden": false,
+            "targetId": "30a4-f903-7b6a-a032",
+            "type": "profile"
+          },
+          {
+            "name": "Swift",
+            "id": "9d46-6bf1-de6e-0215",
+            "hidden": false,
+            "targetId": "leFm23MTiJxO",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Doom Cart (Spell Accumulator(2), Tough(3))",
+        "id": "184c-7ad6-fe14-d734",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Tough (+3)",
+            "id": "4441-eb30-dd6a-0df8",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Shield Platform (Hand Weapon Crew (A3, Parry(3)), Tough(3))",
+        "id": "1cac-7eda-681b-f9f0",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Tough (+3)",
+            "id": "2114-eba7-72ed-f595",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Hand Weapon Crew (A3, Parry(3))",
+            "id": "f132-24e7-064e-478e",
+            "hidden": false,
+            "targetId": "8f34-9223-ac97-872d",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Myth Stone (Fear(2), Tough(3))",
+        "id": "4409-b699-d74b-3234",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (2)",
+            "id": "14ea-8de5-67b9-620c",
+            "hidden": false,
+            "targetId": "3b38-2e1b-a282-bf0f",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "e74b-e1e5-6fc1-afa4",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Beast-Construct (Armor(3), Impact(3), Swift, Tough(3))",
+        "id": "6981-7627-fdaa-1999",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "2137-0fac-ce40-77e8",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (3)",
+            "id": "9df2-fc45-79cd-aba6",
+            "hidden": false,
+            "targetId": "92dd-b939-f85a-9915",
+            "type": "profile"
+          },
+          {
+            "name": "Swift",
+            "id": "0d42-084d-6928-b6d5",
+            "hidden": false,
+            "targetId": "leFm23MTiJxO",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "5a86-6eca-fac0-375d",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Combat Steed (Fast, Impact(1))",
+        "id": "8f12-e5f9-e411-c0b3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "8b63-c985-1923-ac9b",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "6579-3479-2f96-3206",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Dragon Steed (Armor(3), Fast, Fearless, Impact(1))",
+        "id": "3172-7440-a69c-99b2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "5aa8-d5db-09a7-5ba6",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "5c0a-27d1-a489-f71f",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Fearless",
+            "id": "2424-b775-6325-c677",
+            "hidden": false,
+            "targetId": "2atvlmICQSCV",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "9864-e5ce-f04b-a912",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Ice Phoenix (Ice Claws (A6, AP(1)), Armor(3), Fear(1), Flying, Regeneration, Tough(6))",
+        "id": "987b-7938-416b-ec7f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "4e5f-c4fc-03cf-577a",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (1)",
+            "id": "2892-27bb-3c04-796e",
+            "hidden": false,
+            "targetId": "e881-07f4-2314-3e22",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "059e-317f-dd13-3946",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Regeneration",
+            "id": "22ed-fd6a-f6a9-e41e",
+            "hidden": false,
+            "targetId": "8KujvrTG8k9p",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "59e9-402a-1118-6058",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Ice Claws (A6, AP(1))",
+            "id": "fed4-eda4-69d9-b894",
+            "hidden": false,
+            "targetId": "ccc4-2022-e417-5569",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fire Phoenix (Flame Claws (A6, Rending), Fear(1), Flying, Furious, Regeneration, Tough(6))",
+        "id": "1e4a-1e18-9b36-18b5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (1)",
+            "id": "0fe9-cda6-a22e-95af",
+            "hidden": false,
+            "targetId": "e881-07f4-2314-3e22",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "b20f-c16e-155a-118d",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Furious",
+            "id": "a14c-8e83-0601-3778",
+            "hidden": false,
+            "targetId": "JoOCVPx1xT1G",
+            "type": "profile"
+          },
+          {
+            "name": "Regeneration",
+            "id": "4bc0-d8b0-1bc1-9c25",
+            "hidden": false,
+            "targetId": "8KujvrTG8k9p",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "4a17-5bb8-aa42-4b64",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Flame Claws (A6, Rending)",
+            "id": "da36-18e4-f0ee-2dc1",
+            "hidden": false,
+            "targetId": "d47c-6c70-4a94-a815",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Griffon (Razor Claws (A8), Armor(3), Fast, Fear(1), Flying, Tough(6))",
+        "id": "3b41-2986-67fc-79c4",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "c0ce-e10c-959c-b1b2",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "f51a-dd33-cb06-5983",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (1)",
+            "id": "2e29-a597-2722-f54c",
+            "hidden": false,
+            "targetId": "e881-07f4-2314-3e22",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "1af7-2e1c-7d17-c65a",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "25ac-8096-6a62-b3f7",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Razor Claws (A8)",
+            "id": "6c1d-1c2a-9229-36bf",
+            "hidden": false,
+            "targetId": "0cb2-22f8-5a7b-5c91",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Royal Dragon (Flame Breath (6\", A1, Blast(3), Reliable, Assault), Rapid Claws (A8, AP(1), Surge), Stomp (A4, AP(1)), Armor(3), Fear(2), Flying, Tough(12))",
+        "id": "f641-50e9-9f1f-b445",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "c909-a100-5cae-73c6",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (2)",
+            "id": "3352-d86b-16f6-1fe2",
+            "hidden": false,
+            "targetId": "3b38-2e1b-a282-bf0f",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "4a28-32aa-a588-7546",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+12)",
+            "id": "a0d2-5154-00a3-afb0",
+            "hidden": false,
+            "targetId": "2b1e-b896-2e9d-1b2b",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Flame Breath (6\", A1, Blast(3), Reliable, Assault)",
+            "id": "499e-7718-a58b-886c",
+            "hidden": false,
+            "targetId": "277a-e8c3-f756-6a87",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Rapid Claws (A8, AP(1), Surge)",
+            "id": "5521-991d-b88d-07ad",
+            "hidden": false,
+            "targetId": "5908-5013-63a0-3d9e",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "cfb2-3739-02de-9b37",
+            "hidden": false,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Beast Mount (Bounding, Vanguard)",
+        "id": "48c6-545d-005a-8354",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Bounding",
+            "id": "bb70-bb08-30c8-6d62",
+            "hidden": false,
+            "targetId": "8f3d-e73f-55b5-5227",
+            "type": "profile"
+          },
+          {
+            "name": "Vanguard",
+            "id": "4d00-40bf-e49b-2e96",
+            "hidden": false,
+            "targetId": "ead9-4c4a-cfae-964e",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Silver Steed (Armor(4), Fast, Impact(1))",
+        "id": "4aad-ad7f-5306-c261",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (4+)",
+            "id": "4cb4-c4bf-5b42-faa5",
+            "hidden": false,
+            "targetId": "add8-949e-f1c5-05c8",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "6033-75d3-08c4-dc18",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "c2b2-b67d-2003-cd92",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Magic Cloud (Fast, Flying)",
+        "id": "49d0-de84-0665-12f9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "11c7-4fd9-9187-c48f",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "714f-984d-0cdc-ad82",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Great Beast (Armor(4), Fast, Fear(1), Impact(3), Tough(3))",
+        "id": "f75c-bf8c-90eb-1022",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (4+)",
+            "id": "784b-2d6f-c857-b4f4",
+            "hidden": false,
+            "targetId": "add8-949e-f1c5-05c8",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "02a5-68f0-4adc-7ee3",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (1)",
+            "id": "5d3e-9d21-cfa4-a9d1",
+            "hidden": false,
+            "targetId": "e881-07f4-2314-3e22",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (3)",
+            "id": "f66f-3a57-d2c2-0059",
+            "hidden": false,
+            "targetId": "92dd-b939-f85a-9915",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "1b0c-e1d2-3897-a8a4",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Giant Eagle (Eagle Claws (A3, Rending), Armor(4), Fast, Flying, Tough(3))",
+        "id": "cebf-b8db-28d1-c8ae",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (4+)",
+            "id": "2804-92d5-05c8-db7b",
+            "hidden": false,
+            "targetId": "add8-949e-f1c5-05c8",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "d74a-9943-82cc-9924",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "fff7-d58f-c7f5-3bc3",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "5aa9-9885-5a66-18fc",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Eagle Claws (A3, Rending)",
+            "id": "a1ee-8952-ccea-a062",
+            "hidden": false,
+            "targetId": "35d1-3970-e189-2108",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Royal Beast (Heavy Claws (A1, AP(1)), Fast)",
+        "id": "5d45-1ba4-d7d3-358f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "9989-29e2-2c04-7c33",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Claws (A1, AP(1))",
+            "id": "4c33-28c9-c09e-5df3",
+            "hidden": false,
+            "targetId": "4523-09cd-2c2f-8af1",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skeletal Steed (Fast, Impact(1), Vanguard)",
+        "id": "5de1-27bd-369d-8925",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "e8ac-b30f-ad59-5fb2",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "b3b6-5a1f-606a-7c02",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          },
+          {
+            "name": "Vanguard",
+            "id": "f365-9c40-c275-14c8",
+            "hidden": false,
+            "targetId": "ead9-4c4a-cfae-964e",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Royal Snake (Impact(3), Tough(3))",
+        "id": "2ccf-6630-39da-0d3f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Impact (3)",
+            "id": "1ed1-fcf5-b3c1-f70a",
+            "hidden": false,
+            "targetId": "92dd-b939-f85a-9915",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "5701-68b4-600d-e990",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Royal Chariot (Hooves (A2, AP(1)), Armor(3), Fast, Impact(4), Tough(6))",
+        "id": "090d-5555-324e-d3b4",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "0a95-62ef-2f99-f7dc",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "cc6b-d3ec-17c8-f986",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (4)",
+            "id": "fff4-4baf-5e1b-753e",
+            "hidden": false,
+            "targetId": "c75b-616a-6ec9-818a",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "c9c5-c3ec-5408-2833",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Hooves (A2, AP(1))",
+            "id": "d0e5-88ec-ed55-0d11",
+            "hidden": false,
+            "targetId": "3d6a-7a4a-471a-9d14",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "War Sphinx (Toxic Stinger (6\", A1, Blast(3), Reliable, Assault, Bane), Stomp (A4, AP(1)), Toxin Claws (A8, Bane), Armor(2), Fear(2), Tough(12))",
+        "id": "b9cb-0266-37fe-b0b8",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (2+)",
+            "id": "b84a-b92d-5580-f3b1",
+            "hidden": false,
+            "targetId": "e697-b0f0-aa69-99ec",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (2)",
+            "id": "6872-4ff7-8313-ebdd",
+            "hidden": false,
+            "targetId": "3b38-2e1b-a282-bf0f",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+12)",
+            "id": "b617-610b-e2f3-4b25",
+            "hidden": false,
+            "targetId": "2b1e-b896-2e9d-1b2b",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Toxic Stinger (6\", A1, Blast(3), Reliable, Assault, Bane)",
+            "id": "ca13-b82d-e248-bc46",
+            "hidden": false,
+            "targetId": "92fd-ed23-50eb-bc2c",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "30e1-69ff-a2c8-b077",
+            "hidden": false,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Toxin Claws (A8, Bane)",
+            "id": "d412-f40d-d39a-7f05",
+            "hidden": false,
+            "targetId": "c5de-a600-8f5d-f41c",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skeleton Dragon (Heavy Flame Breath (6\", A1, AP(1), Blast(6), Reliable, Assault), Sharp Claws (A12, Rending), Stomp (A6, AP(2)), Armor(3), Fear(3), Flying, Tough(18))",
+        "id": "e3db-0ca5-13c6-062d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "442c-05bd-894b-59fe",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (3)",
+            "id": "ff19-49a8-64ec-711e",
+            "hidden": false,
+            "targetId": "6a8a-e8c0-64de-0fd0",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "0e6e-dc47-18aa-6798",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+18)",
+            "id": "fd31-5639-e2f1-1263",
+            "hidden": false,
+            "targetId": "e561-e951-34aa-dd57",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Flame Breath (6\", A1, AP(1), Blast(6), Reliable, Assault)",
+            "id": "c61e-9dbd-153a-9bc9",
+            "hidden": false,
+            "targetId": "a579-d066-dbe4-618c",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Sharp Claws (A12, Rending)",
+            "id": "656d-91cf-f592-0a38",
+            "hidden": false,
+            "targetId": "8f92-b17a-4b38-4901",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Stomp (A6, AP(2))",
+            "id": "4936-2813-c719-4b04",
+            "hidden": false,
+            "targetId": "dccf-7eed-bd9a-ae00",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Queztalcoatl (Mystic Strike (A12, Rending), Stomp (A6, AP(2)), Fear(3), Flying, Tough(18))",
+        "id": "9584-8b82-946f-9bff",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (3)",
+            "id": "ff2b-6851-7ec5-41b2",
+            "hidden": false,
+            "targetId": "6a8a-e8c0-64de-0fd0",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "1907-1894-c917-b9c8",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+18)",
+            "id": "7d6e-b462-dbb9-71ae",
+            "hidden": false,
+            "targetId": "e561-e951-34aa-dd57",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Mystic Strike (A12, Rending)",
+            "id": "4b41-dc30-b483-07fe",
+            "hidden": false,
+            "targetId": "ee7d-485e-d292-6f84",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Stomp (A6, AP(2))",
+            "id": "2ce3-aa53-cedf-35d7",
+            "hidden": false,
+            "targetId": "dccf-7eed-bd9a-ae00",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tyrannosaur (Crushing Jaws (A8, AP(2)), Stomp (A4, AP(1)), Enhanced Primal Buff, Fear(2), Tough(12))",
+        "id": "4ee6-38dc-2428-64f7",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Enhanced Primal Buff",
+            "id": "2806-a52c-84ff-d05d",
+            "hidden": false,
+            "targetId": "0B7GlGWBl7FF",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (2)",
+            "id": "2a5e-25b0-ea41-40a2",
+            "hidden": false,
+            "targetId": "3b38-2e1b-a282-bf0f",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+12)",
+            "id": "c4b1-1a26-b042-338e",
+            "hidden": false,
+            "targetId": "2b1e-b896-2e9d-1b2b",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Crushing Jaws (A8, AP(2))",
+            "id": "1895-bb1f-d9fe-d440",
+            "hidden": false,
+            "targetId": "2f56-46c8-7dd0-a3ac",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "f2f8-e874-193d-0d9c",
+            "hidden": false,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deinonychus (Bounding, Impact(1))",
+        "id": "632a-057b-8264-93f3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Bounding",
+            "id": "155b-5d79-531a-bbc0",
+            "hidden": false,
+            "targetId": "8f3d-e73f-55b5-5227",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "1330-b0bf-aed7-2867",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Starseer Palanquin (Magic Pulse (A3, Unstoppable), Spell Conduit, Tough(3))",
+        "id": "cf77-4223-2b3a-008c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Spell Conduit",
+            "id": "a839-a3d4-53e4-3746",
+            "hidden": false,
+            "targetId": "a1d8-5014-270b-977a",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "9795-8f37-edb7-1d7d",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Magic Pulse (A3, Unstoppable)",
+            "id": "708a-cfed-14af-d4f3",
+            "hidden": false,
+            "targetId": "bf0d-146d-8498-18b7",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ripjawdactyl (Flying, Heavy Impact(3), Tough(3))",
+        "id": "612c-1465-0cfc-df0b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Flying",
+            "id": "96e1-c612-4b3a-0b28",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Heavy Impact (3)",
+            "id": "ecc5-906c-0b1f-205e",
+            "hidden": false,
+            "targetId": "b5d8-76c4-cebf-0758",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "53ae-b05c-ea41-6ddb",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Pterodactyl (Heavy Claws (A3, AP(1)), Ambush, Flying, Tough(3))",
+        "id": "cf85-d35c-d720-f532",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Ambush",
+            "id": "c9ee-63c1-1b5a-71d8",
+            "hidden": false,
+            "targetId": "6mJw5IdqSqNC",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "4a4b-fce0-ba23-fad8",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "89b8-929b-dabc-aedb",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Claws (A3, AP(1))",
+            "id": "3200-bcd6-57f9-2585",
+            "hidden": false,
+            "targetId": "cd56-7cc2-b5e1-f1bd",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Steed (Fast, Impact(1))",
+        "id": "ab8f-ac66-ea3a-a652",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "3712-d59e-871e-c7ec",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "eae7-3bfd-3674-e32c",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Winged Terror (Heavy Claws (A3, AP(2)), Flying, Tough(3))",
+        "id": "4f60-c4e4-3f64-207b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Flying",
+            "id": "7b69-96e6-8f27-1a9a",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "e12f-3c78-1f3a-eaee",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Claws (A3, AP(2))",
+            "id": "9ac8-62d6-497f-503f",
+            "hidden": false,
+            "targetId": "a637-2434-3332-432f",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Winged Steed (Fast, Flying, Impact(3), Tough(3))",
+        "id": "5555-1114-bc01-b641",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "99e7-9e1c-c63c-1880",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "e750-9cd0-75a6-2641",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (3)",
+            "id": "5801-ba03-cf2c-40e2",
+            "hidden": false,
+            "targetId": "92dd-b939-f85a-9915",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "d941-478a-9ccb-3d54",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Zombie Dragon (Toxic Breath (6\", A1, Blast(3), Reliable, Assault, Bane), Sharp Claws (A8, Rending), Stomp (A4, AP(1)), Armor(4), Fear(2), Flying, Regeneration, Tough(12))",
+        "id": "1d76-0292-63d6-f163",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (4+)",
+            "id": "f34b-2218-8885-55ce",
+            "hidden": false,
+            "targetId": "add8-949e-f1c5-05c8",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (2)",
+            "id": "72fa-e275-7b2a-f0bf",
+            "hidden": false,
+            "targetId": "3b38-2e1b-a282-bf0f",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "29ec-b160-f12d-71c3",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Regeneration",
+            "id": "ca2e-5cb0-8953-fff5",
+            "hidden": false,
+            "targetId": "8KujvrTG8k9p",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+12)",
+            "id": "4c11-d75f-a32e-c6aa",
+            "hidden": false,
+            "targetId": "2b1e-b896-2e9d-1b2b",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Toxic Breath (6\", A1, Blast(3), Reliable, Assault, Bane)",
+            "id": "cde4-23bd-b5c3-4643",
+            "hidden": false,
+            "targetId": "4841-34e9-06de-5d91",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Sharp Claws (A8, Rending)",
+            "id": "7b93-f4e8-cf0b-c25d",
+            "hidden": false,
+            "targetId": "4ad2-aea3-29c9-ff40",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "b61f-34d5-4a19-0be0",
+            "hidden": false,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skeleton Dragon (Heavy Claws (A12, AP(2)), Stomp (A6, AP(2)), Fear(3), Flying, Tough(18))",
+        "id": "8f95-3fc5-d5bb-a53c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (3)",
+            "id": "fdd8-9d5c-bd0f-07e1",
+            "hidden": false,
+            "targetId": "6a8a-e8c0-64de-0fd0",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "3995-df6f-e8e5-3260",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+18)",
+            "id": "7324-d0f9-51ce-8137",
+            "hidden": false,
+            "targetId": "e561-e951-34aa-dd57",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Claws (A12, AP(2))",
+            "id": "8289-f1d7-345a-fb4a",
+            "hidden": false,
+            "targetId": "1f41-92d0-c71c-35bf",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Stomp (A6, AP(2))",
+            "id": "dd34-1586-9dff-1d39",
+            "hidden": false,
+            "targetId": "dccf-7eed-bd9a-ae00",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stitched Zombie Horde (Infected Zombies (A18, Bane), Fear(3), Fearless, Regeneration, Tough(18))",
+        "id": "a9fe-7721-223c-c88c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (3)",
+            "id": "da99-9a74-a085-6b58",
+            "hidden": false,
+            "targetId": "6a8a-e8c0-64de-0fd0",
+            "type": "profile"
+          },
+          {
+            "name": "Fearless",
+            "id": "b988-6a05-0242-7b1a",
+            "hidden": false,
+            "targetId": "2atvlmICQSCV",
+            "type": "profile"
+          },
+          {
+            "name": "Regeneration",
+            "id": "7b5a-7d7b-5d43-b580",
+            "hidden": false,
+            "targetId": "8KujvrTG8k9p",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+18)",
+            "id": "1069-1137-ca84-33a9",
+            "hidden": false,
+            "targetId": "e561-e951-34aa-dd57",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Infected Zombies (A18, Bane)",
+            "id": "dd01-9417-f80c-349e",
+            "hidden": false,
+            "targetId": "8525-531f-b2cc-db54",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skeletal Steed (Fast, Impact(1))",
+        "id": "c5d3-5c8f-a5d0-d7cf",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "ff55-14e1-4ad1-c016",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "1ade-8a90-4ac9-2dc4",
+            "hidden": false,
+            "targetId": "d1c2-855d-0ed3-cf7d",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Abyssal Beast (Jagged Claws (A6, Shred), Armor(3), Fear(1), Strider, Tough(6))",
+        "id": "d26a-27b9-906f-83b2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "723c-3d6f-521a-1619",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (1)",
+            "id": "3521-009f-a3d5-5a90",
+            "hidden": false,
+            "targetId": "e881-07f4-2314-3e22",
+            "type": "profile"
+          },
+          {
+            "name": "Strider",
+            "id": "2f7c-d145-1129-8ea8",
+            "hidden": false,
+            "targetId": "JSKVyurtWIyW",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "0f55-3460-1a8f-0f12",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Jagged Claws (A6, Shred)",
+            "id": "a85d-4515-0dcb-ef36",
+            "hidden": false,
+            "targetId": "d2ab-48be-50f1-b19c",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Winged Beast (Flying, Impact(3), Tough(3))",
+        "id": "fa0e-775e-abc4-b5f9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Flying",
+            "id": "eae2-3f31-a41c-583f",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (3)",
+            "id": "99fa-5924-8e90-9086",
+            "hidden": false,
+            "targetId": "92dd-b939-f85a-9915",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "00f0-bfcd-0b02-e439",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Bat Beast (Jagged Fangs (A6, Shred), Armor(3), Fear(1), Flying, Furious, Tough(6))",
+        "id": "37a7-b27b-fffe-9a8e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "e333-b3d5-a868-3c4c",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (1)",
+            "id": "3d47-e278-4a14-6293",
+            "hidden": false,
+            "targetId": "e881-07f4-2314-3e22",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "382e-5afd-abf2-7069",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Furious",
+            "id": "78ed-824e-cfc4-e80f",
+            "hidden": false,
+            "targetId": "JoOCVPx1xT1G",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "f929-6f7a-05f5-6c74",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Jagged Fangs (A6, Shred)",
+            "id": "2c04-d518-c354-504e",
+            "hidden": false,
+            "targetId": "48d4-841b-9f9b-2a1c",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bat Dragon (Stomp (A4, AP(1)), Toxin Fangs (A8, Bane), Armor(3), Fear(2), Flying, Furious, Tough(12))",
+        "id": "8cc5-f166-846d-a82c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armor (3+)",
+            "id": "d8dd-d5a9-0345-949e",
+            "hidden": false,
+            "targetId": "ef19-c6a5-1da3-7326",
+            "type": "profile"
+          },
+          {
+            "name": "Fear (2)",
+            "id": "fe39-4e23-3c4b-0b7b",
+            "hidden": false,
+            "targetId": "3b38-2e1b-a282-bf0f",
+            "type": "profile"
+          },
+          {
+            "name": "Flying",
+            "id": "ed39-9d5b-3885-d536",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          },
+          {
+            "name": "Furious",
+            "id": "3e4a-7218-d9b3-77a2",
+            "hidden": false,
+            "targetId": "JoOCVPx1xT1G",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+12)",
+            "id": "6faa-ac1a-48ac-8c3b",
+            "hidden": false,
+            "targetId": "2b1e-b896-2e9d-1b2b",
+            "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "5151-fb77-0cf4-8359",
+            "hidden": false,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Toxin Fangs (A8, Bane)",
+            "id": "6297-e302-04ea-f3be",
+            "hidden": false,
+            "targetId": "fc22-f45a-fa87-b84d",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "75bf-95f3-f8ec-a241",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -13,7 +13,8 @@
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Weapons", "id": "f0ff-3ffe-4da5-0501", "targetId": "5af6-fd51-15f7-6e43", "type": "catalogue"},
-      {"name": "Special Rules", "id": "a641-1a58-f816-7590", "targetId": "3cd5-2770-e624-13d1", "type": "catalogue"}
+      {"name": "Special Rules", "id": "a641-1a58-f816-7590", "targetId": "3cd5-2770-e624-13d1", "type": "catalogue"},
+      {"name": "Mounts", "id": "35eb-b14f-b4ce-e0e4", "targetId": "4b7e-8b3a-2f2e-e3f7", "type": "catalogue"}
     ],
     "entryLinks": [
       {"name": "Werewolf Champion", "id": "72a4-51bc-636d-fd39", "hidden": false, "targetId": "9662-8a1d-910c-258b", "type": "selectionEntry"},
@@ -404,46 +405,6 @@
                     "targetId": "60c4-c4a4-14e5-e79d",
                     "type": "selectionEntry",
                     "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 40}]
-                  },
-                  {
-                    "name": "Master Cursed Blade (A6, AP(1), Fragment)",
-                    "id": "91ca-b3bb-0bc3-9662",
-                    "hidden": false,
-                    "import": true,
-                    "sortIndex": 7,
-                    "targetId": "8957-1b37-abf1-4d89",
-                    "type": "selectionEntry",
-                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 15}]
-                  },
-                  {
-                    "name": "Master Sharp Claws (A6, AP(1), Rending)",
-                    "id": "d64a-a82e-62a7-09f6",
-                    "hidden": false,
-                    "import": true,
-                    "sortIndex": 8,
-                    "targetId": "1dc6-cb0f-f25b-14f0",
-                    "type": "selectionEntry",
-                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 20}]
-                  },
-                  {
-                    "name": "Master Razor Blades (A6, AP(2), Surge)",
-                    "id": "4df3-f1b3-45f0-b5eb",
-                    "hidden": false,
-                    "import": true,
-                    "sortIndex": 9,
-                    "targetId": "fe47-fd3d-bc55-ac46",
-                    "type": "selectionEntry",
-                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 40}]
-                  },
-                  {
-                    "name": "Master Great Weapon (A6, AP(4))",
-                    "id": "0df4-0d60-47e4-e201",
-                    "hidden": false,
-                    "import": true,
-                    "sortIndex": 10,
-                    "targetId": "60c4-c4a4-14e5-e79d",
-                    "type": "selectionEntry",
-                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 40}]
                   }
                 ],
                 "selectionEntries": [
@@ -457,73 +418,72 @@
                     "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 25}],
                     "entryLinks": [
                       {
-                        "name": "Cursed Blade (A6, Fragment)",
-                        "id": "e3c5-57df-df45-68ca",
+                        "name": "Cursed Blade / Sharp Claws / Razor Blades / Great Weapon",
+                        "id": "cee3-1782-a6be-eda4",
                         "hidden": false,
                         "import": true,
-                        "targetId": "5bb2-86a9-c831-05d9",
-                        "type": "selectionEntry",
-                        "constraints": [
-                          {"id": "12e6-5836-efdc-91cd", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "f91e-d371-3d11-459a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ]
-                      }
-                    ],
-                    "infoLinks": [{"name": "Assault", "id": "27c3-b797-4c86-5f1c", "hidden": false, "targetId": "6749-451f-74f8-d6e3", "type": "profile"}],
-                    "profiles": [
+                        "targetId": "4212-2eae-b895-cd51",
+                        "type": "selectionEntryGroup"
+                      },
                       {
-                        "name": "Throwing Daggers",
-                        "id": "13ce-5d72-6a5c-a745",
+                        "name": "Throwing Daggers (12\", A3, Assault)",
+                        "id": "d292-e16e-c887-115f",
                         "hidden": false,
-                        "typeId": "6c87-d500-88a9-391e",
-                        "typeName": "Weapon",
-                        "characteristics": [
-                          {"name": "Rng", "$text": "12\"", "typeId": "fab9-2a51-bdac-23c6"},
-                          {"name": "ATK", "$text": "3", "typeId": "75d2-2272-05fb-9ced"},
-                          {"name": "AP", "$text": "-", "typeId": "0a60-e782-a04a-e6ce"},
-                          {"name": "Special Rules", "$text": "Assault", "typeId": "56a2-97e0-9760-25b7"}
-                        ]
+                        "import": true,
+                        "targetId": "3bf2-d123-016f-0022",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "70eb-0ade-3f8e-ccea", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}]
                       }
                     ]
-                  },
+                  }
+                ]
+              },
+              {
+                "name": "Auras",
+                "id": "4f27-0cbe-4cee-53ed",
+                "hidden": false,
+                "sortIndex": 2,
+                "constraints": [{"id": "6c5b-9e68-d017-f16b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
                   {
-                    "name": "Throwing Daggers (12\", A3, Assault) and Razor Blades (A6, AP(1), Surge)",
-                    "id": "0370-972c-ac1f-6831",
+                    "name": "King's Gift Bearer (Enhanced Cursed Undead Buff)",
+                    "id": "3eed-5bb1-0194-2d6d",
                     "hidden": false,
                     "import": true,
-                    "sortIndex": 11,
-                    "type": "upgrade",
-                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 50}],
-                    "entryLinks": [
-                      {
-                        "name": "Razor Blades (A6, AP(1), Surge)",
-                        "id": "2375-2d8f-087b-443b",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "7a68-ebc8-26b7-5caa",
-                        "type": "selectionEntry",
-                        "constraints": [
-                          {"id": "8939-38c7-6f3e-8b44", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "95dd-bb28-f307-3853", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ]
-                      }
-                    ],
-                    "infoLinks": [{"name": "Assault", "id": "e680-dae1-72ba-d5e1", "hidden": false, "targetId": "6749-451f-74f8-d6e3", "type": "profile"}],
-                    "profiles": [
-                      {
-                        "name": "Throwing Daggers",
-                        "id": "c96c-1015-e65c-599c",
-                        "hidden": false,
-                        "typeId": "6c87-d500-88a9-391e",
-                        "typeName": "Weapon",
-                        "characteristics": [
-                          {"name": "Rng", "$text": "12\"", "typeId": "fab9-2a51-bdac-23c6"},
-                          {"name": "ATK", "$text": "3", "typeId": "75d2-2272-05fb-9ced"},
-                          {"name": "AP", "$text": "-", "typeId": "0a60-e782-a04a-e6ce"},
-                          {"name": "Special Rules", "$text": "Assault", "typeId": "56a2-97e0-9760-25b7"}
-                        ]
-                      }
-                    ]
+                    "sortIndex": 1,
+                    "targetId": "53e3-33ec-20ba-2156",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Night Bringer (Stealth Aura)",
+                    "id": "e85e-9bce-0ff1-50d2",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "f210-d8d1-943e-d44a",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Aspiring Lord (Shred in Melee Aura)",
+                    "id": "a500-d73f-4657-4163",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "8700-9112-f404-cf96",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Commander (No Retreat Aura)",
+                    "id": "0793-33ac-24c0-42d7",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 4,
+                    "targetId": "7d83-a408-324f-d4ab",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
                   }
                 ]
               }
@@ -732,21 +692,14 @@
                           {"id": "92da-484d-9c84-baf6", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                           {"id": "5825-300f-bfc6-8fda", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ]
-                      }
-                    ],
-                    "profiles": [
+                      },
                       {
-                        "name": "Rapid Cursed Crossbow",
-                        "id": "3c76-968c-97ad-8e5f",
+                        "name": "Rapid Cursed Crossbow / Rapid Crossbow / Deadly Bolts",
+                        "id": "ac67-0eae-c393-34f4",
                         "hidden": false,
-                        "typeId": "6c87-d500-88a9-391e",
-                        "typeName": "Weapon",
-                        "characteristics": [
-                          {"name": "Rng", "$text": "18\"", "typeId": "fab9-2a51-bdac-23c6"},
-                          {"name": "ATK", "$text": "3", "typeId": "75d2-2272-05fb-9ced"},
-                          {"name": "AP", "$text": "-", "typeId": "0a60-e782-a04a-e6ce"},
-                          {"name": "Special Rules", "$text": "Fragment", "typeId": "56a2-97e0-9760-25b7"}
-                        ]
+                        "import": true,
+                        "targetId": "1fd1-f752-f4e4-865a",
+                        "type": "selectionEntryGroup"
                       }
                     ]
                   },
@@ -760,34 +713,199 @@
                     "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}],
                     "entryLinks": [
                       {
-                        "name": "Cursed Blade (A3, Fragment)",
-                        "id": "8828-447e-0989-067b",
+                        "name": "Cursed Blade / Halberd / Hand Weapon / Lance / Spear / Great Weapon",
+                        "id": "26b1-47a6-2893-869f",
                         "hidden": false,
                         "import": true,
-                        "targetId": "d640-8b0c-0c48-a37c",
-                        "type": "selectionEntry",
-                        "constraints": [
-                          {"id": "70df-0c13-2f4f-803a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "8044-6458-78a1-df5e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ]
-                      }
-                    ],
-                    "infoLinks": [{"name": "Assault", "id": "9c36-2fc7-303b-17c4", "hidden": false, "targetId": "6749-451f-74f8-d6e3", "type": "profile"}],
-                    "profiles": [
+                        "targetId": "a710-0d95-31de-86ca",
+                        "type": "selectionEntryGroup"
+                      },
                       {
-                        "name": "Throwing Daggers",
-                        "id": "d0d6-7219-6c44-bdca",
+                        "name": "Throwing Daggers / Cursed Bolts / Dark Bolts",
+                        "id": "8478-b275-5801-fbac",
                         "hidden": false,
-                        "typeId": "6c87-d500-88a9-391e",
-                        "typeName": "Weapon",
-                        "characteristics": [
-                          {"name": "Rng", "$text": "12\"", "typeId": "fab9-2a51-bdac-23c6"},
-                          {"name": "ATK", "$text": "1", "typeId": "75d2-2272-05fb-9ced"},
-                          {"name": "AP", "$text": "-", "typeId": "0a60-e782-a04a-e6ce"},
-                          {"name": "Special Rules", "$text": "Assault", "typeId": "56a2-97e0-9760-25b7"}
-                        ]
+                        "import": true,
+                        "targetId": "5e8e-3651-cbc9-d251",
+                        "type": "selectionEntryGroup"
                       }
                     ]
+                  }
+                ]
+              },
+              {
+                "name": "Abilities & Mounts",
+                "id": "4370-6bb6-1110-9b65",
+                "hidden": false,
+                "sortIndex": 2,
+                "constraints": [{"id": "e9ce-5f42-b600-0b7d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Hunting Pet (Repel Ambushers)",
+                    "id": "0ac3-42ff-1981-50af",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "eea7-6049-2fbf-0b00",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}]
+                  },
+                  {
+                    "name": "Steed (Fast, Impact(1))",
+                    "id": "8519-465d-ffe2-9095",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "d053-9891-f0e2-ebb0",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 15}]
+                  },
+                  {
+                    "name": "Winged Terror (Flying, Tough(+3))",
+                    "id": "4526-d965-cc76-0726",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "88af-e23f-e010-dc54",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 100}]
+                  },
+                  {
+                    "name": "Winged Steed (Fast, Flying, Impact(3), Tough(+3))",
+                    "id": "18f4-c0df-12fd-4b7e",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 4,
+                    "targetId": "1952-e1c5-455e-03c3",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 125}]
+                  },
+                  {
+                    "name": "Zombie Dragon (Fear(2), Flying, Regeneration, Tough(+12)",
+                    "id": "3747-89ce-8a0d-c8dd",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 5,
+                    "targetId": "c327-c408-7dd2-bb60",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 445}]
+                  },
+                  {
+                    "name": "Skeleton Dragon (Fear(3), Flying, Tough(+18)",
+                    "id": "6a16-f33d-3ded-6c6d",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "32a5-d9a3-b99a-b0ac",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 645}]
+                  },
+                  {
+                    "name": "Stitched Zombie Horde (Fear(3), Fearless, Regeneration, Tough(+18)",
+                    "id": "711b-5fd7-9497-847f",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 7,
+                    "targetId": "323c-a530-da60-65fc",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 665}]
+                  }
+                ]
+              },
+              {
+                "name": "Auras",
+                "id": "eeea-532b-204e-1720",
+                "hidden": false,
+                "sortIndex": 3,
+                "constraints": [{"id": "e457-5529-d0d2-1082", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "King's Gift Bearer (Enhanced Cursed Undead Buff)",
+                    "id": "176a-aa5c-fe0f-02f6",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "53e3-33ec-20ba-2156",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Night Bringer (Stealth Aura)",
+                    "id": "82ce-dfe8-4e11-c90e",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "f210-d8d1-943e-d44a",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Lord (Shred in Melee Aura)",
+                    "id": "b9ea-73d2-11b8-0133",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "beae-ce06-77c7-320b",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Commander (No Retreat Aura)",
+                    "id": "6379-bbaa-3a82-8de7",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 4,
+                    "targetId": "7d83-a408-324f-d4ab",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+                  },
+                  {
+                    "name": "Count (Scout Aura)",
+                    "id": "dafb-61dd-f2dc-eaa8",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 5,
+                    "targetId": "0091-1f9f-aae0-865c",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+                  },
+                  {
+                    "name": "Necromancer (Caster(2))",
+                    "id": "4979-a185-d437-078a",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "871c-bc73-0027-0207",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+                  },
+                  {
+                    "name": "Master Necromancer (Caster(3))",
+                    "id": "361f-fe87-57d0-587b",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 7,
+                    "targetId": "ddc7-28b1-8157-0f93",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 55}]
+                  }
+                ]
+              },
+              {
+                "name": "Abilities",
+                "id": "a34b-4f10-1c84-db41",
+                "hidden": false,
+                "sortIndex": 4,
+                "entryLinks": [
+                  {
+                    "name": "Twisted Seduction (Mind Control)",
+                    "id": "d775-29e7-1693-fee7",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "ecae-5862-be63-46c6",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "e15a-45e8-59b4-a73a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
                   }
                 ]
               }
@@ -881,6 +999,93 @@
                   {"name": "Qua", "$text": "4+", "typeId": "a4b0-474d-784e-ef6d"},
                   {"name": "Def", "$text": "6+", "typeId": "71cd-3fd6-1491-f35f"},
                   {"name": "Tough", "$text": "3", "typeId": "f189-96d1-49af-ec67"}
+                ],
+                "modifiers": [
+                  {
+                    "field": "f189-96d1-49af-ec67",
+                    "type": "set",
+                    "value": "6",
+                    "conditions": [
+                      {
+                        "childId": "9e0a-241d-8d6b-9988",
+                        "childName": "Winged Beast (Flying, Impact(3), Tough(+3))",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "f189-96d1-49af-ec67",
+                    "type": "set",
+                    "value": "9",
+                    "conditions": [
+                      {
+                        "childId": "64a2-6cf1-b48e-9c22",
+                        "childName": "Bat Beast (Fear(1), Flying, Furious, Tough(+6))",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "f189-96d1-49af-ec67",
+                    "type": "set",
+                    "value": "15",
+                    "conditions": [
+                      {
+                        "childId": "575b-8a1d-00e7-8049",
+                        "childName": "Bat Dragon (Fear(2), Flying, Furious, Tough(+12)",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "71cd-3fd6-1491-f35f",
+                    "type": "set",
+                    "value": "3+",
+                    "conditions": [
+                      {
+                        "childId": "575b-8a1d-00e7-8049",
+                        "childName": "Bat Dragon (Fear(2), Flying, Furious, Tough(+12)",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "71cd-3fd6-1491-f35f",
+                    "type": "set",
+                    "value": "3+",
+                    "conditions": [
+                      {
+                        "childId": "64a2-6cf1-b48e-9c22",
+                        "childName": "Bat Beast (Fear(1), Flying, Furious, Tough(+6))",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -957,34 +1162,141 @@
                     "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}],
                     "entryLinks": [
                       {
-                        "name": "Cursed Blade (A3, Fragment)",
-                        "id": "c29b-65ad-c37e-b28d",
+                        "name": "Cursed Blade / Toxin Claws / Lance / Great Weapon",
+                        "id": "fb8c-c5e5-d091-d305",
                         "hidden": false,
                         "import": true,
-                        "targetId": "d640-8b0c-0c48-a37c",
-                        "type": "selectionEntry",
-                        "constraints": [
-                          {"id": "ca2a-c521-e0cb-5bd4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "33d1-9573-c3a7-a69f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ]
-                      }
-                    ],
-                    "infoLinks": [{"name": "Assault", "id": "42e6-faad-617e-ec5a", "hidden": false, "targetId": "6749-451f-74f8-d6e3", "type": "profile"}],
-                    "profiles": [
+                        "targetId": "b0e4-6bbb-67d3-58dc",
+                        "type": "selectionEntryGroup"
+                      },
                       {
-                        "name": "Sling",
-                        "id": "bb13-50ad-aa4f-9aac",
+                        "name": "Sling (12\", A1, Assault)",
+                        "id": "4d57-3cb7-1442-de7d",
                         "hidden": false,
-                        "typeId": "6c87-d500-88a9-391e",
-                        "typeName": "Weapon",
-                        "characteristics": [
-                          {"name": "Rng", "$text": "12\"", "typeId": "fab9-2a51-bdac-23c6"},
-                          {"name": "ATK", "$text": "1", "typeId": "75d2-2272-05fb-9ced"},
-                          {"name": "AP", "$text": "-", "typeId": "0a60-e782-a04a-e6ce"},
-                          {"name": "Special Rules", "$text": "Assault", "typeId": "56a2-97e0-9760-25b7"}
-                        ]
+                        "import": true,
+                        "targetId": "23ea-ae90-bf9f-19d7",
+                        "type": "selectionEntry",
+                        "constraints": [{"id": "a462-e783-da2f-914c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}]
                       }
                     ]
+                  }
+                ]
+              },
+              {
+                "name": "Abilities & Mounts",
+                "id": "18fb-493b-8f1a-a89f",
+                "hidden": false,
+                "sortIndex": 2,
+                "constraints": [{"id": "7bdb-5c6f-dd6d-3707", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Wings (Flying)",
+                    "id": "1030-5b49-2e54-5e45",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "5a98-2135-f425-99cf",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+                  },
+                  {
+                    "name": "Raider Wings (Ambush, Flying)",
+                    "id": "43e2-028f-3435-6bec",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "1751-cc62-c210-7426",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 15}]
+                  },
+                  {
+                    "name": "Winged Beast (Flying, Impact(3), Tough(+3))",
+                    "id": "f42b-3809-084a-c0eb",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "9e0a-241d-8d6b-9988",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 70}]
+                  },
+                  {
+                    "name": "Bat Beast (Fear(1), Flying, Furious, Tough(+6))",
+                    "id": "a36e-2172-b79e-1d29",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 4,
+                    "targetId": "64a2-6cf1-b48e-9c22",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 210}]
+                  },
+                  {
+                    "name": "Bat Dragon (Fear(2), Flying, Furious, Tough(+12)",
+                    "id": "5b2f-239d-8c1b-df98",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 5,
+                    "targetId": "575b-8a1d-00e7-8049",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 410}]
+                  }
+                ]
+              },
+              {
+                "name": "Auras",
+                "id": "5748-6807-3026-6776",
+                "hidden": false,
+                "sortIndex": 3,
+                "constraints": [{"id": "e988-8d42-ba2b-4398", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Magic Attuned (Caster(1))",
+                    "id": "6c37-51be-adda-be62",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "0cc7-b10c-8721-902e",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 15}]
+                  },
+                  {
+                    "name": "Grave Digger (Enhanced Cursed Undead Buff)",
+                    "id": "29d2-c572-8e99-58cd",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "05eb-0dbe-7104-72fa",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Night Bringer (Stealth Aura)",
+                    "id": "f0c3-a705-5fc1-8fad",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "f210-d8d1-943e-d44a",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Superior (Shred in Melee Aura)",
+                    "id": "2628-cae6-cdfe-00ff",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 4,
+                    "targetId": "d700-24bd-b3dc-6b13",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Hunt Master (Piercing Marksman Aura)",
+                    "id": "53b7-595f-7356-3fd4",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 5,
+                    "targetId": "a660-5e36-6365-dd65",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
                   }
                 ]
               }
@@ -1076,6 +1388,42 @@
                   {"name": "Qua", "$text": "4+", "typeId": "a4b0-474d-784e-ef6d"},
                   {"name": "Def", "$text": "4+", "typeId": "71cd-3fd6-1491-f35f"},
                   {"name": "Tough", "$text": "3", "typeId": "f189-96d1-49af-ec67"}
+                ],
+                "modifiers": [
+                  {
+                    "field": "71cd-3fd6-1491-f35f",
+                    "type": "set",
+                    "value": "3+",
+                    "conditions": [
+                      {
+                        "childId": "59f7-f134-255a-11b3",
+                        "childName": "Abyssal Beast (Fear(1), Strider, Tough(+6))",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "f189-96d1-49af-ec67",
+                    "type": "set",
+                    "value": "9",
+                    "conditions": [
+                      {
+                        "childId": "59f7-f134-255a-11b3",
+                        "childName": "Abyssal Beast (Fear(1), Strider, Tough(+6))",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -1172,32 +1520,20 @@
                     "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}],
                     "entryLinks": [
                       {
-                        "name": "Cursed Blade (A3, Fragment)",
-                        "id": "95ec-2659-7a0d-d11c",
+                        "name": "Cursed Blade / Halberd / Hand Weapon / Lance / Spear / Great Weapon",
+                        "id": "7479-b393-05f9-549f",
                         "hidden": false,
                         "import": true,
-                        "targetId": "d640-8b0c-0c48-a37c",
-                        "type": "selectionEntry",
-                        "constraints": [
-                          {"id": "1306-3384-39b8-80f7", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "77b7-c37a-9617-12c9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ]
-                      }
-                    ],
-                    "infoLinks": [{"name": "Assault", "id": "9f54-790d-fd4e-8a95", "hidden": false, "targetId": "6749-451f-74f8-d6e3", "type": "profile"}],
-                    "profiles": [
+                        "targetId": "a710-0d95-31de-86ca",
+                        "type": "selectionEntryGroup"
+                      },
                       {
-                        "name": "Throwing Daggers",
-                        "id": "50c6-04ff-f1c3-42dd",
+                        "name": "Throwing Daggers / Cursed Bolts / Dark Bolts",
+                        "id": "a129-8abd-cfbb-1ac6",
                         "hidden": false,
-                        "typeId": "6c87-d500-88a9-391e",
-                        "typeName": "Weapon",
-                        "characteristics": [
-                          {"name": "Rng", "$text": "12\"", "typeId": "fab9-2a51-bdac-23c6"},
-                          {"name": "ATK", "$text": "1", "typeId": "75d2-2272-05fb-9ced"},
-                          {"name": "AP", "$text": "-", "typeId": "0a60-e782-a04a-e6ce"},
-                          {"name": "Special Rules", "$text": "Assault", "typeId": "56a2-97e0-9760-25b7"}
-                        ]
+                        "import": true,
+                        "targetId": "5e8e-3651-cbc9-d251",
+                        "type": "selectionEntryGroup"
                       }
                     ]
                   },
@@ -1221,23 +1557,45 @@
                           {"id": "2c08-6a6a-766f-c4ac", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                           {"id": "7b80-68ff-34c4-ac36", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ]
-                      }
-                    ],
-                    "profiles": [
+                      },
                       {
-                        "name": "Rapid Cursed Crossbow",
-                        "id": "9ad0-4313-df5f-a4a7",
+                        "name": "Rapid Cursed Crossbow / Rapid Crossbow / Deadly Bolts",
+                        "id": "4fcd-6879-2ad1-7fa4",
                         "hidden": false,
-                        "typeId": "6c87-d500-88a9-391e",
-                        "typeName": "Weapon",
-                        "characteristics": [
-                          {"name": "Rng", "$text": "18\"", "typeId": "fab9-2a51-bdac-23c6"},
-                          {"name": "ATK", "$text": "3", "typeId": "75d2-2272-05fb-9ced"},
-                          {"name": "AP", "$text": "-", "typeId": "0a60-e782-a04a-e6ce"},
-                          {"name": "Special Rules", "$text": "Fragment", "typeId": "56a2-97e0-9760-25b7"}
-                        ]
+                        "import": true,
+                        "targetId": "1fd1-f752-f4e4-865a",
+                        "type": "selectionEntryGroup"
                       }
                     ]
+                  }
+                ]
+              },
+              {
+                "name": "Abilities & Mounts",
+                "id": "f206-e196-2a0c-d8a7",
+                "hidden": false,
+                "sortIndex": 2,
+                "constraints": [{"id": "2491-5e06-0508-5e90", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Skeletal Steed (Fast, Impact(1))",
+                    "id": "fbd7-5f2f-d8cb-83f5",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "0819-82a9-cdce-b280",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}]
+                  },
+                  {
+                    "name": "Abyssal Beast (Fear(1), Strider, Tough(+6))",
+                    "id": "b4ff-77bc-55eb-0425",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "59f7-f134-255a-11b3",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 150}]
                   }
                 ]
               },
@@ -1245,7 +1603,7 @@
                 "name": "Auras",
                 "id": "2b47-2579-8a2b-3320",
                 "hidden": false,
-                "sortIndex": 2,
+                "sortIndex": 3,
                 "constraints": [{"id": "977c-4d99-334c-2a0c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "entryLinks": [
                   {
@@ -1257,6 +1615,56 @@
                     "targetId": "88ce-ae0c-85fe-71b7",
                     "type": "selectionEntry",
                     "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 20}]
+                  },
+                  {
+                    "name": "Night Bringer (Stealth Aura)",
+                    "id": "2289-d6f3-480a-89fe",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "f210-d8d1-943e-d44a",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Awakened Lord (Shred in Melee Aura)",
+                    "id": "5008-04b1-6723-5fb1",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "bc28-65a6-a2c7-b895",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Hunt Master (Piercing Marksman Aura)",
+                    "id": "d99f-537b-fbd6-a2b4",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 4,
+                    "targetId": "a660-5e36-6365-dd65",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+                  },
+                  {
+                    "name": "Commander (No Retreat Aura)",
+                    "id": "fa64-ebb4-3da3-4945",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 5,
+                    "targetId": "7d83-a408-324f-d4ab",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+                  },
+                  {
+                    "name": "Ancient Count (Scout Aura)",
+                    "id": "5079-690c-19c1-494c",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "ad18-dad2-507d-01df",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
                   }
                 ]
               }
@@ -1444,62 +1852,141 @@
                           {"id": "6be3-fb79-db36-1bb5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
                           {"id": "45d2-c72b-81fd-b93c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ]
-                      }
-                    ],
-                    "profiles": [
+                      },
                       {
-                        "name": "Rapid Bow",
-                        "id": "1d16-3b42-f7a5-2575",
+                        "name": "Cursed Blade / Toxin Claws / Lance / Great Weapon",
+                        "id": "7a9e-2283-14bc-d206",
                         "hidden": false,
-                        "typeId": "6c87-d500-88a9-391e",
-                        "typeName": "Weapon",
-                        "characteristics": [
-                          {"name": "Rng", "$text": "24\"", "typeId": "fab9-2a51-bdac-23c6"},
-                          {"name": "ATK", "$text": "3", "typeId": "75d2-2272-05fb-9ced"},
-                          {"name": "AP", "$text": "-", "typeId": "0a60-e782-a04a-e6ce"},
-                          {"name": "Special Rules", "$text": "", "typeId": "56a2-97e0-9760-25b7"}
-                        ]
+                        "import": true,
+                        "targetId": "b0e4-6bbb-67d3-58dc",
+                        "type": "selectionEntryGroup"
                       }
                     ]
                   },
                   {
                     "name": "Sling (12\", A1, Assault) and Spear (A3, Counter, Brace(1))",
-                    "id": "c402-2f90-47b3-0e21",
+                    "id": "5683-7a35-3c22-082f",
                     "hidden": false,
                     "import": true,
                     "sortIndex": 7,
                     "type": "upgrade",
-                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}],
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}, {"name": "unit", "typeId": "ad3a-b975-a0ff-de12", "value": 0}],
                     "entryLinks": [
                       {
-                        "name": "Spear (A3, Counter, Brace(1))",
-                        "id": "ef61-77a3-59f9-e8dc",
+                        "name": "Sling / Cursed Bolts / Dark Bolts",
+                        "id": "d2dc-2e59-a00a-cde0",
                         "hidden": false,
                         "import": true,
-                        "targetId": "f694-805f-668d-4cf2",
-                        "type": "selectionEntry",
-                        "constraints": [
-                          {"id": "9cf8-dc7d-dc20-d37f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "c4ea-cbe5-2c3f-9380", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ]
-                      }
-                    ],
-                    "infoLinks": [{"name": "Assault", "id": "4c07-6b40-c060-f6cd", "hidden": false, "targetId": "6749-451f-74f8-d6e3", "type": "profile"}],
-                    "profiles": [
+                        "targetId": "aa5b-24e6-40ff-bd0f",
+                        "type": "selectionEntryGroup"
+                      },
                       {
-                        "name": "Sling",
-                        "id": "09fc-0b6f-f78e-cf31",
+                        "name": "Spear / Halberd / Hand Weapon / Great Weapon",
+                        "id": "1d9c-a842-ddd7-bf46",
                         "hidden": false,
-                        "typeId": "6c87-d500-88a9-391e",
-                        "typeName": "Weapon",
-                        "characteristics": [
-                          {"name": "Rng", "$text": "12\"", "typeId": "fab9-2a51-bdac-23c6"},
-                          {"name": "ATK", "$text": "1", "typeId": "75d2-2272-05fb-9ced"},
-                          {"name": "AP", "$text": "-", "typeId": "0a60-e782-a04a-e6ce"},
-                          {"name": "Special Rules", "$text": "Assault", "typeId": "56a2-97e0-9760-25b7"}
-                        ]
+                        "import": true,
+                        "targetId": "4ba9-f174-9e43-c7aa",
+                        "type": "selectionEntryGroup"
                       }
                     ]
+                  }
+                ]
+              },
+              {
+                "name": "Upgrades",
+                "id": "126e-cbd7-fdbc-0a2d",
+                "hidden": false,
+                "sortIndex": 2,
+                "entryLinks": [
+                  {
+                    "name": "Pet Ghoul (Repel Ambusher)",
+                    "id": "c4ef-3339-db39-f600",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "168f-e81d-0166-b0d1",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "b051-5b93-901c-dc9b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}]
+                  }
+                ]
+              },
+              {
+                "name": "Auras",
+                "id": "1ba8-057f-8070-5e76",
+                "hidden": false,
+                "sortIndex": 3,
+                "constraints": [{"id": "e998-9f45-f45c-a627", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Corpse Master (Enhanced Cursed Undead Buff)",
+                    "id": "5645-0d81-c9be-4166",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "7690-30e1-c8a3-7888",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Night Bringer (Stealth Aura)",
+                    "id": "3b2f-fa99-c06a-727e",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "f210-d8d1-943e-d44a",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}]
+                  },
+                  {
+                    "name": "Great Corpse Master (Reanimation Aura)",
+                    "id": "fb09-4ebb-8d90-1934",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "a6a7-06f5-0db5-40fd",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+                  },
+                  {
+                    "name": "Hunt Master (Piercing Marksman Aura)",
+                    "id": "f1d3-15fe-03c1-1d8e",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 4,
+                    "targetId": "a660-5e36-6365-dd65",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+                  },
+                  {
+                    "name": "Village Chief (Scout Aura)",
+                    "id": "22cc-0f6b-8c02-5d68",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 5,
+                    "targetId": "8817-ebb5-0177-36ca",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+                  },
+                  {
+                    "name": "Necromancer (Caster(2))",
+                    "id": "f255-948c-f751-2585",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "871c-bc73-0027-0207",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+                  },
+                  {
+                    "name": "Master Necromancer (Caster(3))",
+                    "id": "3223-d167-270f-d78e",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 7,
+                    "targetId": "ddc7-28b1-8157-0f93",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 55}]
                   }
                 ]
               }
@@ -1776,17 +2263,19 @@
           },
           {
             "name": "Upgrades",
-            "id": "4955-bcd7-7d29-f07f",
+            "id": "2c58-6e72-0f59-c76e",
             "hidden": false,
+            "sortIndex": 3,
             "entryLinks": [
               {
-                "name": "The Rising Dead",
-                "id": "4ce4-474d-b9b5-c259",
+                "name": "The Rising Dead (Infiltrate)",
+                "id": "8fc4-e264-4e1a-1a03",
                 "hidden": false,
                 "import": true,
+                "sortIndex": 1,
                 "targetId": "3822-b422-a54c-7e03",
                 "type": "selectionEntry",
-                "constraints": [{"id": "19fc-1d99-5708-0ad8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "constraints": [{"id": "71e4-614e-d3c6-2cb1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 30}],
                 "modifiers": [
                   {
@@ -1796,8 +2285,25 @@
                     "conditions": [
                       {
                         "childId": "85c7-8de9-b4b0-987e",
-                        "childName": "20 Stitched Zombies",
                         "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "956f-889c-4f21-d4c3",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "set",
+                    "value": 90,
+                    "conditions": [
+                      {
+                        "childId": "129d-2fca-98a6-2a9b",
+                        "field": "selections",
+                        "includeChildForces": false,
                         "includeChildSelections": true,
                         "scope": "956f-889c-4f21-d4c3",
                         "shared": true,
@@ -2201,7 +2707,6 @@
               {
                 "name": "Cursed Blade (A1, Fragment)",
                 "id": "fdaa-87d4-64b7-a584",
-                "collective": true,
                 "hidden": false,
                 "import": true,
                 "sortIndex": 1,
@@ -2620,54 +3125,100 @@
           },
           {
             "name": "Upgrades",
-            "id": "0b74-79ea-5e82-8082",
+            "id": "fbc8-5831-2cfa-63e8",
             "hidden": false,
+            "sortIndex": 4,
+            "constraints": [{"id": "62cb-b557-69ca-a8aa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
             "entryLinks": [
               {
-                "name": "Brace in Melee",
-                "id": "9060-db6d-971c-b457",
+                "name": "Defensive Stakes (Brace in Melee)",
+                "id": "4aa4-f3b5-b91c-b050",
                 "hidden": false,
                 "import": true,
+                "sortIndex": 1,
                 "targetId": "987d-e93b-25ae-ec8b",
                 "type": "selectionEntry",
-                "constraints": [{"id": "7bf2-0853-e0b2-0e87", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}],
                 "modifiers": [
                   {
                     "field": "f61f-dea7-5994-4a92",
                     "type": "set",
                     "value": 10,
-                    "conditions": [{"childId": "b6af-6c27-013e-0dde", "childName": "10 Drained Archers", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [
+                      {
+                        "childId": "b6af-6c27-013e-0dde",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "42e8-57cc-3b1b-a99a",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   },
                   {
                     "field": "f61f-dea7-5994-4a92",
                     "type": "set",
                     "value": 15,
-                    "conditions": [{"childId": "560d-17b0-a150-039b", "childName": "15 Drained Archers", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [
+                      {
+                        "childId": "560d-17b0-a150-039b",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "42e8-57cc-3b1b-a99a",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               },
               {
-                "name": "Bane when Shooting",
-                "id": "361d-745a-ce00-eda0",
+                "name": "Fire Braziers (Bane when Shooting)",
+                "id": "96ea-9637-a5a7-5b40",
                 "hidden": false,
                 "import": true,
+                "sortIndex": 2,
                 "targetId": "79b6-0556-ec0e-9620",
                 "type": "selectionEntry",
-                "constraints": [{"id": "4634-a50c-af24-b544", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}],
                 "modifiers": [
                   {
                     "field": "f61f-dea7-5994-4a92",
                     "type": "set",
                     "value": 10,
-                    "conditions": [{"childId": "b6af-6c27-013e-0dde", "childName": "10 Drained Archers", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [
+                      {
+                        "childId": "b6af-6c27-013e-0dde",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "42e8-57cc-3b1b-a99a",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   },
                   {
                     "field": "f61f-dea7-5994-4a92",
                     "type": "set",
                     "value": 15,
-                    "conditions": [{"childId": "560d-17b0-a150-039b", "childName": "15 Drained Archers", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [
+                      {
+                        "childId": "560d-17b0-a150-039b",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "42e8-57cc-3b1b-a99a",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -3023,7 +3574,6 @@
             "hidden": false,
             "infoLinks": [
               {"name": "Cursed Undead", "id": "402e-0f44-94f6-157d", "hidden": false, "targetId": "aad1-021c-0428-7344", "type": "profile"},
-              {"name": "Fast", "id": "3029-91c1-b686-0245", "hidden": false, "targetId": "KdgwlPb8LuD2", "type": "profile"},
               {"name": "Furious", "id": "d123-52f7-d5b3-f85c", "hidden": false, "targetId": "JoOCVPx1xT1G", "type": "profile"}
             ]
           }
@@ -3089,32 +3639,32 @@
             ]
           },
           {
-            "name": "Weapons",
+            "name": "Abiltities",
             "id": "42bc-98e1-c4c0-1119",
             "defaultSelectionEntryId": "7e27-28ee-b17a-d8a8",
             "hidden": false,
-            "sortIndex": 1,
+            "sortIndex": 2,
             "constraints": [
               {"id": "3f5b-37b2-c3f5-07d5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
               {"id": "aa74-5a24-421b-ab73", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
             ],
             "entryLinks": [
               {
-                "name": "Wolf Bites (A2)",
+                "name": "Blood-Scent Tracker (Fast)",
                 "id": "7e27-28ee-b17a-d8a8",
                 "hidden": false,
                 "import": true,
                 "sortIndex": 1,
-                "targetId": "3c0a-9df1-617f-13a3",
+                "targetId": "9ae8-2866-40f7-bd7b",
                 "type": "selectionEntry"
               },
               {
-                "name": "Sharp Claws (A1, Rending)",
+                "name": "Territorial Beast (Scout)",
                 "id": "5d23-eae2-d3e0-ee26",
                 "hidden": false,
                 "import": true,
                 "sortIndex": 2,
-                "targetId": "7459-90a4-0850-5c89",
+                "targetId": "c4eb-b19b-84fb-6409",
                 "type": "selectionEntry",
                 "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}],
                 "modifiers": [
@@ -3157,31 +3707,68 @@
             ]
           },
           {
-            "name": "Upgrades",
-            "id": "6c15-b950-9004-41f0",
+            "name": "Weapons",
+            "id": "ef01-b0a4-d0b7-83ed",
+            "defaultSelectionEntryId": "7e27-28ee-b17a-d8a8",
             "hidden": false,
+            "sortIndex": 1,
+            "constraints": [
+              {"id": "70db-ca10-55b8-8252", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+              {"id": "d30b-8337-9d12-bb4f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+            ],
             "entryLinks": [
               {
-                "name": "Territorial Beast",
-                "id": "8da1-d8ed-516d-6cbf",
+                "name": "Wolf Bites (A2)",
+                "id": "0f6f-2878-4f2f-e038",
                 "hidden": false,
                 "import": true,
-                "targetId": "c4eb-b19b-84fb-6409",
+                "sortIndex": 1,
+                "targetId": "3c0a-9df1-617f-13a3",
+                "type": "selectionEntry"
+              },
+              {
+                "name": "Sharp Claws (A1, Rending)",
+                "id": "f7e7-d0ba-63d9-0e49",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "targetId": "7459-90a4-0850-5c89",
                 "type": "selectionEntry",
-                "constraints": [{"id": "bbe0-3df8-8aa5-6dd8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}],
                 "modifiers": [
                   {
                     "field": "f61f-dea7-5994-4a92",
                     "type": "set",
                     "value": 10,
-                    "conditions": [{"childId": "167f-ebe2-be3e-a596", "childName": "10 Zombie Wolves", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [
+                      {
+                        "childId": "167f-ebe2-be3e-a596",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "5159-1f04-0659-bb98",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   },
                   {
                     "field": "f61f-dea7-5994-4a92",
                     "type": "set",
                     "value": 15,
-                    "conditions": [{"childId": "519b-889e-fcd7-13d2", "childName": "15 Zombie Wolves", "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                    "conditions": [
+                      {
+                        "childId": "519b-889e-fcd7-13d2",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "5159-1f04-0659-bb98",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -3364,16 +3951,61 @@
                     ]
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "name": "Replace one Cursed Crossbow",
+            "id": "40da-422c-498e-0937",
+            "hidden": false,
+            "sortIndex": 2,
+            "constraints": [{"id": "1891-7297-5fb3-f676", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "entryLinks": [
               {
                 "name": "Hand-Held Bolt Thrower (18\", A1, AP(3), Deadly(3))",
-                "id": "9528-d06b-77ba-1e2c",
+                "id": "01c5-8f30-4fef-e7e3",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 3,
+                "sortIndex": 1,
                 "targetId": "17eb-fbdc-ab6d-cbba",
                 "type": "selectionEntry",
                 "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 25}]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "bf9d-c1d2-300c-84f7",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "63d3-5f16-a7d7-62fd",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "1891-7297-5fb3-f676",
+                "type": "set",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "bf9d-c1d2-300c-84f7",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "63d3-5f16-a7d7-62fd",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -3381,7 +4013,7 @@
             "name": "Strike",
             "id": "de28-4d5e-cf9b-2f9e",
             "hidden": false,
-            "sortIndex": 2,
+            "sortIndex": 3,
             "entryLinks": [
               {
                 "name": "Strike (A1)",
@@ -3402,7 +4034,7 @@
             "name": "Command",
             "id": "a63f-d01b-1db2-2803",
             "hidden": false,
-            "sortIndex": 3,
+            "sortIndex": 4,
             "constraints": [{"id": "ea64-f38a-91cb-38d6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
             "entryLinks": [
               {
@@ -3663,26 +4295,71 @@
                     ]
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "name": "Replace one Cursed Blade",
+            "id": "0653-1580-e2ed-d6d0",
+            "hidden": false,
+            "sortIndex": 2,
+            "constraints": [{"id": "91dd-c321-5ad3-024e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "entryLinks": [
               {
                 "name": "Lunar Mace (A1, AP(1), Blast(3))",
-                "id": "42d7-d950-d30b-c0e9",
+                "id": "e6cc-1eb7-7657-d445",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 4,
+                "sortIndex": 1,
                 "targetId": "a652-1eac-4c0e-d9bc",
                 "type": "selectionEntry",
                 "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 15}]
               },
               {
                 "name": "Sacrificial Axe (A1, AP(4), Deadly(3))",
-                "id": "b929-4200-52ff-97af",
+                "id": "2dda-4551-f1d0-4888",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 5,
+                "sortIndex": 2,
                 "targetId": "82e7-5602-f852-304a",
                 "type": "selectionEntry",
                 "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "9d34-d959-4fd7-bf74",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "470d-6535-1860-e86d",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "91dd-c321-5ad3-024e",
+                "type": "set",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "9d34-d959-4fd7-bf74",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "470d-6535-1860-e86d",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -4367,26 +5044,71 @@
                     ]
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "name": "Replace one Cursed Blade",
+            "id": "dc34-c617-5f87-cc0c",
+            "hidden": false,
+            "sortIndex": 2,
+            "constraints": [{"id": "10d8-aeb4-cfbf-02e5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "entryLinks": [
               {
                 "name": "Lunar Mace (A1, AP(1), Blast(3))",
-                "id": "97be-5314-3400-062f",
+                "id": "a6fa-cb83-3ea1-4968",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 7,
+                "sortIndex": 1,
                 "targetId": "a652-1eac-4c0e-d9bc",
                 "type": "selectionEntry",
                 "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 15}]
               },
               {
                 "name": "Sacrificial Axe (A1, AP(4), Deadly(3))",
-                "id": "b598-1848-f73b-6aa6",
+                "id": "758a-5ddc-3ea2-1a72",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 8,
+                "sortIndex": 2,
                 "targetId": "82e7-5602-f852-304a",
                 "type": "selectionEntry",
                 "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "9d34-d959-4fd7-bf74",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "e471-552c-005a-b998",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "10d8-aeb4-cfbf-02e5",
+                "type": "set",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "9d34-d959-4fd7-bf74",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "e471-552c-005a-b998",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -4394,7 +5116,7 @@
             "name": "Command",
             "id": "9c48-fd29-1960-6315",
             "hidden": false,
-            "sortIndex": 2,
+            "sortIndex": 3,
             "constraints": [{"id": "de29-ed37-1dc6-1220", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}],
             "entryLinks": [
               {
@@ -4790,6 +5512,61 @@
                     "field": "f61f-dea7-5994-4a92",
                     "type": "set",
                     "value": 15,
+                    "conditions": [
+                      {
+                        "childId": "3df5-8ae6-477a-d21e",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "6744-bf3c-8079-aa5e",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Upgrades",
+            "id": "0030-d62c-e0ca-69e9",
+            "hidden": false,
+            "sortIndex": 2,
+            "entryLinks": [
+              {
+                "name": "Sky Raider (Ambush)",
+                "id": "e42f-17fd-8305-2167",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "4ab7-7a44-8f34-8a28",
+                "type": "selectionEntry",
+                "constraints": [{"id": "9da7-68e9-36de-de79", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 25}],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "set",
+                    "value": 50,
+                    "conditions": [
+                      {
+                        "childId": "997e-2c51-6dc9-51ce",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "6744-bf3c-8079-aa5e",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "set",
+                    "value": 75,
                     "conditions": [
                       {
                         "childId": "3df5-8ae6-477a-d21e",
@@ -5284,7 +6061,7 @@
             "infoLinks": [
               {"name": "Cursed Undead", "id": "10e7-84e5-61c9-ac3b", "hidden": false, "targetId": "aad1-021c-0428-7344", "type": "profile"},
               {"name": "Flying", "id": "db4e-9096-6442-6e91", "hidden": false, "targetId": "-QJdqJEKjIpE", "type": "profile"},
-              {"name": "Impact (3)", "id": "fdec-7925-3beb-e421", "hidden": false, "targetId": "1e7a-7465-63f6-1ce8", "type": "profile"},
+              {"name": "Impact (3)", "id": "fdec-7925-3beb-e421", "hidden": false, "targetId": "92dd-b939-f85a-9915", "type": "profile"},
               {"name": "Regeneration", "id": "a93a-1334-52f0-f143", "hidden": false, "targetId": "8KujvrTG8k9p", "type": "profile"},
               {"name": "Tough (3)", "id": "d250-23c9-2f7b-a029", "hidden": false, "targetId": "a399-8665-775c-3f4f", "type": "profile"}
             ]
@@ -5757,6 +6534,61 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Upgrades",
+            "id": "c335-0c31-cc79-e6e4",
+            "hidden": false,
+            "sortIndex": 2,
+            "entryLinks": [
+              {
+                "name": "Sky Raider (Ambush)",
+                "id": "5158-ced0-3837-1b26",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "4ab7-7a44-8f34-8a28",
+                "type": "selectionEntry",
+                "constraints": [{"id": "a8c3-9cd4-fc6a-1580", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "set",
+                    "value": 70,
+                    "conditions": [
+                      {
+                        "childId": "fe8d-b6dc-4719-7f17",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "c1d8-bb56-9ea1-ae4b",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "set",
+                    "value": 105,
+                    "conditions": [
+                      {
+                        "childId": "94cc-0b1f-0e0d-9973",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "c1d8-bb56-9ea1-ae4b",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -6072,6 +6904,35 @@
                     "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
                   }
                 ]
+              },
+              {
+                "name": "Abilities & Mounts",
+                "id": "7afa-ef12-9e20-7055",
+                "hidden": false,
+                "sortIndex": 2,
+                "constraints": [{"id": "37a0-a1dd-4b93-81b3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Wings (Flying)",
+                    "id": "7f1b-1599-1ba9-9084",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "5a98-2135-f425-99cf",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 15}]
+                  },
+                  {
+                    "name": "Raider Wings (Ambush, Flying)",
+                    "id": "9cc6-4b3a-4e11-a05b",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "1751-cc62-c210-7426",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 40}]
+                  }
+                ]
               }
             ]
           }
@@ -6118,6 +6979,7 @@
             "hidden": false,
             "infoLinks": [
               {"name": "Cursed Undead", "id": "080c-2f87-c11b-79bf", "hidden": false, "targetId": "aad1-021c-0428-7344", "type": "profile"},
+              {"name": "Enhanced Cursed Undead Buff", "id": "d958-38c6-b2fe-1351", "hidden": false, "targetId": "8189-c80d-2e5e-d887", "type": "profile"},
               {"name": "Regeneration", "id": "89e9-ea8b-ceaf-1eec", "hidden": false, "targetId": "8KujvrTG8k9p", "type": "profile"},
               {"name": "Tough (6)", "id": "6b23-4883-b810-0d78", "hidden": false, "targetId": "4ab3-a0ab-55b8-e70d", "type": "profile"}
             ]
@@ -6193,6 +7055,45 @@
                     "targetId": "d3df-dd8c-1b40-f9c8",
                     "type": "selectionEntry",
                     "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 20}]
+                  }
+                ]
+              },
+              {
+                "name": "Upgrades",
+                "id": "8dd5-6d8a-0fed-3583",
+                "hidden": false,
+                "sortIndex": 2,
+                "constraints": [{"id": "fd3d-caad-b546-01ff", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "entryLinks": [
+                  {
+                    "name": "Cursed Monolith (Casting Buff)",
+                    "id": "3a8b-2dc6-3403-7fb5",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "715b-4bdc-8694-a9db",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}]
+                  },
+                  {
+                    "name": "Unholy Brazier (Spell Resistance)",
+                    "id": "6749-e312-d2ae-83fd",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "0dce-0070-a246-f12a",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 25}]
+                  },
+                  {
+                    "name": "Corpse Pile (Spawn(Stitched Zombies[10]))",
+                    "id": "3959-24e8-c9c9-9b8b",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "7e3e-6b98-e6c8-129f",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 110}]
                   }
                 ]
               }
@@ -6563,6 +7464,7 @@
               {"name": "Cursed Undead", "id": "9af7-32a5-91a7-b1bd", "hidden": false, "targetId": "aad1-021c-0428-7344", "type": "profile"},
               {"name": "Fast", "id": "db1b-4f33-4075-fa4b", "hidden": false, "targetId": "KdgwlPb8LuD2", "type": "profile"},
               {"name": "Impact (4)", "id": "cbcb-9f5e-142e-b9e4", "hidden": false, "targetId": "c75b-616a-6ec9-818a", "type": "profile"},
+              {"name": "Morale Debuff", "id": "8cb1-1f4b-96b6-17f8", "hidden": false, "targetId": "f953-f828-58c4-7e7c", "type": "profile"},
               {"name": "Tough (6)", "id": "f9de-c320-23dd-71e5", "hidden": false, "targetId": "4ab3-a0ab-55b8-e70d", "type": "profile"}
             ]
           }
@@ -6822,6 +7724,17 @@
                     "targetId": "4841-34e9-06de-5d91",
                     "type": "selectionEntry",
                     "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 25}]
+                  },
+                  {
+                    "name": "Vampire Lord Rider (Mind Control)",
+                    "id": "c91c-b052-5265-5803",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "7290-b542-0a4b-3061",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "5112-f7ee-5ce6-fed8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 35}]
                   }
                 ]
               }
@@ -6968,6 +7881,25 @@
                     "targetId": "f1d3-7856-e11e-608a",
                     "type": "selectionEntry",
                     "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}]
+                  }
+                ]
+              },
+              {
+                "name": "Upgrades",
+                "id": "f9b3-2f04-1a85-1c58",
+                "hidden": false,
+                "sortIndex": 3,
+                "entryLinks": [
+                  {
+                    "name": "Sky Raider (Ambush)",
+                    "id": "fa0d-1dd5-ae0a-c839",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "4ab7-7a44-8f34-8a28",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "fdb6-6601-1085-6d06", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 45}]
                   }
                 ]
               }
@@ -7295,6 +8227,386 @@
                 ]
               }
             ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "name": "Sling / Cursed Bolts / Dark Bolts",
+        "id": "aa5b-24e6-40ff-bd0f",
+        "hidden": false,
+        "constraints": [
+          {"id": "2a15-df97-cf4f-7585", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "17b7-1bfa-3c81-e75d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+        ],
+        "entryLinks": [
+          {
+            "name": "Sling (12\", A1, Assault)",
+            "id": "9089-cd1b-6e26-8579",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "23ea-ae90-bf9f-19d7",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 0}]
+          },
+          {
+            "name": "Dark Bolts (9\", A1, Assault, Bane)",
+            "id": "0519-c8c6-5f59-306f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "2042-4330-a177-ee16",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          },
+          {
+            "name": "Cursed Bolts (9\", A1, Assault, Fragment)",
+            "id": "666b-0b14-b042-6129",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "440e-a474-0be7-3e13",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          }
+        ]
+      },
+      {
+        "name": "Spear / Halberd / Hand Weapon / Great Weapon",
+        "id": "4ba9-f174-9e43-c7aa",
+        "hidden": false,
+        "constraints": [
+          {"id": "338c-775f-394d-a2a3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "eddb-9056-c168-673d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+        ],
+        "entryLinks": [
+          {
+            "name": "Spear (A3, Counter, Brace(1))",
+            "id": "80a4-c4d6-8f6f-a16e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "f694-805f-668d-4cf2",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 0}]
+          },
+          {
+            "name": "Great Weapon (A3, AP(2))",
+            "id": "9e22-57f4-201e-bc63",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "a7fb-2867-7575-7dc3",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          },
+          {
+            "name": "Halberd (A3, Rending)",
+            "id": "9371-631d-7157-aba0",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "bb82-ef9b-0405-8ad7",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          },
+          {
+            "name": "Hand Weapon (A3, Parry(3))",
+            "id": "ccb8-6216-9b81-efce",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "7273-cc5a-28e4-4523",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          }
+        ]
+      },
+      {
+        "name": "Cursed Blade / Toxin Claws / Lance / Great Weapon",
+        "id": "b0e4-6bbb-67d3-58dc",
+        "hidden": false,
+        "constraints": [
+          {"id": "402e-d6f1-9ba3-3f58", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "b38d-3ae2-4262-aa7b", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+        ],
+        "entryLinks": [
+          {
+            "name": "Cursed Blade (A3, Fragment)",
+            "id": "69f8-f237-9a29-6541",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "d640-8b0c-0c48-a37c",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 0}]
+          },
+          {
+            "name": "Toxin Claws (A3, Bane)",
+            "id": "65ef-b706-40fd-de0d",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "eaff-d547-e95b-61a3",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          },
+          {
+            "name": "Lance (A3, Thrust)",
+            "id": "ad69-c53f-35b9-eb84",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "3487-66c9-41ce-1757",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          },
+          {
+            "name": "Great Weapon (A3, AP(2))",
+            "id": "a97f-8a8a-3895-9c97",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "a7fb-2867-7575-7dc3",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}]
+          }
+        ]
+      },
+      {
+        "name": "Cursed Blade / Sharp Claws / Razor Blades / Great Weapon",
+        "id": "4212-2eae-b895-cd51",
+        "hidden": false,
+        "constraints": [
+          {"id": "cde1-bd35-d5c8-f924", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "c299-159c-5708-15a1", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+        ],
+        "entryLinks": [
+          {
+            "name": "Cursed Blade (A6, Fragment)",
+            "id": "8043-6691-cc46-eb39",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "5bb2-86a9-c831-05d9",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 0}]
+          },
+          {
+            "name": "Sharp Claws (A6, Rending)",
+            "id": "0f79-57ed-b546-cbaf",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "97c4-b9cb-4d4a-3a67",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}]
+          },
+          {
+            "name": "Razor Blades (A6, AP(1), Surge)",
+            "id": "f6eb-b217-5c62-6ad4",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "7a68-ebc8-26b7-5caa",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 25}]
+          },
+          {
+            "name": "Great Weapon (A6, AP(2))",
+            "id": "c7ab-11f8-3650-237a",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "5317-9118-e2d4-dde1",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 25}]
+          }
+        ]
+      },
+      {
+        "name": "Rapid Bow / Deadly Bolts",
+        "id": "50a9-abbe-80b8-9ccb",
+        "hidden": false,
+        "constraints": [
+          {"id": "1467-ba7e-9da7-e5b5", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "65da-c69e-6268-c15c", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+        ],
+        "entryLinks": [
+          {
+            "name": "Rapid Bow (24\", A3)",
+            "id": "276b-cfb3-4991-f0e2",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "1e36-7630-1d99-03fa",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 0}]
+          },
+          {
+            "name": "Deadly Bolts (9\", A1, AP(2), Deadly(3), Assault)",
+            "id": "bfab-d443-1cb1-202f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "abda-bffd-70a7-7e64",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}]
+          }
+        ]
+      },
+      {
+        "name": "Rapid Cursed Crossbow / Rapid Crossbow / Deadly Bolts",
+        "id": "1fd1-f752-f4e4-865a",
+        "hidden": false,
+        "constraints": [
+          {"id": "6656-fe12-2927-08e6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "96e2-7b4b-5f03-d5ec", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+        ],
+        "entryLinks": [
+          {
+            "name": "Rapid Cursed Crossbow (18\", A3, Fragment)",
+            "id": "f4bf-4f55-3282-52e4",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "c348-27d2-bdc3-f4ae",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 0}]
+          },
+          {
+            "name": "Deadly Bolts (9\", A1, AP(2), Deadly(3), Assault)",
+            "id": "4687-4ba1-6410-92da",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "abda-bffd-70a7-7e64",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 25}]
+          },
+          {
+            "name": "Rapid Crossbow (18\", A3, Rending)",
+            "id": "8e84-d05d-4ecb-5595",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "3cf9-233a-90ae-70d1",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          }
+        ]
+      },
+      {
+        "name": "Cursed Blade / Halberd / Hand Weapon / Lance / Spear / Great Weapon",
+        "id": "a710-0d95-31de-86ca",
+        "hidden": false,
+        "constraints": [
+          {"id": "aeb6-41ba-aaa5-fbae", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "f41f-e59a-2325-f265", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+        ],
+        "entryLinks": [
+          {
+            "name": "Cursed Blade (A3, Fragment)",
+            "id": "8467-c5df-5f78-def8",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "d640-8b0c-0c48-a37c",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 0}]
+          },
+          {
+            "name": "Halberd (A3, Rending)",
+            "id": "84be-04f0-9cc7-6f42",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "bb82-ef9b-0405-8ad7",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}]
+          },
+          {
+            "name": "Lance (A3, Thrust)",
+            "id": "d5b6-c1a9-d7ef-772c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "3487-66c9-41ce-1757",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          },
+          {
+            "name": "Great Weapon (A3, AP(2))",
+            "id": "e103-d7fb-6c77-f794",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 6,
+            "targetId": "a7fb-2867-7575-7dc3",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 15}]
+          },
+          {
+            "name": "Spear (A3, Counter, Brace(1))",
+            "id": "872a-4ee1-a445-80d0",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "targetId": "f694-805f-668d-4cf2",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 10}]
+          },
+          {
+            "name": "Hand Weapon (A3, Parry(3))",
+            "id": "c152-0be4-8478-0908",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "7273-cc5a-28e4-4523",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          }
+        ]
+      },
+      {
+        "name": "Throwing Daggers / Cursed Bolts / Dark Bolts",
+        "id": "5e8e-3651-cbc9-d251",
+        "hidden": false,
+        "constraints": [
+          {"id": "a315-f944-5ef9-951f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {"id": "9419-20b2-ff9a-c25a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+        ],
+        "entryLinks": [
+          {
+            "name": "Throwing Daggers (12\", A1, Assault)",
+            "id": "8fe3-9b83-c269-4e52",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "709f-48cd-e589-748c",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 0}]
+          },
+          {
+            "name": "Dark Bolts (9\", A1, Assault, Bane)",
+            "id": "5b17-c6a8-185a-4658",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "2042-4330-a177-ee16",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
+          },
+          {
+            "name": "Cursed Bolts (9\", A1, Assault, Fragment)",
+            "id": "7dcf-441b-707a-4a0c",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "440e-a474-0be7-3e13",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 5}]
           }
         ]
       }
