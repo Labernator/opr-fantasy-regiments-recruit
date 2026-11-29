@@ -167,6 +167,11 @@
         "name": "\"Faction: \"Vampiric Undead",
         "id": "1525-016e-c73e-f2c0",
         "hidden": true
+      },
+      {
+        "name": "\"Faction: \"Goblins",
+        "id": "1f2c-db14-bf09-dc75",
+        "hidden": true
       }
     ],
     "costTypes": [
