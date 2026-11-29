@@ -171,6 +171,18 @@ async function main(): Promise<void> {
     console.warn(`Skipping: no army name found.`);
     return;
   }
+  const allArmies = await GameSystemFiles.getArmyMap();
+  for (const army of allArmies.values()) {
+    const newRecruitArmy = await GameSystemFiles.getNewRecruitArmy(army.name);
+    if (!army || !newRecruitArmy || !isRecord(army) || !asText(army.name)) {
+      console.warn(`Skipping: no army name found.`);
+      return;
+    }
+    await collectUnits(army, newRecruitArmy);
+    const newCatalogue = { catalogue: { ...newRecruitArmy } };
+    //  await writeFile(path.resolve("mapped-armies/DarkElves.json"), `${JSON.stringify(newCatalogue, null, 2)}\n`, "utf8");
+  }
+
   await collectUnits(armyDoc, newRecruitArmyDoc);
   const newCatalogue = { catalogue: { ...newRecruitArmyDoc } };
   await writeFile(path.resolve("mapped-armies/DarkElves.json"), `${JSON.stringify(newCatalogue, null, 2)}\n`, "utf8");

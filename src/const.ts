@@ -10,4 +10,5 @@ export const Armies: Army[] = [
     { name: "Dwarves", uuid: "RJDq2ZD7wjlAcUVB" },
     { name: "Saurians", uuid: "BubhE1kUpgYbqZvW" },
     { name: "Mummified Undead", uuid: "t-sIke2snonFSL6Q" },  
+    { name: "Goblins", uuid: "q9BQlBp583ZuuOnQ"}
 ];

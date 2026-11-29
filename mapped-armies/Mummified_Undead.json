@@ -1,0 +1,15 @@
+{
+  "catalogue": {
+    "name": "Mummified Undead",
+    "id": "fc83-f9c6-c0dc-ec1b",
+    "authorContact": "Discord: marius_42123",
+    "authorName": "Marius",
+    "authorUrl": "https://github.com/Labernator/opr-fantasy-regiments-recruit",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-1c44-ba44-55bb-92fa",
+    "gameSystemRevision": 1,
+    "library": false,
+    "revision": 1,
+    "type": "catalogue"
+  }
+}
