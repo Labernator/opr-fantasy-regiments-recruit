@@ -2,6 +2,7 @@ import * as fs from 'fs/promises';
 import type { ApiRule, FormattedRule, SpecialRule, Stats } from './types';
 import path from 'path';
 import { asText, getExistingSpecialRules, isRecord } from './utils';
+import { GameSystemFiles } from './utils/FileUtilities';
 
 const API_URL = 'https://army-forge.onepagerules.com/api/rules/common/6';
 const TARGET_FILE = 'Special_Rules.json';
@@ -116,6 +117,7 @@ async function main() {
             }
         }
         const ruleMap = await getExistingSpecialRules();
+        const { specialRules } = await GameSystemFiles.getLibraryMaps();
         const weaponRuleMap = new Map<string, FormattedRule>();
         extractRules(existingRules, existingWeaponRules, apiRules, ruleMap, weaponRuleMap);
         const armiesDir = path.resolve("armies");
@@ -127,9 +129,9 @@ async function main() {
                 console.warn(`Skipping ${file}: no army name found.`);
                 return;
             }
-            const specialRules = armyDoc.specialRules as ApiRule[] | undefined;
-            if (specialRules) {
-                extractRules(existingRules, existingWeaponRules, specialRules, ruleMap, weaponRuleMap);
+            const armySpecialRulesData = armyDoc.specialRules as ApiRule[] | undefined;
+            if (armySpecialRulesData) {
+                extractRules(existingRules, existingWeaponRules, armySpecialRulesData, ruleMap, weaponRuleMap);
             }
         }
 

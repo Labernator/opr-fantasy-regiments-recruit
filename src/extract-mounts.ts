@@ -1,13 +1,12 @@
-import { writeFile } from "node:fs/promises";
 import { IUnitUpgrade, JsonRecord } from "./types";
 import { asText, createProfileLinkEntry, extractGains, generateRuleName, generateWeaponName, isMount, isRecord, isRule, isWeapon, normalize } from "./utils";
 import { IdGuard } from "./utils/IdUtilities";
 import { GameSystemFiles } from "./utils/FileUtilities";
 import { IArmyDoc } from "./types/opr.types";
+import { Libraries } from "./const";
 
 async function collectMounts(armyDoc: IArmyDoc, existingMountsMap: Map<string, IUnitUpgrade>): Promise<void> {
-  const existingSpecialRules = await GameSystemFiles.getSpecialRulesMap();
-  const existingWeapons = await GameSystemFiles.getWeaponsMap();
+  const { specialRules, weapons } = await GameSystemFiles.getLibraryMaps();
   for (const item of extractGains(armyDoc)) {
 
     if (!isMount(item)) {
@@ -29,8 +28,8 @@ async function collectMounts(armyDoc: IArmyDoc, existingMountsMap: Map<string, I
     for (const entry of content) {
       if (isWeapon(entry)) {
         const name = generateWeaponName(entry as any);
-        if (existingWeapons.has(name)) {
-          const foundWeapon = existingWeapons.get(name);
+        if (weapons.has(name)) {
+          const foundWeapon = weapons.get(name);
           if (foundWeapon) {
             const weapon = await createProfileLinkEntry(mount.name, name, foundWeapon.id)
             weapon.constraints = [{"id": "75bf-95f3-f8ec-a241", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}];
@@ -40,8 +39,8 @@ async function collectMounts(armyDoc: IArmyDoc, existingMountsMap: Map<string, I
       }
       if (isRule(entry)) {
         const name = generateRuleName(entry);
-        if (existingSpecialRules.has(name)) {
-          const foundSpecialRule = existingSpecialRules.get(name);
+        if (specialRules.has(name)) {
+          const foundSpecialRule = specialRules.get(name);
           if (foundSpecialRule) {
             const rule = await createProfileLinkEntry(mount.name, name, foundSpecialRule.id)
             mount.infoLinks.push(rule);
@@ -63,18 +62,18 @@ async function collectMounts(armyDoc: IArmyDoc, existingMountsMap: Map<string, I
 async function main(): Promise<void> {
 
   const ArmyMap = await GameSystemFiles.getArmyMap();
-  const allMounts = await GameSystemFiles.getMountsMap();
+  const { mounts } = await GameSystemFiles.getLibraryMaps();
   for (const armyDoc of ArmyMap.values()) {
 
     if (!isRecord(armyDoc) || !asText(armyDoc.name)) {
       console.warn(`Skipping: no army name found.`);
       continue;
     }
-    await collectMounts(armyDoc, allMounts);
+    await collectMounts(armyDoc, mounts);
   }
-  const mountCatalogue = await GameSystemFiles.getMountsCatalogue();
-  const newCatalogue = { catalogue: { ...mountCatalogue, sharedSelectionEntries: Array.from(allMounts.values()) } };
-  await writeFile("libraries/Mounts.json", `${JSON.stringify(newCatalogue, null, 2)}\n`, "utf8");
+  const mountCatalogue = await GameSystemFiles.getLibraryCatalogue(Libraries.Mounts);
+  const newCatalogue = { catalogue: { ...mountCatalogue, sharedSelectionEntries: Array.from(mounts.values()) } };
+  await GameSystemFiles.writeLibrary(Libraries.Mounts, newCatalogue);
 }
 
 main().catch((error: unknown) => {

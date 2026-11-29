@@ -3,7 +3,8 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import { asText, isArmyDoc, isRecord } from "../utils";
 import { IUnitUpgrade, Catalogue, FormattedRule, IGameSystem, JsonRecord, StoredEntry, WeaponTypes, Spell, IProfileLinkEntry } from "../types";
 import { IArmyDoc } from "../types/opr.types";
-import { INrWeapon, Libraries } from "../types/nr.types";
+import { INrWeapon, GameSystemLibraries, INrSpellProfile, INrSpellBook } from "../types/nr.types";
+import { Libraries } from "../const";
 
 export async function readGameSystemFiles(): Promise<IGameSystem> {
     // paths
@@ -124,14 +125,14 @@ export class GameSystemFiles {
         return (await this.getInstance()).pData.WeaponSpecialRules;
     }
 
-    static async getSpells(): Promise<IProfileLinkEntry[]> {
+    static async getSpells(): Promise<INrSpellBook[]> {
         const spellsData = (await this.getInstance()).pData.Spells;
-        return spellsData.catalogue.sharedInfoGroups as IProfileLinkEntry[];
+        return spellsData.catalogue.sharedInfoGroups as INrSpellBook[];
     }
 
-    static async getSpellsMap(): Promise<Map<string, IProfileLinkEntry>> {
+    static async getSpellsMap(): Promise<Map<string, INrSpellBook>> {
         const spells = await this.getSpells();
-        const spellsMap = new Map<string, IProfileLinkEntry>();
+        const spellsMap = new Map<string, INrSpellBook>();
         for (const spell of spells) {
             spellsMap.set(spell.name, spell);
         }
@@ -164,7 +165,7 @@ export class GameSystemFiles {
         return (await this.getInstance()).pData.NewRecruitArmyMap.get(name);
     }
 
-    static async getLibraryMaps(): Promise<Libraries> {
+    static async getLibraryMaps(): Promise<GameSystemLibraries> {
         return {
             gameSystem: await GameSystemFiles.getGameSystem(),
             upgrades: await this.getUpgradesMap(),
@@ -174,4 +175,20 @@ export class GameSystemFiles {
             specialRules: await this.getSpecialRulesMap()
         };
     }
+    static async getLibraryCatalogue(library: Libraries): Promise<Catalogue> {
+        const pData = (await this.getInstance()).pData;
+        const libraryData = {
+            [Libraries.Spells]: pData.Spells,
+            [Libraries.Mounts]: pData.Mounts,
+            [Libraries.Weapons]: pData.Weapons,
+            [Libraries.Upgrades]: pData.Upgrades,
+            [Libraries.SpecialRules]: pData.SpecialRules,
+            [Libraries.WeaponSpecialRules]: pData.WeaponSpecialRules
+        }[library];
+        return libraryData.catalogue;
+    }
+    static async writeLibrary(library: Libraries, catalogueContent: JsonRecord): Promise<void> {
+        await writeFile(library, `${JSON.stringify(catalogueContent, null, 2)}\n`, "utf8");
+    }
+      
 }

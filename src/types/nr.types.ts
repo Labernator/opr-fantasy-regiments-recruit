@@ -1,3 +1,4 @@
+import { ProfileTypes } from "../const";
 import { IProfileLinkEntry, IUnitUpgrade, StoredEntry } from "../types";
 import { RuleGain, UpgradeSection, WeaponGain } from "./opr.types";
 
@@ -42,10 +43,10 @@ export interface GameSystem {
   }
 }
 
-export interface Libraries {
+export interface GameSystemLibraries {
   gameSystem: GameSystem;
   upgrades: Map<string, IUnitUpgrade>;
-  spells: Map<string, IProfileLinkEntry>;
+  spells: Map<string, INrSpellBook>;
   weapons: Map<string, INrWeapon>;
   mounts: Map<string, IUnitUpgrade>;
   specialRules: Map<string, StoredEntry>;
@@ -192,14 +193,29 @@ export interface INrWeapon {
   "profiles": INrWeaponProfile[];
 }
 
-export interface INrWeaponProfile {
+export interface INrProfile {
   "name": string;
   "id": string;
   "hidden": boolean,
   "typeId": string;
-  "typeName": "Weapon";
   "characteristics": INrWeaponCharacteristic[];
 }
+
+export interface INrWeaponProfile extends INrProfile {
+  "typeName": ProfileTypes.Weapon;
+}
+
+export interface INrSpellProfile extends INrProfile {
+  "typeName": ProfileTypes.Spell;
+}
+
+export interface INrSpellBook {
+  "id": string;
+  "name": string;
+  "hidden": boolean;
+  "profiles": INrSpellProfile[];
+}
+
 export interface INrWeaponCharacteristic {
   "name": string;
   "$text": string;

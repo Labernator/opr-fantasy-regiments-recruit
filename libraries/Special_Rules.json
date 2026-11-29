@@ -2803,6 +2803,20 @@
             "typeId": "1eb5-296a-bd06-a87a"
           }
         ]
+      },
+      {
+        "name": "Spell Accumulator (2)",
+        "id": "6e01-0db4-a02d-9989",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Gets 2 accumulator tokens at the start of each round, but can’t hold more than 6 tokens at once. Casters from other friendly units within 12\" may spend this model's accumulator tokens as if they were their own spell tokens. Friendly casters may only use this rule if this unit isn't Shaken.",
+            "typeId": "1eb5-296a-bd06-a87a"
+          }
+        ]
       }
     ]
   }

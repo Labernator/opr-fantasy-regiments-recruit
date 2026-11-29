@@ -4,6 +4,7 @@ import { IArmyDoc, WeaponData } from "./types/opr.types";
 export interface Army {
   name: string;
   uuid: string;
+  path: string;
 }
 
 export interface Spell {
@@ -140,6 +141,8 @@ export interface IProfileLinkEntry {
   hidden: boolean;
   targetId: string;
   type: string;
+  typeId: string;
+  typeName: string;
   constraints?: IConstraint[]
 }
 

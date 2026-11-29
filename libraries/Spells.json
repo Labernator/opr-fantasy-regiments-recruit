@@ -1100,6 +1100,127 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f4bd-d97d-e7fa-3807",
+        "name": "Goblins Spells",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Wolf Resiliance",
+            "id": "b802-2033-4992-e6ab",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one friendly unit within 12\", which gets +1 to Defense rolls once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Biting Bat",
+            "id": "802d-15b7-1ce9-05c3",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 6\", which takes 1 hit with Deadly(3) and Hazardous.",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Bat Thirst",
+            "id": "b2c7-8125-969d-585c",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick up to two enemy units within 18\" in line of sight in any direction, which friendly units gets Piercing Fighter against once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Stinging Spider",
+            "id": "59fc-bb88-0441-25eb",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 6\", which takes 6 hits with Bane.",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Spider Might",
+            "id": "a45f-ac26-f6de-1acf",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick up to three friendly units within 18\", which get Enhanced Mischievous once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Pouncing Wolf",
+            "id": "4e86-f745-ecda-ab34",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 6 hits with AP(2).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          }
+        ]
       }
     ]
   }

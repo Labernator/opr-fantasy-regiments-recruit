@@ -10,6 +10,12 @@ export interface ItemGain {
   label?: string;
 }
 
+export interface IOprSpell {
+  name: string;
+  effect?: string;
+  threshold?: string | number;
+}
+
 export interface ArmyBookRule {
   id: string;
   name: string;
@@ -83,6 +89,7 @@ export interface IArmyDoc {
     name: string;
     units: IOprUnit[];
     upgradePackages: UpgradePackage[];
+    spells: IOprSpell[];
 }
 export interface IOprUnit {
     id: string;
