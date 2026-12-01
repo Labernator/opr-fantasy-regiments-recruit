@@ -7,7 +7,6 @@ import { IArmyDoc } from "./types/opr.types";
 
 async function collectUpgrades(armyDoc: IArmyDoc, existingUpgradeMap: Map<string, IUnitUpgrade>): Promise<void> {
   const existingSpecialRulesMap = await GameSystemFiles.getSpecialRulesMap();
-  const spellGroups = await GameSystemFiles.getSpells();
   for (const item of extractGains(armyDoc)) {
     if (!item.label) {
       throw new Error(`Label missing for ${item.name}`);
@@ -47,13 +46,6 @@ async function collectUpgrades(armyDoc: IArmyDoc, existingUpgradeMap: Map<string
               console.warn(`Warning: bsae Rule "${baseRuleName}" not found in Special_Rules.json.`);
             }
           }
-          // if (name.includes("Caster (")) {
-          //   const foundSpellGroup = spellGroups.find((spellGroup) => spellGroup.name === `${armyDoc.name} Spells`)
-          //   if (foundSpellGroup) {
-          //     const spellGroup = await createProfileLinkEntry(upgrade.name, name, foundSpellGroup.id);
-          //     upgrade.infoLinks.push(spellGroup);
-          //   }
-          // }
         }
       }
       existingUpgradeMap.set(item.label, upgrade);
