@@ -17,9 +17,9 @@ async function main(): Promise<void> {
       continue;
     }
     
-    const foundArmyCategoryEntry = categoryEntries.find((category) => category.name === `"Faction: "${armyDoc.name}`)
+    const foundArmyCategoryEntry = categoryEntries.find((category) => category.name === `Faction: ${armyDoc.name}`)
     if (!foundArmyCategoryEntry) {
-      categoryEntries.push({"name": `"Faction: "${armyDoc.name}`, "id": await IdGuard.makeId(`"Faction: "${armyDoc.name}`), "hidden": true});
+      categoryEntries.push({"name": `Faction: ${armyDoc.name}`, "id": await IdGuard.makeId(`Faction: ${armyDoc.name}`), "hidden": true});
     }
   }
   const newCatalogue = { ...gameSystem };
