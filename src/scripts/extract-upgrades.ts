@@ -1,9 +1,9 @@
 import { writeFile } from "node:fs/promises";
-import { IProfileLinkEntry, IUnitUpgrade } from "./types";
-import { asText, createProfileLinkEntry, extractGains, generateRuleName, isNonMountUpgrade, isRecord, isRule, normalize } from "./utils";
-import { IdGuard } from "./utils/IdUtilities";
-import { GameSystemFiles } from "./utils/FileUtilities";
-import { IArmyDoc } from "./types/opr.types";
+import { IProfileLinkEntry, IUnitUpgrade } from "../types";
+import { asText, createProfileLinkEntry, extractGains, generateRuleName, isNonMountUpgrade, isRecord, isRule, normalize } from "../utils";
+import { IdGuard } from "../utils/IdUtilities";
+import { GameSystemFiles } from "../utils/FileUtilities";
+import { IArmyDoc } from "../types/opr.types";
 
 async function collectUpgrades(armyDoc: IArmyDoc, existingUpgradeMap: Map<string, IUnitUpgrade>): Promise<void> {
   const existingSpecialRulesMap = await GameSystemFiles.getSpecialRulesMap();

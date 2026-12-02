@@ -1,0 +1,137 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+            {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug fetch armies",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "fetch-armies"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+                {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug extract spells",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "extract-spells"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+        {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug extract-army-categories",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "extract-army-categories"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug extract-common-rules",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "extract-common-rules"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug extract-weapons",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "extract-weapons"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug extract-mounts",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "extract-mounts"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+        {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug extract-upgrades",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "extract-upgrades"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug extract-units",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "extract-units"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    }
+  ]
+}

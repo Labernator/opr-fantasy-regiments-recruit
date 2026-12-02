@@ -22,10 +22,10 @@
  */
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { ApiRule, CharacteristicType, FoundWeapon, GameSystem, JsonRecord, Library, RuleGain, Stats, WeaponData, WeaponGain, WeaponTypes } from "./types";
-import { asText, isRecord, isWeapon } from "./utils";
-import { IdGuard } from "./utils/IdUtilities";
-import { buildLabel, ruleLabel } from "./utils/WeaponUtils";
+import { ApiRule, CharacteristicType, FoundWeapon, GameSystem, JsonRecord, Library, RuleGain, Stats, WeaponData, WeaponGain, WeaponTypes } from "../types";
+import { asText, isRecord, isWeapon } from "../utils";
+import { IdGuard } from "../utils/IdUtilities";
+import { buildLabel, ruleLabel } from "../utils/WeaponUtils";
 
 
 // ---------------------------------------------------------------------------

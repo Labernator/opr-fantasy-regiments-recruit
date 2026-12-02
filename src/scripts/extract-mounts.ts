@@ -1,9 +1,9 @@
-import { IUnitUpgrade, JsonRecord } from "./types";
-import { asText, createProfileLinkEntry, extractGains, generateRuleName, generateWeaponName, isMount, isRecord, isRule, isWeapon, normalize } from "./utils";
-import { IdGuard } from "./utils/IdUtilities";
-import { GameSystemFiles } from "./utils/FileUtilities";
-import { IArmyDoc } from "./types/opr.types";
-import { Libraries } from "./const";
+import { IUnitUpgrade, JsonRecord } from "../types";
+import { asText, createProfileLinkEntry, extractGains, generateRuleName, generateWeaponName, isMount, isRecord, isRule, isWeapon, normalize } from "../utils";
+import { IdGuard } from "../utils/IdUtilities";
+import { GameSystemFiles } from "../utils/FileUtilities";
+import { IArmyDoc } from "../types/opr.types";
+import { Libraries } from "../const";
 
 async function collectMounts(armyDoc: IArmyDoc, existingMountsMap: Map<string, IUnitUpgrade>): Promise<void> {
   const { specialRules, weapons } = await GameSystemFiles.getLibraryMaps();

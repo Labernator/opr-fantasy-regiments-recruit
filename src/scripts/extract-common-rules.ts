@@ -1,8 +1,8 @@
 import * as fs from 'fs/promises';
-import type { ApiRule, FormattedRule, SpecialRule, Stats } from './types';
+import type { ApiRule, FormattedRule, SpecialRule, Stats } from '../types';
 import path from 'path';
-import { asText, getExistingSpecialRules, isRecord } from './utils';
-import { GameSystemFiles } from './utils/FileUtilities';
+import { asText, getExistingSpecialRules, isRecord } from '../utils';
+import { GameSystemFiles } from '../utils/FileUtilities';
 
 const API_URL = 'https://army-forge.onepagerules.com/api/rules/common/6';
 const TARGET_FILE = 'Special_Rules.json';

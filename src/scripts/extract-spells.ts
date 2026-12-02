@@ -1,10 +1,10 @@
 import { normalize } from "path";
-import { INrSpellBook, INrSpellProfile } from "./types/nr.types";
-import { IArmyDoc, IOprSpell } from "./types/opr.types";
-import { isRecord, asText } from "./utils";
-import { GameSystemFiles } from "./utils/FileUtilities";
-import { IdGuard } from "./utils/IdUtilities";
-import { Libraries, ProfileTypes } from "./const";
+import { INrSpellBook, INrSpellProfile } from "../types/nr.types";
+import { IArmyDoc, IOprSpell } from "../types/opr.types";
+import { isRecord, asText } from "../utils";
+import { GameSystemFiles } from "../utils/FileUtilities";
+import { IdGuard } from "../utils/IdUtilities";
+import { Libraries, ProfileTypes } from "../const";
 
 const collectSpells = async (armyDoc: IArmyDoc, spells: Map<string, INrSpellBook>) => {
   const spellBookName = `${armyDoc.name} Spells`;

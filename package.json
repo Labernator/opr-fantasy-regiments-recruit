@@ -8,14 +8,14 @@
     "node": ">=24"
   },
   "scripts": {
-    "extract-army-categories": "tsx src/extract-army-categories.ts",
-    "fetch-armies": "tsx src/fetch-armies.ts",
-    "extract-common-rules": "tsx src/extract-common-rules.ts",
-    "extract-spells": "tsx src/extract-spells.ts",
-    "extract-weapons": "tsx src/extract-weapons.ts",
-    "extract-mounts": "tsx src/extract-mounts.ts",
-    "extract-upgrades": "tsx src/extract-upgrades.ts",
-    "extract-units": "tsx src/extract-units.ts",
+    "extract-army-categories": "tsx src/scripts/extract-army-categories.ts",
+    "fetch-armies": "tsx src/scripts/fetch-armies.ts",
+    "extract-common-rules": "tsx src/scripts/extract-common-rules.ts",
+    "extract-spells": "tsx src/scripts/extract-spells.ts",
+    "extract-weapons": "tsx src/scripts/extract-weapons.ts",
+    "extract-mounts": "tsx src/scripts/extract-mounts.ts",
+    "extract-upgrades": "tsx src/scripts/extract-upgrades.ts",
+    "extract-units": "tsx src/scripts/extract-units.ts",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {

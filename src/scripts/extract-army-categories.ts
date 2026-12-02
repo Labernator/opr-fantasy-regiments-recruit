@@ -1,8 +1,8 @@
 import { writeFile } from "node:fs/promises";
-import { IUnitUpgrade, JsonRecord } from "./types";
-import { asText, createProfileLinkEntry, extractGains, generateRuleName, isNonMountUpgrade, isRecord, isRule, normalize } from "./utils";
-import { IdGuard } from "./utils/IdUtilities";
-import { GameSystemFiles } from "./utils/FileUtilities";
+import { IUnitUpgrade, JsonRecord } from "../types";
+import { asText, createProfileLinkEntry, extractGains, generateRuleName, isNonMountUpgrade, isRecord, isRule, normalize } from "../utils";
+import { IdGuard } from "../utils/IdUtilities";
+import { GameSystemFiles } from "../utils/FileUtilities";
 
 /** Runs the whole extraction: read, collect the weapons of every army, merge, write the library. */
 async function main(): Promise<void> {

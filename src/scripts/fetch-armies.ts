@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { Armies } from "./const";
-import { isRecord } from "./utils";
+import { Armies } from "../const";
+import { isRecord } from "../utils";
 
 const API_BASE_URL = "https://army-forge.onepagerules.com/api/army-books";
 const GAME_SYSTEM_ID = "6";

@@ -1,15 +1,15 @@
 import { writeFile } from "node:fs/promises";
-import { JsonRecord } from "./types";
-import { asText, isRecord } from "./utils";
-import { IdGuard } from "./utils/IdUtilities";
-import { GameSystemFiles } from "./utils/FileUtilities";
-import { ArmyBookRule, IArmyDoc } from "./types/opr.types";
+import { JsonRecord } from "../types";
+import { asText, isRecord } from "../utils";
+import { IdGuard } from "../utils/IdUtilities";
+import { GameSystemFiles } from "../utils/FileUtilities";
+import { ArmyBookRule, IArmyDoc } from "../types/opr.types";
 import path from "path";
-import { collectSpecialRulesInfoGroup, getItemLabel } from "./utils/UnitCollectionUtils";
-import { getUnitCategory, isCore } from "./checks/checks";
-import { generateSelectionEntryGroups } from "./units/UpgradeOptions";
-import { IEnhancedUnit, INrSelectionEntryGroup, INrUnitStats } from "./types/nr.types";
-import { createWeaponEntries, formatWeaponOptions } from "./units/Weapons";
+import { collectSpecialRulesInfoGroup, getItemLabel } from "../utils/UnitCollectionUtils";
+import { getUnitCategory, isCore } from "../checks/checks";
+import { generateSelectionEntryGroups } from "../units/UpgradeOptions";
+import { IEnhancedUnit, INrSelectionEntryGroup, INrUnitStats } from "../types/nr.types";
+import { createWeaponEntries, formatWeaponOptions } from "../units/Weapons";
 
 export function generateRuleName(entry: ArmyBookRule): string {
   if (!entry.rating) {

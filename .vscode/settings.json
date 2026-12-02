@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^python - <<'PY'\nimport json\nfrom pathlib import Path\nroot = Path\\('opr-recruit/armies'\\)\nfiles = sorted\\(p for p in root\\.iterdir\\(\\) if p\\.is_file\\(\\)\\)\nprint\\(f'Files: \\{len\\(files\\)\\}'\\)\nissues = \\[\\]\nentries = 0\nfor path in files:\n    data = json\\.loads\\(path\\.read_text\\(\\)\\)\n    packages = data\\.get\\('upgradePackages', \\[\\]\\)\n    found = \\[\\]\n    def walk\\(value, trail='upgradePackages'\\):\n        if isinstance\\(value, dict\\):\n            if value\\.get\\('hint'\\) == 'Specialists' and 'sections' in value:\n                found\\.append\\(\\(trail, value\\['sections'\\]\\)\\)\n            for k, v in value\\.items\\(\\):\n                walk\\(v, f'\\{trail\\}\\.\\{k\\}'\\)\n        elif isinstance\\(value, list\\):\n            for i, v in enumerate\\(value\\):\n                walk\\(v, f'\\{trail\\}\\[\\{i\\}\\]'\\)\n    walk\\(packages\\)\n    entries \\+= len\\(found\\)\n    for trail, sections in found:\n        if not isinstance\\(sections, list\\) or len\\(sections\\) != 1:\n            issues\\.append\\(\\(path\\.name, trail, sections\\)\\)\n    print\\(f'\\{path\\.name\\}: \\{len\\(found\\)\\} Specialists entries'\\)\nprint\\(f'Total Specialists entries: \\{entries\\}'\\)\nprint\\(f'Entries whose sections length is not exactly 1: \\{len\\(issues\\)\\}'\\)\nfor filename, trail, sections in issues:\n    print\\(f'\\{filename\\}: \\{trail\\}: sections=\\{sections!r\\}'\\)\nPY$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
