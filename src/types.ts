@@ -1,5 +1,5 @@
 import type { ProfileType, CharacteristicType, GameSystem, IConstraint } from "./types/nr.types";
-import type { IArmyDoc, WeaponData } from "./types/opr.types";
+import type { IArmyDoc, IRawRule, WeaponData } from "./types/opr.types";
 
 export interface Army {
   name: string;
@@ -155,7 +155,11 @@ export interface IGameSystem {
   Weapons: Library;
   Upgrades: Library;
   ArmyMap: Map<string, IArmyDoc>;
-  NewRecruitArmyMap: Map<string, JsonRecord>
+  NewRecruitArmyMap: Map<string, JsonRecord>;
+  OprRules: {
+    rules: IRawRule[];
+    traits: any[];
+  };
 }
 
 

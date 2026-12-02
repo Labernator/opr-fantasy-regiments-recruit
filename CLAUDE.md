@@ -3,7 +3,7 @@
 ## Overview
 - TypeScript project for generating New Recruit-compatible army catalogues.
 - `opr-recruit.json` defines the game system.
-- `armies/` contains source army data from one-page-rules.
+- `opr-armies/` contains source army data from one-page-rules.
 - `mapped-armies/` contains New Recruit catalogue mappings.
 - `libraries/` contains shared game data.
 - `src/` contains extraction and generation logic.

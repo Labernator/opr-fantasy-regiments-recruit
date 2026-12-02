@@ -9,7 +9,7 @@
   },
   "scripts": {
     "extract-army-categories": "tsx src/scripts/extract-army-categories.ts",
-    "fetch-armies": "tsx src/scripts/fetch-armies.ts",
+    "fetch-opr-data": "tsx src/scripts/fetch-opr-data.ts",
     "extract-common-rules": "tsx src/scripts/extract-common-rules.ts",
     "extract-spells": "tsx src/scripts/extract-spells.ts",
     "extract-weapons": "tsx src/scripts/extract-weapons.ts",

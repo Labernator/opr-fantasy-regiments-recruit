@@ -3,10 +3,20 @@ import type { ApiRule, FormattedRule, SpecialRule, Stats } from '../types';
 import path from 'path';
 import { asText, getExistingSpecialRules, isRecord } from '../utils';
 import { GameSystemFiles } from '../utils/FileUtilities';
+import { INrSpecialRuleProfile } from '../types/nr.types';
 
-const API_URL = 'https://army-forge.onepagerules.com/api/rules/common/6';
 const TARGET_FILE = 'Special_Rules.json';
 const TARGET_WEAPON_FILE = 'Weapon_Special_Rules.json';
+
+const getOprRules = async (): Promise<ApiRule[]> => {
+    const response = await fetch('https://army-forge.onepagerules.com/api/rules/common/6');
+    if (!response.ok) {
+        throw new Error(`Failed to fetch: ${response.status} ${response.statusText}`);
+    }
+    const data = await response.json() as { rules?: ApiRule[] };
+    const apiRules = data.rules || [];
+    return apiRules;
+}
 
 const extractRules = (existingRules: FormattedRule[], existingWeaponRules: FormattedRule[], apiRules: ApiRule[], ruleMap: Map<string, FormattedRule>, weaponRuleMap: Map<string, FormattedRule>): void => {
     // Map existing rules by ID for quick lookup/upsert
@@ -83,25 +93,17 @@ const extractRules = (existingRules: FormattedRule[], existingWeaponRules: Forma
                 };
                 weaponRuleMap.set(apiRule.name, newRule);
             }
-        }   
+        }
     }
 }
 
 async function main() {
     try {
-        console.log(`Fetching rules from ${API_URL}...`);
-        const response = await fetch(API_URL);
-        if (!response.ok) {
-            throw new Error(`Failed to fetch: ${response.status} ${response.statusText}`);
-        }
-
-        const data = await response.json() as { rules?: ApiRule[] };
-        const apiRules = data.rules || [];
-        console.log(`Found ${apiRules.length} rules in API response.`);
-
+        const apiRules = await getOprRules()
+        const { specialRules } = await GameSystemFiles.getLibraryMaps();
         // Load existing file if it exists
-        let existingRules: FormattedRule[] = [];
-        let existingWeaponRules: FormattedRule[] = [];
+        let existingRules: INrSpecialRuleProfile[] = [];
+        let existingWeaponRules: INrSpecialRuleProfile[] = [];
         let specialRulesData: any = {};
         let weaponRulesData: any = {};
         try {
@@ -117,10 +119,9 @@ async function main() {
             }
         }
         const ruleMap = await getExistingSpecialRules();
-        const { specialRules } = await GameSystemFiles.getLibraryMaps();
-        const weaponRuleMap = new Map<string, FormattedRule>();
+        const weaponRuleMap = new Map<string, INrSpecialRuleProfile>();
         extractRules(existingRules, existingWeaponRules, apiRules, ruleMap, weaponRuleMap);
-        const armiesDir = path.resolve("armies");
+        const armiesDir = path.resolve("opr-armies");
         const files = (await fs.readdir(armiesDir)).filter((file) => file.toLowerCase().endsWith(".json")).sort();
 
         for (const file of files) {

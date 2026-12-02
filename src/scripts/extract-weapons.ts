@@ -33,7 +33,7 @@ import { buildLabel, ruleLabel } from "../utils/WeaponUtils";
 // Settings
 // ---------------------------------------------------------------------------
 
-const DEFAULT_ARMIES = "armies";
+const DEFAULT_ARMIES = "opr-armies";
 const DEFAULT_SYSTEM = "opr-recruit.json";
 const DEFAULT_OUTPUT = "Weapons.json";
 

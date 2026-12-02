@@ -49,7 +49,7 @@ export interface GameSystemLibraries {
 	spells: Map<string, INrSpellBook>;
 	weapons: Map<string, INrWeapon>;
 	mounts: Map<string, IUnitUpgrade>;
-	specialRules: Map<string, StoredEntry>;
+	specialRules: Map<string, INrSpecialRuleProfile>;
 }
 
 export interface ProfileType {
@@ -209,6 +209,9 @@ export interface INrSpellProfile extends INrProfile {
 	"typeName": ProfileTypes.Spell;
 }
 
+export interface INrSpecialRuleProfile extends INrProfile {
+	"typeName": ProfileTypes.SpecialRule;
+}
 export interface INrSpellBook {
 	"id": string;
 	"name": string;

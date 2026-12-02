@@ -90,6 +90,7 @@ export interface IArmyDoc {
 		units: IOprUnit[];
 		upgradePackages: UpgradePackage[];
 		spells: IOprSpell[];
+		specialRules: ArmyBookRule[];
 }
 export interface IOprUnit {
 		id: string;
@@ -136,4 +137,14 @@ export interface ReplaceSet {
 export interface WeaponGroup {
 	base: WeaponGain;
 	sets: ReplaceSet[];          // replaces `options`
+}
+
+
+export interface IRawRule {
+	"id": string;
+      "name": string;
+      "description": string;
+      "enabledGameSystems": number[] | null;
+      "coreType": number;
+      "displayCoreRuleForSystem": boolean;
 }

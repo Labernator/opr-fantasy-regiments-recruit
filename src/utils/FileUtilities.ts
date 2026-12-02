@@ -3,8 +3,8 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import { asText, isArmyDoc, isRecord } from "../utils";
 import type { IUnitUpgrade, Catalogue, IGameSystem, JsonRecord, StoredEntry} from "../types";
 import { FormattedRule, WeaponTypes, Spell, IProfileLinkEntry } from "../types";
-import type { IArmyDoc } from "../types/opr.types";
-import type { INrWeapon, GameSystemLibraries, INrSpellBook } from "../types/nr.types";
+import type { IArmyDoc, IRawRule } from "../types/opr.types";
+import type { INrWeapon, GameSystemLibraries, INrSpellBook, INrSpecialRuleProfile } from "../types/nr.types";
 import { INrSpellProfile } from "../types/nr.types";
 import { Libraries } from "../const";
 
@@ -19,6 +19,7 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
     const spells = path.resolve("libraries/Spells.json");
     const weapons = path.resolve("libraries/Weapons.json");
     const upgrades = path.resolve("libraries/Upgrades.json");
+    const oprRulesPath = path.resolve("opr-libraries/opr-rules.json");
     // army directory read
     const rawArmyFiles = (await readdir(rawArmiesDir)).filter((file) => file.toLowerCase().endsWith(".json")).sort();
     const mappedArmyFiles = (await readdir(mappedArmiesDir)).filter((file) => file.toLowerCase().endsWith(".json")).sort();
@@ -27,6 +28,7 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
     const SpecialRules = JSON.parse(await readFile(specialRules, 'utf-8'));
     const Mounts = JSON.parse(await readFile(mounts, 'utf-8'));
     const WeaponSpecialRules = JSON.parse(await readFile(weaponSpecialRules, 'utf-8'));
+    const OprRules = JSON.parse(await readFile(oprRulesPath, 'utf-8'));
     const Spells = JSON.parse(await readFile(spells, 'utf-8'));
     const Weapons = JSON.parse(await readFile(weapons, 'utf-8'));
     const Upgrades = JSON.parse(await readFile(upgrades, 'utf-8'));
@@ -48,7 +50,7 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
             NewRecruitArmyMap.set(asText(armyDoc.name), armyDoc);
         }
     }
-    return { GameSystem, SpecialRules, Mounts, WeaponSpecialRules, Spells, Weapons, Upgrades, ArmyMap, NewRecruitArmyMap };
+    return { GameSystem, SpecialRules, Mounts, WeaponSpecialRules, Spells, Weapons, Upgrades, ArmyMap, NewRecruitArmyMap, OprRules };
 }
 
 export class GameSystemFiles {
@@ -72,14 +74,19 @@ export class GameSystemFiles {
         return gameSystemData;
     }
 
-    static async getSpecialRules(): Promise<StoredEntry[]> {
-        const specialRulesData = (await this.getInstance()).pData.SpecialRules;
-        return specialRulesData.catalogue.sharedProfiles as StoredEntry[];
+    static async getOprRules(): Promise<IRawRule[]> {
+        const oprRulesData = (await this.getInstance()).pData.OprRules;
+        return oprRulesData.rules;
     }
 
-    private static async getSpecialRulesMap(): Promise<Map<string, StoredEntry>> {
+    static async getSpecialRules(): Promise<INrSpecialRuleProfile[]> {
+        const specialRulesData = (await this.getInstance()).pData.SpecialRules;
+        return specialRulesData.catalogue.sharedProfiles as INrSpecialRuleProfile[];
+    }
+
+    private static async getSpecialRulesMap(): Promise<Map<string, INrSpecialRuleProfile>> {
         const specialRules = await this.getSpecialRules();
-        const specialRulesMap = new Map<string, StoredEntry>();
+        const specialRulesMap = new Map<string, INrSpecialRuleProfile>();
         for (const rule of specialRules) {
             specialRulesMap.set(rule.name, rule);
         }

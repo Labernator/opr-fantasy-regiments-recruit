@@ -7,11 +7,11 @@
             {
       "type": "node",
       "request": "launch",
-      "name": "Debug fetch armies",
+      "name": "Debug fetch opr data",
       "runtimeExecutable": "npm",
       "runtimeArgs": [
         "run",
-        "fetch-armies"
+        "fetch-opr-data"
       ],
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",
