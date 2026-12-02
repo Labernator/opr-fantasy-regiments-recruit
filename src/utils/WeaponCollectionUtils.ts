@@ -1,5 +1,6 @@
-import { Affects, IOprUnit, norm, UpgradeGain, UpgradeOption, UpgradeSection, WeaponGain } from "../types/opr.types";
-import {
+import type { Affects, IOprUnit, UpgradeGain, UpgradeOption, UpgradeSection, WeaponGain } from "../types/opr.types";
+import { norm } from "../types/opr.types";
+import type {
     INrCondition, INrConstraint, INrEntryLink, INrInfoLink, INrModifier, INrSelectionEntry, INrSelectionEntryGroup,
 } from "../types/nr.types";
 import { GameSystemFiles } from "./FileUtilities";

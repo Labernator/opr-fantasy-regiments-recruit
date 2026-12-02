@@ -1,7 +1,7 @@
-import { JsonRecord, FormattedRule, IProfileLinkEntry } from "./types";
+import type { JsonRecord, FormattedRule, IProfileLinkEntry } from "./types";
 import * as fs from 'fs/promises';
 import { IdGuard } from "./utils/IdUtilities";
-import { ArmyBookRule, IArmyDoc, ItemGain, UpgradeGain, WeaponGain } from "./types/opr.types";
+import type { ArmyBookRule, IArmyDoc, ItemGain, UpgradeGain, WeaponGain } from "./types/opr.types";
 
 /** True when the value is a plain JSON object (not null and not a list). */
 export function isRecord(value: unknown): value is JsonRecord {

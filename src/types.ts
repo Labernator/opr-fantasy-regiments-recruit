@@ -1,5 +1,5 @@
-import { ProfileType, CharacteristicType, GameSystem, IConstraint } from "./types/nr.types";
-import { IArmyDoc, WeaponData } from "./types/opr.types";
+import type { ProfileType, CharacteristicType, GameSystem, IConstraint } from "./types/nr.types";
+import type { IArmyDoc, WeaponData } from "./types/opr.types";
 
 export interface Army {
   name: string;

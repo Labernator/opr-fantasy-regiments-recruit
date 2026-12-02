@@ -1,6 +1,6 @@
-import { IUnitUpgrade } from "../types";
-import { IEnhancedUnit, IEntryLink, IModelModifier, INrEntryLink } from "../types/nr.types";
-import { UpgradeSection } from "../types/opr.types";
+import type { IUnitUpgrade } from "../types";
+import type { IEnhancedUnit, IEntryLink, IModelModifier, INrEntryLink } from "../types/nr.types";
+import type { UpgradeSection } from "../types/opr.types";
 import { asText, generateRuleName, normalize } from "../utils";
 import { IdGuard } from "./IdUtilities";
 import { GameSystemFiles } from "./FileUtilities";

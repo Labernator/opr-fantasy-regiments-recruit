@@ -1,4 +1,4 @@
-import { RuleGain, WeaponGain } from "../types/opr.types";
+import type { RuleGain, WeaponGain } from "../types/opr.types";
 const AP_RULE = "AP";
 
 /** How a rule is written in a weapon name and in the rules text, for example "Deadly(3)". */

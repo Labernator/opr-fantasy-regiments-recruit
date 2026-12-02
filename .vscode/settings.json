@@ -4,5 +4,9 @@
             "approve": true,
             "matchCommandLine": true
         }
+    },
+    "[typescript][javascript]": {
+        "editor.insertSpaces": false,
+        "editor.tabSize": 4
     }
 }

@@ -1,4 +1,4 @@
-import { Army } from "./types";
+import type { Army } from "./types";
 
 export const Armies: Army[] = [
     { name: "Dragon Empire", uuid: "Lo39Hss3bevFj44V", path: "mapped-armies/Dragon_Empire.json" },

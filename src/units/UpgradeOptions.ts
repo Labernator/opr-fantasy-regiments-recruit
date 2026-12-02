@@ -1,5 +1,5 @@
 import { isAuraUpgadeOption, isMountUpgadeOption, isCommandGroupUpgradeOption, isCore } from "../checks/checks";
-import { IEnhancedUnit, INrSelectionEntryGroup } from "../types/nr.types";
+import type { IEnhancedUnit, INrSelectionEntryGroup } from "../types/nr.types";
 import { GameSystemFiles } from "../utils/FileUtilities";
 import { IdGuard } from "../utils/IdUtilities"
 import { generateCommandSection, collectAuraUpgradeOptions, collectionMountsAndAbilities, collectItems, getMountModifiers } from "../utils/UnitCollectionUtils";

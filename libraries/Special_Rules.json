@@ -511,7 +511,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Impact: Models in the two front rows roll 1 dice when attacking after charging, unless fatigued. For each 2+ the target takes one hit.",
+            "$text": "Models in the two front rows roll 1 dice when attacking after charging, unless fatigued. For each 2+ the target takes one hit.",
             "typeId": "1eb5-296a-bd06-a87a"
           }
         ]
@@ -829,7 +829,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Impact: Models in the two front rows roll 4 dice when attacking after charging, unless fatigued. For each 2+ the target takes one hit.",
+            "$text": "Models in the two front rows roll 4 dice when attacking after charging, unless fatigued. For each 2+ the target takes one hit.",
             "typeId": "1eb5-296a-bd06-a87a"
           }
         ]
@@ -1361,7 +1361,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Impact: Models in the two front rows roll 3 dice when attacking after charging, unless fatigued. For each 2+ the target takes one hit.",
+            "$text": "Models in the two front rows roll 3 dice when attacking after charging, unless fatigued. For each 2+ the target takes one hit.",
             "typeId": "1eb5-296a-bd06-a87a"
           }
         ]
@@ -1372,7 +1372,13 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [{"name": "Description", "$text": "Counts as having Impact (3) with hits that have AP(1)", "typeId": "1eb5-296a-bd06-a87a"}]
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Models in the two front rows roll 3 dice when attacking after charging, unless fatigued. For each 2+ the target takes one hit with AP(1).",
+            "typeId": "1eb5-296a-bd06-a87a"
+          }
+        ]
       },
       {
         "name": "Melee Slayer Aura",
@@ -1870,7 +1876,13 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [{"name": "Description", "$text": "Counts as having Impact(X) with hits that have AP(1).", "typeId": "1eb5-296a-bd06-a87a"}]
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Models in the two front rows roll 1 dice when attacking after charging, unless fatigued. For each 2+ the target takes one hit with AP(1).",
+            "typeId": "1eb5-296a-bd06-a87a"
+          }
+        ]
       },
       {
         "name": "Enhanced Steadfast",
@@ -2814,6 +2826,34 @@
           {
             "name": "Description",
             "$text": "Gets 2 accumulator tokens at the start of each round, but can’t hold more than 6 tokens at once. Casters from other friendly units within 12\" may spend this model's accumulator tokens as if they were their own spell tokens. Friendly casters may only use this rule if this unit isn't Shaken.",
+            "typeId": "1eb5-296a-bd06-a87a"
+          }
+        ]
+      },
+      {
+        "name": "Heavy Impact (4)",
+        "id": "18d8-9dfe-9e6c-360e",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Models in the two front rows roll 4 dice when attacking after charging, unless fatigued. For each 2+ the target takes one hit with AP(1).",
+            "typeId": "1eb5-296a-bd06-a87a"
+          }
+        ]
+      },
+      {
+        "name": "Surprise Attack (1)",
+        "id": "5943-a5de-55ec-144c",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Counts as having Infiltrate. The first time this unit is activated, pick one enemy unit within 12\" in line of sight, and roll 1 dice. For each 2+ it takes one hit with AP(1).",
             "typeId": "1eb5-296a-bd06-a87a"
           }
         ]

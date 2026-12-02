@@ -1,9 +1,10 @@
-import { IEnhancedUnit, INrEntryLink, INrSelectionEntryGroup } from "../types/nr.types";
-import { UpgradeSection, norm, UpgradeGain, UpgradeOption, Affects, ItemGain, WeaponGain } from "../types/opr.types";
+import type { IEnhancedUnit, INrEntryLink, INrSelectionEntryGroup } from "../types/nr.types";
+import type { UpgradeSection, UpgradeGain, UpgradeOption, Affects, ItemGain, WeaponGain } from "../types/opr.types";
+import { norm } from "../types/opr.types";
 import { isWeapon } from "../utils";
 import { GameSystemFiles } from "../utils/FileUtilities";
 import { IdGuard } from "../utils/IdUtilities";
-import { OptionNode, WeaponGroup, ReplaceSet } from "../utils/WeaponCollectionUtils";
+import type { OptionNode, WeaponGroup, ReplaceSet } from "../utils/WeaponCollectionUtils";
 import { buildLabel } from "../utils/WeaponUtils";
 
 

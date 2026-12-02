@@ -1,4 +1,4 @@
-import { IOprUnit, UpgradeSection } from "../types/opr.types"
+import type { IOprUnit, UpgradeSection } from "../types/opr.types"
 
 export const isAuraUpgadeOption = (upgradeSection: UpgradeSection | undefined) => {
     return upgradeSection && upgradeSection.options.some((option) => option.label.includes("Aura"))

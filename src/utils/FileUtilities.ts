@@ -1,9 +1,11 @@
 import path from "path";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { asText, isArmyDoc, isRecord } from "../utils";
-import { IUnitUpgrade, Catalogue, FormattedRule, IGameSystem, JsonRecord, StoredEntry, WeaponTypes, Spell, IProfileLinkEntry } from "../types";
-import { IArmyDoc } from "../types/opr.types";
-import { INrWeapon, GameSystemLibraries, INrSpellProfile, INrSpellBook } from "../types/nr.types";
+import type { IUnitUpgrade, Catalogue, IGameSystem, JsonRecord, StoredEntry} from "../types";
+import { FormattedRule, WeaponTypes, Spell, IProfileLinkEntry } from "../types";
+import type { IArmyDoc } from "../types/opr.types";
+import type { INrWeapon, GameSystemLibraries, INrSpellBook } from "../types/nr.types";
+import { INrSpellProfile } from "../types/nr.types";
 import { Libraries } from "../const";
 
 export async function readGameSystemFiles(): Promise<IGameSystem> {

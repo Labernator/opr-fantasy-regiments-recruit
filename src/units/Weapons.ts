@@ -1,6 +1,6 @@
-import { IUnitUpgrade } from "../types";
-import { IEnhancedUnit } from "../types/nr.types";
-import { ItemGain, RuleGain, WeaponGain } from "../types/opr.types";
+import type { IUnitUpgrade } from "../types";
+import type { IEnhancedUnit } from "../types/nr.types";
+import type { ItemGain, RuleGain, WeaponGain } from "../types/opr.types";
 import { GameSystemFiles } from "../utils/FileUtilities";
 import { IdGuard } from "../utils/IdUtilities";
 // interface ReplaceEntry {
