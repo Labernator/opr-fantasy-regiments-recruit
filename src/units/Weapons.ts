@@ -422,12 +422,12 @@ export const createWeaponEntries = async (unit: IEnhancedUnit, nodes: ReplaceGro
                 } : {}),
                 ...(unit.coreMultiplierId ? {
                     "modifiers": [
-                                            {
-                        "field": "f61f-dea7-5994-4a92",
-                        "type": "multiply",
-                        "value": 2,
-                        "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
-                    },
+                        {
+                            "field": "f61f-dea7-5994-4a92",
+                            "type": "multiply",
+                            "value": 2,
+                            "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
+                        },
                         {
                             "affects": "profiles.Weapon",
                             "field": "name",
@@ -488,17 +488,17 @@ export const createWeaponEntries = async (unit: IEnhancedUnit, nodes: ReplaceGro
                             "type": "selectionEntry",
                             "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": getCost(option) }],
                             "constraints": [
-                                { "id": await IdGuard.makeId(`${unit.name}:weapon:${option.name}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
+                                // { "id": await IdGuard.makeId(`${unit.name}:weapon:${option.name}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
                                 { "id": await IdGuard.makeId(`${unit.name}:weapon:${option.name}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
                             ],
                             ...(unit.coreMultiplierId ? {
                                 "modifiers": [
-                                                        {
-                        "field": "f61f-dea7-5994-4a92",
-                        "type": "multiply",
-                        "value": 2,
-                        "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
-                    },
+                                    {
+                                        "field": "f61f-dea7-5994-4a92",
+                                        "type": "multiply",
+                                        "value": 2,
+                                        "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
+                                    },
                                     {
                                         "affects": "profiles.Weapon",
                                         "field": "name",
@@ -543,12 +543,12 @@ export const createWeaponEntries = async (unit: IEnhancedUnit, nodes: ReplaceGro
                     "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 0 }],
                     ...(unit.coreMultiplierId ? {
                         "modifiers": [
-                                                {
-                        "field": "f61f-dea7-5994-4a92",
-                        "type": "multiply",
-                        "value": 2,
-                        "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
-                    },
+                            {
+                                "field": "f61f-dea7-5994-4a92",
+                                "type": "multiply",
+                                "value": 2,
+                                "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
+                            },
                             {
                                 "affects": "profiles.Weapon",
                                 "field": "name",

@@ -10,6 +10,7 @@ import { getUnitCategory, isCore } from "../checks/checks";
 import { generateSelectionEntryGroups } from "../units/UpgradeOptions";
 import type { IEnhancedUnit, INrSelectionEntryGroup, INrUnitStats } from "../types/nr.types";
 import { createWeaponEntries, formatWeaponOptions } from "../units/Weapons";
+import { Armies } from "../const";
 
 export function generateRuleName(entry: ArmyBookRule): string {
 	if (!entry.rating) {
@@ -164,13 +165,13 @@ async function collectUnits(armyDoc: IArmyDoc, newRecruitArmyDoc: JsonRecord): P
 /** Runs the whole extraction: read, collect the weapons of every army, merge, write the library. */
 async function main(): Promise<void> {
 
-	const armyDoc = await GameSystemFiles.getRawArmy("Dark Elves");
-	const newRecruitArmyDoc = await GameSystemFiles.getNewRecruitArmy("Dark Elves");
+	// const armyDoc = await GameSystemFiles.getRawArmy("Dark Elves");
+	// const newRecruitArmyDoc = await GameSystemFiles.getNewRecruitArmy("Dark Elves");
 
-	if (!armyDoc || !newRecruitArmyDoc || !isRecord(armyDoc) || !asText(armyDoc.name)) {
-		console.warn(`Skipping: no army name found.`);
-		return;
-	}
+	// if (!armyDoc || !newRecruitArmyDoc || !isRecord(armyDoc) || !asText(armyDoc.name)) {
+	// 	console.warn(`Skipping: no army name found.`);
+	// 	return;
+	// }
 	const allArmies = await GameSystemFiles.getArmyMap();
 	for (const army of allArmies.values()) {
 		const newRecruitArmy = await GameSystemFiles.getNewRecruitArmy(army.name);
@@ -180,12 +181,17 @@ async function main(): Promise<void> {
 		}
 		await collectUnits(army, newRecruitArmy);
 		const newCatalogue = { catalogue: { ...newRecruitArmy } };
-		//  await writeFile(path.resolve("mapped-armies/DarkElves.json"), `${JSON.stringify(newCatalogue, null, 2)}\n`, "utf8");
+		const targetArmy = Armies.find((a) => a.name === army.name);
+		if (targetArmy) {
+			await writeFile(path.resolve(`${targetArmy.path}`), `${JSON.stringify(newCatalogue, null, 2)}\n`, "utf8");
+		} else {
+			console.warn(`Skipping: no target path found for army ${army.name}.`);
+		}
 	}
 
-	await collectUnits(armyDoc, newRecruitArmyDoc);
-	const newCatalogue = { catalogue: { ...newRecruitArmyDoc } };
-	await writeFile(path.resolve("mapped-armies/DarkElves.json"), `${JSON.stringify(newCatalogue, null, 2)}\n`, "utf8");
+	// await collectUnits(armyDoc, newRecruitArmyDoc);
+	// const newCatalogue = { catalogue: { ...newRecruitArmyDoc } };
+	// await writeFile(path.resolve("mapped-armies/DarkElves.json"), `${JSON.stringify(newCatalogue, null, 2)}\n`, "utf8");
 }
 
 main().catch((error: unknown) => {

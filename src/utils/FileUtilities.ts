@@ -6,7 +6,7 @@ import { FormattedRule, WeaponTypes, Spell, IProfileLinkEntry } from "../types";
 import type { IArmyDoc, IRawRule } from "../types/opr.types";
 import type { INrWeapon, GameSystemLibraries, INrSpellBook, INrSpecialRuleProfile, INrWeaponSpecialRuleProfile } from "../types/nr.types";
 import { INrSpellProfile } from "../types/nr.types";
-import { Libraries } from "../const";
+import { Armies, Libraries } from "../const";
 
 export async function readGameSystemFiles(): Promise<IGameSystem> {
     // paths
@@ -20,7 +20,7 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
     const weapons = path.resolve("libraries/Weapons.json");
     const upgrades = path.resolve("libraries/Upgrades.json");
     const oprRulesPath = path.resolve("opr-libraries/opr-rules.json");
-    // army directory read
+    // army directories read
     const rawArmyFiles = (await readdir(rawArmiesDir)).filter((file) => file.toLowerCase().endsWith(".json")).sort();
     const mappedArmyFiles = (await readdir(mappedArmiesDir)).filter((file) => file.toLowerCase().endsWith(".json")).sort();
     // file reads
@@ -32,6 +32,7 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
     const Spells = JSON.parse(await readFile(spells, 'utf-8'));
     const Weapons = JSON.parse(await readFile(weapons, 'utf-8'));
     const Upgrades = JSON.parse(await readFile(upgrades, 'utf-8'));
+    
     const ArmyMap = new Map<string, IArmyDoc>();
     for (const file of rawArmyFiles) {
         const armyDoc: unknown = JSON.parse(await readFile(path.join(rawArmiesDir, file), "utf8"));

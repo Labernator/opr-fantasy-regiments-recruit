@@ -12,9 +12,11 @@
     "revision": 1,
     "type": "catalogue",
     "catalogueLinks": [
-      {"name": "Weapons", "id": "f0ff-3ffe-4da5-0501", "targetId": "5af6-fd51-15f7-6e43", "type": "catalogue"},
-      {"name": "Special Rules", "id": "a641-1a58-f816-7590", "targetId": "3cd5-2770-e624-13d1", "type": "catalogue"},
-      {"name": "Mounts", "id": "35eb-b14f-b4ce-e0e4", "targetId": "4b7e-8b3a-2f2e-e3f7", "type": "catalogue"}
+      {"name": "Weapons", "id": "7a7d-62ad-c8a3-eda0", "importRootEntries": true, "targetId": "5af6-fd51-15f7-6e43", "type": "catalogue"},
+      {"name": "Special Rules", "id": "f091-5ce6-687e-23f8", "targetId": "3cd5-2770-e624-13d1", "type": "catalogue"},
+      {"name": "Mounts", "id": "2893-3f54-abeb-32c6", "targetId": "4b7e-8b3a-2f2e-e3f7", "type": "catalogue"},
+      {"name": "Spells", "id": "96a6-a1d0-39d8-372b", "targetId": "ece0-7aea-fdc2-6ab5", "type": "catalogue"},
+      {"name": "Upgrades", "id": "7c01-b144-8058-0768", "targetId": "cddc-4b45-df0b-86d6", "type": "catalogue"}
     ],
     "entryLinks": [
       {"name": "Werewolf Champion", "id": "72a4-51bc-636d-fd39", "hidden": false, "targetId": "9662-8a1d-910c-258b", "type": "selectionEntry"},

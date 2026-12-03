@@ -6474,7 +6474,7 @@
         ]
       },
       {
-        "name": "Repeater Realm-Bolt Thrower (36\", A6, Anti-Cover, Fracture)",
+        "name": "Repeater Realm-Bolt Thrower (36\", A6, Ignores Cover, Fracture)",
         "id": "9c1e-0e93-942b-0e79",
         "hidden": false,
         "import": true,
@@ -6498,10 +6498,10 @@
             "type": "profile"
           },
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "22ca-58db-0e3f-425b",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           }
         ],
@@ -6530,7 +6530,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Fracture",
+                "$text": "Ignores Cover, Fracture",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -14527,7 +14527,7 @@
         ]
       },
       {
-        "name": "Dragon Blast (6\", A1, Reliable, Anti-Cover, Assault)",
+        "name": "Dragon Blast (6\", A1, Ignores Cover, Reliable, Assault)",
         "id": "e44d-8ef4-e4dd-ef04",
         "hidden": false,
         "import": true,
@@ -14551,10 +14551,10 @@
             "type": "profile"
           },
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "0ac1-3e88-d2c9-c323",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -14590,7 +14590,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Reliable, Anti-Cover, Assault",
+                "$text": "Reliable, Ignores Cover, Assault",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -15237,7 +15237,7 @@
         ]
       },
       {
-        "name": "Precision Rifle (18\", A1, AP(1), Anti-Cover, Precise)",
+        "name": "Precision Rifle (18\", A1, AP(1), Ignores Cover, Precise)",
         "id": "d1b2-5561-7096-58fb",
         "hidden": false,
         "import": true,
@@ -15254,10 +15254,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "1887-1cca-2923-4abf",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -15293,7 +15293,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Precise",
+                "$text": "Ignores Cover, Precise",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -15902,7 +15902,7 @@
         ]
       },
       {
-        "name": "Precision Rifle Crew (18\", A4, AP(1), Anti-Cover, Precise)",
+        "name": "Precision Rifle Crew (18\", A4, AP(1), Ignores Cover, Precise)",
         "id": "1632-128d-d4d3-759c",
         "hidden": false,
         "import": true,
@@ -15919,10 +15919,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "dddf-91e1-a588-55e3",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -15958,7 +15958,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Precise",
+                "$text": "Ignores Cover, Precise",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -15966,7 +15966,7 @@
         ]
       },
       {
-        "name": "Volley Gun (18\", A6, Anti-Cover, Surge)",
+        "name": "Volley Gun (18\", A6, Ignores Cover, Surge)",
         "id": "631b-d30d-45c1-2867",
         "hidden": false,
         "import": true,
@@ -15983,10 +15983,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "3cd0-91ff-3e31-ba93",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -16022,7 +16022,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Surge",
+                "$text": "Ignores Cover, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -16491,7 +16491,7 @@
         ]
       },
       {
-        "name": "Titan Jade Hammer (A2, AP(4), Deadly(6), Anti-Regen)",
+        "name": "Titan Jade Hammer (A2, AP(4), Deadly(6), Ignores Regeneration)",
         "id": "6d4c-3151-6598-a28c",
         "hidden": false,
         "import": true,
@@ -16515,10 +16515,10 @@
             "type": "profile"
           },
           {
-            "name": "Anti-Regen",
+            "name": "Ignores Regeneration",
             "id": "fef4-6307-657d-4710",
             "hidden": false,
-            "targetId": "0TfnG5G4JEv0",
+            "targetId": "b4d4-60d0-6a50-6bd2",
             "type": "profile"
           }
         ],
@@ -16547,7 +16547,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Deadly(6), Anti-Regen",
+                "$text": "Deadly(6), Ignores Regeneration",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -17203,7 +17203,7 @@
         ]
       },
       {
-        "name": "Bomber Burst Gun (9\", A3, Anti-Cover, Assault, Surge)",
+        "name": "Bomber Burst Gun (9\", A3, Ignores Cover, Assault, Surge)",
         "id": "6cde-52d7-a04e-f325",
         "hidden": false,
         "import": true,
@@ -17220,10 +17220,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "1bce-dd5c-0d2e-e702",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -17266,7 +17266,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Assault, Surge",
+                "$text": "Ignores Cover, Assault, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -17386,7 +17386,7 @@
         ]
       },
       {
-        "name": "Burst Cannon (18\", A6, Anti-Cover, Surge)",
+        "name": "Burst Cannon (18\", A6, Ignores Cover, Surge)",
         "id": "5f5b-ca89-e753-2868",
         "hidden": false,
         "import": true,
@@ -17403,10 +17403,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "ed88-683b-6d06-9bd9",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -17442,7 +17442,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Surge",
+                "$text": "Ignores Cover, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -17450,7 +17450,7 @@
         ]
       },
       {
-        "name": "Burst Gun (18\", A3, Anti-Cover, Surge)",
+        "name": "Burst Gun (18\", A3, Ignores Cover, Surge)",
         "id": "8e7c-e871-f91c-99a7",
         "hidden": false,
         "import": true,
@@ -17467,10 +17467,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "4867-33c5-11e0-929f",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -17506,7 +17506,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Surge",
+                "$text": "Ignores Cover, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -17514,7 +17514,7 @@
         ]
       },
       {
-        "name": "Burst Rifle (18\", A3, Anti-Cover, Surge)",
+        "name": "Burst Rifle (18\", A3, Ignores Cover, Surge)",
         "id": "2c14-618b-738f-ce76",
         "hidden": false,
         "import": true,
@@ -17531,10 +17531,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "2657-19ad-fc38-d501",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -17570,7 +17570,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Surge",
+                "$text": "Ignores Cover, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -20280,7 +20280,7 @@
         ]
       },
       {
-        "name": "Flame Torches (6\", A1, Reliable, Anti-Cover, Assault)",
+        "name": "Flame Torches (6\", A1, Ignores Cover, Reliable, Assault)",
         "id": "7cd8-c234-9100-fc11",
         "hidden": false,
         "import": true,
@@ -20304,10 +20304,10 @@
             "type": "profile"
           },
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "5fb4-d063-2c92-0f53",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -20343,7 +20343,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Reliable, Anti-Cover, Assault",
+                "$text": "Reliable, Ignores Cover, Assault",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -20919,7 +20919,7 @@
         ]
       },
       {
-        "name": "Giant Scatter Blowpipes (18\", A12, Anti-Cover, Surge)",
+        "name": "Giant Scatter Blowpipes (18\", A12, Ignores Cover, Surge)",
         "id": "44c7-3c1f-2ac9-99d6",
         "hidden": false,
         "import": true,
@@ -20936,10 +20936,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "4ce7-32f4-1e73-be42",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -20975,7 +20975,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Surge",
+                "$text": "Ignores Cover, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -21396,7 +21396,7 @@
         ]
       },
       {
-        "name": "Godly Spear (A3, AP(4), Deadly(6), Anti-Regen)",
+        "name": "Godly Spear (A3, AP(4), Deadly(6), Ignores Regeneration)",
         "id": "de6b-8e49-0fea-1412",
         "hidden": false,
         "import": true,
@@ -21420,10 +21420,10 @@
             "type": "profile"
           },
           {
-            "name": "Anti-Regen",
+            "name": "Ignores Regeneration",
             "id": "452d-f395-2342-9a15",
             "hidden": false,
-            "targetId": "0TfnG5G4JEv0",
+            "targetId": "b4d4-60d0-6a50-6bd2",
             "type": "profile"
           }
         ],
@@ -21452,7 +21452,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Deadly(6), Anti-Regen",
+                "$text": "Deadly(6), Ignores Regeneration",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -21691,7 +21691,7 @@
         ]
       },
       {
-        "name": "Great Burst Cannon (18\", A18, Anti-Cover, Surge)",
+        "name": "Great Burst Cannon (18\", A18, Ignores Cover, Surge)",
         "id": "3099-b9d2-d982-9d0d",
         "hidden": false,
         "import": true,
@@ -21708,10 +21708,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "57be-0540-888f-9c9b",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -21747,7 +21747,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Surge",
+                "$text": "Ignores Cover, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -22143,7 +22143,7 @@
         ]
       },
       {
-        "name": "Great Mace Tail (A1, AP(4), Deadly(6), Anti-Regen)",
+        "name": "Great Mace Tail (A1, AP(4), Deadly(6), Ignores Regeneration)",
         "id": "6eb2-7ec3-ca3d-c7e4",
         "hidden": false,
         "import": true,
@@ -22167,10 +22167,10 @@
             "type": "profile"
           },
           {
-            "name": "Anti-Regen",
+            "name": "Ignores Regeneration",
             "id": "5215-cc49-cd2d-b152",
             "hidden": false,
-            "targetId": "0TfnG5G4JEv0",
+            "targetId": "b4d4-60d0-6a50-6bd2",
             "type": "profile"
           }
         ],
@@ -22199,7 +22199,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Deadly(6), Anti-Regen",
+                "$text": "Deadly(6), Ignores Regeneration",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -23361,7 +23361,7 @@
         ]
       },
       {
-        "name": "Heavy Titan Strike (A2, AP(4), Deadly(6), Anti-Regen)",
+        "name": "Heavy Titan Strike (A2, AP(4), Deadly(6), Ignores Regeneration)",
         "id": "a5bd-97b6-4956-6588",
         "hidden": false,
         "import": true,
@@ -23385,10 +23385,10 @@
             "type": "profile"
           },
           {
-            "name": "Anti-Regen",
+            "name": "Ignores Regeneration",
             "id": "9b8b-375d-2e99-2159",
             "hidden": false,
-            "targetId": "0TfnG5G4JEv0",
+            "targetId": "b4d4-60d0-6a50-6bd2",
             "type": "profile"
           }
         ],
@@ -23417,7 +23417,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Deadly(6), Anti-Regen",
+                "$text": "Deadly(6), Ignores Regeneration",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -23425,7 +23425,7 @@
         ]
       },
       {
-        "name": "Heavy Titan Strike (A3, AP(4), Deadly(6), Anti-Regen)",
+        "name": "Heavy Titan Strike (A3, AP(4), Deadly(6), Ignores Regeneration)",
         "id": "7328-8cda-9038-c7c5",
         "hidden": false,
         "import": true,
@@ -23449,10 +23449,10 @@
             "type": "profile"
           },
           {
-            "name": "Anti-Regen",
+            "name": "Ignores Regeneration",
             "id": "f45d-68b3-8649-f25f",
             "hidden": false,
-            "targetId": "0TfnG5G4JEv0",
+            "targetId": "b4d4-60d0-6a50-6bd2",
             "type": "profile"
           }
         ],
@@ -23481,7 +23481,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Deadly(6), Anti-Regen",
+                "$text": "Deadly(6), Ignores Regeneration",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -25269,7 +25269,7 @@
         ]
       },
       {
-        "name": "Magic Shock (9\", A3, AP(1), Anti-Cover, Assault)",
+        "name": "Magic Shock (9\", A3, AP(1), Ignores Cover, Assault)",
         "id": "1f75-565b-4e7d-74f6",
         "hidden": false,
         "import": true,
@@ -25286,10 +25286,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "1c07-0569-13fd-579d",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -25325,7 +25325,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Assault",
+                "$text": "Ignores Cover, Assault",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -25945,7 +25945,7 @@
         ]
       },
       {
-        "name": "Master Mace of Destiny (A2, AP(4), Deadly(3), Anti-Regen)",
+        "name": "Master Mace of Destiny (A2, AP(4), Deadly(3), Ignores Regeneration)",
         "id": "5f23-0174-41f3-e141",
         "hidden": false,
         "import": true,
@@ -25969,10 +25969,10 @@
             "type": "profile"
           },
           {
-            "name": "Anti-Regen",
+            "name": "Ignores Regeneration",
             "id": "238d-0be1-fb2c-d9bd",
             "hidden": false,
-            "targetId": "0TfnG5G4JEv0",
+            "targetId": "b4d4-60d0-6a50-6bd2",
             "type": "profile"
           }
         ],
@@ -26001,7 +26001,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Deadly(3), Anti-Regen",
+                "$text": "Deadly(3), Ignores Regeneration",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -27090,7 +27090,7 @@
         ]
       },
       {
-        "name": "Piranha-God Strike (9\", A1, Anti-Cover, Assault, Surge)",
+        "name": "Piranha-God Strike (9\", A1, Ignores Cover, Assault, Surge)",
         "id": "375c-4cc6-7fb0-f002",
         "hidden": false,
         "import": true,
@@ -27107,10 +27107,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "2987-3fa2-7523-2d94",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -27153,7 +27153,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Assault, Surge",
+                "$text": "Ignores Cover, Assault, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -27161,7 +27161,7 @@
         ]
       },
       {
-        "name": "Piranha-God Strike (9\", A3, Anti-Cover, Assault, Surge)",
+        "name": "Piranha-God Strike (9\", A3, Ignores Cover, Assault, Surge)",
         "id": "46fa-5462-c3c4-9bb7",
         "hidden": false,
         "import": true,
@@ -27178,10 +27178,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "a18b-55e7-d634-1e44",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -27224,7 +27224,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Assault, Surge",
+                "$text": "Ignores Cover, Assault, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -27499,7 +27499,7 @@
         ]
       },
       {
-        "name": "Rapid Scatter Blowpipe (18\", A3, Anti-Cover, Surge)",
+        "name": "Rapid Scatter Blowpipe (18\", A3, Ignores Cover, Surge)",
         "id": "b001-4916-a60b-9f55",
         "hidden": false,
         "import": true,
@@ -27516,10 +27516,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "7293-5257-1d08-b30f",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -27555,7 +27555,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Surge",
+                "$text": "Ignores Cover, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -28296,7 +28296,7 @@
         ]
       },
       {
-        "name": "Scatter Blowpipe (18\", A1, Anti-Cover, Surge)",
+        "name": "Scatter Blowpipe (18\", A1, Ignores Cover, Surge)",
         "id": "6d46-519d-d3e5-1975",
         "hidden": false,
         "import": true,
@@ -28313,10 +28313,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "4f5e-7bfb-27d1-1a5b",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           },
           {
@@ -28352,7 +28352,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover, Surge",
+                "$text": "Ignores Cover, Surge",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -29301,7 +29301,7 @@
         ]
       },
       {
-        "name": "Sorcerous Shock (18\", A6, AP(1), Anti-Cover)",
+        "name": "Sorcerous Shock (18\", A6, AP(1), Ignores Cover)",
         "id": "5ced-324e-c99c-97db",
         "hidden": false,
         "import": true,
@@ -29318,10 +29318,10 @@
         ],
         "infoLinks": [
           {
-            "name": "Anti-Cover",
+            "name": "Ignores Cover",
             "id": "be94-7ba0-5d1f-4cb9",
             "hidden": false,
-            "targetId": "199a-59b0-49a2-a716",
+            "targetId": "c813-2b9c-0929-dd21",
             "type": "profile"
           }
         ],
@@ -29350,7 +29350,7 @@
               },
               {
                 "name": "Special Rules",
-                "$text": "Anti-Cover",
+                "$text": "Ignores Cover",
                 "typeId": "56a2-97e0-9760-25b7"
               }
             ]
@@ -31841,6 +31841,2667 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Throw Rocks (12\", A2, Blast(3), Indirect)",
+        "id": "0fdc-23db-9b79-3b0a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "e661-7803-6f48-d34f",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Throw Rocks",
+            "id": "c9e5-f83e-f943-ec1a",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "12",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Blast, Indirect",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "id": "69e2-a75e-1eb3-5bac",
+            "hidden": false,
+            "targetId": "25ef-0cf0-ab2a-04f6",
+            "type": "profile"
+          },
+          {
+            "name": "Indirect",
+            "id": "dd5a-d894-ab9a-24e3",
+            "hidden": false,
+            "targetId": "d3f4-97c0-ddc1-90cb",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Shaman Wand (9\", A1, Assault, Unstoppable)",
+        "id": "d835-02ad-d6a3-b8dc",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "a458-7c11-21aa-e653",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Shaman Wand",
+            "id": "66eb-1bb1-7ef2-3fcf",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "9",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Assault, Unstoppable",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Assault",
+            "id": "fd83-cbe5-b80a-53ae",
+            "hidden": false,
+            "targetId": "6749-451f-74f8-d6e3",
+            "type": "profile"
+          },
+          {
+            "name": "Unstoppable",
+            "id": "9b12-9745-1346-e211",
+            "hidden": false,
+            "targetId": "c236-cbd6-4c11-ca4d",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Harvest Sickle (A1, Shred)",
+        "id": "481a-1cf1-ec00-ef89",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "2fc1-76c1-b08f-385c",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Harvest Sickle",
+            "id": "fd76-559e-1d61-472e",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Shred",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Shred",
+            "id": "ee4a-da01-e709-cbec",
+            "hidden": false,
+            "targetId": "3407-ffc6-6801-51d3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Voracious Jaws (A2)",
+        "id": "b773-5512-deb1-8990",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "0003-bb1c-f032-0bb3",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Voracious Jaws",
+            "id": "a139-7bae-9f0a-07d8",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": []
+      },
+      {
+        "name": "Poison Daggers (A3, Shred)",
+        "id": "92f6-76b7-5bcf-8afe",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "8817-096d-2f37-feb1",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Poison Daggers",
+            "id": "842b-8d3a-3b94-5b4a",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "3",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Shred",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Shred",
+            "id": "c1b8-0883-f03f-0494",
+            "hidden": false,
+            "targetId": "3407-ffc6-6801-51d3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Wrecking Shroom (A1, AP(1), Blast(3))",
+        "id": "0851-5c77-2a83-fd14",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "3490-4398-2f05-762b",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Wrecking Shroom",
+            "id": "eb93-3f15-2fce-96b1",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "1",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Blast",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "id": "95d5-3f17-4286-a499",
+            "hidden": false,
+            "targetId": "25ef-0cf0-ab2a-04f6",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Poison Fangs (A1, Shred)",
+        "id": "88e2-0d3c-6e1f-a21a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "d59a-03af-c820-ab29",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Poison Fangs",
+            "id": "2f22-d3d5-be6b-df17",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Shred",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Shred",
+            "id": "32dc-4f3f-f58d-c8df",
+            "hidden": false,
+            "targetId": "3407-ffc6-6801-51d3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Heavy Bites (A2, AP(1))",
+        "id": "b66a-2bc4-be2d-6d77",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "aa98-366a-a062-73d0",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Heavy Bites",
+            "id": "3b9c-9838-9205-809e",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "1",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": []
+      },
+      {
+        "name": "Pester Bombs (12\", A1, Blast(3), Assault)",
+        "id": "8c44-d928-8f0b-2589",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "1e07-8a0a-35bb-6441",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Pester Bombs",
+            "id": "2a9d-8e05-91db-37d5",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "12",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Blast, Assault",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "id": "6388-9d76-2592-5472",
+            "hidden": false,
+            "targetId": "25ef-0cf0-ab2a-04f6",
+            "type": "profile"
+          },
+          {
+            "name": "Assault",
+            "id": "a980-51b1-4048-2cf3",
+            "hidden": false,
+            "targetId": "6749-451f-74f8-d6e3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Throw Rocks (12\", A1, Blast(3), Indirect)",
+        "id": "9de0-d1e5-296f-c214",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "a819-5e91-f35b-ef64",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Throw Rocks",
+            "id": "4a4e-1d79-ff9f-5fcc",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "12",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Blast, Indirect",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "id": "2b6a-0bed-88d6-3dfb",
+            "hidden": false,
+            "targetId": "25ef-0cf0-ab2a-04f6",
+            "type": "profile"
+          },
+          {
+            "name": "Indirect",
+            "id": "ba12-c4e1-820f-692a",
+            "hidden": false,
+            "targetId": "d3f4-97c0-ddc1-90cb",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Great Spider Fangs (A8, Shred)",
+        "id": "47dc-607b-e1ef-eda7",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "dcff-2462-b89d-1282",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Great Spider Fangs",
+            "id": "7abd-4f21-2090-349c",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "8",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Shred",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Shred",
+            "id": "ea0c-834f-e8c7-f7ca",
+            "hidden": false,
+            "targetId": "3407-ffc6-6801-51d3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Giant Sharp Teeth (A8, Rending)",
+        "id": "2227-caa8-2fa3-d34c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "fe10-5812-d7e3-d143",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Giant Sharp Teeth",
+            "id": "0b14-cedf-0a05-92d8",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "8",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Rending",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Rending",
+            "id": "462d-cfb3-6d16-32ff",
+            "hidden": false,
+            "targetId": "4524-1f73-84c8-8176",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Giant Club (A8, AP(2))",
+        "id": "6de0-806c-35cf-c1be",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "5673-1a02-3b28-0251",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Giant Club",
+            "id": "6fd5-9ad5-7184-f6b3",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "8",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "2",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": []
+      },
+      {
+        "name": "Pester Bomb Crew (12\", A1, Blast(3), Assault)",
+        "id": "7593-c12e-9ac0-3f25",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "e0fc-a9ca-a235-2f84",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Pester Bomb Crew",
+            "id": "ac15-892e-db56-66ea",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "12",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Blast, Assault",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "id": "f9bd-f586-7e85-06ce",
+            "hidden": false,
+            "targetId": "25ef-0cf0-ab2a-04f6",
+            "type": "profile"
+          },
+          {
+            "name": "Assault",
+            "id": "498a-58f0-6c3a-34df",
+            "hidden": false,
+            "targetId": "6749-451f-74f8-d6e3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Great Roller (A2, AP(1))",
+        "id": "61ba-94bb-fea6-0c94",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "d63b-aeb4-0b6e-866b",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Great Roller",
+            "id": "fe4b-cd18-0351-10a9",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "1",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": []
+      },
+      {
+        "name": "Crazed Pilot (A1)",
+        "id": "af9b-d067-089b-7677",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "35e1-87cb-3a7c-b0fc",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Crazed Pilot",
+            "id": "439b-793e-fbdd-fa9a",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": []
+      },
+      {
+        "name": "Bombing Run (A2, AP(1), Blast(3), Crossing Strike)",
+        "id": "cb55-fc79-1b11-7b09",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "0c42-f177-7162-2a0a",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Bombing Run",
+            "id": "f920-ee47-ab73-667e",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "1",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Blast, Crossing Strike",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "id": "07f5-e7e7-dc0f-052f",
+            "hidden": false,
+            "targetId": "25ef-0cf0-ab2a-04f6",
+            "type": "profile"
+          },
+          {
+            "name": "Crossing Strike",
+            "id": "b4c5-65d4-a043-ad05",
+            "hidden": false,
+            "targetId": "acc3-3ae1-cffa-68cc",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Scrap-Shooter (18\", A6, Ignores Cover, Surge)",
+        "id": "c301-9e04-8a8a-4214",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "92c4-2f35-4748-8666",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Scrap-Shooter",
+            "id": "1bbf-e280-7ca0-045b",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "18",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "6",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Ignores Cover, Surge",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Ignores Cover",
+            "id": "d3dd-159f-0f52-59a3",
+            "hidden": false,
+            "targetId": "c813-2b9c-0929-dd21",
+            "type": "profile"
+          },
+          {
+            "name": "Surge",
+            "id": "49bf-812a-2ef3-6afe",
+            "hidden": false,
+            "targetId": "740c-3721-deed-59ab",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Rapid Shortbow (18\", A4)",
+        "id": "0d5f-6601-0769-75a7",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "0322-3e69-57e9-529f",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Rapid Shortbow",
+            "id": "6b50-8565-6c0a-f0fc",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "18",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "4",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": []
+      },
+      {
+        "name": "Sharp Teeth (A1, Rending)",
+        "id": "0c41-4fc2-bb81-8483",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "c027-69ca-dfae-2fff",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Sharp Teeth",
+            "id": "6404-9f5b-6ab5-b4f6",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Rending",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Rending",
+            "id": "e15b-159b-664e-d509",
+            "hidden": false,
+            "targetId": "4524-1f73-84c8-8176",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Heavy Bites (A1, AP(1))",
+        "id": "84d4-2da6-e26a-f34b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "4582-9282-f68c-6207",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Heavy Bites",
+            "id": "7f9c-d402-691b-0771",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "1",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": []
+      },
+      {
+        "name": "Poison Fangs (A3, Shred)",
+        "id": "ed20-2501-898d-edd1",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "d2d8-f95a-a702-816a",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Poison Fangs",
+            "id": "bb19-4e3c-25ac-40a6",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "3",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Shred",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Shred",
+            "id": "7a30-42a0-a38a-b500",
+            "hidden": false,
+            "targetId": "3407-ffc6-6801-51d3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Sharp Teeth (A3, Rending)",
+        "id": "cb9c-1446-a0dc-c7c4",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "942f-f4fa-b03c-60db",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Sharp Teeth",
+            "id": "069f-b547-4e3a-6dda",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "3",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Rending",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Rending",
+            "id": "cf15-a149-f79c-f323",
+            "hidden": false,
+            "targetId": "4524-1f73-84c8-8176",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Heavy Bites (A3, AP(1))",
+        "id": "ded1-18e0-e9e5-25a5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "b29b-9589-15e0-dbb7",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Heavy Bites",
+            "id": "f302-9077-81d9-739c",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "3",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "1",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": []
+      },
+      {
+        "name": "Master Great Hammer (A2, AP(4), Deadly(3), Ignores Regeneration)",
+        "id": "351c-a70e-8030-ad42",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "e080-4271-f4b1-0129",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Master Great Hammer",
+            "id": "c214-aaca-e517-ccc1",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly, Ignores Regeneration",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "c518-43c3-485b-90cd",
+            "hidden": false,
+            "targetId": "4e1d-e49a-c8f4-e8e1",
+            "type": "profile"
+          },
+          {
+            "name": "Ignores Regeneration",
+            "id": "28ed-b41c-75b0-65c8",
+            "hidden": false,
+            "targetId": "b4d4-60d0-6a50-6bd2",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Troll Shaman Staff (A4, Spell Amplifier)",
+        "id": "4439-2472-a9b6-ffd6",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "9a3a-fd71-fd92-3587",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Troll Shaman Staff",
+            "id": "a4eb-234f-ba82-f3fc",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "4",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Spell Amplifier",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Spell Amplifier",
+            "id": "5476-37f7-1ca8-b9be",
+            "hidden": false,
+            "targetId": "9f1c-7423-bfdc-39cc",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Troll Spears (9\", A1, AP(2), Deadly(3), Assault)",
+        "id": "5781-3032-02ee-5eab",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "e021-f858-6ca2-4cfb",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Troll Spears",
+            "id": "4d99-fb01-6656-f798",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "9",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "2",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly, Assault",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "dabc-c454-690c-affa",
+            "hidden": false,
+            "targetId": "4e1d-e49a-c8f4-e8e1",
+            "type": "profile"
+          },
+          {
+            "name": "Assault",
+            "id": "9558-5657-8f3e-0124",
+            "hidden": false,
+            "targetId": "6749-451f-74f8-d6e3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Giant Hammer (A2, AP(4), Deadly(3))",
+        "id": "acb5-a4c8-136a-5d53",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "be74-9d7e-33da-21ec",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Giant Hammer",
+            "id": "4c37-c8b9-0347-183b",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "a820-8107-6755-b2ee",
+            "hidden": false,
+            "targetId": "4e1d-e49a-c8f4-e8e1",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Skewer-Bolt Crossbow (18\", A1, Deadly(3), Hazardous)",
+        "id": "b176-7b54-abd0-524c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "d4ce-264b-2780-7b5b",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Skewer-Bolt Crossbow",
+            "id": "51aa-3b68-f45d-7504",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "18",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly, Hazardous",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "53cb-8970-f0e2-d178",
+            "hidden": false,
+            "targetId": "4e1d-e49a-c8f4-e8e1",
+            "type": "profile"
+          },
+          {
+            "name": "Hazardous",
+            "id": "2e8c-5b0c-c7c8-5470",
+            "hidden": false,
+            "targetId": "7d3c-8dba-c706-9760",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Throw Skewer-Spear (18\", A4, Deadly(3), Hazardous)",
+        "id": "6ef1-3cf2-c4cf-b6da",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "f97e-d2b9-4d8d-ef20",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Throw Skewer-Spear",
+            "id": "38ee-af85-f404-4d22",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "18",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "4",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly, Hazardous",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "c011-adf3-968b-cc46",
+            "hidden": false,
+            "targetId": "4e1d-e49a-c8f4-e8e1",
+            "type": "profile"
+          },
+          {
+            "name": "Hazardous",
+            "id": "056e-d267-c26e-29d2",
+            "hidden": false,
+            "targetId": "7d3c-8dba-c706-9760",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Giant Hammer (A3, AP(4), Deadly(3))",
+        "id": "3239-404c-803b-93c7",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "c1a5-44ec-c286-d562",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Giant Hammer",
+            "id": "0dc0-5880-8aef-16ac",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "3",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "56b6-5044-873b-f6ac",
+            "hidden": false,
+            "targetId": "4e1d-e49a-c8f4-e8e1",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Throw Giant Boulders (18\", A2, AP(2), Blast(6), Indirect)",
+        "id": "db75-e676-adc2-a37d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "fa0d-b781-7aff-3a10",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Throw Giant Boulders",
+            "id": "f111-ac72-5caa-996a",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "18",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "2",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Blast, Indirect",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "id": "3fe3-2428-e310-98a9",
+            "hidden": false,
+            "targetId": "d481-d665-3709-eef4",
+            "type": "profile"
+          },
+          {
+            "name": "Indirect",
+            "id": "6fb1-2f01-ec89-96d0",
+            "hidden": false,
+            "targetId": "d3f4-97c0-ddc1-90cb",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Giant Hand-Held Bolt Thrower (18\", A2, AP(4), Deadly(6))",
+        "id": "7574-5d2f-2439-ffec",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "30d7-b476-9902-8278",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Giant Hand-Held Bolt Thrower",
+            "id": "bd3f-c9d3-2a90-bc05",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "18",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "1232-c779-cf56-f76e",
+            "hidden": false,
+            "targetId": "fa5d-e127-a22d-8822",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Shortbow Crew (18\", A16)",
+        "id": "4d37-c629-49c3-b3ac",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "6b50-6e09-8813-c077",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Shortbow Crew",
+            "id": "c02c-0e64-6441-3217",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "18",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "16",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": []
+      },
+      {
+        "name": "Web Catapult (24\", A2, AP(1), Blast(6), Indirect)",
+        "id": "1b8c-91a4-330c-c432",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "2629-4d53-306a-31f4",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Web Catapult",
+            "id": "351e-1515-c573-8e41",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "24",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "1",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Blast, Indirect",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast",
+            "id": "2292-5c7c-fb13-8942",
+            "hidden": false,
+            "targetId": "d481-d665-3709-eef4",
+            "type": "profile"
+          },
+          {
+            "name": "Indirect",
+            "id": "5d76-539c-3246-fd97",
+            "hidden": false,
+            "targetId": "d3f4-97c0-ddc1-90cb",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Skewer-Bolt Thrower (30\", A4, Deadly(3), Hazardous)",
+        "id": "a48e-60dc-cfd9-7e88",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "f13a-55b8-c2dd-6b60",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Skewer-Bolt Thrower",
+            "id": "5461-3d3d-25c8-cfcf",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "30",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "4",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly, Hazardous",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "de78-3e2b-006d-2494",
+            "hidden": false,
+            "targetId": "4e1d-e49a-c8f4-e8e1",
+            "type": "profile"
+          },
+          {
+            "name": "Hazardous",
+            "id": "a2d7-9af4-e1bf-4c3c",
+            "hidden": false,
+            "targetId": "7d3c-8dba-c706-9760",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Giant Stinger (A1, AP(4), Deadly(3))",
+        "id": "5dc7-e764-8b6f-b46e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "35fd-9b79-b240-0259",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Giant Stinger",
+            "id": "e7c5-2de7-5cf7-0f4c",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "c303-114d-89b4-1aed",
+            "hidden": false,
+            "targetId": "4e1d-e49a-c8f4-e8e1",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Spider Fangs (A6, Shred)",
+        "id": "3541-cb7d-d094-4a88",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "444a-f990-85df-7c41",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Spider Fangs",
+            "id": "9e29-7180-9f72-438f",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "6",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Shred",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Shred",
+            "id": "d43e-f016-c6b6-4bf3",
+            "hidden": false,
+            "targetId": "3407-ffc6-6801-51d3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Crossbow Crew (18\", A6, Rending)",
+        "id": "7cda-66fc-fe30-a440",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "3578-4159-ca6c-0958",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Crossbow Crew",
+            "id": "71c3-013a-6d3b-cc72",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "18",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "6",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Rending",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Rending",
+            "id": "bc3f-f4a4-474f-ee47",
+            "hidden": false,
+            "targetId": "4524-1f73-84c8-8176",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Pester Crew (A3, Shred)",
+        "id": "e21f-cb81-ec12-0b6b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "924a-5e5f-e285-6367",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Pester Crew",
+            "id": "fd12-51b9-c64b-1fd4",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "3",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Shred",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Shred",
+            "id": "0676-bd8e-4aff-b8e5",
+            "hidden": false,
+            "targetId": "3407-ffc6-6801-51d3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Bolt Thrower (36\", A1, AP(4), Deadly(6))",
+        "id": "e5bd-92ca-8b41-95ef",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "63a1-6af3-c092-7b9b",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Bolt Thrower",
+            "id": "7285-28f0-acd8-7c67",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "36",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "b1bb-1854-c622-5a69",
+            "hidden": false,
+            "targetId": "fa5d-e127-a22d-8822",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Goblin Slingshot (24\", A2, AP(1), Deadly(3), Indirect, Takedown)",
+        "id": "574b-76db-13ea-75bc",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "934e-fb95-15b6-6670",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Goblin Slingshot",
+            "id": "cc20-c600-f56b-856f",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "24",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "1",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly, Indirect, Takedown",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "5412-e18a-e17b-d2f4",
+            "hidden": false,
+            "targetId": "4e1d-e49a-c8f4-e8e1",
+            "type": "profile"
+          },
+          {
+            "name": "Indirect",
+            "id": "ad30-8f6f-db1e-be39",
+            "hidden": false,
+            "targetId": "d3f4-97c0-ddc1-90cb",
+            "type": "profile"
+          },
+          {
+            "name": "Takedown",
+            "id": "fc45-93cd-a3c0-2504",
+            "hidden": false,
+            "targetId": "14bf-7029-2ae2-c7f6",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Heavy Bolt Thrower (36\", A2, AP(4), Deadly(6))",
+        "id": "9242-ce06-9b23-8582",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "31c0-adc7-bdf3-adc4",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Heavy Bolt Thrower",
+            "id": "e55d-d389-b73d-a1aa",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "36",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "2",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "4a9d-952b-ab75-cd98",
+            "hidden": false,
+            "targetId": "fa5d-e127-a22d-8822",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Wrecking Ball (A1, AP(4), Deadly(3))",
+        "id": "842d-0e46-1cd5-5175",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "ebce-1e96-5dee-5fdb",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Wrecking Ball",
+            "id": "ea53-8a5a-baf6-6826",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "1",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Deadly",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly",
+            "id": "c19f-d5ef-a8da-8c2d",
+            "hidden": false,
+            "targetId": "4e1d-e49a-c8f4-e8e1",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Snarling Staff (9\", A3, Assault, Shred)",
+        "id": "be36-a76a-c00e-8ccb",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "f700-bfcf-5099-87e4",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Snarling Staff",
+            "id": "0fe1-6806-3f4c-fa54",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "9",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "3",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "-",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Assault, Shred",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Assault",
+            "id": "d81f-7cd8-3486-4d51",
+            "hidden": false,
+            "targetId": "6749-451f-74f8-d6e3",
+            "type": "profile"
+          },
+          {
+            "name": "Shred",
+            "id": "6e15-85f6-ad47-e8e3",
+            "hidden": false,
+            "targetId": "3407-ffc6-6801-51d3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Ravager Mace (A3, AP(4))",
+        "id": "f7d2-5028-7168-40b3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "9717-b32e-ca89-eb40",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Ravager Mace",
+            "id": "8cf7-e6df-78af-b536",
+            "hidden": false,
+            "typeId": "6c87-d500-88a9-391e",
+            "typeName": "Weapon",
+            "characteristics": [
+              {
+                "name": "Rng",
+                "$text": "-",
+                "typeId": "fab9-2a51-bdac-23c6"
+              },
+              {
+                "name": "ATK",
+                "$text": "3",
+                "typeId": "75d2-2272-05fb-9ced"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "0a60-e782-a04a-e6ce"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "",
+                "typeId": "56a2-97e0-9760-25b7"
+              }
+            ]
+          }
+        ],
+        "infoLinks": []
       }
     ]
   }
