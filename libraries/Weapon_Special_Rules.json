@@ -15,13 +15,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "May strike first with this weapon when charged, unless this unit is Fatigued.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "May strike first with this weapon when charged, unless this unit is Fatigued.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Bane",
@@ -43,13 +37,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Ignores Regeneration, and for each unmodified result of 6 to hit, those hits get AP(+4).",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Ignores Regeneration, and for each unmodified result of 6 to hit, those hits get AP(+4).", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Lacerate",
@@ -57,13 +45,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "When attacking, the target must re-roll unmodified Defense results of 6.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "When attacking, the target must re-roll unmodified Defense results of 6.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Thrust",
@@ -71,13 +53,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "When charging, gets +1 to hit rolls and AP(+1) in melee.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "When charging, gets +1 to hit rolls and AP(+1) in melee.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Takedown",
@@ -99,13 +75,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Attacks at Quality 2+",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Attacks at Quality 2+", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Deadly(3)",
@@ -155,13 +125,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as both a ranged weapon and a melee weapon.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as both a ranged weapon and a melee weapon.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Blast(3)",
@@ -183,13 +147,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This weapon ignores Cover.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This weapon ignores Cover.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Fracture",
@@ -197,13 +155,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "For each unmodified result of 6 to hit, those hits get AP(+2).",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "For each unmodified result of 6 to hit, those hits get AP(+2).", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Indirect",
@@ -267,13 +219,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Gets +1 to casting rolls.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Gets +1 to casting rolls.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Shred",
@@ -281,13 +227,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "For each unmodified result of 1 to block hits, this weapon deals 1 extra wound.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "For each unmodified result of 1 to block hits, this weapon deals 1 extra wound.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Parry(1)",
@@ -323,13 +263,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "May only be used once per game.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "May only be used once per game.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Anti-Regen",
@@ -337,13 +271,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This weapon ignores Regeneration.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This weapon ignores Regeneration.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Disintegrate",
@@ -365,13 +293,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "AP",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "AP", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Obliterate",
@@ -421,13 +343,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "If the target is hit all models within 4“ of it are also hit by this weapon.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "If the target is hit all models within 4“ of it are also hit by this weapon.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Precise",
@@ -435,13 +351,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Gets +1 to hit when attacking.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Gets +1 to hit when attacking.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Demolish",
@@ -463,13 +373,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Strikes last when charging.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Strikes last when charging.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Scourge",
@@ -547,13 +451,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This weapon ignores Regeneration.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This weapon ignores Regeneration.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Ignores Cover",
@@ -561,13 +459,7 @@
         "hidden": false,
         "typeId": "16b9-5fbc-9708-1125",
         "typeName": "Weapon Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This weapon ignores Cover.",
-            "typeId": "6fe7-c31b-ee10-2876"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This weapon ignores Cover.", "typeId": "6fe7-c31b-ee10-2876"}]
       },
       {
         "name": "Hazardous",
@@ -582,6 +474,14 @@
             "typeId": "6fe7-c31b-ee10-2876"
           }
         ]
+      },
+      {
+        "name": "AP(1)",
+        "id": "16bb-79e5-c70e-ba5f",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [{"name": "Description", "$text": "AP(1)", "typeId": "6fe7-c31b-ee10-2876"}]
       }
     ]
   }

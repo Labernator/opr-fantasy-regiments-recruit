@@ -28,3 +28,13 @@ export enum ProfileTypes {
     "SpecialRule" = "Special Rule",
     "WeaponSpecialRule" = "Weapon Special Rule"
 }
+
+export enum Types {
+    "Profile" = "profile",
+}
+
+export enum ConstraintTypes {
+    "EqualTo" = "equalTo",
+    "AtLeast" = "atLeast",
+    "Max" = "max"
+}

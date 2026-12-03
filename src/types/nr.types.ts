@@ -1,4 +1,4 @@
-import type { ProfileTypes } from "../const";
+import type { ConstraintTypes, ProfileTypes, Types } from "../const";
 import type { IUnitUpgrade, StoredEntry } from "../types";
 import type { RuleGain, UpgradeSection, WeaponGain } from "./opr.types";
 
@@ -70,13 +70,13 @@ export interface CategoryEntry {
 	hidden: boolean;
 }
 
-export interface IConstraint {
+export interface INrConstraint {
 	id: string;
 	field: string;
-	includeChildSelections: boolean;
+	includeChildSelections?: boolean;
 	scope: string;
 	shared: boolean;
-	type: string;
+	type: ConstraintTypes;
 	value: number;
 }
 
@@ -111,15 +111,6 @@ export interface IModelModifier {
 };
 
 export interface INrCost { name: string; typeId: string; value: number; }
-
-export interface INrConstraint {
-	id: string;
-	field: string;
-	scope: string;
-	shared: boolean;
-	type: string;
-	value: number;
-}
 
 export interface INrEntryLink {
 	name: string;
@@ -163,7 +154,7 @@ export interface INrCondition {
 	scope: string;                       // "parent" | entry id
 	shared: boolean;
 	includeChildSelections: boolean;
-	type: "equalTo" | "atLeast";
+	type: ConstraintTypes;
 	value: number;
 }
 
@@ -179,7 +170,7 @@ export interface INrInfoLink {
 	id: string;
 	hidden: boolean;
 	targetId: string;
-	type: "profile";
+	type: Types.Profile;
 	modifiers?: INrModifier[];
 }
 
@@ -189,8 +180,8 @@ export interface INrWeapon {
 	"hidden": false;
 	"import": true;
 	"type": string;
-	"constraints": INrCondition[];
-	"infoLinks": INrInfoLink[];
+	"constraints": INrConstraint[];
+	"infoLinks"?: INrInfoLink[];
 	"profiles": INrWeaponProfile[];
 }
 

@@ -18,6 +18,7 @@ export interface IOprSpell {
 
 export interface ArmyBookRule {
 	id: string;
+	label?: string;
 	name: string;
 	type: "ArmyBookRule";
 	rating?: number;
