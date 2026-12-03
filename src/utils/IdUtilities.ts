@@ -1,36 +1,26 @@
 import { createHash } from "node:crypto";
-import { readGameSystemFiles } from "./FileUtilities";
 
-/** Generates deterministic ids while avoiding ids already present in project data. */
+/**
+ * Generates deterministic ids: the same key always gives the same id, in every run.
+ *
+ * Only ids handed out in the current run are avoided. Ids already stored in the project
+ * files are not treated as taken, because most of them were generated from the same key
+ * in an earlier run, and must come out identical again so that ids stay stable.
+ */
 export class IdGuard {
-  private static instancePromise: Promise<IdGuard> | undefined;
-  private readonly usedIds = new Set<string>();
-
-  private constructor(projectData: unknown) {
-    this.collectIds(projectData);
-  }
-
-  /** Loads project data only once, on the first ID request. */
-  private static getInstance(): Promise<IdGuard> {
-    if (!this.instancePromise) {
-      this.instancePromise = readGameSystemFiles().then((projectData) => new IdGuard(projectData));
-    }
-
-    return this.instancePromise;
-  }
+  private static readonly usedIds = new Set<string>();
 
   /**
    * Creates an id like "a1b2-c3d4-e5f6-a7b8" from a key.
    *
-   * The same key always gives the same id unless it is already used, in which case a
-   * counter is added until a free id is found.
+   * When the same key is used more than once in a run, a counter is added ("key#1",
+   * "key#2", ...), so every call still gets a unique id, in a stable order.
    */
-   static async makeId(key: string): Promise<string> {
-     const instance = await this.getInstance();
-     return instance.createId(key);
-   }
+  static async makeId(key: string): Promise<string> {
+    return this.createId(key);
+  }
 
-  private createId(key: string): string {
+  private static createId(key: string): string {
     let attempt = 0;
 
     while (true) {
@@ -48,35 +38,6 @@ export class IdGuard {
       }
 
       attempt++;
-    }
-  }
-
-  private collectIds(value: unknown): void {
-    if (Array.isArray(value)) {
-      for (const item of value) {
-        this.collectIds(item);
-      }
-      return;
-    }
-
-    if (value instanceof Map) {
-      for (const [key, item] of value) {
-        this.collectIds(key);
-        this.collectIds(item);
-      }
-      return;
-    }
-
-    if (typeof value !== "object" || value === null) {
-      return;
-    }
-
-    for (const [key, child] of Object.entries(value)) {
-      if (key === "id" && typeof child === "string") {
-        this.usedIds.add(child);
-      } else {
-        this.collectIds(child);
-      }
     }
   }
 }

@@ -16,6 +16,7 @@
     "extract-mounts": "tsx src/scripts/extract-mounts.ts",
     "extract-upgrades": "tsx src/scripts/extract-upgrades.ts",
     "extract-units": "tsx src/scripts/extract-units.ts",
+    "extract-libraries": "npm run extract-army-categories && npm run extract-spells && npm run extract-upgrades && npm run extract-special-rules && npm run extract-weapons && npm run extract-mounts",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint src",
     "lint:fix": "oxlint src --fix"

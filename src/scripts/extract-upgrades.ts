@@ -4,17 +4,18 @@ import { IdGuard } from "../utils/IdUtilities";
 import { GameSystemFiles } from "../utils/FileUtilities";
 import type { IArmyDoc } from "../types/opr.types";
 import { Libraries } from "../const";
+import { getItemLabel } from "../utils/UnitCollectionUtils";
 
 async function collectUpgrades(armyDoc: IArmyDoc, existingUpgradeMap: Map<string, IUnitUpgrade>): Promise<void> {
 	const { specialRules } = await GameSystemFiles.getLibraryMaps();
-	for (const item of extractGains(armyDoc)) {
-		if (!item.label) {
-			throw new Error(`Label missing for ${item.name}`);
-		}
+	// Items come from upgrade options (with a label) and from the default items of units (without a label).
+	const unitItems = armyDoc.units.flatMap((unit) => unit.items as unknown[]);
+	for (const item of [...extractGains(armyDoc), ...unitItems]) {
 		if (isNonMountUpgrade(item)) {
-			const foundUpgrade = existingUpgradeMap.get(item.label);
+			const label = item.label || getItemLabel(item);
+			const foundUpgrade = existingUpgradeMap.get(label);
 			const upgrade: IUnitUpgrade = {
-				"name": item.label || "",
+				"name": label,
 				"id": foundUpgrade?.id || await IdGuard.makeId(`mount:${normalize(asText(item.name))}:link:${normalize(item.name)}`),
 				"hidden": false,
 				"import": true,
@@ -48,7 +49,7 @@ async function collectUpgrades(armyDoc: IArmyDoc, existingUpgradeMap: Map<string
 					}
 				}
 			}
-			existingUpgradeMap.set(item.label, upgrade);
+			existingUpgradeMap.set(label, upgrade);
 		}
 	}
 };

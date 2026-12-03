@@ -19,96 +19,15 @@
       "skipFiles": [
         "<node_internals>/**"
       ]
-    },
-                {
-      "type": "node",
-      "request": "launch",
-      "name": "Debug extract spells",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": [
-        "run",
-        "extract-spells"
-      ],
-      "cwd": "${workspaceFolder}",
-      "console": "integratedTerminal",
-      "internalConsoleOptions": "neverOpen",
-      "skipFiles": [
-        "<node_internals>/**"
-      ]
-    },
+            },
         {
       "type": "node",
       "request": "launch",
-      "name": "Debug extract-army-categories",
+      "name": "Debug extract-libraries",
       "runtimeExecutable": "npm",
       "runtimeArgs": [
         "run",
-        "extract-army-categories"
-      ],
-      "cwd": "${workspaceFolder}",
-      "console": "integratedTerminal",
-      "internalConsoleOptions": "neverOpen",
-      "skipFiles": [
-        "<node_internals>/**"
-      ]
-    },
-    {
-      "type": "node",
-      "request": "launch",
-      "name": "Debug extract-special-rules",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": [
-        "run",
-        "extract-special-rules"
-      ],
-      "cwd": "${workspaceFolder}",
-      "console": "integratedTerminal",
-      "internalConsoleOptions": "neverOpen",
-      "skipFiles": [
-        "<node_internals>/**"
-      ]
-    },
-
-    {
-      "type": "node",
-      "request": "launch",
-      "name": "Debug extract-weapons",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": [
-        "run",
-        "extract-weapons"
-      ],
-      "cwd": "${workspaceFolder}",
-      "console": "integratedTerminal",
-      "internalConsoleOptions": "neverOpen",
-      "skipFiles": [
-        "<node_internals>/**"
-      ]
-    },
-    {
-      "type": "node",
-      "request": "launch",
-      "name": "Debug extract-mounts",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": [
-        "run",
-        "extract-mounts"
-      ],
-      "cwd": "${workspaceFolder}",
-      "console": "integratedTerminal",
-      "internalConsoleOptions": "neverOpen",
-      "skipFiles": [
-        "<node_internals>/**"
-      ]
-    },
-        {
-      "type": "node",
-      "request": "launch",
-      "name": "Debug extract-upgrades",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": [
-        "run",
-        "extract-upgrades"
+        "extract-libraries"
       ],
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",

@@ -189,6 +189,6 @@ async function main(): Promise<void> {
 }
 
 main().catch((error: unknown) => {
-	console.error("Failed to extract upgrades:", error instanceof Error ? error.message : error);
+	console.error("Failed to extract units:", error instanceof Error ? error.message : error);
 	process.exitCode = 1;
 });
