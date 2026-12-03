@@ -61,17 +61,16 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
     // paths
     const gameSystem = path.resolve("opr-recruit.json");
     const rawArmiesDir = path.resolve("opr-armies");
-    const mappedArmiesDir = path.resolve("mapped-armies");
-    const mounts = path.resolve("libraries/Mounts.json");
-    const specialRules = path.resolve("libraries/Special_Rules.json");
-    const weaponSpecialRules = path.resolve("libraries/Weapon_Special_Rules.json");
-    const spells = path.resolve("libraries/Spells.json");
-    const weapons = path.resolve("libraries/Weapons.json");
-    const upgrades = path.resolve("libraries/Upgrades.json");
+    // All books are in the root folder: New Recruit only reads the top level of a GitHub repository.
+    const mounts = path.resolve(Libraries.Mounts);
+    const specialRules = path.resolve(Libraries.SpecialRules);
+    const weaponSpecialRules = path.resolve(Libraries.WeaponSpecialRules);
+    const spells = path.resolve(Libraries.Spells);
+    const weapons = path.resolve(Libraries.Weapons);
+    const upgrades = path.resolve(Libraries.Upgrades);
     const oprRulesPath = path.resolve("opr-libraries/opr-rules.json");
     // army directories read
     const rawArmyFiles = (await readdir(rawArmiesDir)).filter((file) => file.toLowerCase().endsWith(".json")).sort();
-    const mappedArmyFiles = (await readdir(mappedArmiesDir)).filter((file) => file.toLowerCase().endsWith(".json")).sort();
     // file reads
     const GameSystem = JSON.parse(await readFile(gameSystem, 'utf-8'));
     const SpecialRules = JSON.parse(await readFile(specialRules, 'utf-8'));
@@ -92,8 +91,9 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
         }
     }
     const NewRecruitArmyMap = new Map<string, JsonRecord>();
-    for (const file of mappedArmyFiles){
-        const armyDoc: unknown = JSON.parse(await readFile(path.join(mappedArmiesDir, file), "utf8")).catalogue;
+    // The root folder also holds other JSON files (package.json, ...), so the armies are read from the list in const.ts.
+    for (const { path: file } of Armies) {
+        const armyDoc: unknown = JSON.parse(await readFile(path.resolve(file), "utf8")).catalogue;
         if (!isRecord(armyDoc) || !armyDoc.name) {
             console.warn(`Skipping ${file}: no army name found.`);
         } else {
