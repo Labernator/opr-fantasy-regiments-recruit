@@ -50,6 +50,7 @@ export interface GameSystemLibraries {
 	weapons: Map<string, INrWeapon>;
 	mounts: Map<string, IUnitUpgrade>;
 	specialRules: Map<string, INrSpecialRuleProfile>;
+	weaponSpecialRules: Map<string, INrWeaponSpecialRuleProfile>;
 }
 
 export interface ProfileType {
@@ -211,6 +212,10 @@ export interface INrSpellProfile extends INrProfile {
 
 export interface INrSpecialRuleProfile extends INrProfile {
 	"typeName": ProfileTypes.SpecialRule;
+}
+
+export interface INrWeaponSpecialRuleProfile extends INrProfile {
+	"typeName": ProfileTypes.WeaponSpecialRule;
 }
 export interface INrSpellBook {
 	"id": string;

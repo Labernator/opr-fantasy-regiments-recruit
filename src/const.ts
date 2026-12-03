@@ -25,5 +25,6 @@ export enum Libraries {
 export enum ProfileTypes {
     "Weapon" = "Weapon",
     "Spell" = "Spells",
-    "SpecialRule" = "Special Rule"
+    "SpecialRule" = "Special Rule",
+    "WeaponSpecialRule" = "Weapon Special Rule"
 }

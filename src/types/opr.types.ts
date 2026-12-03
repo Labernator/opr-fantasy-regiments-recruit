@@ -90,7 +90,7 @@ export interface IArmyDoc {
 		units: IOprUnit[];
 		upgradePackages: UpgradePackage[];
 		spells: IOprSpell[];
-		specialRules: ArmyBookRule[];
+		specialRules: IRawArmyRule[];
 }
 export interface IOprUnit {
 		id: string;
@@ -147,4 +147,14 @@ export interface IRawRule {
       "enabledGameSystems": number[] | null;
       "coreType": number;
       "displayCoreRuleForSystem": boolean;
+}
+
+export interface IRawArmyRule {
+	      "id": string;
+      "name": string;
+      "aliasedRuleId": string | null;
+      "description": string;
+      "hasRating":boolean;
+      "coreType": string | null;
+      "targetType": number;
 }

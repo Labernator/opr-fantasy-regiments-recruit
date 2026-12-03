@@ -55,11 +55,11 @@
     {
       "type": "node",
       "request": "launch",
-      "name": "Debug extract-common-rules",
+      "name": "Debug extract-special-rules",
       "runtimeExecutable": "npm",
       "runtimeArgs": [
         "run",
-        "extract-common-rules"
+        "extract-special-rules"
       ],
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",

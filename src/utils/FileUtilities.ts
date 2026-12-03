@@ -4,14 +4,14 @@ import { asText, isArmyDoc, isRecord } from "../utils";
 import type { IUnitUpgrade, Catalogue, IGameSystem, JsonRecord, StoredEntry} from "../types";
 import { FormattedRule, WeaponTypes, Spell, IProfileLinkEntry } from "../types";
 import type { IArmyDoc, IRawRule } from "../types/opr.types";
-import type { INrWeapon, GameSystemLibraries, INrSpellBook, INrSpecialRuleProfile } from "../types/nr.types";
+import type { INrWeapon, GameSystemLibraries, INrSpellBook, INrSpecialRuleProfile, INrWeaponSpecialRuleProfile } from "../types/nr.types";
 import { INrSpellProfile } from "../types/nr.types";
 import { Libraries } from "../const";
 
 export async function readGameSystemFiles(): Promise<IGameSystem> {
     // paths
     const gameSystem = path.resolve("opr-recruit.json");
-    const rawArmiesDir = path.resolve("armies");
+    const rawArmiesDir = path.resolve("opr-armies");
     const mappedArmiesDir = path.resolve("mapped-armies");
     const mounts = path.resolve("libraries/Mounts.json");
     const specialRules = path.resolve("libraries/Special_Rules.json");
@@ -130,8 +130,23 @@ export class GameSystemFiles {
         return upgadesMap;
     }
 
-    static async getWeaponSpecialRules(): Promise<IGameSystem["WeaponSpecialRules"]> {
-        return (await this.getInstance()).pData.WeaponSpecialRules;
+    static async getWeaponSpecialRulesCatalogue(): Promise<Catalogue> {
+        const weaponRules = (await this.getInstance()).pData.WeaponSpecialRules;
+        return weaponRules.catalogue;
+    }
+
+    static async getWeaponSpecialRules(): Promise<INrWeaponSpecialRuleProfile[]> {
+        const weaponRules = (await this.getWeaponSpecialRulesCatalogue()).sharedProfiles || [];
+        return weaponRules as INrWeaponSpecialRuleProfile[];
+    }
+
+    private static async getWeaponSpecialRulesMap(): Promise<Map<string, INrWeaponSpecialRuleProfile>> {
+        const weaponRules = await this.getWeaponSpecialRules();
+        const weaponRulesMap = new Map<string, INrWeaponSpecialRuleProfile>();
+        for (const weaponRule of weaponRules) {
+            weaponRulesMap.set(weaponRule.name, weaponRule);
+        }
+        return weaponRulesMap;
     }
 
     static async getSpells(): Promise<INrSpellBook[]> {
@@ -176,12 +191,13 @@ export class GameSystemFiles {
 
     static async getLibraryMaps(): Promise<GameSystemLibraries> {
         return {
-            gameSystem: await GameSystemFiles.getGameSystem(),
+            gameSystem: await this.getGameSystem(),
             upgrades: await this.getUpgradesMap(),
             spells: await this.getSpellsMap(),
             weapons: await this.getWeaponsMap(),
             mounts: await this.getMountsMap(),
-            specialRules: await this.getSpecialRulesMap()
+            specialRules: await this.getSpecialRulesMap(),
+            weaponSpecialRules: await this.getWeaponSpecialRulesMap(),
         };
     }
     static async getLibraryCatalogue(library: Libraries): Promise<Catalogue> {
