@@ -1,5 +1,5 @@
 import type { JsonRecord } from "../types";
-import { asText, isRecord } from "../utils";
+import { asText, isRecord, normalize } from "../utils";
 import { IdGuard } from "../utils/IdUtilities";
 import { GameSystemFiles, writeBook } from "../utils/FileUtilities";
 import type { ArmyBookRule, IArmyDoc } from "../types/opr.types";
@@ -179,6 +179,11 @@ async function main(): Promise<void> {
 			return;
 		}
 		await collectUnits(army, newRecruitArmy);
+		// Every catalogue link needs an id of its own: they were copied between armies, and so shared ids.
+		const catalogueLinks = Array.isArray(newRecruitArmy.catalogueLinks) ? newRecruitArmy.catalogueLinks.filter(isRecord) : [];
+		for (const link of catalogueLinks) {
+			link.id = await IdGuard.makeId(`army:${normalize(army.name)}:catalogueLink:${asText(link.targetId)}`);
+		}
 		const newCatalogue = { catalogue: { ...newRecruitArmy } };
 		const targetArmy = Armies.find((a) => a.name === army.name);
 		if (targetArmy) {

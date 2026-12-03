@@ -48,6 +48,9 @@ export const collectAuraUpgradeOptions = async (unit: IEnhancedUnit, auraOptions
     const auraSelectionOptions = auraOptions[0].options;
     return Promise.all(auraSelectionOptions?.sort((a, b) => (a.costs[0].cost || 0) - (b.costs[0].cost || 0)).map(async (option, idx) => {
         const foundUpgrade = upgrades.get(option.label);
+        if (!foundUpgrade) {
+            throw new Error(`${unit.name}: aura option "${option.label}" not found in Upgrades.`);
+        }
         const spellMap = await GameSystemFiles.getSpellsMap();
         const armySpells = spellMap.get(`${asText(unit.army)} Spells`);
         if (!armySpells) {
@@ -57,7 +60,7 @@ export const collectAuraUpgradeOptions = async (unit: IEnhancedUnit, auraOptions
             "name": option.label,
             "id": await IdGuard.makeId(`unit:${unit.name}:option:${normalize(option.label)}`),
             "hidden": false,
-            "targetId": foundUpgrade?.id || "",
+            "targetId": foundUpgrade.id,
             "type": "selectionEntry",
             "sortIndex": idx + 1,
             "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": option.costs[0].cost || 0 }],
@@ -73,7 +76,7 @@ export const collectAuraUpgradeOptions = async (unit: IEnhancedUnit, auraOptions
             } : {})
         }
         if (option.label.includes("Caster(")) {
-            optionEntry.infoLinks = [{ "name": armySpells.name, "id": await IdGuard.makeId(`army:${asText(unit.army)}:spells`), "hidden": false, "targetId": armySpells.id, "type": "infoGroup" }];
+            optionEntry.infoLinks = [{ "name": armySpells.name, "id": await IdGuard.makeId(`unit:${unit.name}:option:${normalize(option.label)}:spellsLink`), "hidden": false, "targetId": armySpells.id, "type": "infoGroup" }];
         }
         return optionEntry;
     }))
@@ -124,18 +127,22 @@ export const generateCommandSection = async (unitName: string, unitId: string, s
     };
 }
 export const collectionMountsAndAbilities = async (unit: IEnhancedUnit, mountOptions: (UpgradeSection)[]) => {
-    const { upgrades, mounts } = await GameSystemFiles.getLibraryMaps()
+    const { upgrades, mounts, weapons } = await GameSystemFiles.getLibraryMaps()
     if (mountOptions.length < 1) {
         return [];
     }
     const mountSelectionOptions = mountOptions[0].options;
     return Promise.all(mountSelectionOptions?.sort((a, b) => (a.costs[0].cost || 0) - (b.costs[0].cost || 0)).map(async (option, idx) => {
-        const foundUpgrade = new Map([...upgrades, ...mounts]).get(option.label);
+        // An option can give an upgrade, a mount or a weapon ("Throwing Axes (12\", A3, Assault)").
+        const foundUpgrade = upgrades.get(option.label) ?? mounts.get(option.label) ?? weapons.get(option.label);
+        if (!foundUpgrade) {
+            throw new Error(`${unit.name}: option "${option.label}" not found in Upgrades, Mounts or Weapons.`);
+        }
         const optionEntry: IEntryLink = {
             "name": option.label,
             "id": await IdGuard.makeId(`unit:${unit.name}:option:${normalize(option.label)}`),
             "hidden": false,
-            "targetId": foundUpgrade?.id || "",
+            "targetId": foundUpgrade.id,
             "type": "selectionEntry",
             "sortIndex": idx + 1,
             "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": option.costs[0].cost || 0 }],

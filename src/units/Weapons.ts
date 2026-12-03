@@ -605,7 +605,7 @@ export const createWeaponEntries = async (unit: IEnhancedUnit, nodes: ReplaceGro
             "defaultSelectionEntryId": nodes[0].id,
             "constraints": [
                 {
-                    "id": "003c-1a5f-7574-c47f",
+                    "id": await IdGuard.makeId(`${unit.name}:weapons:constraint:min`),
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -613,7 +613,7 @@ export const createWeaponEntries = async (unit: IEnhancedUnit, nodes: ReplaceGro
                     "value": 1
                 },
                 {
-                    "id": "b3fd-3429-adfd-b498",
+                    "id": await IdGuard.makeId(`${unit.name}:weapons:constraint:max`),
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,

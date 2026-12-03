@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -71,7 +71,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "d827-cbaf-703a-0103",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -128,7 +128,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "06cb-1a3f-6c51-f135",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -386,7 +386,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "0160-e3db-c440-3170",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -616,7 +616,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "a2e9-0e54-881a-1550",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -680,7 +680,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "8d1d-1f16-1578-4d8b",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -737,7 +737,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "5c5d-6b4e-f038-9c60",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -755,7 +755,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "bbad-5e34-598d-a13c",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -773,7 +773,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "f3a1-8aa6-2052-0190",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -920,7 +920,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "7fad-8557-699f-2cc7",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -970,7 +970,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "956f-ca7a-6897-edcf",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -988,7 +988,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "0c8f-27c1-663c-45f5",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1006,7 +1006,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "fced-fda1-3c7f-44cd",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1088,7 +1088,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "3dd3-04dd-e3cd-e278",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1272,7 +1272,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "468c-101c-7287-b2ac",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1336,7 +1336,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "f8a9-ff0e-80f7-876d",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1400,7 +1400,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "7efc-f19d-fedc-8d0c",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1457,7 +1457,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "7698-8d1d-cdf1-bea5",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1475,7 +1475,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "c4b9-1c75-949e-7552",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1493,7 +1493,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "236f-fed8-2df8-d86f",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1670,7 +1670,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "15fb-dd3b-d70b-4cee",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1706,7 +1706,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "1e7e-194d-07ab-09fd",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1816,7 +1816,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "599c-4653-85d7-a87b",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1866,7 +1866,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "6009-e46a-2875-47bf",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1884,7 +1884,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "da1b-7daa-9880-642b",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1902,7 +1902,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "3ef2-38eb-4e91-a40d",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1959,7 +1959,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "e392-6ddf-1b9d-759f",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1977,7 +1977,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "0863-2062-104d-3f28",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -1995,7 +1995,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "10fe-637e-488f-b54f",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2045,7 +2045,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "f250-dca5-bffb-aa24",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2063,7 +2063,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "37cf-561e-131f-7d03",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2113,7 +2113,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "a038-8ee1-c257-793e",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2131,7 +2131,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "7b87-90a9-9939-42dc",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2197,7 +2197,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "dff6-521d-f909-feb5",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2277,7 +2277,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "aacf-3df2-70b1-79e6",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2343,7 +2343,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "a677-c7dd-b88a-f0cd",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2444,7 +2444,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "c601-edeb-f080-9069",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2462,7 +2462,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "0507-1b83-141e-398b",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2480,7 +2480,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "107f-a26d-459f-b7aa",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2530,7 +2530,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "2869-0a11-ebec-5c90",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2548,7 +2548,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "8357-5baf-4e59-c304",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2605,7 +2605,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "c603-6546-3bbb-b57a",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2685,7 +2685,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "9cee-e9cd-23d4-a6c2",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2779,7 +2779,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "494c-a652-8d42-db20",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2843,7 +2843,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "6517-f3f5-d23b-f576",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2861,7 +2861,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "9341-c8f9-43db-6e0a",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -2887,6 +2887,26 @@
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
           }
+        ],
+        "entryLinks": [
+          {
+            "name": "Sharp Teeth (A1, Rending)",
+            "id": "c4fc-55be-e545-8636",
+            "hidden": false,
+            "targetId": "0c41-4fc2-bb81-8483",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "31d7-148b-bb6f-372b",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
@@ -2903,6 +2923,26 @@
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
           }
+        ],
+        "entryLinks": [
+          {
+            "name": "Poison Fangs (A1, Shred)",
+            "id": "a44d-d1f6-1006-42ab",
+            "hidden": false,
+            "targetId": "88e2-0d3c-6e1f-a21a",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "3af2-d914-ebca-ab06",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
@@ -2918,6 +2958,26 @@
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Bites (A1, AP(1))",
+            "id": "9916-10ac-07cc-f704",
+            "hidden": false,
+            "targetId": "84d4-2da6-e26a-f34b",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "88e4-484f-c379-6d47",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -2942,6 +3002,26 @@
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
           }
+        ],
+        "entryLinks": [
+          {
+            "name": "Poison Fangs (A3, Shred)",
+            "id": "976e-f539-3365-a4ab",
+            "hidden": false,
+            "targetId": "ed20-2501-898d-edd1",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "4311-18a5-7743-c300",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
@@ -2965,6 +3045,26 @@
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
           }
+        ],
+        "entryLinks": [
+          {
+            "name": "Sharp Teeth (A3, Rending)",
+            "id": "3bfe-d9fa-b80f-224a",
+            "hidden": false,
+            "targetId": "cb9c-1446-a0dc-c7c4",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "fe0b-3dd2-2f20-c965",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
@@ -2987,6 +3087,26 @@
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Bites (A3, AP(1))",
+            "id": "22bb-9d64-485c-531e",
+            "hidden": false,
+            "targetId": "ded1-18e0-e9e5-25a5",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "8e9e-7ca6-d1cd-1a11",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -3024,6 +3144,26 @@
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Bites (A2, AP(1))",
+            "id": "133d-7af3-f9c8-340a",
+            "hidden": false,
+            "targetId": "b66a-2bc4-be2d-6d77",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "f3bb-7fa7-e4cc-5dda",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -3065,6 +3205,24 @@
         ],
         "entryLinks": [
           {
+            "name": "Giant Sharp Teeth (A8, Rending)",
+            "id": "7621-4c5b-4ff3-f79d",
+            "hidden": false,
+            "targetId": "2227-caa8-2fa3-d34c",
+            "type": "profile",
+            "constraints": [
+              {
+                "id": "9410-1dba-3485-3f88",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ]
+          },
+          {
             "name": "Stomp (A4, AP(1))",
             "id": "b47e-38b6-aca2-2e20",
             "hidden": false,
@@ -3072,7 +3230,7 @@
             "type": "profile",
             "constraints": [
               {
-                "id": "75bf-95f3-f8ec-a241",
+                "id": "1419-d8ee-5005-5cf6",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",

@@ -32,7 +32,7 @@ async function collectMounts(armyDoc: IArmyDoc, existingMountsMap: Map<string, I
 					const foundWeapon = weapons.get(name);
 					if (foundWeapon) {
 						const weapon = await createProfileLinkEntry(mount.name, name, foundWeapon.id)
-						weapon.constraints = [{ "id": "75bf-95f3-f8ec-a241", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1 }];
+						weapon.constraints = [{ "id": await IdGuard.makeId(`mount:${normalize(mount.name)}:weapon:${normalize(name)}:constraint:min`), "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1 }];
 						!mount.entryLinks ? mount.entryLinks = [weapon] : mount.entryLinks.push(weapon);
 					}
 				}

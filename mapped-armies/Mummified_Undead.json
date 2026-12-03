@@ -9,37 +9,37 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 4,
     "type": "catalogue",
     "catalogueLinks": [
       {
         "name": "Weapons",
-        "id": "7a7d-62ad-c8a3-eda0",
+        "id": "bb44-9a87-f0f8-a41a",
         "importRootEntries": true,
         "targetId": "5af6-fd51-15f7-6e43",
         "type": "catalogue"
       },
       {
         "name": "Special Rules",
-        "id": "f091-5ce6-687e-23f8",
+        "id": "6fec-2695-64fe-929b",
         "targetId": "3cd5-2770-e624-13d1",
         "type": "catalogue"
       },
       {
         "name": "Mounts",
-        "id": "2893-3f54-abeb-32c6",
+        "id": "94ad-b02e-96bf-35b1",
         "targetId": "4b7e-8b3a-2f2e-e3f7",
         "type": "catalogue"
       },
       {
         "name": "Spells",
-        "id": "96a6-a1d0-39d8-372b",
+        "id": "c39d-fde7-4f04-15b6",
         "targetId": "ece0-7aea-fdc2-6ab5",
         "type": "catalogue"
       },
       {
         "name": "Upgrades",
-        "id": "7c01-b144-8058-0768",
+        "id": "7b05-0841-4684-8f43",
         "targetId": "cddc-4b45-df0b-86d6",
         "type": "catalogue"
       }
@@ -1023,7 +1023,7 @@
             "defaultSelectionEntryId": "552e-da26-9e82-e092",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "512c-c50c-8ce3-68d3",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1031,7 +1031,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "d2a9-8c5b-226c-a0a9",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1366,7 +1366,7 @@
             "defaultSelectionEntryId": "889c-4df3-26e2-478c",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "3745-3f5c-dd26-5f03",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1374,7 +1374,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "7f7e-065d-d07a-d919",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1901,7 +1901,7 @@
                 "infoLinks": [
                   {
                     "name": "Mummified Undead Spells",
-                    "id": "9f5c-e38d-6629-2013",
+                    "id": "6131-b39b-cb6b-f932",
                     "hidden": false,
                     "targetId": "8356-53d2-fcad-987e",
                     "type": "infoGroup"
@@ -1925,7 +1925,7 @@
                 "infoLinks": [
                   {
                     "name": "Mummified Undead Spells",
-                    "id": "cfc0-573e-cb93-88ce",
+                    "id": "79fd-4de3-8cbc-e15a",
                     "hidden": false,
                     "targetId": "8356-53d2-fcad-987e",
                     "type": "infoGroup"
@@ -2275,7 +2275,7 @@
             "defaultSelectionEntryId": "889c-4df3-26e2-478c",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "5f2f-a160-f3bf-2274",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -2283,7 +2283,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "2e0e-ec18-e9ba-6b42",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -2938,7 +2938,7 @@
                 "infoLinks": [
                   {
                     "name": "Mummified Undead Spells",
-                    "id": "4c2a-7d4d-f967-a283",
+                    "id": "8faf-12b6-cfcd-16ad",
                     "hidden": false,
                     "targetId": "8356-53d2-fcad-987e",
                     "type": "infoGroup"
@@ -2977,7 +2977,7 @@
                 "infoLinks": [
                   {
                     "name": "Mummified Undead Spells",
-                    "id": "97eb-53ed-d0b1-9cb3",
+                    "id": "9667-fadb-ca1a-9a74",
                     "hidden": false,
                     "targetId": "8356-53d2-fcad-987e",
                     "type": "infoGroup"
@@ -3229,7 +3229,7 @@
             "defaultSelectionEntryId": "ac90-7ca0-e296-f09d",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "fddb-6928-876e-1a00",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -3237,7 +3237,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "736e-cc5c-112a-fc4a",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -3649,7 +3649,7 @@
             "defaultSelectionEntryId": "3688-c4fe-37d3-0938",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "88b3-2178-12e5-b4bb",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -3657,7 +3657,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "96cb-1cc7-d4c3-557c",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -4135,7 +4135,7 @@
             "defaultSelectionEntryId": "238b-68f8-8161-13c3",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "6263-c076-cab5-67bd",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -4143,7 +4143,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "2a81-dcbe-2301-e280",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -4611,7 +4611,7 @@
             "defaultSelectionEntryId": "238b-68f8-8161-13c3",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "5d84-8835-8327-3594",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -4619,7 +4619,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "02d9-4123-4e48-7b48",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -5651,7 +5651,7 @@
             "defaultSelectionEntryId": "ac90-7ca0-e296-f09d",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "6c9f-5113-6448-8fc0",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -5659,7 +5659,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "f07e-539f-6e56-8fac",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -6071,7 +6071,7 @@
             "defaultSelectionEntryId": "3688-c4fe-37d3-0938",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "f13e-ec3c-a2f6-e2a4",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -6079,7 +6079,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "9fc5-71eb-28ca-3b9c",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -6771,7 +6771,7 @@
             "defaultSelectionEntryId": "3688-c4fe-37d3-0938",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "c4c2-d006-2a33-2623",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -6779,7 +6779,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "314d-dba2-83e7-b416",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -7410,7 +7410,7 @@
             "defaultSelectionEntryId": "9fe2-bfc3-9d35-8626",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "8477-3856-7723-8c92",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -7418,7 +7418,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "201e-19c9-0e85-6b1c",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -7776,7 +7776,7 @@
             "defaultSelectionEntryId": "cc7a-5811-d1de-3db6",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "62cf-c7c4-6a69-51ad",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -7784,7 +7784,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "47f6-0bc6-6603-3c6d",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -8135,7 +8135,7 @@
             "defaultSelectionEntryId": "f6ce-86b5-ebab-cf88",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "9c36-6d2a-1633-c3eb",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -8143,7 +8143,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "d809-ba61-70f0-0338",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -8562,7 +8562,7 @@
             "defaultSelectionEntryId": "0a01-0c26-6375-84a9",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "2066-23f0-660b-3841",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -8570,7 +8570,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "eeaa-64eb-3b01-85ca",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -9128,7 +9128,7 @@
             "defaultSelectionEntryId": "889c-4df3-26e2-478c",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "9de2-b1dc-2c74-f7fb",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -9136,7 +9136,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "26fd-781d-a99a-2716",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -9955,7 +9955,7 @@
             "defaultSelectionEntryId": "bb82-ef9b-0405-8ad7",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "3674-7650-7924-e095",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -9963,7 +9963,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "bfb0-2e5a-1a8f-3f79",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10131,7 +10131,7 @@
                 "name": "Death Gaze (12\", A1, AP(2), Assault)",
                 "id": "897c-d85c-0233-b62d",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "0682-da5f-73e4-c600",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10332,7 +10332,7 @@
             "defaultSelectionEntryId": "9c13-e62c-9109-8764",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "fa8a-e989-f07a-932a",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10340,7 +10340,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "80f4-41b1-da42-156a",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10603,7 +10603,7 @@
             "defaultSelectionEntryId": "4ca8-db6d-3bc1-33eb",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "d094-7341-3c4e-c82d",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10611,7 +10611,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "07d0-bf23-00f6-25d9",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10675,7 +10675,7 @@
                 "name": "Venom Spurt (9\", A1, Blast(3), Assault, Bane)",
                 "id": "970b-307b-52c7-b4f8",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "71ba-1835-70be-9b2c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10851,7 +10851,7 @@
             "defaultSelectionEntryId": "f63d-ec6e-3aa5-07f4",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "8afa-9cdb-3dfd-ccd4",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10859,7 +10859,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "b681-0dd3-bd14-0fee",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11115,7 +11115,7 @@
             "defaultSelectionEntryId": "676d-74ab-c78d-9d5e",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "5e24-327b-95f3-b294",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11123,7 +11123,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "8531-1dff-965c-2636",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11394,7 +11394,7 @@
             "defaultSelectionEntryId": "ab44-b9c9-4516-7335",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "a2fe-442c-39e8-7cbf",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11402,7 +11402,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "ce0d-833d-89de-d137",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11482,7 +11482,7 @@
                 "name": "Flame Breath (6\", A1, Blast(3), Reliable, Assault)",
                 "id": "55cd-a387-b7e8-53cd",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "277a-e8c3-f756-6a87",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -11497,7 +11497,7 @@
                 "name": "Toxic Stinger (6\", A1, Blast(3), Reliable, Assault, Bane)",
                 "id": "15b2-c1bb-2bde-a243",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "92fd-ed23-50eb-bc2c",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -11680,7 +11680,7 @@
             "defaultSelectionEntryId": "955e-8c41-ebe5-1cfc",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "fcec-06da-3d1d-dab9",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11688,7 +11688,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "275f-c4ab-d10a-33e1",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11928,7 +11928,7 @@
             "defaultSelectionEntryId": "9cea-4591-105b-4f32",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "03ce-9eea-5648-117a",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11936,7 +11936,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "ace9-8f1a-4060-5efb",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12016,7 +12016,7 @@
                 "name": "Flame Breath (6\", A1, Blast(3), Reliable, Assault)",
                 "id": "686a-4a07-d4fd-ffbc",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "277a-e8c3-f756-6a87",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -12031,7 +12031,7 @@
                 "name": "Toxic Stinger (6\", A1, Blast(3), Reliable, Assault, Bane)",
                 "id": "8c39-652a-b3ac-9f7d",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "92fd-ed23-50eb-bc2c",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -12214,7 +12214,7 @@
             "defaultSelectionEntryId": "572a-4608-897c-61c4",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "5aa7-182e-6ce5-7f93",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12222,7 +12222,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "fb3f-1dc9-7804-1162",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12431,7 +12431,7 @@
             "defaultSelectionEntryId": "c3d6-9d81-7c8a-171b",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "8dd2-ea2e-522c-b7c8",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12439,7 +12439,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "385b-8e1f-8196-1c25",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12503,7 +12503,7 @@
                 "name": "Summon Spirits (9\", A2, Blast(3), Assault, Bane)",
                 "id": "1302-c649-7a88-82cc",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "e4e8-e714-a2d3-118f",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -12518,7 +12518,7 @@
                 "name": "Summon Souls (9\", A2, AP(2), Deadly(3), Assault)",
                 "id": "7118-2c44-2a31-4d94",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "ce0d-baca-5b51-b02d",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -12533,7 +12533,7 @@
                 "name": "Summon Curse (9\", A6, AP(1), Assault, Pierce)",
                 "id": "f3da-bdfa-9ef5-af8f",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "fb49-c5e6-1863-f7b4",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -12702,7 +12702,7 @@
             "defaultSelectionEntryId": "4a13-3922-766b-b5de",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "5868-f520-2242-7d8f",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12710,7 +12710,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "4bcb-e0ac-90eb-625c",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12774,7 +12774,7 @@
                 "name": "Heavy Flame Breath (6\", A1, AP(1), Blast(6), Reliable, Assault)",
                 "id": "45e5-69ce-52d5-9d0b",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "a579-d066-dbe4-618c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [

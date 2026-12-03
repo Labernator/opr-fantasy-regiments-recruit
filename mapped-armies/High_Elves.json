@@ -9,24 +9,24 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 4,
     "type": "catalogue",
     "catalogueLinks": [
       {
         "name": "Weapons",
-        "id": "3ec3-7345-dddc-b633",
+        "id": "c103-b253-4882-1da0",
         "targetId": "5af6-fd51-15f7-6e43",
         "type": "catalogue"
       },
       {
         "name": "Special Rules",
-        "id": "aadf-84f9-dbb1-3c89",
+        "id": "3db3-3eaa-6502-eed8",
         "targetId": "3cd5-2770-e624-13d1",
         "type": "catalogue"
       },
       {
         "name": "Mounts",
-        "id": "f525-f271-70c1-5a46",
+        "id": "819c-e022-ad57-a8e6",
         "targetId": "4b7e-8b3a-2f2e-e3f7",
         "type": "catalogue"
       }
@@ -1024,7 +1024,7 @@
             "defaultSelectionEntryId": "889c-4df3-26e2-478c",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "0bb0-e7d0-3ddb-7a44",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1032,7 +1032,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "f978-06ca-255c-0b7c",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1729,7 +1729,7 @@
                 "infoLinks": [
                   {
                     "name": "High Elves Spells",
-                    "id": "faa9-6118-e780-c857",
+                    "id": "519e-ac0e-798d-707e",
                     "hidden": false,
                     "targetId": "c572-5674-3c4d-043a",
                     "type": "infoGroup"
@@ -1768,7 +1768,7 @@
                 "infoLinks": [
                   {
                     "name": "High Elves Spells",
-                    "id": "b331-4eef-2fa9-a4dc",
+                    "id": "205d-eb39-52c2-e688",
                     "hidden": false,
                     "targetId": "c572-5674-3c4d-043a",
                     "type": "infoGroup"
@@ -1827,7 +1827,7 @@
                 "name": "Combat Steed (Fast, Impact(1))",
                 "id": "6616-f281-d9f1-f38c",
                 "hidden": false,
-                "targetId": "8f12-e5f9-e411-c0b3",
+                "targetId": "5d5c-24ea-67aa-3543",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -1842,7 +1842,7 @@
                 "name": "Beast Mount (Bounding, Vanguard)",
                 "id": "abb4-f080-3882-219b",
                 "hidden": false,
-                "targetId": "48c6-545d-005a-8354",
+                "targetId": "f881-9ce4-8eff-f1f0",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -2202,7 +2202,7 @@
             "defaultSelectionEntryId": "889c-4df3-26e2-478c",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "8543-047e-984d-ff5b",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -2210,7 +2210,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "66d1-3ad4-39a3-4238",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -2917,7 +2917,7 @@
                 "infoLinks": [
                   {
                     "name": "High Elves Spells",
-                    "id": "cf7a-4579-9b48-2def",
+                    "id": "f057-c7dc-a03a-1d30",
                     "hidden": false,
                     "targetId": "c572-5674-3c4d-043a",
                     "type": "infoGroup"
@@ -2956,7 +2956,7 @@
                 "infoLinks": [
                   {
                     "name": "High Elves Spells",
-                    "id": "5986-06ce-c91e-b0da",
+                    "id": "c147-afa1-af7f-7809",
                     "hidden": false,
                     "targetId": "c572-5674-3c4d-043a",
                     "type": "infoGroup"
@@ -2985,7 +2985,7 @@
                 "name": "Combat Steed (Fast, Impact(1))",
                 "id": "c0ed-08fd-f69b-6ed5",
                 "hidden": false,
-                "targetId": "8f12-e5f9-e411-c0b3",
+                "targetId": "5d5c-24ea-67aa-3543",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3000,7 +3000,7 @@
                 "name": "Beast Mount (Bounding, Vanguard)",
                 "id": "fc2d-89d5-c275-3f02",
                 "hidden": false,
-                "targetId": "48c6-545d-005a-8354",
+                "targetId": "f881-9ce4-8eff-f1f0",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -3269,7 +3269,7 @@
             "defaultSelectionEntryId": "3688-c4fe-37d3-0938",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "3045-87d4-e913-0bc0",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -3277,7 +3277,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "1edb-c9ce-ce0f-7054",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -3762,7 +3762,7 @@
             "defaultSelectionEntryId": "d502-8907-3667-dc23",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "d46e-7af2-8078-532f",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -3770,7 +3770,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "5be5-0062-9db3-c91d",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -4394,7 +4394,7 @@
             "defaultSelectionEntryId": "d502-8907-3667-dc23",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "60f8-b2fd-2fee-b929",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -4402,7 +4402,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "c46c-26f6-4ba2-7201",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -4877,7 +4877,7 @@
             "defaultSelectionEntryId": "90d2-ed7b-f54a-a544",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "25ba-2957-6d22-a358",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -4885,7 +4885,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "2fb3-6a05-133d-3431",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -5502,7 +5502,7 @@
             "defaultSelectionEntryId": "238b-68f8-8161-13c3",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "fc14-499c-fb6a-7441",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -5510,7 +5510,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "dadb-dc19-51c3-4d8a",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -5971,7 +5971,7 @@
             "defaultSelectionEntryId": "1bdb-aca2-9ac7-59de",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "be75-e26d-5810-09c6",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -5979,7 +5979,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "2de0-ab76-5936-c562",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -6447,7 +6447,7 @@
             "defaultSelectionEntryId": "0b43-6f62-b7be-3a87",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "7215-104c-d6a5-c9f1",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -6455,7 +6455,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "0b82-9b86-be7c-5e85",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -6949,7 +6949,7 @@
             "defaultSelectionEntryId": "a7f4-07f4-ec11-8713",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "77f0-5b3d-a936-0c23",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -6957,7 +6957,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "7c98-659a-84b6-ebf2",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -7877,7 +7877,7 @@
             "defaultSelectionEntryId": "238b-68f8-8161-13c3",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "b598-c6f7-ac65-80e3",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -7885,7 +7885,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "8f34-86b5-7d33-64e4",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -8295,7 +8295,7 @@
             "defaultSelectionEntryId": "3688-c4fe-37d3-0938",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "2e28-3fbf-77e6-7a03",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -8303,7 +8303,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "3bd2-6b35-c3c6-bc0d",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -8788,7 +8788,7 @@
             "defaultSelectionEntryId": "eb23-6bac-5aa9-5acd",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "6024-49bb-210a-488f",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -8796,7 +8796,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "1eba-263f-d909-d29b",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -9383,7 +9383,7 @@
             "defaultSelectionEntryId": "fa5c-9bf2-1173-9c82",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "3ccf-64cd-f1b3-533e",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -9391,7 +9391,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "db30-ce20-ebca-3b5c",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -9709,7 +9709,7 @@
             "defaultSelectionEntryId": "ad3c-1a2e-442f-c7b7",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "171a-e045-4f65-0e20",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -9717,7 +9717,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "1188-88ad-10c0-e715",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10018,7 +10018,7 @@
             "defaultSelectionEntryId": "9eb0-bcd1-eb1f-cb6a",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "4783-b65e-eb90-bc34",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10026,7 +10026,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "d15e-b4d2-863f-95ac",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10254,7 +10254,7 @@
             "defaultSelectionEntryId": "d0cf-af3b-b28b-e85e",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "7ebd-ba87-4470-6ee5",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10262,7 +10262,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "8928-0f03-d78f-aaaa",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10476,7 +10476,7 @@
             "defaultSelectionEntryId": "b749-037d-82cd-f5ac",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "5aaf-5f08-9928-f6b3",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10484,7 +10484,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "02f3-65c7-c3f7-fa5d",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10548,7 +10548,7 @@
                 "name": "Shockwave (12\", A1, Blast(3), Assault)",
                 "id": "9405-4981-527b-2121",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "ae5e-19b2-39ca-800f",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10563,7 +10563,7 @@
                 "name": "Rock Storm (12\", A2, AP(2), Assault)",
                 "id": "756e-ad02-56d5-ba55",
                 "hidden": false,
-                "targetId": "",
+                "targetId": "c1d3-0b13-62a0-fe84",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -10746,7 +10746,7 @@
             "defaultSelectionEntryId": "f63d-ec6e-3aa5-07f4",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "44cd-1a3b-def3-b2c0",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10754,7 +10754,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "0d51-5280-ceba-c28a",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11026,7 +11026,7 @@
             "defaultSelectionEntryId": "f63d-ec6e-3aa5-07f4",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "ec64-1d58-0af3-59f2",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11034,7 +11034,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "9b54-884e-a7d2-a161",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11318,7 +11318,7 @@
             "defaultSelectionEntryId": "3af4-97f8-b5d1-6dc0",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "398a-f77b-eb6f-9a9f",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11326,7 +11326,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "c3b6-f523-3144-4380",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11573,7 +11573,7 @@
             "defaultSelectionEntryId": "9c1e-0e93-942b-0e79",
             "constraints": [
               {
-                "id": "003c-1a5f-7574-c47f",
+                "id": "732f-1ccf-e721-a11b",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11581,7 +11581,7 @@
                 "value": 1
               },
               {
-                "id": "b3fd-3429-adfd-b498",
+                "id": "81f4-a73a-bdb5-c50f",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
