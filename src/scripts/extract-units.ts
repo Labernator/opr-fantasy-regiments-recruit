@@ -1,8 +1,7 @@
-import { writeFile } from "node:fs/promises";
 import type { JsonRecord } from "../types";
 import { asText, isRecord } from "../utils";
 import { IdGuard } from "../utils/IdUtilities";
-import { GameSystemFiles } from "../utils/FileUtilities";
+import { GameSystemFiles, writeBook } from "../utils/FileUtilities";
 import type { ArmyBookRule, IArmyDoc } from "../types/opr.types";
 import path from "path";
 import { collectSpecialRulesInfoGroup, getItemLabel } from "../utils/UnitCollectionUtils";
@@ -183,7 +182,7 @@ async function main(): Promise<void> {
 		const newCatalogue = { catalogue: { ...newRecruitArmy } };
 		const targetArmy = Armies.find((a) => a.name === army.name);
 		if (targetArmy) {
-			await writeFile(path.resolve(`${targetArmy.path}`), `${JSON.stringify(newCatalogue, null, 2)}\n`, "utf8");
+			await writeBook(path.resolve(`${targetArmy.path}`), newCatalogue);
 		} else {
 			console.warn(`Skipping: no target path found for army ${army.name}.`);
 		}

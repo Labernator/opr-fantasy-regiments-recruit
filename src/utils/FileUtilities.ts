@@ -8,6 +8,55 @@ import type { INrWeapon, GameSystemLibraries, INrSpellBook, INrSpecialRuleProfil
 import { INrSpellProfile } from "../types/nr.types";
 import { Armies, Libraries } from "../const";
 
+/** The root of a book file: the "gameSystem" or the "catalogue" object, which holds the revision. */
+const getBookRoot = (book: unknown): JsonRecord | undefined => {
+    if (!isRecord(book)) {
+        return undefined;
+    }
+    const root = book.gameSystem ?? book.catalogue;
+    return isRecord(root) ? root : undefined;
+};
+
+/** JSON with sorted keys, so that two books with the same content compare equal whatever their key order. */
+const canonicalJson = (value: unknown): string => JSON.stringify(value, (_key, child: unknown) =>
+    isRecord(child) && !Array.isArray(child)
+        ? Object.fromEntries(Object.keys(child).sort().map((key) => [key, child[key]]))
+        : child);
+
+/**
+ * Writes a game system or catalogue file, and increases its revision when its content changed.
+ *
+ * New Recruit uses the revision to tell whether a book changed, so every changed book needs a
+ * higher one. A book whose content did not change is not written at all, and keeps its revision.
+ */
+export async function writeBook(filePath: string, content: JsonRecord): Promise<void> {
+    const newRoot = getBookRoot(content);
+    if (!newRoot) {
+        throw new Error(`${filePath}: not a book, it has no "gameSystem" or "catalogue" object.`);
+    }
+
+    let oldBook: unknown;
+    try {
+        oldBook = JSON.parse(await readFile(filePath, "utf8"));
+    } catch {
+        oldBook = undefined; // a new file
+    }
+    const oldRoot = getBookRoot(oldBook);
+    const oldRevision = typeof oldRoot?.revision === "number" ? oldRoot.revision : 0;
+
+    if (oldRoot) {
+        newRoot.revision = oldRevision;
+        if (canonicalJson(content) === canonicalJson(oldBook)) {
+            console.log(`${filePath}: unchanged, revision ${oldRevision}`);
+            return;
+        }
+    }
+
+    newRoot.revision = oldRevision + 1;
+    await writeFile(filePath, `${JSON.stringify(content, null, 2)}\n`, "utf8");
+    console.log(`${filePath}: written, revision ${oldRevision} -> ${newRoot.revision}`);
+}
+
 export async function readGameSystemFiles(): Promise<IGameSystem> {
     // paths
     const gameSystem = path.resolve("opr-recruit.json");
@@ -214,7 +263,7 @@ export class GameSystemFiles {
         return libraryData.catalogue;
     }
     static async writeLibrary(library: Libraries, catalogueContent: JsonRecord): Promise<void> {
-        await writeFile(library, `${JSON.stringify(catalogueContent, null, 2)}\n`, "utf8");
+        await writeBook(library, catalogueContent);
     }
       
 }

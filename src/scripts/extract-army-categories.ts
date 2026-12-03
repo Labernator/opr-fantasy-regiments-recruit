@@ -1,7 +1,6 @@
-import { writeFile } from "node:fs/promises";
 import { asText, isRecord } from "../utils";
 import { IdGuard } from "../utils/IdUtilities";
-import { GameSystemFiles } from "../utils/FileUtilities";
+import { GameSystemFiles, writeBook } from "../utils/FileUtilities";
 
 /** Runs the whole extraction: read, collect the weapons of every army, merge, write the library. */
 async function main(): Promise<void> {
@@ -22,10 +21,10 @@ async function main(): Promise<void> {
 		}
 	}
 	const newCatalogue = { ...gameSystem };
-	await writeFile("opr-recruit.json", `${JSON.stringify(newCatalogue, null, 2)}\n`, "utf8");
+	await writeBook("opr-recruit.json", newCatalogue);
 }
 
 main().catch((error: unknown) => {
-	console.error("Failed to extract upgrades:", error instanceof Error ? error.message : error);
+	console.error("Failed to extract army categories:", error instanceof Error ? error.message : error);
 	process.exitCode = 1;
 });

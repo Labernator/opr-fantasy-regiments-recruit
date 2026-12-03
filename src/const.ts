@@ -3,7 +3,7 @@ import type { Army } from "./types";
 export const Armies: Army[] = [
     { name: "Dragon Empire", uuid: "Lo39Hss3bevFj44V", path: "mapped-armies/Dragon_Empire.json" },
     { name: "Dark Elves", uuid: "IKT625BeGZtF67EA", path: "mapped-armies/Dark_Elves.json" },
-    { name: "Vampiric Undead", uuid: "qABIfXYbYxmA75yL", path: "mapped-armies/VampiricUndead.json" },
+    { name: "Vampiric Undead", uuid: "qABIfXYbYxmA75yL", path: "mapped-armies/Vampiric_Undead.json" },
     { name: "High Elves", uuid: "bPAtRGFrpFfyAjLW", path: "mapped-armies/High_Elves.json" },
     { name: "Chivalrous Kingdoms", uuid: "FF4UemWHh60T1VRq", path: "mapped-armies/Chivalrous_Kingdoms.json"},
     { name: "Beastmen", uuid: "TciwNI3AOMXAM-dr", path: "mapped-armies/Beastmen.json" },
