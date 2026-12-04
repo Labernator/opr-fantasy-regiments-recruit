@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { writeFile } from "node:fs/promises";
 import path from "node:path";
 import { Armies } from "../const";
 import { isRecord } from "../utils";
@@ -7,12 +7,12 @@ const API_BASE_URL = "https://army-forge.onepagerules.com/api/army-books";
 const GAME_SYSTEM_ID = "6";
 const OUTPUT_DIRECTORY = "opr-armies";
 
-interface ArmyResponse {
+interface IOprArmyResponse {
 	name: string;
 	versionString: string;
 }
 
-function isArmyResponse(value: unknown): value is ArmyResponse {
+function isArmyResponse(value: unknown): value is IOprArmyResponse {
 	return (
 		isRecord(value) &&
 		typeof value.name === "string" &&
@@ -62,41 +62,11 @@ async function fetchArmy(armyUuid: string): Promise<void> {
 	console.log(`Saved: ${path.relative(process.cwd(), outputPath)}`);
 }
 
-async function fetchRules(): Promise<void> {
-	const url = new URL("https://army-forge.onepagerules.com/api/rules/common/6");
-	console.log(`Fetching common rules...`);
-
-	const response = await fetch(url);
-
-	if (!response.ok) {
-		const responseBody = await response.text();
-		throw new Error(
-			`API request failed (${response.status} ${response.statusText}).` +
-			(responseBody ? `\n${responseBody}` : ""),
-		);
-	}
-
-	const payload: unknown = await response.json();
-
-	if (!isRecord(payload) || !Array.isArray(payload.rules)) {
-		throw new Error(
-			"The API response does not contain the expected 'rules' array.",
-		);
-	}
-
-	const outputPath = path.join("opr-libraries", "opr-rules.json");
-
-	await writeFile(outputPath, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
-
-	console.log(`Saved: ${path.relative(process.cwd(), outputPath)}`);
-}
-
 async function main(): Promise<void> {
 	const armyUuids = Armies.map((army) => army.uuid);
 	await Promise.all(armyUuids.map(async (uuid) => {
 		await fetchArmy(uuid);
 	}));
-	await fetchRules();
 }
 
 main().catch((error: unknown) => {

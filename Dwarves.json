@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 4,
+    "revision": 5,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -9861,6 +9861,87 @@
         ]
       },
       {
+        "name": "Shrapnel Bombs (12\", A1, Blast(3), Indirect, Assault), Strike (A1)",
+        "id": "4370-e4b2-3ca7-d9de",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Shrapnel Bombs (12\", A1, Blast(3), Indirect, Assault)",
+            "id": "ec51-38ae-1320-76ce",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 0,
+            "targetId": "ff22-68ad-a2e5-e2da",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Strike (A1)",
+            "id": "9250-b1f4-9bde-637b",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "a9cb-4a7a-4932-d530",
+            "type": "selectionEntry"
+          }
+        ]
+      },
+      {
+        "name": "Torpedo Rifle (18\", A1, AP(2), Deadly(3), Unstoppable), Strike (A1)",
+        "id": "d051-f1eb-70c9-224d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Torpedo Rifle (18\", A1, AP(2), Deadly(3), Unstoppable)",
+            "id": "17f3-ee60-f522-e589",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 0,
+            "targetId": "6b20-aff7-1971-cc40",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Strike (A1)",
+            "id": "3cc5-6656-e04b-390b",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "a9cb-4a7a-4932-d530",
+            "type": "selectionEntry"
+          }
+        ]
+      },
+      {
+        "name": "Impact Bombs (9\", A1, AP(2), Deadly(3), Assault), Strike (A1)",
+        "id": "0c33-f435-147c-089c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Impact Bombs (9\", A1, AP(2), Deadly(3), Assault)",
+            "id": "1f0e-e269-f531-7b1f",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 0,
+            "targetId": "f97c-dbad-1d71-b1cd",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Strike (A1)",
+            "id": "b27c-abcb-ca9f-5f01",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "a9cb-4a7a-4932-d530",
+            "type": "selectionEntry"
+          }
+        ]
+      },
+      {
         "name": "Iron Marksmen",
         "id": "6e0d-ab0f-7794-38f7",
         "hidden": false,
@@ -10099,20 +10180,13 @@
                     "id": "13ff-85eb-f829-d07a",
                     "hidden": false,
                     "import": true,
+                    "targetId": "4370-e4b2-3ca7-d9de",
                     "type": "selectionEntry",
                     "costs": [
                       {
                         "name": "pts",
                         "typeId": "f61f-dea7-5994-4a92",
                         "value": 25
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "affects": "profiles.Weapon",
-                        "field": "name",
-                        "type": "set",
-                        "value": "1x undefined"
                       }
                     ]
                   },
@@ -10121,20 +10195,13 @@
                     "id": "f2fc-3512-7fca-7bb5",
                     "hidden": false,
                     "import": true,
+                    "targetId": "d051-f1eb-70c9-224d",
                     "type": "selectionEntry",
                     "costs": [
                       {
                         "name": "pts",
                         "typeId": "f61f-dea7-5994-4a92",
                         "value": 25
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "affects": "profiles.Weapon",
-                        "field": "name",
-                        "type": "set",
-                        "value": "1x undefined"
                       }
                     ]
                   },
@@ -10166,20 +10233,13 @@
                     "id": "44b3-ee78-ac30-6f89",
                     "hidden": false,
                     "import": true,
+                    "targetId": "0c33-f435-147c-089c",
                     "type": "selectionEntry",
                     "costs": [
                       {
                         "name": "pts",
                         "typeId": "f61f-dea7-5994-4a92",
                         "value": 35
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "affects": "profiles.Weapon",
-                        "field": "name",
-                        "type": "set",
-                        "value": "1x undefined"
                       }
                     ]
                   }

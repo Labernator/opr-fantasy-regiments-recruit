@@ -1,6 +1,11 @@
-import type { Army } from "./types";
+/** An army: its name, its uuid in Army Forge (OPR) and the path of its New Recruit catalogue. */
+export interface IArmy {
+    name: string;
+    uuid: string;
+    path: string;
+}
 
-export const Armies: Army[] = [
+export const Armies: IArmy[] = [
     { name: "Dragon Empire", uuid: "Lo39Hss3bevFj44V", path: "Dragon_Empire.json" },
     { name: "Dark Elves", uuid: "IKT625BeGZtF67EA", path: "Dark_Elves.json" },
     { name: "Vampiric Undead", uuid: "qABIfXYbYxmA75yL", path: "Vampiric_Undead.json" },
@@ -36,5 +41,6 @@ export enum Types {
 export enum ConstraintTypes {
     "EqualTo" = "equalTo",
     "AtLeast" = "atLeast",
+    "Min" = "min",
     "Max" = "max"
 }

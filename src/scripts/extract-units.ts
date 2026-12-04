@@ -1,17 +1,17 @@
-import type { JsonRecord } from "../types";
+import type { IJsonRecord } from "../utils";
 import { asText, isRecord, normalize } from "../utils";
 import { IdGuard } from "../utils/IdUtilities";
 import { GameSystemFiles, writeBook } from "../utils/FileUtilities";
-import type { ArmyBookRule, IArmyDoc } from "../types/opr.types";
+import type { IOprArmyBookRule, IOprArmyDoc } from "../types/opr.types";
 import path from "path";
 import { collectSpecialRulesInfoGroup, getItemLabel } from "../utils/UnitCollectionUtils";
 import { getUnitCategory, isCore } from "../checks/checks";
 import { generateSelectionEntryGroups } from "../units/UpgradeOptions";
-import type { IEnhancedUnit, INrSelectionEntryGroup, INrUnitStats } from "../types/nr.types";
+import type { INrEnhancedUnit, INrSelectionEntryGroup, INrUnitStats } from "../types/nr.types";
 import { createWeaponEntries, formatWeaponOptions } from "../units/Weapons";
 import { Armies } from "../const";
 
-export function generateRuleName(entry: ArmyBookRule): string {
+export function generateRuleName(entry: IOprArmyBookRule): string {
 	if (!entry.rating) {
 		return entry.name;
 	}
@@ -36,7 +36,7 @@ const generateUnitSharedProfile = (name: string, refId: string, stats: INrUnitSt
 	}
 }
 
-async function collectUnits(armyDoc: IArmyDoc, newRecruitArmyDoc: JsonRecord): Promise<void> {
+async function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord): Promise<void> {
 	const gamesSystem = await GameSystemFiles.getGameSystem();
 
 	const armyFactionCategory = gamesSystem.gameSystem.categoryEntries.find((entry) => entry.name === `Faction: ${armyDoc.name}`);
@@ -48,7 +48,7 @@ async function collectUnits(armyDoc: IArmyDoc, newRecruitArmyDoc: JsonRecord): P
 	const sharedSelectionEntries = [];
 	const entryLinks = [];
 	for (const unit of units) {
-		const unitInfo: IEnhancedUnit = {
+		const unitInfo: INrEnhancedUnit = {
 			name: unit.name,
 			cost: unit.cost,
 			size: unit.size,
@@ -79,7 +79,7 @@ async function collectUnits(armyDoc: IArmyDoc, newRecruitArmyDoc: JsonRecord): P
 		}
 		let weaponEntries: INrSelectionEntryGroup[];
 		const something = await formatWeaponOptions(unitInfo)
-		weaponEntries = await createWeaponEntries(unitInfo, something);
+		weaponEntries = await createWeaponEntries(unitInfo, something, sharedSelectionEntries);
 		const selectionGroupEntries = await generateSelectionEntryGroups(unitInfo, weaponEntries);
 		const entryLink = { "name": unitInfo.name, "id": await IdGuard.makeId(`unit:${unitInfo.name}:entryLink`), "hidden": false, "targetId": unitInfo.refId, "type": "selectionEntry" };
 		const unitSharedSelectionEntries = {
@@ -164,19 +164,12 @@ async function collectUnits(armyDoc: IArmyDoc, newRecruitArmyDoc: JsonRecord): P
 /** Runs the whole extraction: read, collect the weapons of every army, merge, write the library. */
 async function main(): Promise<void> {
 
-	// const armyDoc = await GameSystemFiles.getRawArmy("Dark Elves");
-	// const newRecruitArmyDoc = await GameSystemFiles.getNewRecruitArmy("Dark Elves");
-
-	// if (!armyDoc || !newRecruitArmyDoc || !isRecord(armyDoc) || !asText(armyDoc.name)) {
-	// 	console.warn(`Skipping: no army name found.`);
-	// 	return;
-	// }
 	const allArmies = await GameSystemFiles.getArmyMap();
 	for (const army of allArmies.values()) {
 		const newRecruitArmy = await GameSystemFiles.getNewRecruitArmy(army.name);
 		if (!army || !newRecruitArmy || !isRecord(army) || !asText(army.name)) {
 			console.warn(`Skipping: no army name found.`);
-			return;
+			continue;
 		}
 		await collectUnits(army, newRecruitArmy);
 		// Every catalogue link needs an id of its own: they were copied between armies, and so shared ids.
@@ -192,10 +185,6 @@ async function main(): Promise<void> {
 			console.warn(`Skipping: no target path found for army ${army.name}.`);
 		}
 	}
-
-	// await collectUnits(armyDoc, newRecruitArmyDoc);
-	// const newCatalogue = { catalogue: { ...newRecruitArmyDoc } };
-	// await writeFile(path.resolve("mapped-armies/DarkElves.json"), `${JSON.stringify(newCatalogue, null, 2)}\n`, "utf8");
 }
 
 main().catch((error: unknown) => {

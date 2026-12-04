@@ -1285,7 +1285,7 @@
                     "name": "Goblins Spells",
                     "id": "761f-2950-36ef-5192",
                     "hidden": false,
-                    "targetId": "f4bd-d97d-e7fa-3807",
+                    "targetId": "c679-3380-ba33-c457",
                     "type": "infoGroup"
                   }
                 ]
@@ -2237,7 +2237,7 @@
                     "name": "Goblins Spells",
                     "id": "7374-7202-1d55-cd99",
                     "hidden": false,
-                    "targetId": "f4bd-d97d-e7fa-3807",
+                    "targetId": "c679-3380-ba33-c457",
                     "type": "infoGroup"
                   }
                 ]

@@ -1,14 +1,14 @@
-import type { IOprUnit, UpgradeSection } from "../types/opr.types"
+import type { IOprUnit, IOprUpgradeSection } from "../types/opr.types"
 
-export const isAuraUpgadeOption = (upgradeSection: UpgradeSection | undefined) => {
+export const isAuraUpgadeOption = (upgradeSection: IOprUpgradeSection | undefined) => {
     return upgradeSection && upgradeSection.options.some((option) => option.label.includes("Aura"))
 }
 
-export const isMountUpgadeOption = (upgradeSection: UpgradeSection | undefined) => {
+export const isMountUpgadeOption = (upgradeSection: IOprUpgradeSection | undefined) => {
     return upgradeSection && upgradeSection.options.some((option) => option.gains.find((gain) => gain.bases !== null && gain.bases !== undefined));
 }
 
-export const isCommandGroupUpgradeOption = (upgradeSection: UpgradeSection | undefined) => {
+export const isCommandGroupUpgradeOption = (upgradeSection: IOprUpgradeSection | undefined) => {
     return upgradeSection && upgradeSection.options.every((option) => option.label==="Sergeant" || option.label === "Banner" || option.label === "Musician");
 }
 

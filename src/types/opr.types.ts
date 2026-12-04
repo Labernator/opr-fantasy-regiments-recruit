@@ -1,11 +1,9 @@
-import type { OptionNode } from "../utils/WeaponCollectionUtils";
-
-export interface ItemGain {
+export interface IOprItemGain {
 	id?: string | null;
 	name: string;
 	type: "ArmyBookItem";
 	bases: { round: string; square: string } | null;
-	content: (ArmyBookRule | WeaponGain)[];
+	content: (IOprArmyBookRule | IOprWeaponGain)[];
 	count: number;
 	label?: string;
 }
@@ -16,7 +14,7 @@ export interface IOprSpell {
 	threshold?: string | number;
 }
 
-export interface ArmyBookRule {
+export interface IOprArmyBookRule {
 	id: string;
 	label?: string;
 	name: string;
@@ -24,7 +22,7 @@ export interface ArmyBookRule {
 	rating?: number;
 }
 
-export interface WeaponGain {
+export interface IOprWeaponGain {
 	id: string | null;
 	name: string;
 	type: "ArmyBookWeapon";
@@ -32,20 +30,20 @@ export interface WeaponGain {
 	range: number;
 	attacks: number;
 	weaponId: string;
-	specialRules: ArmyBookRule[];
+	specialRules: IOprArmyBookRule[];
 	attacksMultiplier: number;
 	label?: string;
 	bases?: never;
 }
 
-export type UpgradeGain = WeaponGain | ItemGain | RuleGain;
+export type IOprUpgradeGain = IOprWeaponGain | IOprItemGain | IOprRuleGain;
 
-export interface UpgradeOption {
+export interface IOprUpgradeOption {
 	uid: string;
 	id?: string;
 	type: "ArmyBookUpgradeOption";
 	label: string;
-	gains: UpgradeGain[];
+	gains: IOprUpgradeGain[];
 	costs: {
 		cost?: number;
 		unitId?: string;
@@ -56,13 +54,13 @@ export interface UpgradeOption {
 	parentPackageUid?: string;
 }
 
-export interface UpgradeSection {
+export interface IOprUpgradeSection {
 	id: string;
 	uid: string;
 	label?: string;
 	type: "ArmyBookUpgradeSection";
 	variant: "replace" | "upgrade";
-	options: UpgradeOption[];
+	options: IOprUpgradeOption[];
 	parentPackageUid?: string;
 	affects?: {
 		type: "all" | "up to" | "exactly";
@@ -78,79 +76,42 @@ export interface UpgradeSection {
 	isHeroUpgrade?: boolean;
 }
 
-export interface UpgradePackage {
+export interface IOprUpgradePackage {
 	uid: string;
 	hint: string;
-	sections: UpgradeSection[];
+	sections: IOprUpgradeSection[];
 	calcErrors: boolean;
 	calcErrorReason: number;
 }
 
-export interface IArmyDoc {
+export interface IOprArmyDoc {
 		name: string;
 		units: IOprUnit[];
-		upgradePackages: UpgradePackage[];
+		upgradePackages: IOprUpgradePackage[];
 		spells: IOprSpell[];
-		specialRules: IRawArmyRule[];
+		specialRules: IOprArmyRule[];
 }
 export interface IOprUnit {
 		id: string;
 		name: string;
 		size: number;
 		cost: number;
-		rules: RuleGain[];
+		rules: IOprRuleGain[];
 		quality: string;
 		defense: string;
 		upgrades: string[];
-		weapons: WeaponGain[];
-		items: RuleGain[];
+		weapons: IOprWeaponGain[];
+		items: IOprRuleGain[];
 }
 
-export interface RuleGain extends ArmyBookRule {
+export interface IOprRuleGain extends IOprArmyBookRule {
 	label?: string;
 	count?: number;
 	bases?: never;
 }
 
-export interface WeaponData {
-	/** Full name with stats, for example: Heavy Spear (A3, AP(1), Counter) */
-	label: string;
-	/** Short name, for example: Heavy Spear */
-	name: string;
-	range: string;
-	attacks: string;
-	ap: string;
-	/** All special rules except AP, which has a characteristic of its own. */
-	rules: RuleGain[];
-	/** The rules as a text, for example: Counter, Rending */
-	rulesText: string;
-}
 
-export const norm = (s: string) => s.trim().toLowerCase().replace(/s$/, "");   // "Halberds" -> "halberd"
-
-export type Affects = NonNullable<UpgradeSection["affects"]>;
-
-export interface ReplaceSet {
-	affects: Affects;
-	options: OptionNode[];
-}
-
-export interface WeaponGroup {
-	base: WeaponGain;
-	sets: ReplaceSet[];          // replaces `options`
-}
-
-
-export interface IRawRule {
-	"id": string;
-      "name": string;
-      "description": string;
-      "enabledGameSystems": number[] | null;
-      "coreType": number;
-      "displayCoreRuleForSystem": boolean;
-}
-
-export interface IRawArmyRule {
+export interface IOprArmyRule {
 	      "id": string;
       "name": string;
       "aliasedRuleId": string | null;

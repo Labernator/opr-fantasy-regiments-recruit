@@ -1,91 +1,16 @@
-import type { IUnitUpgrade } from "../types";
-import type { IEnhancedUnit } from "../types/nr.types";
-import type { ItemGain, RuleGain, WeaponGain } from "../types/opr.types";
+import type { INrUnitUpgrade } from "../types/nr.types";
+import type { INrEnhancedUnit } from "../types/nr.types";
+import type { IOprItemGain, IOprRuleGain, IOprWeaponGain } from "../types/opr.types";
 import { GameSystemFiles } from "../utils/FileUtilities";
 import { IdGuard } from "../utils/IdUtilities";
-// interface ReplaceEntry {
-//     id: string;
-//     name: string;
-//     profileId: string;
-//     profileName: string;
-//     cost: number;
-//     targets: ReplaceEntry[];
-//     optionId?: string; // gains from the same option share this id,
-//     replaceOne?: boolean; // this option replaces only one weapon of the target
-// }
 
-// an entry without a price, e.g. the entry that gets replaced
-// interface ReplaceTarget {
-//     id: string;
-//     name: string;
-//     profileId: string;
-//     profileName: string;
-// }
-// interface ReplaceTarget {
-//     id: string;
-//     name: string;
-//     profileId: string;
-//     profileName: string;
-//     replaceOneOptions?: ReplaceOption[]; // only present when there are any
-// }
-
-// --- output ---
-
-// interface ReplacementEntry {
-//     id: string;
-//     name: string;
-//     profileId: string;
-//     profileName: string;
-//     cost: number;
-// }
-
-// interface ReplaceBundle {
-//     name: string;
-//     cost: number;
-//     entries: ReplaceGroup[]; // one group per gained entry
-// }
-
-// type ReplaceOption = ReplacementEntry | ReplaceBundle;
-
-// [entry that gets replaced, ...things it can be replaced with]
-// type ReplaceGroup = [ReplacementEntry, ...ReplaceOption[]];
-
-// --- internal, only used while building ---
-
-// interface BuildNode extends ReplacementEntry {
-//     options?: BuildChoice[];
-// }
-
-// no longer extends ReplaceTarget: the option lists hold build choices here, output options there
-// interface BuildNode {
-//     id: string;
-//     name: string;
-//     profileId: string;
-//     profileName: string;
-//     cost: number;
-//     options?: BuildChoice[];
-//     replaceOneOptions?: BuildChoice[];
-// }
-
-// type BuildChoice = BuildNode | ReplaceBundle;
-
-// interface ReplaceBundle {
-//     name: string;
-//     cost: number;
-//     entries: ReplaceBundleEntry[]; // everything this option adds
-// }
-
-// plain entry, or a group [entry, ...replacements] when it can be replaced
-// type ReplaceBundleEntry = ReplaceTarget | ReplaceGroup;
-
-
-interface ReplaceEntry {
+interface IReplaceEntry {
     id: string;
     name: string;
     profileId: string;
     profileName: string;
     cost: number;
-    targets: ReplaceEntry[];
+    targets: IReplaceEntry[];
     optionId?: string; // gains from the same option share this id
     replaceOne?: boolean; // this option replaces only one weapon of the target
 }
@@ -93,47 +18,47 @@ interface ReplaceEntry {
 // --- output ---
 
 // an entry without a price, e.g. the entry that gets replaced
-interface ReplaceTarget {
+interface IReplaceTarget {
     id: string;
     name: string;
     profileId: string;
     profileName: string;
-    replaceOneOptions?: ReplacementEntry[]; // only present when there are any
+    replaceOneOptions?: IReplacementEntry[]; // only present when there are any
 }
 
 // an entry that can be chosen instead of its target
-interface ReplacementEntry extends ReplaceTarget {
+interface IReplacementEntry extends IReplaceTarget {
     cost: number;
-    options?: ReplaceOption[]; // replacements of this replacement, only present when there are any
+    options?: IReplaceOption[]; // replacements of this replacement, only present when there are any
 }
 
-interface ReplaceBundle {
+interface IReplaceBundle {
     name: string;
     cost: number;
-    entries: ReplaceBundleEntry[]; // everything this option adds
+    entries: IReplaceBundleEntry[]; // everything this option adds
 }
 
-type ReplaceOption = ReplacementEntry | ReplaceBundle;
+type IReplaceOption = IReplacementEntry | IReplaceBundle;
 
 // [entry that gets replaced, ...things it can be replaced with]
-type ReplaceGroup = [ReplaceTarget, ...ReplaceOption[]];
+type IReplaceGroup = [IReplaceTarget, ...IReplaceOption[]];
 
 // plain entry, or a group [entry, ...replacements] when it can be replaced
-type ReplaceBundleEntry = ReplaceTarget | ReplaceGroup;
+type IReplaceBundleEntry = IReplaceTarget | IReplaceGroup;
 
 // --- internal, only used while building ---
 
-interface BuildNode {
+interface IBuildNode {
     id: string;
     name: string;
     profileId: string;
     profileName: string;
     cost: number;
-    options?: BuildChoice[];
-    replaceOneOptions?: BuildChoice[];
+    options?: IBuildChoice[];
+    replaceOneOptions?: IBuildChoice[];
 }
 
-type BuildChoice = BuildNode | ReplaceBundle;
+type IBuildChoice = IBuildNode | IReplaceBundle;
 
 
 const normalize = (name: string) =>
@@ -143,7 +68,7 @@ const normalize = (name: string) =>
         .map(weapon => (weapon.length > 3 && !weapon.endsWith("ss") ? weapon.replace(/s$/, "") : weapon))
         .join(" ");
 
-const resolveGain = async (gain: WeaponGain | ItemGain | RuleGain) => {
+const resolveGain = async (gain: IOprWeaponGain | IOprItemGain | IOprRuleGain) => {
     const { weapons, upgrades } = await GameSystemFiles.getLibraryMaps();
     const foundWeapon = weapons.get(gain.label || gain.name);
     if (foundWeapon) {
@@ -166,7 +91,7 @@ const resolveGain = async (gain: WeaponGain | ItemGain | RuleGain) => {
     throw new Error(`No gain found with name ${gain.label || gain.name}`);
 };
 
-const formatItem = (item: IUnitUpgrade) => {
+const formatItem = (item: INrUnitUpgrade) => {
     return {
         id: item.id,
         name: item.name,
@@ -176,17 +101,17 @@ const formatItem = (item: IUnitUpgrade) => {
         targets: []
     }
 }
-export const formatWeaponOptions = async (unit: IEnhancedUnit): Promise<ReplaceGroup> => {
+export const formatWeaponOptions = async (unit: INrEnhancedUnit): Promise<IReplaceGroup> => {
 
     const baseWeapons = await Promise.all(unit.weapons.map(async (baseWeapon) => {
         const gain = await resolveGain(baseWeapon);
         return { ...gain, cost: 0, targets: [] }
     }));
-    const gainedWeapons: ReplaceEntry[] = [...baseWeapons, ...unit.items.map((item) => formatItem(item))];
+    const gainedWeapons: IReplaceEntry[] = [...baseWeapons, ...unit.items.map((item) => formatItem(item))];
     const sections = unit.replaceOptions ?? [];
     // collect gained weapons
     for (const section of sections) {
-        const targets: ReplaceEntry[] = [];
+        const targets: IReplaceEntry[] = [];
         for (const target of section.targets) {
             const foundTarget = gainedWeapons.find((gain) => normalize(gain.profileName) === normalize(target));
             if (!foundTarget) {
@@ -203,12 +128,12 @@ export const formatWeaponOptions = async (unit: IEnhancedUnit): Promise<ReplaceG
     }
     return buildReplaceTree(gainedWeapons);
 }
-const isBundle = (choice: BuildChoice): choice is ReplaceBundle => {
+const isBundle = (choice: IBuildChoice): choice is IReplaceBundle => {
     return "entries" in choice;
 };
 
-export function buildReplaceTree(entries: ReplaceEntry[]): ReplaceGroup {
-    const nodeByEntry = new Map<ReplaceEntry, BuildNode>();
+export function buildReplaceTree(entries: IReplaceEntry[]): IReplaceGroup {
+    const nodeByEntry = new Map<IReplaceEntry, IBuildNode>();
 
     // 1. one node per entry, without options for now
     for (const entry of entries) {
@@ -221,7 +146,7 @@ export function buildReplaceTree(entries: ReplaceEntry[]): ReplaceGroup {
         });
     }
 
-    const getNode = (entry: ReplaceEntry): BuildNode => {
+    const getNode = (entry: IReplaceEntry): IBuildNode => {
         const node = nodeByEntry.get(entry);
         if (!node) {
             throw new Error(`No node found for entry ${entry.name}`);
@@ -229,28 +154,9 @@ export function buildReplaceTree(entries: ReplaceEntry[]): ReplaceGroup {
         return node;
     };
 
-    // const toTarget = (node: BuildNode): ReplacementEntry => {
-    //     return {
-    //         id: node.id,
-    //         name: node.name,
-    //         profileId: node.profileId,
-    //         profileName: node.profileName,
-    //         cost: 0
-    //     };
-    // };
 
-    // const toOption = (choice: BuildChoice): ReplaceOption => {
-    //     if (isBundle(choice)) {
-    //         return choice;
-    //     }
-    //     if (choice.options) {
-    //         throw new Error(`Replacement ${choice.name} has replacements of its own, which the output does not support`);
-    //     }
-    //     return { ...toTarget(choice), cost: choice.cost };
-    // };
-
-    const toTarget = (node: BuildNode): ReplaceTarget => {
-        const target: ReplaceTarget = {
+    const toTarget = (node: IBuildNode): IReplaceTarget => {
+        const target: IReplaceTarget = {
             id: node.id,
             name: node.name,
             profileId: node.profileId,
@@ -262,19 +168,19 @@ export function buildReplaceTree(entries: ReplaceEntry[]): ReplaceGroup {
         return target;
     };
 
-    const toOption = (choice: BuildChoice): ReplaceOption => {
+    const toOption = (choice: IBuildChoice): IReplaceOption => {
         if (isBundle(choice)) {
             return choice;
         }
 
-        const entry: ReplacementEntry = { ...toTarget(choice), cost: choice.cost };
+        const entry: IReplacementEntry = { ...toTarget(choice), cost: choice.cost };
         if (choice.options) {
             entry.options = choice.options.map((nestedChoice) => toOption(nestedChoice));
         }
         return entry;
     };
 
-    const addChoice = (parentNode: BuildNode, choice: BuildChoice, replaceOne: boolean) => {
+    const addChoice = (parentNode: IBuildNode, choice: IBuildChoice, replaceOne: boolean) => {
         if (replaceOne) {
             parentNode.replaceOneOptions = [...(parentNode.replaceOneOptions ?? []), choice];
             return;
@@ -282,7 +188,7 @@ export function buildReplaceTree(entries: ReplaceEntry[]): ReplaceGroup {
         parentNode.options = [...(parentNode.options ?? []), choice];
     };
 
-    const createBundleEntry = (node: BuildNode): ReplaceBundleEntry => {
+    const createBundleEntry = (node: IBuildNode): IReplaceBundleEntry => {
         if (!node.options) {
             return toTarget(node);
         }
@@ -290,13 +196,13 @@ export function buildReplaceTree(entries: ReplaceEntry[]): ReplaceGroup {
     };
 
     // [entry without cost and options, ...its replacements]
-    const createGroup = (node: BuildNode): ReplaceGroup => {
+    const createGroup = (node: IBuildNode): IReplaceGroup => {
         const replacements = (node.options ?? []).map((choice) => toOption(choice));
         return [toTarget(node), ...replacements];
     };
 
     // 2. collect the gains of each option
-    const entriesByOptionId = new Map<string, ReplaceEntry[]>();
+    const entriesByOptionId = new Map<string, IReplaceEntry[]>();
     for (const entry of entries) {
         if (!entry.optionId) {
             continue; // base weapon or item
@@ -307,7 +213,7 @@ export function buildReplaceTree(entries: ReplaceEntry[]): ReplaceGroup {
     }
 
     // 3. attach each option below its parent
-    const pendingBundles: { bundle: ReplaceBundle; optionEntries: ReplaceEntry[] }[] = [];
+    const pendingBundles: { bundle: IReplaceBundle; optionEntries: IReplaceEntry[] }[] = [];
     for (const optionEntries of entriesByOptionId.values()) {
         const parentEntry = optionEntries[0].targets[0];
         if (!parentEntry) {
@@ -315,12 +221,12 @@ export function buildReplaceTree(entries: ReplaceEntry[]): ReplaceGroup {
         }
 
         const parentNode = getNode(parentEntry);
-        let choice: BuildChoice;
+        let choice: IBuildChoice;
 
         if (optionEntries.length === 1) {
             choice = getNode(optionEntries[0]);
         } else {
-            const bundle: ReplaceBundle = {
+            const bundle: IReplaceBundle = {
                 name: optionEntries.map((entry) => entry.name).join(", "),
                 cost: optionEntries[0].cost, // every gain carries the full option cost
                 entries: [], // filled in step 4
@@ -329,17 +235,8 @@ export function buildReplaceTree(entries: ReplaceEntry[]): ReplaceGroup {
             choice = bundle;
         }
 
-        // if (!parentNode.options) {
-        //     parentNode.options = [];
-        // }
-        // parentNode.options.push(choice);
         addChoice(parentNode, choice, optionEntries[0].replaceOne === true);
     }
-
-    // // 4. all options are attached now, so the groups can be created
-    // for (const { bundle, optionEntries } of pendingBundles) {
-    //     bundle.entries = optionEntries.map((entry) => createGroup(getNode(entry)));
-    // }
 
     // 4. all options are attached now, so the entries can be created
     for (const { bundle, optionEntries } of pendingBundles) {
@@ -353,27 +250,57 @@ export function buildReplaceTree(entries: ReplaceEntry[]): ReplaceGroup {
         .filter((node) => node.options !== undefined || node.replaceOneOptions !== undefined)
         .map((node) => createGroup(node))[0];
 }
-type GroupMember = ReplaceTarget | ReplaceOption;
+type IGroupMember = IReplaceTarget | IReplaceOption;
 
-export const isBundled = (option: GroupMember | BuildChoice): option is ReplaceBundle => {
+export const isBundled = (option: IGroupMember | IBuildChoice): option is IReplaceBundle => {
     return "entries" in option;
 };
 
 // the first element of a group is the default entry, so it has no cost
-const getCost = (member: GroupMember): number => {
+const getCost = (member: IGroupMember): number => {
     return "cost" in member ? member.cost : 0;
 };
 
-export const isLeaf = (option: ReplaceOption): option is ReplacementEntry => {
-    return !isBundled(option);
-};
-
-export const isGroup = (entry: ReplaceBundleEntry): entry is ReplaceGroup => {
+export const isGroup = (entry: IReplaceBundleEntry): entry is IReplaceGroup => {
     return Array.isArray(entry);
 };
 
 
-export const createWeaponEntries = async (unit: IEnhancedUnit, nodes: ReplaceGroup) => {
+/**
+ * A "replace one" option that gives several things ("Dragon Glaive (...), Trample (Impact(1))") becomes a
+ * shared entry of the catalogue, with a link to each of them. The option itself then links to that entry,
+ * just like a single option links to its weapon.
+ */
+const createSharedBundleEntry = async (unit: INrEnhancedUnit, bundle: IReplaceBundle) => {
+    const key = `${unit.name}:weapon:replaceOneBundle:${bundle.name}`;
+    return {
+        "name": bundle.name,
+        "id": await IdGuard.makeId(key),
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": await Promise.all(bundle.entries.map(async (entry, idx) => {
+            if (isGroup(entry)) {
+                throw new Error(`${unit.name}: "${bundle.name}" gives "${entry[0].name}", which has options of its own. That is not supported in a "replace one" option.`);
+            }
+            return {
+                "name": entry.name,
+                "id": await IdGuard.makeId(`${key}:link:${entry.name}`),
+                "hidden": false,
+                "import": true,
+                "sortIndex": idx,
+                "targetId": entry.id,
+                "type": "selectionEntry",
+            };
+        })),
+    };
+};
+
+/**
+ * Creates the weapon group of a unit. Entries that the group needs, but which have to live at the top of the
+ * catalogue (the shared entries of combined "replace one" options), are added to sharedSelectionEntries.
+ */
+export const createWeaponEntries = async (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSelectionEntries: unknown[]) => {
     if (!nodes || nodes.length < 1) {
         return [];
     }
@@ -384,9 +311,22 @@ export const createWeaponEntries = async (unit: IEnhancedUnit, nodes: ReplaceGro
         if (!isBundled(node)) {
             const hasReplaceOnes = node.replaceOneOptions && node.replaceOneOptions.length > 0;
             const replaceOneEntryLinks = [];
-            // if (!unit.coreMultiplierId) {
             if (node.replaceOneOptions && node.replaceOneOptions.length > 0) {
                 for (const oneOption of node.replaceOneOptions) {
+                    if (isBundled(oneOption)) {
+                        const sharedEntry = await createSharedBundleEntry(unit, oneOption);
+                        sharedSelectionEntries.push(sharedEntry);
+                        replaceOneEntryLinks.push({
+                            "name": oneOption.name,
+                            "id": await IdGuard.makeId(`${unit.name}:weapon:replaceOneOption:${oneOption.name}`),
+                            "hidden": false,
+                            "import": true,
+                            "targetId": sharedEntry.id,
+                            "type": "selectionEntry",
+                            "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": oneOption.cost }],
+                        });
+                        continue;
+                    }
                     replaceOneEntryLinks.push(
                         {
                             "name": oneOption.name,
@@ -488,7 +428,6 @@ export const createWeaponEntries = async (unit: IEnhancedUnit, nodes: ReplaceGro
                             "type": "selectionEntry",
                             "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": getCost(option) }],
                             "constraints": [
-                                // { "id": await IdGuard.makeId(`${unit.name}:weapon:${option.name}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
                                 { "id": await IdGuard.makeId(`${unit.name}:weapon:${option.name}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
                             ],
                             ...(unit.coreMultiplierId ? {

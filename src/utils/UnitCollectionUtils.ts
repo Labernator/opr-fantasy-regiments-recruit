@@ -1,6 +1,5 @@
-import type { IUnitUpgrade } from "../types";
-import type { IEnhancedUnit, IEntryLink, IModelModifier, INrEntryLink } from "../types/nr.types";
-import type { UpgradeSection } from "../types/opr.types";
+import type { INrEnhancedUnit, INrOptionLink, INrModelModifier } from "../types/nr.types";
+import type { IOprUpgradeSection } from "../types/opr.types";
 import { asText, generateRuleName, normalize } from "../utils";
 import { IdGuard } from "./IdUtilities";
 import { GameSystemFiles } from "./FileUtilities";
@@ -11,40 +10,11 @@ export const getItemLabel = (item: any): string => {
     return content ? `${item.name} (${content})` : item.name;
 };
 
-export const collectItems = async (unitName: string, items: any[], upgradeMap: Map<string, IUnitUpgrade>): Promise<INrEntryLink[]> => {
-    const entryLinks = [];
-
-    for (const item of items) {
-        const itemName = `${item.name} (${item.content[0].name}(${item.content[0].rating}))`
-        const foundUpgrade = upgradeMap.get(itemName);
-        if (!foundUpgrade) {
-            console.warn(`Item with key '${item.name}' not found`);
-            continue;
-        }
-        entryLinks.push({
-            "name": foundUpgrade?.name,
-            "id": await IdGuard.makeId(`unit:${unitName}:item:${normalize(item.name)}`),
-            "hidden": false,
-            "import": true,
-            "targetId": foundUpgrade.id,
-            "type": "selectionEntry",
-            "constraints": [
-                { "id": await IdGuard.makeId(`unit:${unitName}:item:${normalize(item.name)}:constraint:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
-                { "id": await IdGuard.makeId(`unit:${unitName}:item:${normalize(item.name)}:constraint:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
-            ]
-        })
-    }
-    return entryLinks;
-
-}
-
-export const collectAuraUpgradeOptions = async (unit: IEnhancedUnit, auraOptions: (UpgradeSection)[]) => {
+export const collectAuraUpgradeOptions = async (unit: INrEnhancedUnit, auraOptions: (IOprUpgradeSection)[]) => {
     const { upgrades } = await GameSystemFiles.getLibraryMaps()
     if (auraOptions.length === 0) {
         throw new Error("no auras to collect.")
     }
-    // const auras = upgradeGroups.find((group) => group?.hint.includes("Specialists"));
-    // const auraSelection = auras?.sections.find((section) => section.label === "Upgrade with one");
     const auraSelectionOptions = auraOptions[0].options;
     return Promise.all(auraSelectionOptions?.sort((a, b) => (a.costs[0].cost || 0) - (b.costs[0].cost || 0)).map(async (option, idx) => {
         const foundUpgrade = upgrades.get(option.label);
@@ -56,7 +26,7 @@ export const collectAuraUpgradeOptions = async (unit: IEnhancedUnit, auraOptions
         if (!armySpells) {
             throw new Error(`${unit.army} has no spells category`);
         }
-        const optionEntry: IEntryLink = {
+        const optionEntry: INrOptionLink = {
             "name": option.label,
             "id": await IdGuard.makeId(`unit:${unit.name}:option:${normalize(option.label)}`),
             "hidden": false,
@@ -81,7 +51,7 @@ export const collectAuraUpgradeOptions = async (unit: IEnhancedUnit, auraOptions
         return optionEntry;
     }))
 };
-export const generateCommandSection = async (unitName: string, unitId: string, section: UpgradeSection[]) => {
+export const generateCommandSection = async (unitName: string, unitId: string, section: IOprUpgradeSection[]) => {
     const options = section[0].options;
     const sergeantCost = options.find((option) => option.label === "Sergeant")?.costs.find((costEntry) => costEntry.unitId === unitId)?.cost;
     const bannerCost = options.find((option) => option.label === "Banner")?.costs.find((costEntry) => costEntry.unitId === unitId)?.cost;
@@ -126,7 +96,7 @@ export const generateCommandSection = async (unitName: string, unitId: string, s
         ]
     };
 }
-export const collectionMountsAndAbilities = async (unit: IEnhancedUnit, mountOptions: (UpgradeSection)[]) => {
+export const collectionMountsAndAbilities = async (unit: INrEnhancedUnit, mountOptions: (IOprUpgradeSection)[]) => {
     const { upgrades, mounts, weapons } = await GameSystemFiles.getLibraryMaps()
     if (mountOptions.length < 1) {
         return [];
@@ -138,7 +108,7 @@ export const collectionMountsAndAbilities = async (unit: IEnhancedUnit, mountOpt
         if (!foundUpgrade) {
             throw new Error(`${unit.name}: option "${option.label}" not found in Upgrades, Mounts or Weapons.`);
         }
-        const optionEntry: IEntryLink = {
+        const optionEntry: INrOptionLink = {
             "name": option.label,
             "id": await IdGuard.makeId(`unit:${unit.name}:option:${normalize(option.label)}`),
             "hidden": false,
@@ -161,7 +131,7 @@ export const collectionMountsAndAbilities = async (unit: IEnhancedUnit, mountOpt
     }))
 }
 
-export const collectSpecialRulesInfoGroup = async (unit: IEnhancedUnit) => {
+export const collectSpecialRulesInfoGroup = async (unit: INrEnhancedUnit) => {
     const { specialRules } = await GameSystemFiles.getLibraryMaps();
     const mappedRules = unit.rules.map((rule) => specialRules.get(generateRuleName(rule))).filter((rule) => rule !== undefined);
     return [
@@ -182,29 +152,9 @@ export const collectSpecialRulesInfoGroup = async (unit: IEnhancedUnit) => {
     ];
 };
 
-// export const generateWeaponsSection = async (unit: IOprUnit) => {
-//     const weapons = unit.weapons;
-//     const weaponsMap = await GameSystemFiles.getWeaponsMap();
-//     return Promise.all(weapons.map(async (weapon) => {
-//         const foundWeapon = weaponsMap.get(weapon.label || "");
-//         if (!foundWeapon) {
-//             throw new Error(`Weapon not found: ${weapon.label}`);
-//         }
-//         return {
-//             "name": weapon.label,
-//             "id": await IdGuard.makeId(`unit:${unit.name}:weapon:${foundWeapon.name}`),
-//             "hidden": false,
-//             "import": true,
-//             "sortIndex": 1,
-//             "targetId": foundWeapon.id,
-//             "type": "selectionEntry"
-//         }
-//     }));
-// }
+export const getMountModifiers = async (mountEntries: INrOptionLink[]): Promise<INrModelModifier[]> => {
 
-export const getMountModifiers = async (mountEntries: IEntryLink[]): Promise<IModelModifier[]> => {
-
-    const modifiers: IModelModifier[] = [];
+    const modifiers: INrModelModifier[] = [];
     for (const mount of mountEntries) {
         const mountName = mount.name;
 

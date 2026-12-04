@@ -1,16 +1,13 @@
 import { isAuraUpgadeOption, isMountUpgadeOption, isCommandGroupUpgradeOption, isCore } from "../checks/checks";
-import type { IEnhancedUnit, INrSelectionEntryGroup } from "../types/nr.types";
-import { GameSystemFiles } from "../utils/FileUtilities";
+import type { INrEnhancedUnit, INrSelectionEntryGroup } from "../types/nr.types";
 import { IdGuard } from "../utils/IdUtilities"
-import { generateCommandSection, collectAuraUpgradeOptions, collectionMountsAndAbilities, collectItems, getMountModifiers } from "../utils/UnitCollectionUtils";
+import { generateCommandSection, collectAuraUpgradeOptions, collectionMountsAndAbilities, getMountModifiers } from "../utils/UnitCollectionUtils";
 
-export const generateSelectionEntryGroups = async (unit: IEnhancedUnit, weaponEntries: INrSelectionEntryGroup[]) => {
-    const {upgrades} = await GameSystemFiles.getLibraryMaps();
+export const generateSelectionEntryGroups = async (unit: INrEnhancedUnit, weaponEntries: INrSelectionEntryGroup[]) => {
     const auraOptions = unit.upgrades.filter((section) => isAuraUpgadeOption(section)).filter((section) => section !== undefined);
     const mountOptions = unit.upgrades.filter((section) => isMountUpgadeOption(section)).filter((section) => section !== undefined);
     const otherOptions = unit.upgrades.filter((section) => !isAuraUpgadeOption(section) && !isMountUpgadeOption(section) && !isCommandGroupUpgradeOption(section)).filter((section) => section !== undefined);
     const commandOptions = unit.upgrades.filter((section) => isCommandGroupUpgradeOption(section)).filter((section) => section !== undefined);
-    // const itemOptions = await collectItems(unit.name, unit.items, upgrades);
     const mountsAndAbilities = await collectionMountsAndAbilities(unit, mountOptions);
     const modifiers = await getMountModifiers(mountsAndAbilities);
     return [

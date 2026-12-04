@@ -1,12 +1,12 @@
 import type { ConstraintTypes, ProfileTypes, Types } from "../const";
-import type { IUnitUpgrade, StoredEntry } from "../types";
-import type { RuleGain, UpgradeSection, WeaponGain } from "./opr.types";
+import type { IJsonRecord } from "../utils";
+import type { IOprRuleGain, IOprUpgradeSection, IOprWeaponGain } from "./opr.types";
 
-export interface GameSystem {
+export interface INrGameSystem {
 	gameSystem: {
 		id: string;
-		profileTypes: ProfileType[];
-		categoryEntries: CategoryEntry[];
+		profileTypes: INrProfileType[];
+		categoryEntries: INrCategoryEntry[];
 		sharedSelectionEntries: {
 			"name": string;
 			"id": string;
@@ -43,28 +43,28 @@ export interface GameSystem {
 	}
 }
 
-export interface GameSystemLibraries {
-	gameSystem: GameSystem;
-	upgrades: Map<string, IUnitUpgrade>;
+export interface INrGameSystemLibraries {
+	gameSystem: INrGameSystem;
+	upgrades: Map<string, INrUnitUpgrade>;
 	spells: Map<string, INrSpellBook>;
 	weapons: Map<string, INrWeapon>;
-	mounts: Map<string, IUnitUpgrade>;
+	mounts: Map<string, INrUnitUpgrade>;
 	specialRules: Map<string, INrSpecialRuleProfile>;
 	weaponSpecialRules: Map<string, INrWeaponSpecialRuleProfile>;
 }
 
-export interface ProfileType {
+export interface INrProfileType {
 	id: string;
 	name: string;
-	characteristicTypes?: CharacteristicType[];
+	characteristicTypes?: INrCharacteristicType[];
 }
 
-export interface CharacteristicType {
+export interface INrCharacteristicType {
 	id: string;
 	name: string;
 }
 
-export interface CategoryEntry {
+export interface INrCategoryEntry {
 	id: string;
 	name: string;
 	hidden: boolean;
@@ -80,7 +80,7 @@ export interface INrConstraint {
 	value: number;
 }
 
-export interface IEntryLink {
+export interface INrOptionLink {
 	"name": string;
 	"id": string;
 	"hidden": boolean;
@@ -92,7 +92,7 @@ export interface IEntryLink {
 	"infoLinks"?: { "name": string; "id": string; "hidden": boolean; "targetId": string; "type": string; }[];
 }
 
-export interface IModelModifier {
+export interface INrModelModifier {
 	"field": string;
 	"type": string;
 	"value": string;
@@ -227,20 +227,53 @@ export interface INrUnitStats {
 	tough: number;
 }
 
-export interface IEnhancedUnit {
+export interface INrEnhancedUnit {
 	name: string;
 	cost: number;
 	size: number;
-	items: IUnitUpgrade[];
+	items: INrUnitUpgrade[];
 	category: { displayName: string; id: string; };
-	upgrades: UpgradeSection[];
-	replaceOptions: UpgradeSection[];
-	weapons: WeaponGain[];
-	rules: RuleGain[];
+	upgrades: IOprUpgradeSection[];
+	replaceOptions: IOprUpgradeSection[];
+	weapons: IOprWeaponGain[];
+	rules: IOprRuleGain[];
 	stats: INrUnitStats,
 	oprId: string;
 	refId: string;
 	coreMultiplierId?: string;
 	profileRefId: string;
 	army: string;
+}
+
+/** A catalogue object of a book file, before its shape is checked. */
+export interface INrCatalogue {
+	[key: string]: unknown;
+}
+
+/** The library file as read from disk (or newly created). */
+export interface INrLibrary {
+	/** The whole JSON file. It is either { catalogue: ... } or the catalogue itself. */
+	document: IJsonRecord;
+	catalogue: INrCatalogue;
+}
+
+export interface INrUnitUpgrade {
+	name: string;
+	id: string;
+	hidden: boolean;
+	import: boolean;
+	type: string;
+	entryLinks?: INrProfileLink[];
+	infoLinks: INrProfileLink[];
+}
+
+export interface INrProfileLink {
+	name: string;
+	id: string;
+	hidden: boolean;
+	targetId: string;
+	type: string;
+	typeId: string;
+	typeName: string;
+	constraints?: INrConstraint[]
 }

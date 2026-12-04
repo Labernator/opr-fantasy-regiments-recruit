@@ -1,12 +1,12 @@
-import type { IUnitUpgrade } from "../types";
+import type { INrUnitUpgrade } from "../types/nr.types";
 import { asText, createProfileLinkEntry, extractGains, generateRuleName, isNonMountUpgrade, isRecord, isRule, normalize } from "../utils";
 import { IdGuard } from "../utils/IdUtilities";
 import { GameSystemFiles } from "../utils/FileUtilities";
-import type { IArmyDoc } from "../types/opr.types";
+import type { IOprArmyDoc } from "../types/opr.types";
 import { Libraries } from "../const";
 import { getItemLabel } from "../utils/UnitCollectionUtils";
 
-async function collectUpgrades(armyDoc: IArmyDoc, existingUpgradeMap: Map<string, IUnitUpgrade>): Promise<void> {
+async function collectUpgrades(armyDoc: IOprArmyDoc, existingUpgradeMap: Map<string, INrUnitUpgrade>): Promise<void> {
 	const { specialRules } = await GameSystemFiles.getLibraryMaps();
 	// Items come from upgrade options (with a label) and from the default items of units (without a label).
 	const unitItems = armyDoc.units.flatMap((unit) => unit.items as unknown[]);
@@ -14,7 +14,7 @@ async function collectUpgrades(armyDoc: IArmyDoc, existingUpgradeMap: Map<string
 		if (isNonMountUpgrade(item)) {
 			const label = item.label || getItemLabel(item);
 			const foundUpgrade = existingUpgradeMap.get(label);
-			const upgrade: IUnitUpgrade = {
+			const upgrade: INrUnitUpgrade = {
 				"name": label,
 				"id": foundUpgrade?.id || await IdGuard.makeId(`mount:${normalize(asText(item.name))}:link:${normalize(item.name)}`),
 				"hidden": false,

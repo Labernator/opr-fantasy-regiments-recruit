@@ -1,12 +1,12 @@
 import { normalize } from "path";
 import type { INrSpellBook, INrSpellProfile } from "../types/nr.types";
-import type { IArmyDoc, IOprSpell } from "../types/opr.types";
+import type { IOprArmyDoc, IOprSpell } from "../types/opr.types";
 import { isRecord, asText } from "../utils";
 import { GameSystemFiles } from "../utils/FileUtilities";
 import { IdGuard } from "../utils/IdUtilities";
 import { Libraries, ProfileTypes } from "../const";
 
-const collectSpells = async (armyDoc: IArmyDoc, spells: Map<string, INrSpellBook>) => {
+const collectSpells = async (armyDoc: IOprArmyDoc, spells: Map<string, INrSpellBook>) => {
 	const spellBookName = `${armyDoc.name} Spells`;
 	const oprSpells = Array.isArray(armyDoc.spells) ? (armyDoc.spells as IOprSpell[]) : [];
 	if (oprSpells.length === 0) {

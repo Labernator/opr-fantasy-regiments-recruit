@@ -1,11 +1,11 @@
-import type { IUnitUpgrade } from "../types";
+import type { INrUnitUpgrade } from "../types/nr.types";
 import { asText, createProfileLinkEntry, extractGains, generateRuleName, generateWeaponName, isMount, isRecord, isRule, isWeapon, normalize } from "../utils";
 import { IdGuard } from "../utils/IdUtilities";
 import { GameSystemFiles } from "../utils/FileUtilities";
-import type { IArmyDoc } from "../types/opr.types";
-import { Libraries } from "../const";
+import type { IOprArmyDoc } from "../types/opr.types";
+import { ConstraintTypes, Libraries } from "../const";
 
-async function collectMounts(armyDoc: IArmyDoc, existingMountsMap: Map<string, IUnitUpgrade>): Promise<void> {
+async function collectMounts(armyDoc: IOprArmyDoc, existingMountsMap: Map<string, INrUnitUpgrade>): Promise<void> {
 	const { specialRules, weapons } = await GameSystemFiles.getLibraryMaps();
 	for (const item of extractGains(armyDoc)) {
 
@@ -16,7 +16,7 @@ async function collectMounts(armyDoc: IArmyDoc, existingMountsMap: Map<string, I
 			throw new Error(`Label missing for ${item.name}`);
 		}
 		const foundMount = existingMountsMap.get(item.label);
-		const mount: IUnitUpgrade = {
+		const mount: INrUnitUpgrade = {
 			"name": item.label || "",
 			"id": foundMount?.id || await IdGuard.makeId(`mount:${normalize(asText(item.name))}:link:${normalize(item.name)}`),
 			"hidden": false,
@@ -32,7 +32,7 @@ async function collectMounts(armyDoc: IArmyDoc, existingMountsMap: Map<string, I
 					const foundWeapon = weapons.get(name);
 					if (foundWeapon) {
 						const weapon = await createProfileLinkEntry(mount.name, name, foundWeapon.id)
-						weapon.constraints = [{ "id": await IdGuard.makeId(`mount:${normalize(mount.name)}:weapon:${normalize(name)}:constraint:min`), "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1 }];
+						weapon.constraints = [{ "id": await IdGuard.makeId(`mount:${normalize(mount.name)}:weapon:${normalize(name)}:constraint:min`), "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": ConstraintTypes.Min, "value": 1 }];
 						!mount.entryLinks ? mount.entryLinks = [weapon] : mount.entryLinks.push(weapon);
 					}
 				}

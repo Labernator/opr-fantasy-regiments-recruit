@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 4,
+    "revision": 5,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -9954,6 +9954,33 @@
         ]
       },
       {
+        "name": "Dragon Glaive (A1, AP(2), Deadly(3), Thrust), Trample (Impact(1))",
+        "id": "04bf-46ea-a717-a951",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "entryLinks": [
+          {
+            "name": "Dragon Glaive (A1, AP(2), Deadly(3), Thrust)",
+            "id": "1606-6e8b-23de-4580",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 0,
+            "targetId": "f1b9-b37d-1b9d-d197",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Trample (Impact(1))",
+            "id": "faca-af87-6617-9930",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "f575-d91e-e6ee-8566",
+            "type": "selectionEntry"
+          }
+        ]
+      },
+      {
         "name": "Dragonkin Horsemen",
         "id": "866e-ef09-3f6f-4dc9",
         "hidden": false,
@@ -10215,20 +10242,13 @@
                     "id": "e439-d0a2-8b45-457c",
                     "hidden": false,
                     "import": true,
+                    "targetId": "04bf-46ea-a717-a951",
                     "type": "selectionEntry",
                     "costs": [
                       {
                         "name": "pts",
                         "typeId": "f61f-dea7-5994-4a92",
                         "value": 25
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "affects": "profiles.Weapon",
-                        "field": "name",
-                        "type": "set",
-                        "value": "1x undefined"
                       }
                     ]
                   }

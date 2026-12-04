@@ -1,15 +1,26 @@
 import path from "path";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { asText, isArmyDoc, isRecord } from "../utils";
-import type { IUnitUpgrade, Catalogue, IGameSystem, JsonRecord, StoredEntry} from "../types";
-import { FormattedRule, WeaponTypes, Spell, IProfileLinkEntry } from "../types";
-import type { IArmyDoc, IRawRule } from "../types/opr.types";
-import type { INrWeapon, GameSystemLibraries, INrSpellBook, INrSpecialRuleProfile, INrWeaponSpecialRuleProfile } from "../types/nr.types";
-import { INrSpellProfile } from "../types/nr.types";
+import type { IJsonRecord } from "../utils";
+import type { IOprArmyDoc } from "../types/opr.types";
+import type { INrUnitUpgrade, INrCatalogue, INrGameSystem, INrLibrary, INrWeapon, INrGameSystemLibraries, INrSpellBook, INrSpecialRuleProfile, INrWeaponSpecialRuleProfile } from "../types/nr.types";
 import { Armies, Libraries } from "../const";
 
+/** Everything the scripts read at startup: the OPR army files and the New Recruit books. */
+export interface IGameSystemData {
+    GameSystem: INrGameSystem;
+    SpecialRules: INrLibrary;
+    Mounts: INrLibrary;
+    WeaponSpecialRules: INrLibrary;
+    Spells: INrLibrary;
+    Weapons: INrLibrary;
+    Upgrades: INrLibrary;
+    ArmyMap: Map<string, IOprArmyDoc>;
+    NewRecruitArmyMap: Map<string, IJsonRecord>;
+}
+
 /** The root of a book file: the "gameSystem" or the "catalogue" object, which holds the revision. */
-const getBookRoot = (book: unknown): JsonRecord | undefined => {
+const getBookRoot = (book: unknown): IJsonRecord | undefined => {
     if (!isRecord(book)) {
         return undefined;
     }
@@ -29,7 +40,7 @@ const canonicalJson = (value: unknown): string => JSON.stringify(value, (_key, c
  * New Recruit uses the revision to tell whether a book changed, so every changed book needs a
  * higher one. A book whose content did not change is not written at all, and keeps its revision.
  */
-export async function writeBook(filePath: string, content: JsonRecord): Promise<void> {
+export async function writeBook(filePath: string, content: IJsonRecord): Promise<void> {
     const newRoot = getBookRoot(content);
     if (!newRoot) {
         throw new Error(`${filePath}: not a book, it has no "gameSystem" or "catalogue" object.`);
@@ -57,7 +68,7 @@ export async function writeBook(filePath: string, content: JsonRecord): Promise<
     console.log(`${filePath}: written, revision ${oldRevision} -> ${newRoot.revision}`);
 }
 
-export async function readGameSystemFiles(): Promise<IGameSystem> {
+export async function readGameSystemFiles(): Promise<IGameSystemData> {
     // paths
     const gameSystem = path.resolve("opr-recruit.json");
     const rawArmiesDir = path.resolve("opr-armies");
@@ -68,7 +79,6 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
     const spells = path.resolve(Libraries.Spells);
     const weapons = path.resolve(Libraries.Weapons);
     const upgrades = path.resolve(Libraries.Upgrades);
-    const oprRulesPath = path.resolve("opr-libraries/opr-rules.json");
     // army directories read
     const rawArmyFiles = (await readdir(rawArmiesDir)).filter((file) => file.toLowerCase().endsWith(".json")).sort();
     // file reads
@@ -76,12 +86,11 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
     const SpecialRules = JSON.parse(await readFile(specialRules, 'utf-8'));
     const Mounts = JSON.parse(await readFile(mounts, 'utf-8'));
     const WeaponSpecialRules = JSON.parse(await readFile(weaponSpecialRules, 'utf-8'));
-    const OprRules = JSON.parse(await readFile(oprRulesPath, 'utf-8'));
     const Spells = JSON.parse(await readFile(spells, 'utf-8'));
     const Weapons = JSON.parse(await readFile(weapons, 'utf-8'));
     const Upgrades = JSON.parse(await readFile(upgrades, 'utf-8'));
     
-    const ArmyMap = new Map<string, IArmyDoc>();
+    const ArmyMap = new Map<string, IOprArmyDoc>();
     for (const file of rawArmyFiles) {
         const armyDoc: unknown = JSON.parse(await readFile(path.join(rawArmiesDir, file), "utf8"));
         if (!isArmyDoc(armyDoc) || !armyDoc.name) {
@@ -90,7 +99,7 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
             ArmyMap.set(asText(armyDoc.name), armyDoc);
         }
     }
-    const NewRecruitArmyMap = new Map<string, JsonRecord>();
+    const NewRecruitArmyMap = new Map<string, IJsonRecord>();
     // The root folder also holds other JSON files (package.json, ...), so the armies are read from the list in const.ts.
     for (const { path: file } of Armies) {
         const armyDoc: unknown = JSON.parse(await readFile(path.resolve(file), "utf8")).catalogue;
@@ -100,13 +109,13 @@ export async function readGameSystemFiles(): Promise<IGameSystem> {
             NewRecruitArmyMap.set(asText(armyDoc.name), armyDoc);
         }
     }
-    return { GameSystem, SpecialRules, Mounts, WeaponSpecialRules, Spells, Weapons, Upgrades, ArmyMap, NewRecruitArmyMap, OprRules };
+    return { GameSystem, SpecialRules, Mounts, WeaponSpecialRules, Spells, Weapons, Upgrades, ArmyMap, NewRecruitArmyMap };
 }
 
 export class GameSystemFiles {
     private static instancePromise: Promise<GameSystemFiles> | undefined;
-    private pData: IGameSystem;
-    private constructor(private readonly projectData: IGameSystem) {
+    private pData: IGameSystemData;
+    private constructor(private readonly projectData: IGameSystemData) {
         this.pData = projectData;
     }
 
@@ -119,14 +128,9 @@ export class GameSystemFiles {
         return this.instancePromise;
     }
 
-    static async getGameSystem(): Promise<IGameSystem["GameSystem"]> {
+    static async getGameSystem(): Promise<IGameSystemData["GameSystem"]> {
         const gameSystemData = (await this.getInstance()).pData.GameSystem;
         return gameSystemData;
-    }
-
-    static async getOprRules(): Promise<IRawRule[]> {
-        const oprRulesData = (await this.getInstance()).pData.OprRules;
-        return oprRulesData.rules;
     }
 
     static async getSpecialRules(): Promise<INrSpecialRuleProfile[]> {
@@ -142,45 +146,45 @@ export class GameSystemFiles {
         }
         return specialRulesMap;
     }
-    static async getMountsCatalogue(): Promise<Catalogue> {
+    static async getMountsCatalogue(): Promise<INrCatalogue> {
         const mounts = (await this.getInstance()).pData.Mounts;
         return mounts.catalogue;
     }
 
-    static async getMounts(): Promise<IUnitUpgrade[]> {
+    static async getMounts(): Promise<INrUnitUpgrade[]> {
         const mounts = (await this.getMountsCatalogue()).sharedSelectionEntries || [];
-        return mounts as IUnitUpgrade[];
+        return mounts as INrUnitUpgrade[];
     }
 
-    static async getMountsMap(): Promise<Map<string, IUnitUpgrade>> {
+    static async getMountsMap(): Promise<Map<string, INrUnitUpgrade>> {
         const mounts = await this.getMounts();
-        const mountsMap = new Map<string, IUnitUpgrade>();
+        const mountsMap = new Map<string, INrUnitUpgrade>();
         for (const mount of mounts) {
             mountsMap.set(mount.name, mount);
         }
         return mountsMap;
     }
 
-    static async getUpgradesCatalogue(): Promise<Catalogue> {
+    static async getUpgradesCatalogue(): Promise<INrCatalogue> {
         const upgrades = (await this.getInstance()).pData.Upgrades;
         return upgrades.catalogue;
     }
 
-    static async getUpgrades(): Promise<IUnitUpgrade[]> {
+    static async getUpgrades(): Promise<INrUnitUpgrade[]> {
         const upgrades = (await this.getUpgradesCatalogue()).sharedSelectionEntries || [];
-        return upgrades as IUnitUpgrade[];
+        return upgrades as INrUnitUpgrade[];
     }
 
-    private static async getUpgradesMap(): Promise<Map<string, IUnitUpgrade>> {
+    private static async getUpgradesMap(): Promise<Map<string, INrUnitUpgrade>> {
         const upgrades = await this.getUpgrades();
-        const upgadesMap = new Map<string, IUnitUpgrade>();
+        const upgadesMap = new Map<string, INrUnitUpgrade>();
         for (const upgrade of upgrades) {
             upgadesMap.set(upgrade.name, upgrade);
         }
         return upgadesMap;
     }
 
-    static async getWeaponSpecialRulesCatalogue(): Promise<Catalogue> {
+    static async getWeaponSpecialRulesCatalogue(): Promise<INrCatalogue> {
         const weaponRules = (await this.getInstance()).pData.WeaponSpecialRules;
         return weaponRules.catalogue;
     }
@@ -227,19 +231,19 @@ export class GameSystemFiles {
         return weaponsMap;
     }
 
-    static async getArmyMap(): Promise<IGameSystem["ArmyMap"]> {
+    static async getArmyMap(): Promise<IGameSystemData["ArmyMap"]> {
         return (await this.getInstance()).pData.ArmyMap;
     }
 
-    static async getRawArmy(name: string): Promise<IArmyDoc | undefined> {
+    static async getRawArmy(name: string): Promise<IOprArmyDoc | undefined> {
         return (await this.getInstance()).pData.ArmyMap.get(name);
     }
 
-    static async getNewRecruitArmy(name: string): Promise<JsonRecord | undefined> {
+    static async getNewRecruitArmy(name: string): Promise<IJsonRecord | undefined> {
         return (await this.getInstance()).pData.NewRecruitArmyMap.get(name);
     }
 
-    static async getLibraryMaps(): Promise<GameSystemLibraries> {
+    static async getLibraryMaps(): Promise<INrGameSystemLibraries> {
         return {
             gameSystem: await this.getGameSystem(),
             upgrades: await this.getUpgradesMap(),
@@ -250,7 +254,7 @@ export class GameSystemFiles {
             weaponSpecialRules: await this.getWeaponSpecialRulesMap(),
         };
     }
-    static async getLibraryCatalogue(library: Libraries): Promise<Catalogue> {
+    static async getLibraryCatalogue(library: Libraries): Promise<INrCatalogue> {
         const pData = (await this.getInstance()).pData;
         const libraryData = {
             [Libraries.Spells]: pData.Spells,
@@ -262,7 +266,7 @@ export class GameSystemFiles {
         }[library];
         return libraryData.catalogue;
     }
-    static async writeLibrary(library: Libraries, catalogueContent: JsonRecord): Promise<void> {
+    static async writeLibrary(library: Libraries, catalogueContent: IJsonRecord): Promise<void> {
         await writeBook(library, catalogueContent);
     }
       

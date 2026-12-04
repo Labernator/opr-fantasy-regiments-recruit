@@ -1,12 +1,12 @@
 import { asText, extractGains, isRecord, isWeapon, normalize } from "../utils";
 import { IdGuard } from "../utils/IdUtilities";
 import { GameSystemFiles } from "../utils/FileUtilities";
-import type { ArmyBookRule, IArmyDoc, WeaponGain } from "../types/opr.types";
+import type { IOprArmyBookRule, IOprArmyDoc, IOprWeaponGain } from "../types/opr.types";
 import { ConstraintTypes, Libraries, ProfileTypes, Types } from "../const";
 import type { INrWeapon } from "../types/nr.types";
 import { buildLabel } from "../utils/WeaponUtils";
 
-function collectArmyWeapons(armyDoc: IArmyDoc): WeaponGain[] {
+function collectArmyWeapons(armyDoc: IOprArmyDoc): IOprWeaponGain[] {
 	const unitWeapons = armyDoc.units.flatMap((unit) => [
 		...unit.weapons,
 		...unit.items.flatMap((item) => ('content' in item && Array.isArray(item.content) ? item.content : [])),
@@ -20,7 +20,7 @@ function collectArmyWeapons(armyDoc: IArmyDoc): WeaponGain[] {
 	return [...unitWeapons, ...upgradeWeapons].filter(isWeapon);
 }
 
-const getLabel = (weapon: ArmyBookRule): string => {
+const getLabel = (weapon: IOprArmyBookRule): string => {
 	if (weapon.label) {
 		return weapon.label;
 	}
@@ -30,7 +30,7 @@ const getLabel = (weapon: ArmyBookRule): string => {
 	return weapon.name;
 }
 
-async function collectWeapons(armyDoc: IArmyDoc, weapons: Map<string, INrWeapon>): Promise<void> {
+async function collectWeapons(armyDoc: IOprArmyDoc, weapons: Map<string, INrWeapon>): Promise<void> {
 	const { weaponSpecialRules } = await GameSystemFiles.getLibraryMaps();
 	const armyWeapons = await collectArmyWeapons(armyDoc)
 	for (const weapon of armyWeapons) {
