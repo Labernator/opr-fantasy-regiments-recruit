@@ -1,13 +1,14 @@
 import path from "path";
 import { collectSpecialRulesInfoGroup, collectSpellLinks } from "../convert/unit-options";
-import { createItemGroups, generateItemProfile, getReplaceableItemNames } from "../convert/unit-items";
+import { createItemGroups, generateItemProfile, getReplaceableItemNames, itemRemovalModifiers } from "../convert/unit-items";
 import { generateSelectionEntryGroups } from "../convert/unit-upgrades";
+import type { IOptionEntries } from "../convert/unit-weapons";
 import { createFixedWeaponLinks, createWeaponEntries, formatWeaponOptions } from "../convert/unit-weapons";
 import { CategoryIds, CharacteristicTypeIds, ProfileTypeIds } from "../nr/constants";
 import { makeId } from "../nr/ids";
-import type { INrEnhancedUnit, INrSelectionEntryGroup, INrUnitStats } from "../nr/types";
+import type { INrEnhancedUnit, INrModifier, INrSelectionEntryGroup, INrUnitStats } from "../nr/types";
 import { isRule } from "../opr/guards";
-import { getItemLabel } from "../opr/labels";
+import { generateRuleName, getItemLabel } from "../opr/labels";
 import type { IOprArmyDoc } from "../opr/types";
 import { getUnitCategory, isCore } from "../opr/unit-checks";
 import { Armies } from "../project/config";
@@ -46,8 +47,11 @@ function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord): voi
 		// items that can be replaced get their profile and rules from the entry chosen in their "Items" group
 		const replaceableItems = new Set(getReplaceableItemNames(replaceSections, unit.items));
 		const fixedItems = unit.items.filter((item) => !replaceableItems.has(item.name));
+		// unit names repeat between armies ("Champion"), so the ids of a unit are made from army and name
+		const unitKey = `${armyDoc.name}:${unit.name}`;
 		const unitInfo: INrEnhancedUnit = {
 			name: unit.name,
+			key: unitKey,
 			cost: unit.cost,
 			size: unit.size,
 			oprId: unit.id,
@@ -71,18 +75,34 @@ function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord): voi
 				qua: unit.quality,
 				tough: unit.rules.find((rule) => rule.name === "Tough")?.rating || 1
 			},
-			refId: makeId(`unit:${unit.name}:unitReferenceId`),
-			coreMultiplierId: isCore(unit.size) ? makeId(`unit:${unit.name}:unitSizeSelectionEntry:size2`) : undefined,
-			profileRefId: makeId(`unit:${unit.name}:unitProfileId`),
+			refId: makeId(`unit:${unitKey}:unitReferenceId`),
+			coreMultiplierId: isCore(unit.size) ? makeId(`unit:${unitKey}:unitSizeSelectionEntry:size2`) : undefined,
+			profileRefId: makeId(`unit:${unitKey}:unitProfileId`),
 			army: armyDoc.name
 		};
 		let weaponEntries: INrSelectionEntryGroup[];
 		const something = formatWeaponOptions(unitInfo);
-		weaponEntries = createWeaponEntries(unitInfo, something, sharedSelectionEntries);
+		const optionEntries: IOptionEntries = new Map();
+		weaponEntries = createWeaponEntries(unitInfo, something, sharedSelectionEntries, optionEntries);
+		// items replaced together with weapons ("Replace all Lances and Tramples") are hidden while such an option is chosen
+		const itemRemovals = itemRemovalModifiers(unitInfo, unit.items, optionEntries);
+		const keptRuleNames = new Set([...unit.rules, ...fixedItems.filter((item) => !itemRemovals.has(item.name)).flatMap((item) => item.content.filter(isRule))].map(generateRuleName));
+		const ruleRemovals = new Map<string, INrModifier[]>();
+		for (const item of fixedItems) {
+			for (const rule of item.content.filter(isRule)) {
+				const ruleName = generateRuleName(rule);
+				if (itemRemovals.has(item.name) && !keptRuleNames.has(ruleName)) {
+					ruleRemovals.set(ruleName, [...(ruleRemovals.get(ruleName) ?? []), ...(itemRemovals.get(item.name) ?? [])]);
+				}
+			}
+		}
+		// a unit that is a caster only through such an item loses its spells with it
+		const casterRuleNames = unitInfo.rules.filter((rule) => rule.name === "Caster" || rule.name === "Caster Group").map(generateRuleName);
+		const spellRemovals = casterRuleNames.length > 0 && casterRuleNames.every((name) => ruleRemovals.has(name)) ? casterRuleNames.flatMap((name) => ruleRemovals.get(name) ?? []) : [];
 		const selectionGroupEntries = generateSelectionEntryGroups(unitInfo, weaponEntries);
 		const fixedWeapons = createFixedWeaponLinks(unitInfo);
-		const spellLinks = collectSpellLinks(unitInfo);
-		const entryLink = { "name": unitInfo.name, "id": makeId(`unit:${unitInfo.name}:entryLink`), "hidden": false, "targetId": unitInfo.refId, "type": "selectionEntry" };
+		const spellLinks = collectSpellLinks(unitInfo, undefined, undefined, spellRemovals);
+		const entryLink = { "name": unitInfo.name, "id": makeId(`unit:${unitInfo.key}:entryLink`), "hidden": false, "targetId": unitInfo.refId, "type": "selectionEntry" };
 		const unitSharedSelectionEntries = {
 			"name": unitInfo.name,
 			"id": unitInfo.refId,
@@ -91,18 +111,18 @@ function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord): voi
 			"sortIndex": 1,
 			"type": "unit",
 			"categoryLinks": [
-				{ "name": armyFactionCategory.name, "id": makeId(`unit:${unitInfo.name}:armyFactionCategory`), "hidden": false, "primary": false, "targetId": armyFactionCategory.id },
-				{ "name": unitInfo.category.displayName, "id": makeId(`unit:${unitInfo.name}:categoryType`), "hidden": false, "primary": true, "targetId": unitInfo.category.id },
-				{ "name": "Units: 1 per 150 pts", "id": makeId(`unit:${unitInfo.name}:unitper150Category`), "hidden": false, "primary": false, "targetId": CategoryIds.UnitsPer150Pts },
-				...(unitInfo.category.displayName === "Heroes" ? [{ "name": "Heroes: 1 per 375 pts", "id": makeId(`unit:${unitInfo.name}:sharedSelectionEntries`), "hidden": false, "primary": false, "targetId": CategoryIds.HeroesPer375Pts }] : [])
+				{ "name": armyFactionCategory.name, "id": makeId(`unit:${unitInfo.key}:armyFactionCategory`), "hidden": false, "primary": false, "targetId": armyFactionCategory.id },
+				{ "name": unitInfo.category.displayName, "id": makeId(`unit:${unitInfo.key}:categoryType`), "hidden": false, "primary": true, "targetId": unitInfo.category.id },
+				{ "name": "Units: 1 per 150 pts", "id": makeId(`unit:${unitInfo.key}:unitper150Category`), "hidden": false, "primary": false, "targetId": CategoryIds.UnitsPer150Pts },
+				...(unitInfo.category.displayName === "Heroes" ? [{ "name": "Heroes: 1 per 375 pts", "id": makeId(`unit:${unitInfo.key}:sharedSelectionEntries`), "hidden": false, "primary": false, "targetId": CategoryIds.HeroesPer375Pts }] : [])
 			],
-			"infoGroups": collectSpecialRulesInfoGroup(unitInfo),
+			"infoGroups": collectSpecialRulesInfoGroup(unitInfo, ruleRemovals),
 			...(spellLinks.length > 0 ? { "infoLinks": spellLinks } : {}),
 			// weapons that cannot be replaced are always taken; the others are chosen in the weapon groups
 			...(fixedWeapons.length > 0 ? { "entryLinks": fixedWeapons } : {}),
 			"constraints": [
 				{
-					"id": makeId(`unit:${unitInfo.name}:unitConstraint:max2`),
+					"id": makeId(`unit:${unitInfo.key}:unitConstraint:max2`),
 					"field": "selections",
 					"includeChildForces": true,
 					"includeChildSelections": true,
@@ -112,7 +132,7 @@ function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord): voi
 					"value": 2
 				},
 				{
-					"id": makeId(`unit:${unitInfo.name}:unitConstraint:max35percent`),
+					"id": makeId(`unit:${unitInfo.key}:unitConstraint:max35percent`),
 					"field": "limit::f61f-dea7-5994-4a92",
 					"includeChildSelections": true,
 					"percentValue": true,
@@ -125,7 +145,7 @@ function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord): voi
 			"profiles": [
 				{
 					"name": unitInfo.name,
-					"id": makeId(`unit:${unitInfo.name}:unitSizeProfile`),
+					"id": makeId(`unit:${unitInfo.key}:unitSizeProfile`),
 					"hidden": false,
 					"typeId": ProfileTypeIds.Unit,
 					"typeName": "Unit",
@@ -152,7 +172,7 @@ function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord): voi
 						]
 					} : {})
 				},
-				...fixedItems.map((item) => generateItemProfile(unitInfo.name, item))
+				...fixedItems.map((item) => generateItemProfile(unitInfo.key, item, itemRemovals.get(item.name)))
 			],
 			"selectionEntryGroups": [...selectionGroupEntries, ...createItemGroups(unitInfo, unit.items)]
 		};

@@ -1,6 +1,6 @@
 import { ConstraintTypes } from "../nr/constants";
+import { createProfileLinkEntry } from "../nr/entries";
 import { makeId } from "../nr/ids";
-import { createProfileLinkEntry } from "../nr/links";
 import type { INrUnitUpgrade } from "../nr/types";
 import { extractGains, isMount, isRule, isWeapon } from "../opr/guards";
 import { generateRuleName, generateWeaponName } from "../opr/labels";
@@ -35,7 +35,7 @@ function collectMounts(armyDoc: IOprArmyDoc, existingMountsMap: Map<string, INrU
 				if (Weapons.has(name)) {
 					const foundWeapon = Weapons.get(name);
 					if (foundWeapon) {
-						const weapon = createProfileLinkEntry(mount.name, name, foundWeapon.id);
+						const weapon = createProfileLinkEntry(name, makeId(`mount:${normalize(mount.name)}:weapon:${normalize(name)}`), foundWeapon.id);
 						weapon.constraints = [{ "id": makeId(`mount:${normalize(mount.name)}:weapon:${normalize(name)}:constraint:min`), "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": ConstraintTypes.Min, "value": 1 }];
 						mount.entryLinks ??= [];
 						mount.entryLinks.push(weapon);
@@ -47,7 +47,7 @@ function collectMounts(armyDoc: IOprArmyDoc, existingMountsMap: Map<string, INrU
 				if (SpecialRules.has(name)) {
 					const foundSpecialRule = SpecialRules.get(name);
 					if (foundSpecialRule) {
-						const rule = createProfileLinkEntry(mount.name, name, foundSpecialRule.id);
+						const rule = createProfileLinkEntry(name, makeId(`mount:${normalize(mount.name)}:rule:${normalize(name)}`), foundSpecialRule.id);
 						mount.infoLinks.push(rule);
 					}
 				} else {

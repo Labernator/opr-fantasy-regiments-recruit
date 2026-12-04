@@ -1,4 +1,5 @@
-import { CharacteristicTypeIds, ConstraintTypes, ProfileTypeIds, ProfileTypes, Types } from "../nr/constants";
+import { CharacteristicTypeIds, ConstraintTypes, ProfileTypeIds, ProfileTypes } from "../nr/constants";
+import { createProfileLinkEntry } from "../nr/entries";
 import { makeId } from "../nr/ids";
 import type { INrWeapon } from "../nr/types";
 import { extractGains, isWeapon } from "../opr/guards";
@@ -54,7 +55,7 @@ function collectWeapons(armyDoc: IOprArmyDoc, weapons: Map<string, INrWeapon>): 
 				if (!foundRule) {
 					throw new Error(`Weapon special rule "${ruleLabel}" not found in Weapon_Special_Rules.json.`);
 				}
-				return { "name": rule.name, "id": makeId(`weapon:${key}:specialRule:${normalize(ruleLabel)}`), "hidden": false, "targetId": foundRule.id, "type": Types.Profile };
+				return createProfileLinkEntry(rule.name, makeId(`weapon:${key}:specialRule:${normalize(ruleLabel)}`), foundRule.id);
 			});
 			weapons.set(label,
 				{

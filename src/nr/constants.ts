@@ -7,8 +7,10 @@ export enum ProfileTypes {
     "WeaponSpecialRule" = "Weapon Special Rule"
 }
 
-export enum Types {
+export enum NrTypes {
     "Profile" = "profile",
+    "SelectionEntry" = "selectionEntry",
+    "Upgrade" = "upgrade"
 }
 
 export enum ConstraintTypes {
@@ -16,6 +18,13 @@ export enum ConstraintTypes {
     "AtLeast" = "atLeast",
     "Min" = "min",
     "Max" = "max"
+}
+
+export enum ModifierTypes {
+    "Set" = "set",
+    "Multiply" = "multiply",
+    "CumulativeAdd" = "cumulative-add",
+    "Increment" = "increment"
 }
 
 /** Fixed IDs defined in the game system (opr-recruit.json). */

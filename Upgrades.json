@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 5,
+    "revision": 6,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -41,7 +41,7 @@
         "infoLinks": [
           {
             "name": "Repel Ambushers",
-            "id": "9726-0276-b58d-3cc0",
+            "id": "a341-2340-777e-2f15",
             "hidden": false,
             "targetId": "ddca-40aa-1742-0c23",
             "type": "profile"
@@ -57,7 +57,7 @@
         "infoLinks": [
           {
             "name": "Stealth",
-            "id": "db6e-aabe-e95e-173d",
+            "id": "9c8c-1b01-40cd-6d57",
             "hidden": false,
             "targetId": "9jyvRoBODD-O",
             "type": "profile"
@@ -73,7 +73,7 @@
         "infoLinks": [
           {
             "name": "Ravage (6)",
-            "id": "4caa-3659-2a87-eea9",
+            "id": "8b9e-f109-f867-664e",
             "hidden": false,
             "targetId": "17ed-7b5d-e928-8218",
             "type": "profile"
@@ -89,7 +89,7 @@
         "infoLinks": [
           {
             "name": "Ravage (2)",
-            "id": "10fd-915c-fd43-f19e",
+            "id": "3314-3a16-c7f1-c967",
             "hidden": false,
             "targetId": "5b43-4936-4e0d-e042",
             "type": "profile"
@@ -105,7 +105,7 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "5f02-6524-ebe4-ac99",
+            "id": "5faf-8378-0a1e-a4ee",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
@@ -121,7 +121,7 @@
         "infoLinks": [
           {
             "name": "Caster (1)",
-            "id": "8e0d-faa1-0b28-0114",
+            "id": "f163-f0db-1488-2f01",
             "hidden": false,
             "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
@@ -137,7 +137,7 @@
         "infoLinks": [
           {
             "name": "Impact (4)",
-            "id": "0c37-88a7-494c-6736",
+            "id": "1320-8136-2407-6c72",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
@@ -153,7 +153,7 @@
         "infoLinks": [
           {
             "name": "Precision Tag (2)",
-            "id": "b351-6bd2-72a6-19b8",
+            "id": "25f9-5888-e961-273a",
             "hidden": false,
             "targetId": "ac96-fc5f-c53b-cc0e",
             "type": "profile"
@@ -169,7 +169,7 @@
         "infoLinks": [
           {
             "name": "Morale Debuff",
-            "id": "2814-42e0-49df-0164",
+            "id": "e88f-34ab-ba37-0984",
             "hidden": false,
             "targetId": "f953-f828-58c4-7e7c",
             "type": "profile"
@@ -185,7 +185,7 @@
         "infoLinks": [
           {
             "name": "Spell Drain",
-            "id": "9f81-316b-24b4-ae5a",
+            "id": "867c-ef05-078d-0017",
             "hidden": false,
             "targetId": "oQeo-g4E0-SK",
             "type": "profile"
@@ -201,7 +201,7 @@
         "infoLinks": [
           {
             "name": "Unpredictable Fighter",
-            "id": "8324-73d9-70b2-52cb",
+            "id": "3df4-6f17-a12c-8d39",
             "hidden": false,
             "targetId": "3c56-1e99-8606-9686",
             "type": "profile"
@@ -217,7 +217,7 @@
         "infoLinks": [
           {
             "name": "Ravage (8)",
-            "id": "fdd1-83aa-4dd3-2b7a",
+            "id": "1d1b-02d5-7748-823f",
             "hidden": false,
             "targetId": "1693-c3ae-4c79-8bb2",
             "type": "profile"
@@ -233,21 +233,21 @@
         "infoLinks": [
           {
             "name": "Ravage (16)",
-            "id": "841d-eee3-0df2-b62d",
+            "id": "1704-9f11-b3a3-3498",
             "hidden": false,
             "targetId": "a2bc-cfc9-d8dd-fa90",
             "type": "profile"
           },
           {
             "name": "Scout",
-            "id": "69be-2ad2-cb5e-0748",
+            "id": "2160-e160-b528-db51",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
           },
           {
             "name": "Strider",
-            "id": "5177-214a-82ab-ae8e",
+            "id": "cf15-4195-e4b5-644f",
             "hidden": false,
             "targetId": "JSKVyurtWIyW",
             "type": "profile"
@@ -263,14 +263,14 @@
         "infoLinks": [
           {
             "name": "Caster (4)",
-            "id": "6298-a843-6fa1-9013",
+            "id": "9667-24fb-fe3f-8e53",
             "hidden": false,
             "targetId": "7878-ee28-88b9-0520",
             "type": "profile"
           },
           {
             "name": "Spell Resistance",
-            "id": "4228-b848-895c-af64",
+            "id": "f25e-0b56-958e-c698",
             "hidden": false,
             "targetId": "6496-56bd-6e9e-4678",
             "type": "profile"
@@ -286,14 +286,14 @@
         "infoLinks": [
           {
             "name": "Piercing Charge Aura",
-            "id": "a743-eaf1-b8cd-caff",
+            "id": "7934-eba7-3763-8412",
             "hidden": false,
             "targetId": "L--qMjlm2g4Q",
             "type": "profile"
           },
           {
             "name": "Piercing Charge",
-            "id": "9ce7-6c76-2be7-bf29",
+            "id": "4a16-f8c4-7a6c-d5df",
             "hidden": false,
             "targetId": "DhLjIDRrWz6-",
             "type": "profile"
@@ -309,14 +309,14 @@
         "infoLinks": [
           {
             "name": "Enhanced Bestial Aura",
-            "id": "4f94-352c-34dd-632b",
+            "id": "df81-e643-18c5-7bc9",
             "hidden": false,
             "targetId": "n66zmAJyCcKF",
             "type": "profile"
           },
           {
             "name": "Enhanced Bestial",
-            "id": "2c11-a81a-86b7-b285",
+            "id": "1d1a-0971-3029-b843",
             "hidden": false,
             "targetId": "zUTRifMzhyrR",
             "type": "profile"
@@ -332,7 +332,7 @@
         "infoLinks": [
           {
             "name": "Precision Shooter Aura",
-            "id": "c007-2c2b-a111-1ecd",
+            "id": "7880-17ed-8323-450c",
             "hidden": false,
             "targetId": "ovMK8gJ26T0s",
             "type": "profile"
@@ -348,14 +348,14 @@
         "infoLinks": [
           {
             "name": "Ambush Aura",
-            "id": "38da-3b0f-3b60-5ff9",
+            "id": "ac34-1079-99a1-3545",
             "hidden": false,
             "targetId": "b1af-48a7-b5dd-44b6",
             "type": "profile"
           },
           {
             "name": "Ambush",
-            "id": "6eca-3b62-da9c-c808",
+            "id": "c629-ee01-50f6-a489",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
@@ -371,7 +371,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "6dac-657b-fcfb-ff51",
+            "id": "edb4-6b6f-2b7e-eb61",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -387,7 +387,7 @@
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "8099-be87-ab12-3d4b",
+            "id": "87e2-15fa-be37-22b6",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -403,7 +403,7 @@
         "infoLinks": [
           {
             "name": "Mind Control",
-            "id": "ef2b-7ffd-21e5-8ca2",
+            "id": "3cb8-295b-4629-7db0",
             "hidden": false,
             "targetId": "0326-a8f6-f2ea-f091",
             "type": "profile"
@@ -419,14 +419,14 @@
         "infoLinks": [
           {
             "name": "Melee Evasion Aura",
-            "id": "7a50-7ae1-ef94-0aab",
+            "id": "20fd-cb53-c470-2b11",
             "hidden": false,
             "targetId": "fOIa9S1t0q7S",
             "type": "profile"
           },
           {
             "name": "Melee Evasion",
-            "id": "28d6-26e6-6200-833a",
+            "id": "9d42-de34-0d09-c658",
             "hidden": false,
             "targetId": "EgdF_3MSddXR",
             "type": "profile"
@@ -442,7 +442,7 @@
         "infoLinks": [
           {
             "name": "Fear (2)",
-            "id": "24b1-4f4a-c83a-4fb7",
+            "id": "8d78-789e-94fc-f8a7",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
@@ -458,14 +458,14 @@
         "infoLinks": [
           {
             "name": "Furious Aura",
-            "id": "fdc8-098d-c8f5-29d9",
+            "id": "12d9-d9cc-23a2-dab0",
             "hidden": false,
             "targetId": "CK9TIa7vdehO",
             "type": "profile"
           },
           {
             "name": "Furious",
-            "id": "9aa4-3788-cb71-5db8",
+            "id": "b9ca-c766-c0be-af41",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -481,7 +481,7 @@
         "infoLinks": [
           {
             "name": "Melee Slayer",
-            "id": "af8c-bb2f-9304-8074",
+            "id": "7983-7f87-7be8-3700",
             "hidden": false,
             "targetId": "4d46-1a1c-32b9-1b5a",
             "type": "profile"
@@ -497,7 +497,7 @@
         "infoLinks": [
           {
             "name": "Brace in Melee",
-            "id": "3919-e811-617b-c3e8",
+            "id": "ca76-19be-c6d3-f7bd",
             "hidden": false,
             "targetId": "156f-c8b5-ee33-8bf1",
             "type": "profile"
@@ -513,7 +513,7 @@
         "infoLinks": [
           {
             "name": "Bane when Shooting",
-            "id": "ffcb-d789-53d3-396f",
+            "id": "f92d-dce3-8dbe-cc7e",
             "hidden": false,
             "targetId": "4e63-489d-43cd-8b64",
             "type": "profile"
@@ -529,7 +529,7 @@
         "infoLinks": [
           {
             "name": "Precision Growth",
-            "id": "7ba6-6e03-40d4-ed81",
+            "id": "35aa-da13-f6b3-1d88",
             "hidden": false,
             "targetId": "W3hSISDGStUH",
             "type": "profile"
@@ -545,7 +545,7 @@
         "infoLinks": [
           {
             "name": "Impact (1)",
-            "id": "efb9-a885-49cf-78a7",
+            "id": "a58b-b862-b10a-7355",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -561,7 +561,7 @@
         "infoLinks": [
           {
             "name": "Surge Mark",
-            "id": "b3d3-aa9d-2b0e-67cf",
+            "id": "5a1f-c5ca-189b-8fc1",
             "hidden": false,
             "targetId": "VrsRCvbVMmNX",
             "type": "profile"
@@ -577,14 +577,14 @@
         "infoLinks": [
           {
             "name": "Melee Shrouding Aura",
-            "id": "c16f-f09b-7af6-6de3",
+            "id": "cc2e-5c2b-1168-af37",
             "hidden": false,
             "targetId": "8e87-954c-9d7d-bc19",
             "type": "profile"
           },
           {
             "name": "Melee Shrouding",
-            "id": "1914-4e60-abef-7878",
+            "id": "114f-cbd4-d037-eb5e",
             "hidden": false,
             "targetId": "22d6-085b-479b-b226",
             "type": "profile"
@@ -600,14 +600,14 @@
         "infoLinks": [
           {
             "name": "Enhanced Vale Oath Aura",
-            "id": "ee4f-74ff-2e41-d186",
+            "id": "117c-3d80-b344-017b",
             "hidden": false,
             "targetId": "LebZIo_V_Ujj",
             "type": "profile"
           },
           {
             "name": "Enhanced Vale Oath",
-            "id": "a60d-2d01-c6c8-bd89",
+            "id": "2fb3-b63a-e9a8-5c1f",
             "hidden": false,
             "targetId": "KF5_wYjteGg8",
             "type": "profile"
@@ -623,14 +623,14 @@
         "infoLinks": [
           {
             "name": "Rapid Rush Aura",
-            "id": "8ac7-584f-2cce-e960",
+            "id": "4af2-c228-b2cd-ed6d",
             "hidden": false,
             "targetId": "RDFhn43ktRx8",
             "type": "profile"
           },
           {
             "name": "Rapid Rush",
-            "id": "7966-8d59-f677-04df",
+            "id": "68ff-570a-e12c-40db",
             "hidden": false,
             "targetId": "qsx__9Cz3au_",
             "type": "profile"
@@ -646,14 +646,14 @@
         "infoLinks": [
           {
             "name": "Furious Aura",
-            "id": "7f00-3730-46a0-2385",
+            "id": "acf4-c279-072a-0abf",
             "hidden": false,
             "targetId": "CK9TIa7vdehO",
             "type": "profile"
           },
           {
             "name": "Furious",
-            "id": "a004-868c-06e0-6078",
+            "id": "47fb-8df9-3c10-0eb1",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -669,14 +669,14 @@
         "infoLinks": [
           {
             "name": "Ranged Slayer Aura",
-            "id": "6884-896c-17ab-b550",
+            "id": "c2ec-6850-f849-000f",
             "hidden": false,
             "targetId": "sScPMcGqrk5Q",
             "type": "profile"
           },
           {
             "name": "Ranged Slayer",
-            "id": "9ad4-ae1c-875f-dbf3",
+            "id": "04fc-05db-8331-6b64",
             "hidden": false,
             "targetId": "fB2hm0la8zl1",
             "type": "profile"
@@ -692,7 +692,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "369c-2c53-5f09-54a1",
+            "id": "e73c-2a75-b737-1b40",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -708,7 +708,7 @@
         "infoLinks": [
           {
             "name": "Piercing Frenzy",
-            "id": "5ae6-7164-8688-9960",
+            "id": "9e47-28d7-c9cf-2998",
             "hidden": false,
             "targetId": "72d1-46f7-583b-a836",
             "type": "profile"
@@ -724,14 +724,14 @@
         "infoLinks": [
           {
             "name": "Dodge",
-            "id": "ba82-a527-094b-a60b",
+            "id": "f83f-8a8c-ef44-259d",
             "hidden": false,
             "targetId": "719a-a50e-6ba9-5180",
             "type": "profile"
           },
           {
             "name": "Strider",
-            "id": "aa26-7673-191a-e735",
+            "id": "5689-7c35-bdd2-5fac",
             "hidden": false,
             "targetId": "JSKVyurtWIyW",
             "type": "profile"
@@ -747,14 +747,14 @@
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "d6db-5625-4b6e-3ae4",
+            "id": "43fa-eb76-4589-c48f",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
           },
           {
             "name": "Stealth",
-            "id": "ca1d-c96f-05d0-f435",
+            "id": "f992-539f-4a54-eeb2",
             "hidden": false,
             "targetId": "9jyvRoBODD-O",
             "type": "profile"
@@ -786,7 +786,7 @@
         "infoLinks": [
           {
             "name": "Furious",
-            "id": "7237-3b0d-5d1e-c56a",
+            "id": "5afe-7054-8e74-dc3d",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -802,7 +802,7 @@
         "infoLinks": [
           {
             "name": "Stealth",
-            "id": "47d3-0691-856a-3445",
+            "id": "8fbb-a017-45dd-1cb2",
             "hidden": false,
             "targetId": "9jyvRoBODD-O",
             "type": "profile"
@@ -818,7 +818,7 @@
         "infoLinks": [
           {
             "name": "Ambush",
-            "id": "b865-6b5c-1358-5edc",
+            "id": "cb44-d903-90d8-47b5",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
@@ -834,7 +834,7 @@
         "infoLinks": [
           {
             "name": "Caster (1)",
-            "id": "8d44-d2d8-627a-840a",
+            "id": "a7e8-b421-58ea-045d",
             "hidden": false,
             "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
@@ -850,7 +850,7 @@
         "infoLinks": [
           {
             "name": "Retreating Strike (8)",
-            "id": "5fd6-340f-c09c-5d5b",
+            "id": "2407-7017-4760-f93d",
             "hidden": false,
             "targetId": "4739-1a4b-a2c8-45c8",
             "type": "profile"
@@ -866,7 +866,7 @@
         "infoLinks": [
           {
             "name": "Unpredictable Fighter",
-            "id": "8dd8-4023-2ff0-9294",
+            "id": "9020-4aa8-6493-fa5e",
             "hidden": false,
             "targetId": "3c56-1e99-8606-9686",
             "type": "profile"
@@ -882,7 +882,7 @@
         "infoLinks": [
           {
             "name": "Impact (4)",
-            "id": "766f-32aa-f320-da3f",
+            "id": "8ac9-482e-1b81-e80a",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
@@ -898,7 +898,7 @@
         "infoLinks": [
           {
             "name": "Retreating Strike (1)",
-            "id": "2392-8cf5-6dd5-c71e",
+            "id": "8d10-762b-436d-548b",
             "hidden": false,
             "targetId": "9874-0c1b-b3d3-cb30",
             "type": "profile"
@@ -914,14 +914,14 @@
         "infoLinks": [
           {
             "name": "Melee Shrouding Aura",
-            "id": "eef1-323a-ee2f-0f32",
+            "id": "2de2-c9a4-80ed-8892",
             "hidden": false,
             "targetId": "8e87-954c-9d7d-bc19",
             "type": "profile"
           },
           {
             "name": "Melee Shrouding",
-            "id": "ff6e-0a00-a9de-61e8",
+            "id": "9adb-b535-53dc-8da8",
             "hidden": false,
             "targetId": "22d6-085b-479b-b226",
             "type": "profile"
@@ -937,14 +937,14 @@
         "infoLinks": [
           {
             "name": "Rapid Charge Aura",
-            "id": "f74a-d2a9-03e7-3e6d",
+            "id": "cfec-3c99-9e8e-97c8",
             "hidden": false,
             "targetId": "cf81-eb9c-7ed7-d3cb",
             "type": "profile"
           },
           {
             "name": "Rapid Charge",
-            "id": "b18f-16fe-de26-09ea",
+            "id": "ae13-a4ad-3793-9b0e",
             "hidden": false,
             "targetId": "f28e-3205-7c74-bfa5",
             "type": "profile"
@@ -960,14 +960,14 @@
         "infoLinks": [
           {
             "name": "Quick Shot Aura",
-            "id": "a366-4224-15d9-3caf",
+            "id": "c0a8-75a4-48b5-20e4",
             "hidden": false,
             "targetId": "8c8f-fede-aadd-5b7f",
             "type": "profile"
           },
           {
             "name": "Quick Shot",
-            "id": "5bb5-d9a1-b309-f10b",
+            "id": "0954-0fc9-f42c-01e1",
             "hidden": false,
             "targetId": "dd07-de12-37c7-a831",
             "type": "profile"
@@ -983,14 +983,14 @@
         "infoLinks": [
           {
             "name": "Enhanced Harassing Aura",
-            "id": "c57b-724c-53fc-463b",
+            "id": "ff43-bb2d-4dd9-b37d",
             "hidden": false,
             "targetId": "RUS7R0SwaBUj",
             "type": "profile"
           },
           {
             "name": "Enhanced Harassing",
-            "id": "1476-9c57-ee4c-34c3",
+            "id": "6014-ff97-2f95-84cc",
             "hidden": false,
             "targetId": "UrbEF2kpIjYH",
             "type": "profile"
@@ -1006,7 +1006,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "b375-f5d7-c626-953b",
+            "id": "fbe9-0656-0ad6-13a1",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -1022,7 +1022,7 @@
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "789f-98b9-0d62-7959",
+            "id": "a904-e004-7417-6c9a",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -1038,7 +1038,7 @@
         "infoLinks": [
           {
             "name": "Takedown Strike (1)",
-            "id": "4027-b923-f012-6c95",
+            "id": "2bf1-9521-75ac-020d",
             "hidden": false,
             "targetId": "02f3-ae11-09c8-cf04",
             "type": "profile"
@@ -1054,14 +1054,14 @@
         "infoLinks": [
           {
             "name": "Ambush Aura",
-            "id": "b6a0-16a9-39d0-4db7",
+            "id": "cc2f-fdb3-8da7-4223",
             "hidden": false,
             "targetId": "b1af-48a7-b5dd-44b6",
             "type": "profile"
           },
           {
             "name": "Ambush",
-            "id": "c664-9578-842a-dc83",
+            "id": "6226-249f-fc40-d69e",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
@@ -1085,7 +1085,7 @@
         "infoLinks": [
           {
             "name": "Rapid Charge Mark",
-            "id": "42e2-33d2-f0c1-c0c0",
+            "id": "eb1f-4744-c4ba-61d8",
             "hidden": false,
             "targetId": "4fdb-da92-d2e7-51a6",
             "type": "profile"
@@ -1101,7 +1101,7 @@
         "infoLinks": [
           {
             "name": "Retreating Strike (3)",
-            "id": "c470-134b-1576-41b2",
+            "id": "ab87-f12d-1fc1-b5d0",
             "hidden": false,
             "targetId": "77ea-1690-9326-149c",
             "type": "profile"
@@ -1117,14 +1117,14 @@
         "infoLinks": [
           {
             "name": "Melee Slayer Aura",
-            "id": "f9e1-de52-a8f7-c4b9",
+            "id": "ac6f-e7d8-db7e-255f",
             "hidden": false,
             "targetId": "8157-661a-c964-a48f",
             "type": "profile"
           },
           {
             "name": "Melee Slayer",
-            "id": "d223-9cde-255c-3f58",
+            "id": "f638-504b-4b36-0386",
             "hidden": false,
             "targetId": "4d46-1a1c-32b9-1b5a",
             "type": "profile"
@@ -1140,14 +1140,14 @@
         "infoLinks": [
           {
             "name": "Enhanced Royal Warrior Aura",
-            "id": "696a-5c08-31a0-4cd8",
+            "id": "e283-a6d3-a768-9d7b",
             "hidden": false,
             "targetId": "9e36-7a23-6019-487c",
             "type": "profile"
           },
           {
             "name": "Enhanced Royal Warrior",
-            "id": "52a1-560a-ea49-7fc5",
+            "id": "9cb1-8d9e-99eb-f17a",
             "hidden": false,
             "targetId": "cdd8-b0b6-3141-09a9",
             "type": "profile"
@@ -1163,14 +1163,14 @@
         "infoLinks": [
           {
             "name": "Unpredictable Shooter Aura",
-            "id": "a00f-6860-8d89-87da",
+            "id": "9271-a67d-6123-73ed",
             "hidden": false,
             "targetId": "Ql2vwvAiWaor",
             "type": "profile"
           },
           {
             "name": "Unpredictable Shooter",
-            "id": "6f0a-0343-db1d-874b",
+            "id": "9281-2fb3-de33-3240",
             "hidden": false,
             "targetId": "9ab5-1723-6ef6-2fa1",
             "type": "profile"
@@ -1186,7 +1186,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "e5bc-1996-d436-1bf3",
+            "id": "22f2-b0c7-0435-202c",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -1202,7 +1202,7 @@
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "8f27-e59c-8040-ecdb",
+            "id": "0ee2-2a20-72ee-cce3",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -1218,7 +1218,7 @@
         "infoLinks": [
           {
             "name": "Re-Deployment",
-            "id": "8c5d-2c8e-6d75-19ad",
+            "id": "526f-122c-25e3-3fea",
             "hidden": false,
             "targetId": "zjzB46LX-QDg",
             "type": "profile"
@@ -1234,7 +1234,7 @@
         "infoLinks": [
           {
             "name": "Repel Ambushers",
-            "id": "e8c9-16e8-7ddd-3684",
+            "id": "f9c6-5916-0af6-d629",
             "hidden": false,
             "targetId": "ddca-40aa-1742-0c23",
             "type": "profile"
@@ -1250,7 +1250,7 @@
         "infoLinks": [
           {
             "name": "Armor (5+)",
-            "id": "93e8-5641-a018-dd8a",
+            "id": "200c-3af1-517f-d897",
             "hidden": false,
             "targetId": "1546-713f-ce8e-9747",
             "type": "profile"
@@ -1266,7 +1266,7 @@
         "infoLinks": [
           {
             "name": "Spell Resistance",
-            "id": "9824-87dd-cd2d-3573",
+            "id": "069b-73ce-cb65-ebf3",
             "hidden": false,
             "targetId": "6496-56bd-6e9e-4678",
             "type": "profile"
@@ -1282,7 +1282,7 @@
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "00e8-d580-977a-72f7",
+            "id": "803b-70e3-e7f7-cf09",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -1298,7 +1298,7 @@
         "infoLinks": [
           {
             "name": "Indirect Mark",
-            "id": "d643-86a3-940d-aae1",
+            "id": "5949-72be-47fc-8d69",
             "hidden": false,
             "targetId": "b02f-8935-5b83-09dd",
             "type": "profile"
@@ -1314,14 +1314,14 @@
         "infoLinks": [
           {
             "name": "Fear (2)",
-            "id": "7109-3f5a-bc26-dd6f",
+            "id": "7170-50be-5965-43f4",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
             "name": "Precision Fighter Buff",
-            "id": "7eb3-2c2a-1799-4f8d",
+            "id": "77a8-577e-7529-00d2",
             "hidden": false,
             "targetId": "7ec7-c259-e32a-300f",
             "type": "profile"
@@ -1337,7 +1337,7 @@
         "infoLinks": [
           {
             "name": "Vengeance",
-            "id": "de20-e979-b691-7510",
+            "id": "4ca9-0612-f03f-3fbd",
             "hidden": false,
             "targetId": "213b-027a-219a-a050",
             "type": "profile"
@@ -1353,14 +1353,14 @@
         "infoLinks": [
           {
             "name": "Shielded Aura",
-            "id": "e1de-dec9-f9d2-4a77",
+            "id": "1bad-976b-eb0d-815e",
             "hidden": false,
             "targetId": "f88a-fb9d-de4e-40b4",
             "type": "profile"
           },
           {
             "name": "Shielded",
-            "id": "f3a4-1dfe-915c-e278",
+            "id": "0f04-7ecf-0bbb-01fb",
             "hidden": false,
             "targetId": "wsqfB0fq69eG",
             "type": "profile"
@@ -1376,7 +1376,7 @@
         "infoLinks": [
           {
             "name": "Armor (4+)",
-            "id": "8425-17ff-5d93-1957",
+            "id": "033f-3058-cb82-b872",
             "hidden": false,
             "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
@@ -1392,7 +1392,7 @@
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "ac8e-0b9e-6cab-594f",
+            "id": "baba-a718-2b0b-83a8",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -1408,14 +1408,14 @@
         "infoLinks": [
           {
             "name": "Armor (4+)",
-            "id": "80ad-f008-8ba1-a3a7",
+            "id": "650e-0d13-951d-a1a0",
             "hidden": false,
             "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
             "name": "Slow",
-            "id": "c9f9-0888-d899-b29e",
+            "id": "f711-00b8-491a-5bbc",
             "hidden": false,
             "targetId": "Ldhtmr4H8b6G",
             "type": "profile"
@@ -1431,7 +1431,7 @@
         "infoLinks": [
           {
             "name": "Precision Debuff",
-            "id": "8eb3-e22b-5ae3-a6fb",
+            "id": "e73a-86a4-63cb-17f7",
             "hidden": false,
             "targetId": "7bc1-91ea-e2ee-d5fb",
             "type": "profile"
@@ -1447,7 +1447,7 @@
         "infoLinks": [
           {
             "name": "Precision Fighter Buff",
-            "id": "f23c-d6db-81fd-0b0e",
+            "id": "cda6-2ef7-5277-38f6",
             "hidden": false,
             "targetId": "7ec7-c259-e32a-300f",
             "type": "profile"
@@ -1463,7 +1463,7 @@
         "infoLinks": [
           {
             "name": "Armor (2+)",
-            "id": "a2fb-e563-f2dd-7f56",
+            "id": "120c-61a6-bb67-c5b8",
             "hidden": false,
             "targetId": "f0e8-365e-211c-6a96",
             "type": "profile"
@@ -1479,7 +1479,7 @@
         "infoLinks": [
           {
             "name": "Precision Frenzy",
-            "id": "c058-20a1-cb3d-ad5b",
+            "id": "e4e1-1d62-fb62-c747",
             "hidden": false,
             "targetId": "p3ql9lJcL-vw",
             "type": "profile"
@@ -1495,7 +1495,7 @@
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "8286-8c3c-3637-af58",
+            "id": "7a4a-034a-6774-f3e0",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -1511,7 +1511,7 @@
         "infoLinks": [
           {
             "name": "Infiltrate",
-            "id": "0038-340d-ff60-bf88",
+            "id": "bea9-7822-6d76-bce1",
             "hidden": false,
             "targetId": "1f4c-bd2e-709c-56b6",
             "type": "profile"
@@ -1527,7 +1527,7 @@
         "infoLinks": [
           {
             "name": "Quick Throw",
-            "id": "32b2-1611-7d2e-ba93",
+            "id": "a5f6-618c-31db-e377",
             "hidden": false,
             "targetId": "x7chGZmjk8Os",
             "type": "profile"
@@ -1543,7 +1543,7 @@
         "infoLinks": [
           {
             "name": "Fortified",
-            "id": "3edf-a4ef-f197-2972",
+            "id": "a640-1071-4e34-c970",
             "hidden": false,
             "targetId": "IyLY1212wacW",
             "type": "profile"
@@ -1559,7 +1559,7 @@
         "infoLinks": [
           {
             "name": "Speed Debuff",
-            "id": "2277-2580-a5a5-db93",
+            "id": "a611-c426-9f3a-f518",
             "hidden": false,
             "targetId": "r4zhsx3_3tKJ",
             "type": "profile"
@@ -1575,7 +1575,7 @@
         "infoLinks": [
           {
             "name": "Vanguard",
-            "id": "f4ee-769d-6cb0-1105",
+            "id": "9642-30c4-9b16-ccc2",
             "hidden": false,
             "targetId": "ead9-4c4a-cfae-964e",
             "type": "profile"
@@ -1591,14 +1591,14 @@
         "infoLinks": [
           {
             "name": "Enhanced Sturdy Aura",
-            "id": "6b18-dd54-bd76-2e7a",
+            "id": "2c27-6d62-77d0-5892",
             "hidden": false,
             "targetId": "BOSZqK98Ncka",
             "type": "profile"
           },
           {
             "name": "Enhanced Sturdy",
-            "id": "708a-f35e-7f1c-a6f8",
+            "id": "2028-dd34-0509-5198",
             "hidden": false,
             "targetId": "rMKm6JKLIxgn",
             "type": "profile"
@@ -1614,14 +1614,14 @@
         "infoLinks": [
           {
             "name": "Swift Aura",
-            "id": "e73f-808b-6711-e238",
+            "id": "420b-73f6-ab71-7a8a",
             "hidden": false,
             "targetId": "amQphBHWOeJs",
             "type": "profile"
           },
           {
             "name": "Swift",
-            "id": "4300-865b-1d0f-c7b7",
+            "id": "791f-fe0e-63f0-296f",
             "hidden": false,
             "targetId": "leFm23MTiJxO",
             "type": "profile"
@@ -1637,7 +1637,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "7b78-637e-4dad-c5f9",
+            "id": "23c2-4b7d-3f23-0e67",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -1653,14 +1653,14 @@
         "infoLinks": [
           {
             "name": "Spell Resistance Aura",
-            "id": "4480-dc03-2af7-e7ea",
+            "id": "8682-df55-2340-759a",
             "hidden": false,
             "targetId": "b7V48Z1W-EfP",
             "type": "profile"
           },
           {
             "name": "Spell Resistance",
-            "id": "78f0-6672-e445-a2dd",
+            "id": "10a8-2a49-836e-738a",
             "hidden": false,
             "targetId": "6496-56bd-6e9e-4678",
             "type": "profile"
@@ -1676,14 +1676,14 @@
         "infoLinks": [
           {
             "name": "Relentless Aura",
-            "id": "3e5b-a67f-b297-13e0",
+            "id": "65f9-ec34-f66d-4ba2",
             "hidden": false,
             "targetId": "75e0-b9e6-b71d-52fa",
             "type": "profile"
           },
           {
             "name": "Relentless",
-            "id": "598e-e580-d233-ba2b",
+            "id": "0fc7-f940-7ae2-4b3e",
             "hidden": false,
             "targetId": "H9E9PIWpGRdw",
             "type": "profile"
@@ -1699,14 +1699,14 @@
         "infoLinks": [
           {
             "name": "Rending in Melee Aura",
-            "id": "dcae-a3fb-aaa1-93bb",
+            "id": "fb1e-367f-7d8c-e893",
             "hidden": false,
             "targetId": "-05w6vRgH2k9",
             "type": "profile"
           },
           {
             "name": "Rending in Melee",
-            "id": "8850-f323-01b0-b5dd",
+            "id": "8f70-6d3d-5e33-de5f",
             "hidden": false,
             "targetId": "1eda-3a64-9178-344a",
             "type": "profile"
@@ -1722,7 +1722,7 @@
         "infoLinks": [
           {
             "name": "Spawn (Attack Helicopter [1])",
-            "id": "a528-00e5-c5b1-80b1",
+            "id": "a8d1-d335-4147-d3b8",
             "hidden": false,
             "targetId": "221b-25d4-0cb6-9b23",
             "type": "profile"
@@ -1738,7 +1738,7 @@
         "infoLinks": [
           {
             "name": "Spawn (Bomber Helicopter [1])",
-            "id": "fed5-09e6-0e09-4b24",
+            "id": "f333-6431-2911-249d",
             "hidden": false,
             "targetId": "8ccf-95b2-3c4c-e9a9",
             "type": "profile"
@@ -1754,14 +1754,14 @@
         "infoLinks": [
           {
             "name": "Precision Charge Aura",
-            "id": "8985-df5b-7e74-0432",
+            "id": "f717-6158-4351-40d9",
             "hidden": false,
             "targetId": "DETPYoIhE98G",
             "type": "profile"
           },
           {
             "name": "Precision Charge",
-            "id": "883f-b32e-acb1-08ff",
+            "id": "b59c-f165-ad6e-6010",
             "hidden": false,
             "targetId": "sngB_5QsJLaW",
             "type": "profile"
@@ -1777,7 +1777,7 @@
         "infoLinks": [
           {
             "name": "Furious",
-            "id": "da00-3b30-ed76-2e3b",
+            "id": "4827-eeea-e728-54ef",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -1793,7 +1793,7 @@
         "infoLinks": [
           {
             "name": "Fearless",
-            "id": "3d0b-28cf-80a6-ad55",
+            "id": "b771-0c0a-799e-52e5",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
@@ -1809,7 +1809,7 @@
         "infoLinks": [
           {
             "name": "Repel Ambushers",
-            "id": "dcd8-464d-6560-e610",
+            "id": "de49-4d39-ce3f-fd8a",
             "hidden": false,
             "targetId": "ddca-40aa-1742-0c23",
             "type": "profile"
@@ -1825,7 +1825,7 @@
         "infoLinks": [
           {
             "name": "Strider",
-            "id": "48bb-84cc-b7b3-3344",
+            "id": "ffd6-d89e-766a-040e",
             "hidden": false,
             "targetId": "JSKVyurtWIyW",
             "type": "profile"
@@ -1841,7 +1841,7 @@
         "infoLinks": [
           {
             "name": "Fearless",
-            "id": "3db2-61d1-0180-29b0",
+            "id": "d20c-8739-37d2-4e7d",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
@@ -1857,7 +1857,7 @@
         "infoLinks": [
           {
             "name": "Unpredictable Fighter",
-            "id": "a9b4-1f08-4c4f-1746",
+            "id": "ca66-e176-daaf-3f53",
             "hidden": false,
             "targetId": "3c56-1e99-8606-9686",
             "type": "profile"
@@ -1873,14 +1873,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "bfa6-c0f5-4807-a5c4",
+            "id": "791b-d25d-f5cb-0630",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Fearless",
-            "id": "05e3-923a-a0ef-1cc3",
+            "id": "1c18-9e57-bca8-fd78",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
@@ -1896,14 +1896,14 @@
         "infoLinks": [
           {
             "name": "Bounding",
-            "id": "2bec-aeb3-b7af-e78f",
+            "id": "1554-17dd-7594-12cd",
             "hidden": false,
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
           },
           {
             "name": "Furious",
-            "id": "a6f7-d890-c1e4-0bef",
+            "id": "33e1-6056-9c1c-c6c0",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -1919,7 +1919,7 @@
         "infoLinks": [
           {
             "name": "Furious",
-            "id": "b22c-4f0c-3d49-9f84",
+            "id": "a9ed-5ce7-4209-241d",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -1935,7 +1935,7 @@
         "infoLinks": [
           {
             "name": "Heavy Impact (4)",
-            "id": "12fe-c183-4f67-0471",
+            "id": "dda1-56b8-8523-b841",
             "hidden": false,
             "targetId": "b6d9-0487-7931-f0f1",
             "type": "profile"
@@ -1951,7 +1951,7 @@
         "infoLinks": [
           {
             "name": "Surprise Attack (1)",
-            "id": "6c22-d40d-4e6c-05ca",
+            "id": "edf3-ec11-2d9e-696d",
             "hidden": false,
             "targetId": "0328-eca2-f0a9-570b",
             "type": "profile"
@@ -1967,7 +1967,7 @@
         "infoLinks": [
           {
             "name": "Takedown Strike (1)",
-            "id": "20cf-6ad0-029e-64a2",
+            "id": "c9b5-e79e-d66e-1ef7",
             "hidden": false,
             "targetId": "02f3-ae11-09c8-cf04",
             "type": "profile"
@@ -1983,7 +1983,7 @@
         "infoLinks": [
           {
             "name": "Precision Fighter Buff",
-            "id": "fa31-a202-f831-b4c2",
+            "id": "50c9-81c1-6e32-b101",
             "hidden": false,
             "targetId": "7ec7-c259-e32a-300f",
             "type": "profile"
@@ -1999,14 +1999,14 @@
         "infoLinks": [
           {
             "name": "Rapid Charge Aura",
-            "id": "16ab-7976-d451-5a2f",
+            "id": "890a-4394-d85a-f766",
             "hidden": false,
             "targetId": "cf81-eb9c-7ed7-d3cb",
             "type": "profile"
           },
           {
             "name": "Rapid Charge",
-            "id": "ca64-50f9-8bd5-f466",
+            "id": "c301-ba38-c923-c486",
             "hidden": false,
             "targetId": "f28e-3205-7c74-bfa5",
             "type": "profile"
@@ -2022,14 +2022,14 @@
         "infoLinks": [
           {
             "name": "Quick Shot Aura",
-            "id": "c796-014b-2c3b-4122",
+            "id": "79f9-a414-5d5f-b9ab",
             "hidden": false,
             "targetId": "8c8f-fede-aadd-5b7f",
             "type": "profile"
           },
           {
             "name": "Quick Shot",
-            "id": "ccbf-603e-ada7-1cdb",
+            "id": "5e46-d7a2-7933-1807",
             "hidden": false,
             "targetId": "dd07-de12-37c7-a831",
             "type": "profile"
@@ -2045,14 +2045,14 @@
         "infoLinks": [
           {
             "name": "Melee Evasion Aura",
-            "id": "506f-3457-5f42-e0ff",
+            "id": "f60a-06bb-3aa5-58c6",
             "hidden": false,
             "targetId": "fOIa9S1t0q7S",
             "type": "profile"
           },
           {
             "name": "Melee Evasion",
-            "id": "83c9-f960-7ea8-3277",
+            "id": "83b1-61c1-14b3-dd38",
             "hidden": false,
             "targetId": "EgdF_3MSddXR",
             "type": "profile"
@@ -2068,14 +2068,14 @@
         "infoLinks": [
           {
             "name": "Thrust in Melee Aura",
-            "id": "6775-6ae8-30f7-da06",
+            "id": "9b4b-a004-51e8-fde6",
             "hidden": false,
             "targetId": "0f42-b266-c58e-57e4",
             "type": "profile"
           },
           {
             "name": "Thrust in Melee",
-            "id": "4a16-89c3-7639-db6e",
+            "id": "32dd-a9f2-3c12-a626",
             "hidden": false,
             "targetId": "08d3-75cf-b4df-a79e",
             "type": "profile"
@@ -2091,7 +2091,7 @@
         "infoLinks": [
           {
             "name": "Instinctive",
-            "id": "584e-1b05-9016-ea46",
+            "id": "2d9e-1565-c6fa-4f9c",
             "hidden": false,
             "targetId": "r0MEI7V18zNs",
             "type": "profile"
@@ -2107,14 +2107,14 @@
         "infoLinks": [
           {
             "name": "Enhanced Mischievous Aura",
-            "id": "cc3c-ffb3-3426-0972",
+            "id": "6962-737a-7a70-6d8e",
             "hidden": false,
             "targetId": "8432-8a71-df4c-9ba3",
             "type": "profile"
           },
           {
             "name": "Enhanced Mischievous",
-            "id": "7508-3644-4d50-c575",
+            "id": "375b-f923-c952-093a",
             "hidden": false,
             "targetId": "37c0-5bd7-e016-42d2",
             "type": "profile"
@@ -2138,7 +2138,7 @@
         "infoLinks": [
           {
             "name": "Piercing Fighting Mark",
-            "id": "47d5-bb66-c748-9964",
+            "id": "97c2-31ba-fb04-50ce",
             "hidden": false,
             "targetId": "8261-b5d6-67c3-17b1",
             "type": "profile"
@@ -2154,7 +2154,7 @@
         "infoLinks": [
           {
             "name": "Furious",
-            "id": "6824-5674-3977-1b26",
+            "id": "3128-c45a-ad03-ffd2",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -2170,7 +2170,7 @@
         "infoLinks": [
           {
             "name": "Regeneration",
-            "id": "2ada-83da-79b0-d68c",
+            "id": "4e04-3d47-c207-50be",
             "hidden": false,
             "targetId": "8KujvrTG8k9p",
             "type": "profile"
@@ -2186,14 +2186,14 @@
         "infoLinks": [
           {
             "name": "Bounding",
-            "id": "8cfc-390e-7ed5-efb8",
+            "id": "115f-8399-0487-b2a1",
             "hidden": false,
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
           },
           {
             "name": "Vanguard",
-            "id": "c3de-e939-2b3a-6769",
+            "id": "cf01-38bc-6bc3-1449",
             "hidden": false,
             "targetId": "ead9-4c4a-cfae-964e",
             "type": "profile"
@@ -2209,14 +2209,14 @@
         "infoLinks": [
           {
             "name": "Fearless",
-            "id": "8a9d-b902-a944-57f6",
+            "id": "66a9-ebcd-dea5-e72b",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
           },
           {
             "name": "Spell Resistance",
-            "id": "5be5-26f1-2c67-498d",
+            "id": "6a08-4242-0550-cd48",
             "hidden": false,
             "targetId": "6496-56bd-6e9e-4678",
             "type": "profile"
@@ -2232,14 +2232,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "51db-dc08-1482-b57f",
+            "id": "bf46-0bd8-05a6-8c45",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "75fc-aeb6-a591-4073",
+            "id": "4515-eab1-9b71-ef48",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -2255,7 +2255,7 @@
         "infoLinks": [
           {
             "name": "Caster (1)",
-            "id": "b53c-64e3-7725-e72e",
+            "id": "17cb-9c0d-2024-aec5",
             "hidden": false,
             "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
@@ -2271,14 +2271,14 @@
         "infoLinks": [
           {
             "name": "Enhanced Highborn Aura",
-            "id": "953e-853d-14e6-0d26",
+            "id": "a6e2-95b6-7f24-e91f",
             "hidden": false,
             "targetId": "UVyi54SgbOoz",
             "type": "profile"
           },
           {
             "name": "Enhanced Highborn",
-            "id": "9537-c60f-0cfb-2eb5",
+            "id": "9903-10ac-cbdb-af74",
             "hidden": false,
             "targetId": "6Nn0oPQN3TZc",
             "type": "profile"
@@ -2294,14 +2294,14 @@
         "infoLinks": [
           {
             "name": "Shielded Aura",
-            "id": "4e2c-1172-df6d-873b",
+            "id": "2b09-281e-408d-4c7c",
             "hidden": false,
             "targetId": "f88a-fb9d-de4e-40b4",
             "type": "profile"
           },
           {
             "name": "Shielded",
-            "id": "d518-72ec-655a-b463",
+            "id": "5dda-062c-2200-870f",
             "hidden": false,
             "targetId": "wsqfB0fq69eG",
             "type": "profile"
@@ -2317,14 +2317,14 @@
         "infoLinks": [
           {
             "name": "Shred in Melee Aura",
-            "id": "58b2-97ef-2254-6421",
+            "id": "8b8b-877e-1d9c-ad27",
             "hidden": false,
             "targetId": "muH3OhuC6eK4",
             "type": "profile"
           },
           {
             "name": "Shred in Melee",
-            "id": "5398-3f16-0866-38b5",
+            "id": "8ed8-b9c1-ad41-2368",
             "hidden": false,
             "targetId": "d95e-fe67-ad8a-ed0e",
             "type": "profile"
@@ -2340,7 +2340,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "9021-c551-bc37-37c9",
+            "id": "0101-af30-730a-65a7",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -2356,14 +2356,14 @@
         "infoLinks": [
           {
             "name": "Relentless Aura",
-            "id": "45a8-bfd5-bcdc-3d02",
+            "id": "e874-d80b-4cc4-c124",
             "hidden": false,
             "targetId": "75e0-b9e6-b71d-52fa",
             "type": "profile"
           },
           {
             "name": "Relentless",
-            "id": "e8b0-38de-0ca0-eb0e",
+            "id": "7c66-b5d5-47e0-1c40",
             "hidden": false,
             "targetId": "H9E9PIWpGRdw",
             "type": "profile"
@@ -2379,7 +2379,7 @@
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "4ad7-5383-d56e-12b8",
+            "id": "c828-0d4f-a6dc-a7f4",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -2395,7 +2395,7 @@
         "infoLinks": [
           {
             "name": "Piercing Tag (2)",
-            "id": "41f6-a9a6-427a-4b98",
+            "id": "88a8-72ef-f375-0ad9",
             "hidden": false,
             "targetId": "2974-656f-a031-b521",
             "type": "profile"
@@ -2411,7 +2411,7 @@
         "infoLinks": [
           {
             "name": "Spell Conduit",
-            "id": "b729-0730-60c2-69a2",
+            "id": "df4f-ee3b-d2ea-0719",
             "hidden": false,
             "targetId": "a1d8-5014-270b-977a",
             "type": "profile"
@@ -2427,14 +2427,14 @@
         "infoLinks": [
           {
             "name": "Fearless Aura",
-            "id": "9640-300a-5bf2-b3ab",
+            "id": "52bf-b69d-1bdc-1a77",
             "hidden": false,
             "targetId": "fa71-59fc-e923-167d",
             "type": "profile"
           },
           {
             "name": "Fearless",
-            "id": "8898-819d-fe74-8817",
+            "id": "52c2-150d-2b4a-38b7",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
@@ -2450,14 +2450,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "9bf9-6446-e268-fbd6",
+            "id": "d62e-06dd-6310-dcc6",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "82c2-3b32-9b52-7311",
+            "id": "9e15-aa19-7c55-f7fd",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -2473,14 +2473,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "89cf-feef-902d-37b4",
+            "id": "818f-6e4c-b0a6-634d",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "d1ac-60ec-a832-1da6",
+            "id": "b185-f1e3-9460-6736",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -2496,7 +2496,7 @@
         "infoLinks": [
           {
             "name": "Precision Shooting Mark",
-            "id": "aad9-8d8b-779b-b4fe",
+            "id": "c6d6-9754-8dd6-186b",
             "hidden": false,
             "targetId": "d7f5-68d6-59a7-a474",
             "type": "profile"
@@ -2512,7 +2512,7 @@
         "infoLinks": [
           {
             "name": "Hit & Run",
-            "id": "1b79-51e5-ddfc-589f",
+            "id": "d055-59cd-3faa-54a1",
             "hidden": false,
             "targetId": "fa34-391f-76f1-3990",
             "type": "profile"
@@ -2528,7 +2528,7 @@
         "infoLinks": [
           {
             "name": "Slayer",
-            "id": "9894-8a39-d29b-56a8",
+            "id": "d334-9ab1-ebf2-db57",
             "hidden": false,
             "targetId": "6537-eda1-0595-9aff",
             "type": "profile"
@@ -2544,7 +2544,7 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "6f72-624b-20f0-809c",
+            "id": "3987-17a8-f310-a92f",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
@@ -2560,7 +2560,7 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "9e58-1db5-eed2-4d61",
+            "id": "c7ef-d1bf-e171-aa74",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
@@ -2576,7 +2576,7 @@
         "infoLinks": [
           {
             "name": "Ambush",
-            "id": "8a72-ffcd-bd2b-3731",
+            "id": "ed0c-85a9-4686-224d",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
@@ -2592,7 +2592,7 @@
         "infoLinks": [
           {
             "name": "Vanguard",
-            "id": "1fbf-6725-b32a-2cdd",
+            "id": "e0da-19ed-2649-5575",
             "hidden": false,
             "targetId": "ead9-4c4a-cfae-964e",
             "type": "profile"
@@ -2608,14 +2608,14 @@
         "infoLinks": [
           {
             "name": "Fortified Aura",
-            "id": "aee6-b80e-3896-9e77",
+            "id": "77ab-8eba-830b-48d8",
             "hidden": false,
             "targetId": "B-9jnnFp54f9",
             "type": "profile"
           },
           {
             "name": "Fortified",
-            "id": "4211-c119-5998-89f3",
+            "id": "c57e-a017-394d-12da",
             "hidden": false,
             "targetId": "IyLY1212wacW",
             "type": "profile"
@@ -2631,7 +2631,7 @@
         "infoLinks": [
           {
             "name": "Fortified",
-            "id": "1fda-128a-d324-bf4c",
+            "id": "20dc-61dc-361f-381c",
             "hidden": false,
             "targetId": "IyLY1212wacW",
             "type": "profile"
@@ -2647,7 +2647,7 @@
         "infoLinks": [
           {
             "name": "Flying",
-            "id": "6c62-98e5-cb2f-808a",
+            "id": "fbeb-c263-d786-daee",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
@@ -2663,14 +2663,14 @@
         "infoLinks": [
           {
             "name": "Ambush",
-            "id": "2625-064e-911a-59be",
+            "id": "eace-3fe1-eb68-d3ea",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
           },
           {
             "name": "Bane in Melee",
-            "id": "0aaf-0d5b-0e66-5724",
+            "id": "f902-646c-a1e2-29c7",
             "hidden": false,
             "targetId": "7d9yvTiP6UR5",
             "type": "profile"
@@ -2686,7 +2686,7 @@
         "infoLinks": [
           {
             "name": "Surprise Attack (8)",
-            "id": "14fa-bb66-1eeb-116b",
+            "id": "5d5a-7935-bbe1-bc17",
             "hidden": false,
             "targetId": "5e81-26c8-c520-ebdb",
             "type": "profile"
@@ -2702,14 +2702,14 @@
         "infoLinks": [
           {
             "name": "Bane in Melee Aura",
-            "id": "50a8-8d68-601c-4e60",
+            "id": "63be-08f0-7060-8ea9",
             "hidden": false,
             "targetId": "XoDRL2xVEnVf",
             "type": "profile"
           },
           {
             "name": "Bane in Melee",
-            "id": "17b1-9a3c-cbe2-bc1c",
+            "id": "fdb3-af7a-f1ce-336d",
             "hidden": false,
             "targetId": "7d9yvTiP6UR5",
             "type": "profile"
@@ -2725,14 +2725,14 @@
         "infoLinks": [
           {
             "name": "Indirect when Shooting Aura",
-            "id": "f843-a59a-8ce7-4122",
+            "id": "72eb-0a5d-edf7-a5f2",
             "hidden": false,
             "targetId": "3RJ8ZvQphXk5",
             "type": "profile"
           },
           {
             "name": "Indirect when Shooting",
-            "id": "3021-5ead-b3b2-59d3",
+            "id": "04a9-5d5d-f68a-b12f",
             "hidden": false,
             "targetId": "f774-df9d-f4fb-293d",
             "type": "profile"
@@ -2748,14 +2748,14 @@
         "infoLinks": [
           {
             "name": "Spell Resistance Aura",
-            "id": "f277-69fc-b3f2-f1d6",
+            "id": "4f67-563a-0237-cbfd",
             "hidden": false,
             "targetId": "b7V48Z1W-EfP",
             "type": "profile"
           },
           {
             "name": "Spell Resistance",
-            "id": "4d8c-a414-447f-6a0e",
+            "id": "d032-5491-1f61-aa72",
             "hidden": false,
             "targetId": "6496-56bd-6e9e-4678",
             "type": "profile"
@@ -2771,14 +2771,14 @@
         "infoLinks": [
           {
             "name": "Scout Aura",
-            "id": "6c6b-ea72-1e26-5947",
+            "id": "2ef1-794e-af16-6f77",
             "hidden": false,
             "targetId": "4499-acb8-9659-0303",
             "type": "profile"
           },
           {
             "name": "Scout",
-            "id": "0776-f31e-3fb6-1a6d",
+            "id": "f044-cdb2-3217-0a65",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -2794,7 +2794,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "efd9-1ad6-90fd-fe87",
+            "id": "fc20-9851-7d10-cb21",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -2810,7 +2810,7 @@
         "infoLinks": [
           {
             "name": "Mend",
-            "id": "417e-95d0-e87c-19e8",
+            "id": "d6d5-b6f7-38d3-446b",
             "hidden": false,
             "targetId": "mETdyZ__yMVj",
             "type": "profile"
@@ -2826,7 +2826,7 @@
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "3d3b-7a9f-39a1-139d",
+            "id": "b102-2f42-8214-40cb",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -2842,14 +2842,14 @@
         "infoLinks": [
           {
             "name": "Enhanced Royal Legion Aura",
-            "id": "904e-8d1a-24e4-7701",
+            "id": "ae95-3120-e138-3eca",
             "hidden": false,
             "targetId": "6uuhxngLr8N7",
             "type": "profile"
           },
           {
             "name": "Enhanced Royal Legion",
-            "id": "c691-5b2a-197b-f4c1",
+            "id": "0954-0de4-bb29-52d6",
             "hidden": false,
             "targetId": "YI4Qxaiu6pAu",
             "type": "profile"
@@ -2865,14 +2865,14 @@
         "infoLinks": [
           {
             "name": "No Retreat Aura",
-            "id": "8b4d-5905-89a7-1ec6",
+            "id": "c118-f589-58fa-1240",
             "hidden": false,
             "targetId": "QMU04E_1bAVC",
             "type": "profile"
           },
           {
             "name": "No Retreat",
-            "id": "c23b-725b-1366-73f9",
+            "id": "8c05-798e-b730-1f80",
             "hidden": false,
             "targetId": "f9b4-8c96-4b21-dc84",
             "type": "profile"
@@ -2888,7 +2888,7 @@
         "infoLinks": [
           {
             "name": "Piercing Spotter",
-            "id": "dead-4f7e-722a-93c9",
+            "id": "858e-576b-580c-01bf",
             "hidden": false,
             "targetId": "vbYCQfF82BLa",
             "type": "profile"
@@ -2904,7 +2904,7 @@
         "infoLinks": [
           {
             "name": "Difficult Terrain Debuff",
-            "id": "a4f8-7102-8933-556d",
+            "id": "8f03-0b56-40c6-5830",
             "hidden": false,
             "targetId": "iyJMsYhQe6pm",
             "type": "profile"
@@ -2920,14 +2920,14 @@
         "infoLinks": [
           {
             "name": "Fortified Aura",
-            "id": "a40e-3fdf-bb83-a4ed",
+            "id": "3d08-eda7-086f-253d",
             "hidden": false,
             "targetId": "B-9jnnFp54f9",
             "type": "profile"
           },
           {
             "name": "Fortified",
-            "id": "32b5-f433-296a-9b87",
+            "id": "e6e9-cd8a-5750-7ca8",
             "hidden": false,
             "targetId": "IyLY1212wacW",
             "type": "profile"
@@ -2943,7 +2943,7 @@
         "infoLinks": [
           {
             "name": "Impact (3)",
-            "id": "9557-46e7-d476-2884",
+            "id": "a535-90eb-6d05-82af",
             "hidden": false,
             "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
@@ -2959,7 +2959,7 @@
         "infoLinks": [
           {
             "name": "Protection Feat",
-            "id": "7a10-b100-b090-d164",
+            "id": "1ccf-40ed-78f3-b123",
             "hidden": false,
             "targetId": "TU7fkKrcAvop",
             "type": "profile"
@@ -2975,14 +2975,14 @@
         "infoLinks": [
           {
             "name": "Caster (1)",
-            "id": "8f35-e453-bf70-8562",
+            "id": "438c-5633-6fb2-475d",
             "hidden": false,
             "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "db29-fcc2-a4e7-8d72",
+            "id": "5964-73c7-f3b2-8e71",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -2998,21 +2998,21 @@
         "infoLinks": [
           {
             "name": "Evasive",
-            "id": "d38f-d9af-0ef2-101b",
+            "id": "a70c-9c14-910d-d931",
             "hidden": false,
             "targetId": "O_sf2rsHA7rD",
             "type": "profile"
           },
           {
             "name": "Good Shot",
-            "id": "8e43-6ba8-9d0f-6b42",
+            "id": "1904-173c-856a-ae40",
             "hidden": false,
             "targetId": "bjt7_iCtmOK7",
             "type": "profile"
           },
           {
             "name": "Scout",
-            "id": "50eb-fb76-1176-1e05",
+            "id": "e31d-22e0-3bb2-bc90",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -3028,7 +3028,7 @@
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "4152-810a-0524-772e",
+            "id": "14a2-b331-2e1f-c938",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -3044,7 +3044,7 @@
         "infoLinks": [
           {
             "name": "Relentless",
-            "id": "b672-3136-c56c-4d4a",
+            "id": "88a1-a5c1-4e4e-fbaa",
             "hidden": false,
             "targetId": "H9E9PIWpGRdw",
             "type": "profile"
@@ -3060,7 +3060,7 @@
         "infoLinks": [
           {
             "name": "Shred Mark",
-            "id": "6d9e-f216-9cb5-5c7b",
+            "id": "6c6a-f68d-676f-8caa",
             "hidden": false,
             "targetId": "WtjO7i-CTM1B",
             "type": "profile"
@@ -3076,7 +3076,7 @@
         "infoLinks": [
           {
             "name": "Enhanced Primal Buff",
-            "id": "0ce9-6f03-4c12-0f8f",
+            "id": "44e2-ab14-8931-bff2",
             "hidden": false,
             "targetId": "0B7GlGWBl7FF",
             "type": "profile"
@@ -3092,7 +3092,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "b400-f65e-ff1a-6d4f",
+            "id": "a80f-ef6e-47ba-2e31",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -3108,7 +3108,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "6ce4-0170-382b-269f",
+            "id": "ec31-84ba-f648-d2b7",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -3124,7 +3124,7 @@
         "infoLinks": [
           {
             "name": "Heavy Impact (3)",
-            "id": "8c77-1de3-3dc2-6c98",
+            "id": "1586-8ae3-96bc-60f9",
             "hidden": false,
             "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
@@ -3140,7 +3140,7 @@
         "infoLinks": [
           {
             "name": "Spawn (Snake Swarms [3])",
-            "id": "616a-5195-f99d-1c15",
+            "id": "5897-1c65-5fc7-f5b4",
             "hidden": false,
             "targetId": "538b-d51d-4caf-91ce",
             "type": "profile"
@@ -3156,14 +3156,14 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "1901-f993-2a4b-49a2",
+            "id": "6ca0-5a24-1bbd-d47f",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "1fa2-17aa-7cc1-b11d",
+            "id": "7297-a23b-eb27-6658",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
@@ -3179,7 +3179,7 @@
         "infoLinks": [
           {
             "name": "Tough (+6)",
-            "id": "ee1b-dde5-89a9-4ae7",
+            "id": "aec6-0aae-dbcd-e5cf",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -3195,14 +3195,14 @@
         "infoLinks": [
           {
             "name": "Tough (+6)",
-            "id": "602b-2b31-a01d-80f7",
+            "id": "7075-2c9b-57eb-5c56",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
           },
           {
             "name": "Transport (21)",
-            "id": "0d07-6616-4689-354f",
+            "id": "e4eb-ba18-f382-7199",
             "hidden": false,
             "targetId": "f47c-f154-0370-7e7f",
             "type": "profile"
@@ -3218,7 +3218,7 @@
         "infoLinks": [
           {
             "name": "Precision Target (1)",
-            "id": "e604-a81e-29a9-be9d",
+            "id": "453a-0bdc-fce1-0d18",
             "hidden": false,
             "targetId": "4aab-cdc0-1fa5-8d50",
             "type": "profile"
@@ -3234,14 +3234,14 @@
         "infoLinks": [
           {
             "name": "Hit & Run Shooter Aura",
-            "id": "2eb7-41ed-0c37-3fae",
+            "id": "1f1a-8603-fc3d-55f3",
             "hidden": false,
             "targetId": "rVZfbTlIyt7L",
             "type": "profile"
           },
           {
             "name": "Hit & Run Shooter",
-            "id": "e025-1aa0-f52d-614a",
+            "id": "d524-cdb3-baaa-e7ff",
             "hidden": false,
             "targetId": "rkGri9GAybaZ",
             "type": "profile"
@@ -3257,7 +3257,7 @@
         "infoLinks": [
           {
             "name": "Enhanced Primal Buff",
-            "id": "c72a-33ca-4d95-5d26",
+            "id": "a850-2d55-6b4b-d5c5",
             "hidden": false,
             "targetId": "0B7GlGWBl7FF",
             "type": "profile"
@@ -3273,14 +3273,14 @@
         "infoLinks": [
           {
             "name": "Counter in Melee Aura",
-            "id": "2135-4f4c-b810-eb29",
+            "id": "04b2-bdc3-51f1-2289",
             "hidden": false,
             "targetId": "Aw2kbPkBywee",
             "type": "profile"
           },
           {
             "name": "Counter in Melee",
-            "id": "e5e6-bc6f-4d44-880b",
+            "id": "e373-7b31-8211-3879",
             "hidden": false,
             "targetId": "bec7-98e3-e7e7-6a88",
             "type": "profile"
@@ -3296,14 +3296,14 @@
         "infoLinks": [
           {
             "name": "Rending in Melee Aura",
-            "id": "1c96-220c-23fa-5894",
+            "id": "0be6-b8f9-d0a3-d9d8",
             "hidden": false,
             "targetId": "-05w6vRgH2k9",
             "type": "profile"
           },
           {
             "name": "Rending in Melee",
-            "id": "4068-5e17-590f-3b9c",
+            "id": "eff3-be5b-fe85-25e3",
             "hidden": false,
             "targetId": "1eda-3a64-9178-344a",
             "type": "profile"
@@ -3319,14 +3319,14 @@
         "infoLinks": [
           {
             "name": "Rapid Charge Aura",
-            "id": "6f1f-0806-8d42-b248",
+            "id": "20ef-9f68-6f69-391a",
             "hidden": false,
             "targetId": "cf81-eb9c-7ed7-d3cb",
             "type": "profile"
           },
           {
             "name": "Rapid Charge",
-            "id": "7a02-5bd4-656e-8660",
+            "id": "e070-b8ce-5fa5-5aa0",
             "hidden": false,
             "targetId": "f28e-3205-7c74-bfa5",
             "type": "profile"
@@ -3342,7 +3342,7 @@
         "infoLinks": [
           {
             "name": "Caster (1)",
-            "id": "95e6-cd3e-87fd-69a7",
+            "id": "344e-563a-22cd-6c76",
             "hidden": false,
             "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
@@ -3358,7 +3358,7 @@
         "infoLinks": [
           {
             "name": "Enhanced Primal Buff",
-            "id": "96ab-4c30-79fc-0092",
+            "id": "bba8-25f7-c767-a5f5",
             "hidden": false,
             "targetId": "0B7GlGWBl7FF",
             "type": "profile"
@@ -3374,7 +3374,7 @@
         "infoLinks": [
           {
             "name": "Vanguard",
-            "id": "86da-7ed0-302f-f597",
+            "id": "a28f-db0c-4dfa-0084",
             "hidden": false,
             "targetId": "ead9-4c4a-cfae-964e",
             "type": "profile"
@@ -3390,7 +3390,7 @@
         "infoLinks": [
           {
             "name": "Unpredictable Fighter",
-            "id": "3c37-d00d-ef9b-f82f",
+            "id": "5671-05de-6c68-91f8",
             "hidden": false,
             "targetId": "3c56-1e99-8606-9686",
             "type": "profile"
@@ -3406,14 +3406,14 @@
         "infoLinks": [
           {
             "name": "Versatile Warrior Aura",
-            "id": "8673-6c84-41e4-2c7a",
+            "id": "62a1-1d95-4fdb-0b89",
             "hidden": false,
             "targetId": "ymrWMYEn2noy",
             "type": "profile"
           },
           {
             "name": "Versatile Warrior",
-            "id": "e7e8-e0ab-a01c-e873",
+            "id": "038c-614c-edbf-8555",
             "hidden": false,
             "targetId": "9Te72f48wJyw",
             "type": "profile"
@@ -3429,14 +3429,14 @@
         "infoLinks": [
           {
             "name": "Regeneration Aura",
-            "id": "e874-79a2-9a7e-000a",
+            "id": "c6c3-2155-a1b2-5251",
             "hidden": false,
             "targetId": "V3YzPPkZm8at",
             "type": "profile"
           },
           {
             "name": "Regeneration",
-            "id": "500e-7ec5-375b-8943",
+            "id": "4600-155c-1592-35a1",
             "hidden": false,
             "targetId": "8KujvrTG8k9p",
             "type": "profile"
@@ -3452,7 +3452,7 @@
         "infoLinks": [
           {
             "name": "Takedown when Shooting",
-            "id": "1e9d-d57b-7a6d-1de6",
+            "id": "b535-26a4-8ea8-b3a1",
             "hidden": false,
             "targetId": "_kR6P-_VVPhy",
             "type": "profile"
@@ -3468,7 +3468,7 @@
         "infoLinks": [
           {
             "name": "Precision Spotter",
-            "id": "007a-20ed-61b5-7911",
+            "id": "6804-cf97-1e17-d23a",
             "hidden": false,
             "targetId": "lOJdfdPgbhdT",
             "type": "profile"
@@ -3484,7 +3484,7 @@
         "infoLinks": [
           {
             "name": "Spawn (Snake Swarms [3])",
-            "id": "04c0-fca0-42f7-fc29",
+            "id": "20d7-0bec-d06c-b15b",
             "hidden": false,
             "targetId": "538b-d51d-4caf-91ce",
             "type": "profile"
@@ -3500,7 +3500,7 @@
         "infoLinks": [
           {
             "name": "Repel Ambushers",
-            "id": "55ae-0fd5-ff92-b90c",
+            "id": "4a33-0469-cc79-f17d",
             "hidden": false,
             "targetId": "ddca-40aa-1742-0c23",
             "type": "profile"
@@ -3516,14 +3516,14 @@
         "infoLinks": [
           {
             "name": "Ambush",
-            "id": "acaf-0a03-1052-0563",
+            "id": "58f4-5577-42f6-0eec",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "5c99-bf88-36fc-381f",
+            "id": "4516-2987-4b25-165f",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
@@ -3539,7 +3539,7 @@
         "infoLinks": [
           {
             "name": "Casting Buff",
-            "id": "2b65-b2ad-0092-0e84",
+            "id": "ac5d-151c-8cab-7965",
             "hidden": false,
             "targetId": "8882-5fca-aa9d-c38d",
             "type": "profile"
@@ -3555,7 +3555,7 @@
         "infoLinks": [
           {
             "name": "Spell Resistance",
-            "id": "26f0-24cd-fca5-3e9f",
+            "id": "2023-6cd9-8d2c-6ae8",
             "hidden": false,
             "targetId": "6496-56bd-6e9e-4678",
             "type": "profile"
@@ -3571,7 +3571,7 @@
         "infoLinks": [
           {
             "name": "Spawn (Stitched Zombies [10])",
-            "id": "c158-d814-5d82-98d6",
+            "id": "dd2d-b097-27f8-71f7",
             "hidden": false,
             "targetId": "cd62-4c0b-88c3-c290",
             "type": "profile"
@@ -3587,7 +3587,7 @@
         "infoLinks": [
           {
             "name": "Repel Ambushers",
-            "id": "25f4-f807-ac2b-2106",
+            "id": "c420-4db3-6c33-4019",
             "hidden": false,
             "targetId": "ddca-40aa-1742-0c23",
             "type": "profile"
@@ -3603,7 +3603,7 @@
         "infoLinks": [
           {
             "name": "Enhanced Cursed Undead Buff",
-            "id": "c0f0-59d7-e4c3-a836",
+            "id": "8594-d384-c17e-8d12",
             "hidden": false,
             "targetId": "8189-c80d-2e5e-d887",
             "type": "profile"
@@ -3619,14 +3619,14 @@
         "infoLinks": [
           {
             "name": "Stealth Aura",
-            "id": "21d3-0eaf-e260-98db",
+            "id": "6faa-41bb-9dd8-9a82",
             "hidden": false,
             "targetId": "1759-b201-d09b-6f13",
             "type": "profile"
           },
           {
             "name": "Stealth",
-            "id": "8a5c-691b-aa1b-d569",
+            "id": "51fe-7e66-bec0-7322",
             "hidden": false,
             "targetId": "9jyvRoBODD-O",
             "type": "profile"
@@ -3642,14 +3642,14 @@
         "infoLinks": [
           {
             "name": "Shred in Melee Aura",
-            "id": "c2bd-e414-dec7-9380",
+            "id": "f2c2-cbb5-21b6-2dc5",
             "hidden": false,
             "targetId": "muH3OhuC6eK4",
             "type": "profile"
           },
           {
             "name": "Shred in Melee",
-            "id": "a3c2-f7c8-4fe4-f9c0",
+            "id": "0d94-9cc8-76de-0172",
             "hidden": false,
             "targetId": "d95e-fe67-ad8a-ed0e",
             "type": "profile"
@@ -3665,14 +3665,14 @@
         "infoLinks": [
           {
             "name": "No Retreat Aura",
-            "id": "6379-a3ff-fdee-07d4",
+            "id": "9a10-07c4-cafd-6eec",
             "hidden": false,
             "targetId": "QMU04E_1bAVC",
             "type": "profile"
           },
           {
             "name": "No Retreat",
-            "id": "8144-cc12-1b1c-bdf7",
+            "id": "f0e4-cd1b-1d41-bcff",
             "hidden": false,
             "targetId": "f9b4-8c96-4b21-dc84",
             "type": "profile"
@@ -3688,14 +3688,14 @@
         "infoLinks": [
           {
             "name": "Scout Aura",
-            "id": "e431-a342-d147-1684",
+            "id": "bb34-718f-e525-17f7",
             "hidden": false,
             "targetId": "4499-acb8-9659-0303",
             "type": "profile"
           },
           {
             "name": "Scout",
-            "id": "78ac-e3f5-687d-c429",
+            "id": "de1d-609f-973a-8cc2",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -3711,7 +3711,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "4382-c8c2-e9cc-f7f2",
+            "id": "cca6-a9f6-51c0-0557",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -3727,7 +3727,7 @@
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "2e46-a0c8-afff-2f7c",
+            "id": "bdaf-7599-6dcc-7ee8",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -3743,7 +3743,7 @@
         "infoLinks": [
           {
             "name": "Mind Control",
-            "id": "3379-f8fe-68b2-7542",
+            "id": "5f9d-6fc3-854a-eec0",
             "hidden": false,
             "targetId": "0326-a8f6-f2ea-f091",
             "type": "profile"
@@ -3759,7 +3759,7 @@
         "infoLinks": [
           {
             "name": "Mind Control",
-            "id": "0076-9230-5916-ca4e",
+            "id": "7cb4-5e23-51ca-2515",
             "hidden": false,
             "targetId": "0326-a8f6-f2ea-f091",
             "type": "profile"
@@ -3775,7 +3775,7 @@
         "infoLinks": [
           {
             "name": "Infiltrate",
-            "id": "06c5-c286-46f6-fc7b",
+            "id": "8056-3f57-6db7-662c",
             "hidden": false,
             "targetId": "1f4c-bd2e-709c-56b6",
             "type": "profile"
@@ -3791,7 +3791,7 @@
         "infoLinks": [
           {
             "name": "Enhanced Cursed Undead Buff",
-            "id": "b357-5110-5275-0012",
+            "id": "0023-73af-f334-7528",
             "hidden": false,
             "targetId": "8189-c80d-2e5e-d887",
             "type": "profile"
@@ -3807,14 +3807,14 @@
         "infoLinks": [
           {
             "name": "Piercing Marksman Aura",
-            "id": "da95-3a8a-ee08-93fc",
+            "id": "11f3-0b9a-58d3-12ad",
             "hidden": false,
             "targetId": "317f-63d9-772b-1b50",
             "type": "profile"
           },
           {
             "name": "Piercing Marksman",
-            "id": "9f84-a88b-4127-9d30",
+            "id": "79d0-d4cb-5671-0e42",
             "hidden": false,
             "targetId": "d5c0-f09d-bdf0-cc00",
             "type": "profile"
@@ -3830,14 +3830,14 @@
         "infoLinks": [
           {
             "name": "Reanimation Aura",
-            "id": "2b2f-c49c-f455-1dc0",
+            "id": "0012-ff39-9cb4-6d6c",
             "hidden": false,
             "targetId": "405c-6527-56ec-9769",
             "type": "profile"
           },
           {
             "name": "Reanimation",
-            "id": "2b1f-f860-f685-8255",
+            "id": "a10b-9aa8-4b3e-6cbe",
             "hidden": false,
             "targetId": "484e-0297-1bdd-88b2",
             "type": "profile"
@@ -3853,14 +3853,14 @@
         "infoLinks": [
           {
             "name": "Scout Aura",
-            "id": "863b-258c-8c5b-5ebf",
+            "id": "5f9e-a046-adf4-7fa2",
             "hidden": false,
             "targetId": "4499-acb8-9659-0303",
             "type": "profile"
           },
           {
             "name": "Scout",
-            "id": "50b8-d723-1680-38d2",
+            "id": "f3ed-eac8-1545-29d3",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -3876,7 +3876,7 @@
         "infoLinks": [
           {
             "name": "Caster (1)",
-            "id": "39b6-1f08-afaa-43d6",
+            "id": "9188-5247-5a81-3851",
             "hidden": false,
             "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
@@ -3892,7 +3892,7 @@
         "infoLinks": [
           {
             "name": "Enhanced Cursed Undead Buff",
-            "id": "da34-d70d-dd15-0aa0",
+            "id": "384a-ed4c-6c42-028d",
             "hidden": false,
             "targetId": "8189-c80d-2e5e-d887",
             "type": "profile"
@@ -3908,14 +3908,14 @@
         "infoLinks": [
           {
             "name": "Shred in Melee Aura",
-            "id": "d249-a657-3864-669d",
+            "id": "eb66-3d8f-2b7e-305c",
             "hidden": false,
             "targetId": "muH3OhuC6eK4",
             "type": "profile"
           },
           {
             "name": "Shred in Melee",
-            "id": "e81e-16b4-92fa-43ae",
+            "id": "6d34-3f33-58c1-e22b",
             "hidden": false,
             "targetId": "d95e-fe67-ad8a-ed0e",
             "type": "profile"
@@ -3931,14 +3931,14 @@
         "infoLinks": [
           {
             "name": "Shred in Melee Aura",
-            "id": "030a-c92e-4f28-44b0",
+            "id": "8ae5-8cc6-9067-1fad",
             "hidden": false,
             "targetId": "muH3OhuC6eK4",
             "type": "profile"
           },
           {
             "name": "Shred in Melee",
-            "id": "60a1-412b-a192-a56b",
+            "id": "252a-eb50-7619-3bba",
             "hidden": false,
             "targetId": "d95e-fe67-ad8a-ed0e",
             "type": "profile"
@@ -3954,14 +3954,14 @@
         "infoLinks": [
           {
             "name": "Scout Aura",
-            "id": "c1cb-be38-60f6-83eb",
+            "id": "706f-eec8-18f2-98e3",
             "hidden": false,
             "targetId": "4499-acb8-9659-0303",
             "type": "profile"
           },
           {
             "name": "Scout",
-            "id": "3857-f174-8a42-5223",
+            "id": "3112-5beb-0837-3121",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -3977,14 +3977,14 @@
         "infoLinks": [
           {
             "name": "Shred in Melee Aura",
-            "id": "8058-d747-99b8-db9a",
+            "id": "4a1b-bac9-c7bd-6c21",
             "hidden": false,
             "targetId": "muH3OhuC6eK4",
             "type": "profile"
           },
           {
             "name": "Shred in Melee",
-            "id": "0abf-2cdf-8c84-4b5c",
+            "id": "47ce-60b9-fc05-fca4",
             "hidden": false,
             "targetId": "d95e-fe67-ad8a-ed0e",
             "type": "profile"
@@ -4000,7 +4000,7 @@
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "33f4-71b3-06a1-0c46",
+            "id": "6a5f-1378-c1a6-3bd5",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -4016,14 +4016,14 @@
         "infoLinks": [
           {
             "name": "Fast Aura",
-            "id": "2a05-828d-9fe5-4240",
+            "id": "084e-84b5-9b5d-4742",
             "hidden": false,
             "targetId": "Q9DOQswzCth8",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "149c-c009-62f3-9f31",
+            "id": "6084-9914-fdc0-042f",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
@@ -4039,14 +4039,14 @@
         "infoLinks": [
           {
             "name": "Ambush Aura",
-            "id": "1a5a-3135-963a-632b",
+            "id": "1252-db05-b12c-7d42",
             "hidden": false,
             "targetId": "b1af-48a7-b5dd-44b6",
             "type": "profile"
           },
           {
             "name": "Ambush",
-            "id": "37ad-9ab0-f092-94c0",
+            "id": "3a37-1a48-69bf-a50a",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
@@ -4062,7 +4062,7 @@
         "infoLinks": [
           {
             "name": "Spawn (Stitched Zombies [10])",
-            "id": "3c5b-7526-296c-5380",
+            "id": "100c-9bf2-9726-844e",
             "hidden": false,
             "targetId": "cd62-4c0b-88c3-c290",
             "type": "profile"
@@ -4078,14 +4078,14 @@
         "infoLinks": [
           {
             "name": "Fearless Aura",
-            "id": "c106-affa-9517-4176",
+            "id": "349b-e6f8-2fa6-8763",
             "hidden": false,
             "targetId": "fa71-59fc-e923-167d",
             "type": "profile"
           },
           {
             "name": "Fearless",
-            "id": "d1a6-1f06-ca66-a715",
+            "id": "c048-52e5-6bc1-43c9",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"

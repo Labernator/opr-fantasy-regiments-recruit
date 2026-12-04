@@ -1,22 +1,26 @@
-import { CharacteristicTypeIds, CostTypeIds, ProfileTypeIds } from "../nr/constants";
+import { CharacteristicTypeIds, ConstraintTypes, CostTypeIds, ModifierTypes, NrTypes, ProfileTypeIds } from "../nr/constants";
+import { createProfileLinkEntry, createUpgradeEntry } from "../nr/entries";
 import { makeId } from "../nr/ids";
-import type { INrEnhancedUnit } from "../nr/types";
+import type { INrEnhancedUnit, INrModifier } from "../nr/types";
 import { isRule, isWeapon } from "../opr/guards";
 import { buildLabel, generateRuleName, getItemLabel, getRatingLabel, normalizeName } from "../opr/labels";
 import type { IOprItemGain, IOprUpgradeGain, IOprUpgradeOption, IOprUpgradeSection } from "../opr/types";
 import { GameSystemFiles } from "../project/files";
 import { normalize } from "../project/json";
+import { collectSpellLinks } from "./unit-options";
+import type { IOptionEntries } from "./unit-weapons";
 
 /** An "Items" profile for an item ("Trample": "Impact(1)"), shown with the unit's profiles. */
-export const generateItemProfile = (unitName: string, item: IOprItemGain) => ({
+export const generateItemProfile = (unitKey: string, item: IOprItemGain, modifiers: INrModifier[] = []) => ({
 	"name": item.name,
-	"id": makeId(`unit:${unitName}:itemProfile:${normalize(item.name)}`),
+	"id": makeId(`unit:${unitKey}:itemProfile:${normalize(item.name)}`),
 	"hidden": false,
 	"typeId": ProfileTypeIds.Items,
 	"typeName": "Items",
 	"characteristics": [
 		{ "name": "Special Rules", "$text": item.content.map(getRatingLabel).join(", "), "typeId": CharacteristicTypeIds.ItemSpecialRules }
-	]
+	],
+	...(modifiers.length > 0 ? { "modifiers": modifiers } : {})
 });
 
 /** True when every target of a replace section is one of the unit's items ("Replace Cave Tribe"). */
@@ -30,14 +34,39 @@ export const getReplaceableItemNames = (replaceSections: IOprUpgradeSection[], i
 	return itemNames.filter((name) => targets.includes(normalizeName(name)));
 };
 
-const coreCostModifier = (unit: INrEnhancedUnit) => unit.coreMultiplierId ? {
-	"modifiers": [{
-		"field": CostTypeIds.Pts,
-		"type": "multiply",
-		"value": 2,
-		"conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
-	}]
-} : {};
+/**
+ * Hides an item of the unit (its profile, and the links to its rules) while an option is chosen that replaces it
+ * together with weapons ("Replace all Lances and Tramples"): one modifier per entry of such an option. The weapon
+ * part of these sections is a weapon group, whose entries are in optionEntries. Options that replace the item of
+ * only one model ("Replace one Lance and Trample") leave it: the other models still have it.
+ */
+export const itemRemovalModifiers = (unit: INrEnhancedUnit, items: IOprItemGain[], optionEntries: IOptionEntries): Map<string, INrModifier[]> => {
+	const itemNames = items.map((item) => item.name);
+	const removals = new Map<string, INrModifier[]>();
+	const mixedSections = unit.replaceOptions.filter((section) => !isItemSection(section, itemNames) && !(section.affects?.type === "exactly" && section.affects.value === 1));
+	for (const section of mixedSections) {
+		const replacedItems = itemNames.filter((name) => section.targets.some((target) => normalizeName(target) === normalizeName(name)));
+		if (replacedItems.length === 0) {
+			continue;
+		}
+		const modifiers = section.options.flatMap((option) => {
+			const entries = optionEntries.get(option.uid);
+			if (!entries) {
+				throw new Error(`${unit.name}: no weapon entry found for "${option.label}", which replaces ${replacedItems.join(", ")}.`);
+			}
+			return entries.map((entry): INrModifier => ({
+				"field": "hidden",
+				"type": ModifierTypes.Set,
+				"value": true,
+				"conditions": [{ "childId": entry.id, "childName": entry.name, "field": "selections", "includeChildSelections": true, "scope": "parent", "shared": true, "type": ConstraintTypes.AtLeast, "value": 1 }]
+			}));
+		});
+		for (const name of replacedItems) {
+			removals.set(name, [...(removals.get(name) ?? []), ...modifiers]);
+		}
+	}
+	return removals;
+};
 
 /**
  * An entry for what a choice gives: items get an "Items" profile and links to their rules, weapons (on their own or
@@ -54,8 +83,10 @@ const createGainsEntry = (unit: INrEnhancedUnit, key: string, name: string, gain
 		if (!foundRule) {
 			throw new Error(`${unit.name}: rule "${ruleName}" of "${name}" not found in Special_Rules.json.`);
 		}
-		return { "name": ruleName, "id": makeId(`${key}:rule:${normalize(ruleName)}`), "hidden": false, "targetId": foundRule.id, "type": "profile" };
+		return createProfileLinkEntry(ruleName, makeId(`${key}:rule:${normalize(ruleName)}`), foundRule.id);
 	});
+	// an option that makes the unit a caster ("Shaman (Caster(2))") also links the army's spells
+	infoLinks.push(...collectSpellLinks(unit, content.filter(isRule), `${key}:spellsLink`));
 	const entryLinks = content.filter(isWeapon).map((weapon) => {
 		const label = weapon.label || buildLabel(weapon);
 		const foundWeapon = Weapons.get(label);
@@ -68,25 +99,28 @@ const createGainsEntry = (unit: INrEnhancedUnit, key: string, name: string, gain
 			"hidden": false,
 			"import": true,
 			"targetId": foundWeapon.id,
-			"type": "selectionEntry",
+			"type": NrTypes.SelectionEntry,
 			"constraints": [
-				{ "id": makeId(`${key}:weapon:${normalize(label)}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
-				{ "id": makeId(`${key}:weapon:${normalize(label)}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
+				{ "id": makeId(`${key}:weapon:${normalize(label)}:min`), "field": "selections", "scope": "parent", "shared": true, "type": ConstraintTypes.Min, "value": 1 },
+				{ "id": makeId(`${key}:weapon:${normalize(label)}:max`), "field": "selections", "scope": "parent", "shared": true, "type": ConstraintTypes.Max, "value": 1 }
 			]
 		};
 	});
-	return {
-		"name": name,
-		"id": makeId(key),
-		"hidden": false,
-		"import": true,
-		"type": "upgrade",
-		...(items.length > 0 ? { "profiles": items.map((item) => generateItemProfile(unit.name, item)) } : {}),
-		...(infoLinks.length > 0 ? { "infoLinks": infoLinks } : {}),
-		...(entryLinks.length > 0 ? { "entryLinks": entryLinks } : {}),
-		"costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": cost }],
-		...coreCostModifier(unit)
-	};
+	const costMultipier = unit.coreMultiplierId ? {
+		"field": CostTypeIds.Pts,
+		"type": ModifierTypes.Multiply,
+		"value": 2,
+		"conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": ConstraintTypes.AtLeast, "value": 1 }]
+	} : undefined;
+	return createUpgradeEntry({
+		name,
+		id: makeId(key),
+		profiles: items.map((item) => generateItemProfile(unit.key, item)),
+		infoLinks,
+		entryLinks,
+		cost,
+		modifiers: costMultipier ? [costMultipier] : undefined
+	});
 };
 
 const getOptionCost = (unit: INrEnhancedUnit, option: IOprUpgradeOption): number =>
@@ -99,7 +133,7 @@ const getOptionCost = (unit: INrEnhancedUnit, option: IOprUpgradeOption): number
 export const createItemGroups = (unit: INrEnhancedUnit, items: IOprItemGain[]) => {
 	const itemNames = items.map((item) => item.name);
 	return unit.replaceOptions.filter((section) => isItemSection(section, itemNames)).map((section) => {
-		const groupKey = `unit:${unit.name}:items:${section.targets.map(normalize).join("+")}`;
+		const groupKey = `unit:${unit.key}:items:${section.targets.map(normalize).join("+")}`;
 		const targetItems = section.targets.map((target) => items.find((item) => normalizeName(item.name) === normalizeName(target))).filter((item) => item !== undefined);
 		const defaultEntry = createGainsEntry(unit, `${groupKey}:default`, targetItems.map(getItemLabel).join(", "), targetItems, 0);
 		const optionEntries = section.options.map((option) =>
@@ -111,8 +145,8 @@ export const createItemGroups = (unit: INrEnhancedUnit, items: IOprItemGain[]) =
 			"sortIndex": 2,
 			"defaultSelectionEntryId": defaultEntry.id,
 			"constraints": [
-				{ "id": makeId(`${groupKey}:constraint:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
-				{ "id": makeId(`${groupKey}:constraint:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
+				{ "id": makeId(`${groupKey}:constraint:min`), "field": "selections", "scope": "parent", "shared": true, "type": ConstraintTypes.Min, "value": 1 },
+				{ "id": makeId(`${groupKey}:constraint:max`), "field": "selections", "scope": "parent", "shared": true, "type": ConstraintTypes.Max, "value": 1 }
 			],
 			"selectionEntries": [defaultEntry, ...optionEntries]
 		};

@@ -1,5 +1,5 @@
+import { createProfileLinkEntry } from "../nr/entries";
 import { makeId } from "../nr/ids";
-import { createProfileLinkEntry } from "../nr/links";
 import type { INrUnitUpgrade } from "../nr/types";
 import { extractGains, isNonMountUpgrade, isRule } from "../opr/guards";
 import { generateRuleName, getItemLabel } from "../opr/labels";
@@ -30,7 +30,7 @@ function collectUpgrades(armyDoc: IOprArmyDoc, storedUpgrades: Map<string, INrUn
 					if (SpecialRules.has(name)) {
 						const foundSpecialRule = SpecialRules.get(name);
 						if (foundSpecialRule) {
-							const rule = createProfileLinkEntry(upgrade.name, name, foundSpecialRule.id);
+							const rule = createProfileLinkEntry(name, makeId(`upgrade:${normalize(upgrade.name)}:rule:${normalize(name)}`), foundSpecialRule.id);
 							upgrade.infoLinks.push(rule);
 						}
 					} else {
@@ -41,7 +41,7 @@ function collectUpgrades(armyDoc: IOprArmyDoc, storedUpgrades: Map<string, INrUn
 						if (SpecialRules.has(baseRuleName)) {
 							const foundSpecialRule = SpecialRules.get(baseRuleName);
 							if (foundSpecialRule) {
-								const rule = createProfileLinkEntry(upgrade.name, baseRuleName, foundSpecialRule.id);
+								const rule = createProfileLinkEntry(baseRuleName, makeId(`upgrade:${normalize(upgrade.name)}:rule:${normalize(baseRuleName)}`), foundSpecialRule.id);
 								upgrade.infoLinks.push(rule);
 							}
 						} else {

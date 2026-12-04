@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 4,
+    "revision": 5,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -35,28 +35,28 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "639f-327d-ed36-f4ae",
+            "id": "d28b-64f9-bdb7-5890",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (4)",
-            "id": "6f0b-f863-c175-d66d",
+            "id": "2471-ada0-a6f2-2b0e",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "b297-953c-c3d4-0e29",
+            "id": "9976-3c9c-4007-de24",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
           },
           {
             "name": "Unpredictable Fighter",
-            "id": "536a-dc8b-db18-f43b",
+            "id": "dd64-0eee-48f4-cd20",
             "hidden": false,
             "targetId": "3c56-1e99-8606-9686",
             "type": "profile"
@@ -65,7 +65,7 @@
         "entryLinks": [
           {
             "name": "Jagged Tusks (A2, Shred)",
-            "id": "c7f2-cfc1-ab15-e5eb",
+            "id": "691f-e9ae-1eef-ec60",
             "hidden": false,
             "targetId": "8f17-a0b8-4285-a85f",
             "type": "profile",
@@ -92,28 +92,28 @@
         "infoLinks": [
           {
             "name": "Armor (4+)",
-            "id": "5d4c-b7ce-6d3d-413b",
+            "id": "3fe7-41aa-c851-8cbf",
             "hidden": false,
             "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "0081-185a-877f-d7a7",
+            "id": "50ef-f9e0-30f1-bd35",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (4)",
-            "id": "49ed-d566-820d-d55a",
+            "id": "f06f-5f75-4eae-be16",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "368e-9883-c167-175a",
+            "id": "6e77-03f8-056a-f8ba",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -122,7 +122,7 @@
         "entryLinks": [
           {
             "name": "Tusks (A2, AP(1))",
-            "id": "b5c9-c4de-b3b7-7364",
+            "id": "92ce-1fd9-7fc9-2aa2",
             "hidden": false,
             "targetId": "be2e-5d22-8d70-d8ed",
             "type": "profile",
@@ -149,14 +149,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "3659-0a1a-0a38-22e3",
+            "id": "1b35-f026-016f-fbbf",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "5b59-03d6-3409-a57f",
+            "id": "3fd2-91e7-6c7e-7930",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -172,21 +172,21 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "9682-3875-83a1-7a3a",
+            "id": "cfd2-d28a-e695-2e5b",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "6c9a-b5fa-1caf-4e73",
+            "id": "d09a-127a-4203-c1f3",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           },
           {
             "name": "Spell Resistance",
-            "id": "27f7-601d-3f22-3810",
+            "id": "bbbe-43da-28f4-6406",
             "hidden": false,
             "targetId": "6496-56bd-6e9e-4678",
             "type": "profile"
@@ -202,28 +202,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "6acc-7a18-e629-a6d3",
+            "id": "b681-68ce-51dd-f95d",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "1b63-d3f9-7fe4-cbdf",
+            "id": "d54c-cf5f-6b8e-eb6c",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "76ff-9543-d39e-1a73",
+            "id": "fd07-df7a-ba44-913b",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           },
           {
             "name": "Versatile Warrior",
-            "id": "523a-d70c-d92d-b9ca",
+            "id": "43de-ae8d-e08d-b172",
             "hidden": false,
             "targetId": "9Te72f48wJyw",
             "type": "profile"
@@ -239,28 +239,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "b81c-2959-afb4-1e9e",
+            "id": "8b71-22ab-2566-f108",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "22d6-58c9-3365-61ee",
+            "id": "66d6-cdc0-6d10-2b69",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "d617-d9da-5042-c3c6",
+            "id": "219a-989c-297d-02d5",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           },
           {
             "name": "Melee Slayer",
-            "id": "59e9-6192-7786-72cf",
+            "id": "ac95-9133-8037-781b",
             "hidden": false,
             "targetId": "4d46-1a1c-32b9-1b5a",
             "type": "profile"
@@ -276,21 +276,21 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "4f4a-b7ce-aa5a-207d",
+            "id": "04bd-c644-49a1-6005",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Heavy Impact (3)",
-            "id": "5d80-3240-422b-696d",
+            "id": "151d-c7df-1bef-80a0",
             "hidden": false,
             "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "71be-33a4-d257-7c50",
+            "id": "7c6d-45a1-8b97-474b",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -306,28 +306,28 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "da96-adbd-c034-cb8b",
+            "id": "c098-3fc2-f222-de02",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "603a-e444-2544-c3d1",
+            "id": "752c-5024-43af-a1a9",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Impact (3)",
-            "id": "5ad6-9b9d-ef2a-f934",
+            "id": "2978-4681-e09c-c1dc",
             "hidden": false,
             "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "65e7-1a81-120d-2d6c",
+            "id": "9556-5688-2b04-24fd",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -343,35 +343,35 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "aefc-15d7-7729-f25a",
+            "id": "736e-fe66-7bd3-20d8",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "8a84-0010-1df0-fe57",
+            "id": "a666-61c9-bab4-2cf1",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
-            "id": "cf58-03eb-c0c8-4a07",
+            "id": "85e2-94a9-af06-ddb6",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "a780-7e37-eca9-937b",
+            "id": "0594-cc99-1551-90f5",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "5672-7ecb-ed2c-be23",
+            "id": "0767-7905-2c07-f594",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -380,7 +380,7 @@
         "entryLinks": [
           {
             "name": "Sharp Claws (A6, Rending)",
-            "id": "0496-619f-e0f7-8fc4",
+            "id": "5d4a-b470-af3b-ee7b",
             "hidden": false,
             "targetId": "97c4-b9cb-4d4a-3a67",
             "type": "profile",
@@ -407,14 +407,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "3ef6-e885-f9fb-64b5",
+            "id": "b56d-7c35-cbb9-e471",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "177a-c898-26ce-642f",
+            "id": "0bbb-a046-5dab-5257",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -430,21 +430,21 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "47ff-bf46-46bc-37f4",
+            "id": "255a-d8cd-c40f-7994",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "c2a3-3393-390c-f779",
+            "id": "8f63-3cba-707b-82f2",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           },
           {
             "name": "Vanguard",
-            "id": "5beb-422c-e18a-ea2e",
+            "id": "7d0b-d308-75b6-2c45",
             "hidden": false,
             "targetId": "ead9-4c4a-cfae-964e",
             "type": "profile"
@@ -460,21 +460,21 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "4d28-f4c5-560d-0c7a",
+            "id": "4f55-804f-6dff-cf54",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Heavy Impact (3)",
-            "id": "0444-16b5-a981-f24a",
+            "id": "c3c4-69a6-beb9-fbe4",
             "hidden": false,
             "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "fcc5-e80f-fef5-92f1",
+            "id": "dfa7-8f80-ee50-a87b",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -490,14 +490,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "87e1-7a2c-9b35-6901",
+            "id": "76d2-1c52-a05b-9024",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "c430-cda9-455f-1a9d",
+            "id": "d11b-5d0d-e761-2ddc",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -513,21 +513,21 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "712c-45f5-34ca-d571",
+            "id": "e598-2e72-160d-327d",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (3)",
-            "id": "6a64-a4ed-6fc5-e4b5",
+            "id": "28a4-c1fc-9b08-7312",
             "hidden": false,
             "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "f946-188f-e9b4-04d6",
+            "id": "a598-81e6-9005-4c3f",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -543,28 +543,28 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "198a-70b2-169c-adef",
+            "id": "a35d-84e0-5231-af21",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "d691-dd9d-83cf-cd93",
+            "id": "c39d-49ae-7934-404f",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Heavy Impact (3)",
-            "id": "99ed-30bc-0859-6d1f",
+            "id": "0610-67aa-1b5c-97a2",
             "hidden": false,
             "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "10b2-6dfc-1d81-0871",
+            "id": "5424-b269-4740-60b3",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -580,28 +580,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "e39d-5793-33c3-c5f2",
+            "id": "0bdd-a16e-717e-6766",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
-            "id": "5332-8109-a717-35d7",
+            "id": "f7e4-a3e5-761c-9154",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "331c-7869-f0d9-3949",
+            "id": "b83f-f0d3-5bbc-3433",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "9ce9-7634-0253-5e6a",
+            "id": "df1a-6bb2-81dd-ce6e",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -610,7 +610,7 @@
         "entryLinks": [
           {
             "name": "Sharp Claws (A6, Rending)",
-            "id": "29f8-a447-4689-7983",
+            "id": "0ef1-5488-f14c-f569",
             "hidden": false,
             "targetId": "97c4-b9cb-4d4a-3a67",
             "type": "profile",
@@ -637,35 +637,35 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "363a-64fb-7024-1431",
+            "id": "494f-17c3-917f-c27b",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
-            "id": "c9be-8ee3-5b36-cc04",
+            "id": "9f7c-3795-846d-bde8",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Piercing Charge Buff",
-            "id": "6ed6-2cb5-3db3-05d6",
+            "id": "8e65-08ef-ca00-a651",
             "hidden": false,
             "targetId": "ce77-0022-1b0a-2819",
             "type": "profile"
           },
           {
             "name": "Regeneration",
-            "id": "8858-b407-a28c-febe",
+            "id": "0da1-f697-601a-b80f",
             "hidden": false,
             "targetId": "8KujvrTG8k9p",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "aaef-926b-e919-ffd7",
+            "id": "32e7-990e-476d-6370",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -674,7 +674,7 @@
         "entryLinks": [
           {
             "name": "Witch Crew (A6, Bane)",
-            "id": "4bc0-8cf5-b2e7-e04c",
+            "id": "50b4-119e-6a8f-d8b6",
             "hidden": false,
             "targetId": "fcb7-ca19-f40a-17de",
             "type": "profile",
@@ -701,28 +701,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "3a0d-dcd0-d66d-8bd3",
+            "id": "b4ea-cbd6-b59d-b8f6",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
-            "id": "7681-3e3e-f3e2-4f65",
+            "id": "10e8-6169-26d3-ded8",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "43f4-9061-a92e-177c",
+            "id": "0562-85a0-857c-7df7",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+12)",
-            "id": "7105-2a42-8dee-111a",
+            "id": "49dc-d3aa-4b9a-36cf",
             "hidden": false,
             "targetId": "2b1e-b896-2e9d-1b2b",
             "type": "profile"
@@ -731,7 +731,7 @@
         "entryLinks": [
           {
             "name": "Flame Breath (6\", A1, Blast(3), Reliable, Assault)",
-            "id": "a80c-e72b-482c-13e7",
+            "id": "460e-c02e-222b-5596",
             "hidden": false,
             "targetId": "277a-e8c3-f756-6a87",
             "type": "profile",
@@ -749,7 +749,7 @@
           },
           {
             "name": "Jagged Claws (A8, Shred)",
-            "id": "e2f8-dc37-11d6-df2a",
+            "id": "d996-5cd4-7760-867d",
             "hidden": false,
             "targetId": "a212-e143-d4b9-9e07",
             "type": "profile",
@@ -767,7 +767,7 @@
           },
           {
             "name": "Stomp (A4, AP(1))",
-            "id": "3dee-15e8-4b1d-3601",
+            "id": "5a04-d72e-05ff-be24",
             "hidden": false,
             "targetId": "7ae0-0f18-d46a-d8c3",
             "type": "profile",
@@ -794,35 +794,35 @@
         "infoLinks": [
           {
             "name": "Armor (4+)",
-            "id": "483b-a23a-9e94-c7e7",
+            "id": "8bab-6031-ea5d-ba7d",
             "hidden": false,
             "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "7636-29a0-bed4-d742",
+            "id": "2d73-3eb3-99d1-e20b",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "b8dc-51a2-8e64-322c",
+            "id": "3c10-788c-c239-0b13",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Heavy Impact (3)",
-            "id": "d88c-09cd-1f6b-ff33",
+            "id": "2b79-849d-100d-31a4",
             "hidden": false,
             "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "fb34-e354-ede7-81a7",
+            "id": "1c95-3929-e258-af6e",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -838,7 +838,7 @@
         "infoLinks": [
           {
             "name": "Shielded",
-            "id": "06a7-4089-f34e-0177",
+            "id": "d38a-018b-7155-1f18",
             "hidden": false,
             "targetId": "wsqfB0fq69eG",
             "type": "profile"
@@ -854,28 +854,28 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "3f07-f363-c2fe-f8ff",
+            "id": "0be1-0dd7-dfe9-a2db",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "fd99-dd42-f085-254f",
+            "id": "c659-b3ba-525c-88f6",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Impact (3)",
-            "id": "3e04-0125-95bc-cabc",
+            "id": "2a07-e191-7a3b-3623",
             "hidden": false,
             "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "c7c9-2e75-1e99-186c",
+            "id": "c4ea-7dab-5f69-824b",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -891,21 +891,21 @@
         "infoLinks": [
           {
             "name": "Fear (1)",
-            "id": "fa2c-7884-81ac-65b8",
+            "id": "f546-f60a-025b-0e42",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Strider",
-            "id": "c1d1-d930-6c60-acd1",
+            "id": "7481-a9a6-854e-296b",
             "hidden": false,
             "targetId": "JSKVyurtWIyW",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "fc75-4461-9b53-f16a",
+            "id": "2d2e-295c-b6c0-eeab",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -914,7 +914,7 @@
         "entryLinks": [
           {
             "name": "Heavy Claws (A6, AP(1))",
-            "id": "ec97-d56e-dd6c-52ff",
+            "id": "509a-cd00-6561-512d",
             "hidden": false,
             "targetId": "66ee-69b7-3d80-6625",
             "type": "profile",
@@ -941,21 +941,21 @@
         "infoLinks": [
           {
             "name": "Fear (3)",
-            "id": "46f6-4f57-05b5-6093",
+            "id": "e66b-e0aa-af4d-8c9c",
             "hidden": false,
             "targetId": "dae7-9499-0b73-4964",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "ae25-1a36-20ce-0c03",
+            "id": "f8cf-0f14-9bc9-1850",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+18)",
-            "id": "85db-ec8e-bc00-76ce",
+            "id": "0de8-ea02-9076-4534",
             "hidden": false,
             "targetId": "e561-e951-34aa-dd57",
             "type": "profile"
@@ -964,7 +964,7 @@
         "entryLinks": [
           {
             "name": "Heavy Flame Breath (6\", A1, AP(1), Blast(6), Reliable, Assault)",
-            "id": "c1d0-61ad-272c-dfe2",
+            "id": "de5d-e2c6-af66-640a",
             "hidden": false,
             "targetId": "a579-d066-dbe4-618c",
             "type": "profile",
@@ -982,7 +982,7 @@
           },
           {
             "name": "Sharp Claws (A12, Rending)",
-            "id": "4105-78eb-8129-ffd0",
+            "id": "ffb6-9a4b-81be-e80c",
             "hidden": false,
             "targetId": "8f92-b17a-4b38-4901",
             "type": "profile",
@@ -1000,7 +1000,7 @@
           },
           {
             "name": "Stomp (A6, AP(2))",
-            "id": "c59a-93a2-dce0-00fc",
+            "id": "cdfd-3d93-f4f7-6c41",
             "hidden": false,
             "targetId": "dccf-7eed-bd9a-ae00",
             "type": "profile",
@@ -1027,14 +1027,14 @@
         "infoLinks": [
           {
             "name": "Ravage (1)",
-            "id": "3450-869b-afd6-1e3b",
+            "id": "bd20-42e2-6bee-f5d2",
             "hidden": false,
             "targetId": "e34b-5b1c-6673-802e",
             "type": "profile"
           },
           {
             "name": "Swift",
-            "id": "3282-95b8-488b-b33a",
+            "id": "698c-8329-0143-dba4",
             "hidden": false,
             "targetId": "leFm23MTiJxO",
             "type": "profile"
@@ -1050,14 +1050,14 @@
         "infoLinks": [
           {
             "name": "Spell Accumulator (2)",
-            "id": "c0bf-f50c-3b31-6da9",
+            "id": "aff2-50ad-bd99-35f0",
             "hidden": false,
             "targetId": "1900-bc70-8a34-d614",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "4441-eb30-dd6a-0df8",
+            "id": "395c-e6aa-cb7b-ef82",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -1073,7 +1073,7 @@
         "infoLinks": [
           {
             "name": "Tough (+3)",
-            "id": "2114-eba7-72ed-f595",
+            "id": "b673-b113-bf80-61b8",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -1082,7 +1082,7 @@
         "entryLinks": [
           {
             "name": "Hand Weapon Crew (A3, Parry(3))",
-            "id": "8881-e8bd-878e-f794",
+            "id": "7c45-8a79-8b24-dfd0",
             "hidden": false,
             "targetId": "8f34-9223-ac97-872d",
             "type": "profile",
@@ -1109,14 +1109,14 @@
         "infoLinks": [
           {
             "name": "Fear (2)",
-            "id": "14ea-8de5-67b9-620c",
+            "id": "f20e-b475-0b94-61f5",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "e74b-e1e5-6fc1-afa4",
+            "id": "fe9d-3cc5-ad17-13b2",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -1132,28 +1132,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "2137-0fac-ce40-77e8",
+            "id": "c245-db66-ab3b-f46d",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Impact (3)",
-            "id": "9df2-fc45-79cd-aba6",
+            "id": "6fbb-4f0c-5bb9-520b",
             "hidden": false,
             "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
             "name": "Swift",
-            "id": "0d42-084d-6928-b6d5",
+            "id": "47b3-35a5-8d19-30df",
             "hidden": false,
             "targetId": "leFm23MTiJxO",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "5a86-6eca-fac0-375d",
+            "id": "2186-5d95-d961-3526",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -1169,14 +1169,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "8b63-c985-1923-ac9b",
+            "id": "a2b5-9132-46f8-1e07",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "6579-3479-2f96-3206",
+            "id": "c0c5-da1b-3b4f-8151",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -1192,28 +1192,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "5aa8-d5db-09a7-5ba6",
+            "id": "f935-cd4a-f691-33bc",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "5c0a-27d1-a489-f71f",
+            "id": "112e-ee57-fb08-33fa",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Fearless",
-            "id": "2424-b775-6325-c677",
+            "id": "e2be-5b65-4a11-0e01",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "9864-e5ce-f04b-a912",
+            "id": "389f-3813-d370-752d",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -1229,35 +1229,35 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "4e5f-c4fc-03cf-577a",
+            "id": "cb99-2c08-6c18-0a08",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
-            "id": "2892-27bb-3c04-796e",
+            "id": "6ccc-513a-79c5-f446",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "059e-317f-dd13-3946",
+            "id": "4f42-de24-1607-1f64",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Regeneration",
-            "id": "22ed-fd6a-f6a9-e41e",
+            "id": "59d1-af9f-93fd-bf1b",
             "hidden": false,
             "targetId": "8KujvrTG8k9p",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "59e9-402a-1118-6058",
+            "id": "2e1f-3488-834f-e6c1",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -1266,7 +1266,7 @@
         "entryLinks": [
           {
             "name": "Ice Claws (A6, AP(1))",
-            "id": "b57e-eb8a-980a-6daf",
+            "id": "1ce7-bd85-6c8c-c731",
             "hidden": false,
             "targetId": "ccc4-2022-e417-5569",
             "type": "profile",
@@ -1293,35 +1293,35 @@
         "infoLinks": [
           {
             "name": "Fear (1)",
-            "id": "0fe9-cda6-a22e-95af",
+            "id": "bdc1-8144-02e2-0ce6",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "b20f-c16e-155a-118d",
+            "id": "60fd-8fcd-937c-3648",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Furious",
-            "id": "a14c-8e83-0601-3778",
+            "id": "3c6d-72fd-46ee-f4e1",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
           },
           {
             "name": "Regeneration",
-            "id": "4bc0-d8b0-1bc1-9c25",
+            "id": "6bf0-f3b1-aade-e740",
             "hidden": false,
             "targetId": "8KujvrTG8k9p",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "4a17-5bb8-aa42-4b64",
+            "id": "70de-5f97-0f8d-5ac3",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -1330,7 +1330,7 @@
         "entryLinks": [
           {
             "name": "Flame Claws (A6, Rending)",
-            "id": "da36-18e4-f0ee-2dc1",
+            "id": "341f-e267-dd77-d3c9",
             "hidden": false,
             "targetId": "d47c-6c70-4a94-a815",
             "type": "profile",
@@ -1357,35 +1357,35 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "c0ce-e10c-959c-b1b2",
+            "id": "2a29-7a99-cf38-ea17",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "f51a-dd33-cb06-5983",
+            "id": "e051-ecce-c8b7-6b2b",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
-            "id": "2e29-a597-2722-f54c",
+            "id": "ec97-8ed9-692f-83d3",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "1af7-2e1c-7d17-c65a",
+            "id": "a3f1-34c7-3e40-916f",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "25ac-8096-6a62-b3f7",
+            "id": "7c2f-0c7b-dea0-eab9",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -1394,7 +1394,7 @@
         "entryLinks": [
           {
             "name": "Razor Claws (A8)",
-            "id": "6c1d-1c2a-9229-36bf",
+            "id": "bd00-2b42-da2b-d21e",
             "hidden": false,
             "targetId": "0cb2-22f8-5a7b-5c91",
             "type": "profile",
@@ -1421,28 +1421,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "c909-a100-5cae-73c6",
+            "id": "5767-df30-d52b-4046",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
-            "id": "3352-d86b-16f6-1fe2",
+            "id": "9875-0792-ad2e-86a0",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "4a28-32aa-a588-7546",
+            "id": "30fc-356b-c2f8-96bf",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+12)",
-            "id": "a0d2-5154-00a3-afb0",
+            "id": "1426-9129-f361-1962",
             "hidden": false,
             "targetId": "2b1e-b896-2e9d-1b2b",
             "type": "profile"
@@ -1451,7 +1451,7 @@
         "entryLinks": [
           {
             "name": "Flame Breath (6\", A1, Blast(3), Reliable, Assault)",
-            "id": "499e-7718-a58b-886c",
+            "id": "8fdf-99d3-74bd-44b7",
             "hidden": false,
             "targetId": "277a-e8c3-f756-6a87",
             "type": "profile",
@@ -1469,7 +1469,7 @@
           },
           {
             "name": "Rapid Claws (A8, AP(1), Surge)",
-            "id": "5521-991d-b88d-07ad",
+            "id": "75d6-dcf7-f700-8ffc",
             "hidden": false,
             "targetId": "5908-5013-63a0-3d9e",
             "type": "profile",
@@ -1487,7 +1487,7 @@
           },
           {
             "name": "Stomp (A4, AP(1))",
-            "id": "f2ac-9ad6-fe6d-e0aa",
+            "id": "a08d-cdd5-5cf6-7ebc",
             "hidden": false,
             "targetId": "7ae0-0f18-d46a-d8c3",
             "type": "profile",
@@ -1514,14 +1514,14 @@
         "infoLinks": [
           {
             "name": "Bounding",
-            "id": "bb70-bb08-30c8-6d62",
+            "id": "f777-25aa-a056-4b96",
             "hidden": false,
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
           },
           {
             "name": "Vanguard",
-            "id": "4d00-40bf-e49b-2e96",
+            "id": "3401-709f-a0e8-4a6f",
             "hidden": false,
             "targetId": "ead9-4c4a-cfae-964e",
             "type": "profile"
@@ -1537,21 +1537,21 @@
         "infoLinks": [
           {
             "name": "Armor (4+)",
-            "id": "4cb4-c4bf-5b42-faa5",
+            "id": "ac30-cff8-f792-7b15",
             "hidden": false,
             "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "6033-75d3-08c4-dc18",
+            "id": "a1e2-4d8e-a89a-d8a0",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "c2b2-b67d-2003-cd92",
+            "id": "bc0a-9c5d-a215-0779",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -1567,14 +1567,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "11c7-4fd9-9187-c48f",
+            "id": "e6b8-b5d0-5a4d-4f77",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "714f-984d-0cdc-ad82",
+            "id": "1f1d-1b03-1f87-435a",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
@@ -1590,35 +1590,35 @@
         "infoLinks": [
           {
             "name": "Armor (4+)",
-            "id": "784b-2d6f-c857-b4f4",
+            "id": "75c7-6d4d-e03b-0c4a",
             "hidden": false,
             "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "02a5-68f0-4adc-7ee3",
+            "id": "b7c3-153a-f661-9bff",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
-            "id": "5d3e-9d21-cfa4-a9d1",
+            "id": "82b3-3b22-532c-9fdd",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Impact (3)",
-            "id": "f66f-3a57-d2c2-0059",
+            "id": "3f3f-68fc-7614-2e79",
             "hidden": false,
             "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "1b0c-e1d2-3897-a8a4",
+            "id": "d724-c5c0-5c51-ab01",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -1634,28 +1634,28 @@
         "infoLinks": [
           {
             "name": "Armor (4+)",
-            "id": "2804-92d5-05c8-db7b",
+            "id": "b617-12fc-9d38-25b1",
             "hidden": false,
             "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "d74a-9943-82cc-9924",
+            "id": "2b91-13fd-fa3b-2a8b",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "fff7-d58f-c7f5-3bc3",
+            "id": "8d79-7cdb-97c4-4893",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "5aa9-9885-5a66-18fc",
+            "id": "a4f2-429f-e882-92f8",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -1664,7 +1664,7 @@
         "entryLinks": [
           {
             "name": "Eagle Claws (A3, Rending)",
-            "id": "a1ee-8952-ccea-a062",
+            "id": "5aa1-cf89-c126-ae25",
             "hidden": false,
             "targetId": "35d1-3970-e189-2108",
             "type": "profile",
@@ -1691,7 +1691,7 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "9989-29e2-2c04-7c33",
+            "id": "3ed6-7c4d-4c34-0186",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
@@ -1700,7 +1700,7 @@
         "entryLinks": [
           {
             "name": "Heavy Claws (A1, AP(1))",
-            "id": "4e5e-e883-5aee-018c",
+            "id": "24bc-7c04-4091-26cc",
             "hidden": false,
             "targetId": "4523-09cd-2c2f-8af1",
             "type": "profile",
@@ -1727,21 +1727,21 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "d6f0-ce2f-d793-8804",
+            "id": "332e-a901-af86-0fb5",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "81a9-66ea-0bcf-1c53",
+            "id": "5064-6cc4-9531-9811",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           },
           {
             "name": "Vanguard",
-            "id": "ae0c-fa66-9f95-7c37",
+            "id": "446b-db73-b9e1-3d06",
             "hidden": false,
             "targetId": "ead9-4c4a-cfae-964e",
             "type": "profile"
@@ -1757,14 +1757,14 @@
         "infoLinks": [
           {
             "name": "Impact (3)",
-            "id": "1ed1-fcf5-b3c1-f70a",
+            "id": "5a34-3b6a-5954-dc44",
             "hidden": false,
             "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "5701-68b4-600d-e990",
+            "id": "f796-43c0-a88f-dee7",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -1780,28 +1780,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "0a95-62ef-2f99-f7dc",
+            "id": "936e-cdb5-1136-6ad7",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "cc6b-d3ec-17c8-f986",
+            "id": "aa52-02a3-44eb-d8fc",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (4)",
-            "id": "fff4-4baf-5e1b-753e",
+            "id": "e8ba-b24b-c3d0-cc22",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "c9c5-c3ec-5408-2833",
+            "id": "cd46-3772-bf5a-3617",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -1810,7 +1810,7 @@
         "entryLinks": [
           {
             "name": "Hooves (A2, AP(1))",
-            "id": "6dd2-3e60-6bc6-7ef9",
+            "id": "8b37-3b4e-e80e-1d31",
             "hidden": false,
             "targetId": "3d6a-7a4a-471a-9d14",
             "type": "profile",
@@ -1837,21 +1837,21 @@
         "infoLinks": [
           {
             "name": "Armor (2+)",
-            "id": "b84a-b92d-5580-f3b1",
+            "id": "fb7e-5ded-f169-9091",
             "hidden": false,
             "targetId": "f0e8-365e-211c-6a96",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
-            "id": "6872-4ff7-8313-ebdd",
+            "id": "4311-4e88-1b07-00bd",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
             "name": "Tough (+12)",
-            "id": "b617-610b-e2f3-4b25",
+            "id": "423b-d7e8-ac0b-8c4b",
             "hidden": false,
             "targetId": "2b1e-b896-2e9d-1b2b",
             "type": "profile"
@@ -1860,7 +1860,7 @@
         "entryLinks": [
           {
             "name": "Toxic Stinger (6\", A1, Blast(3), Reliable, Assault, Bane)",
-            "id": "ca13-b82d-e248-bc46",
+            "id": "bd30-a94b-0ef8-e0d1",
             "hidden": false,
             "targetId": "92fd-ed23-50eb-bc2c",
             "type": "profile",
@@ -1878,7 +1878,7 @@
           },
           {
             "name": "Stomp (A4, AP(1))",
-            "id": "a407-0ab0-0598-dd73",
+            "id": "c3b7-4ab1-0ae4-7ca6",
             "hidden": false,
             "targetId": "7ae0-0f18-d46a-d8c3",
             "type": "profile",
@@ -1896,7 +1896,7 @@
           },
           {
             "name": "Toxin Claws (A8, Bane)",
-            "id": "d412-f40d-d39a-7f05",
+            "id": "19d2-4681-ddfe-a668",
             "hidden": false,
             "targetId": "c5de-a600-8f5d-f41c",
             "type": "profile",
@@ -1923,28 +1923,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "442c-05bd-894b-59fe",
+            "id": "3164-5d42-51bf-bddd",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (3)",
-            "id": "ff19-49a8-64ec-711e",
+            "id": "a23b-f00e-55d2-f8ea",
             "hidden": false,
             "targetId": "dae7-9499-0b73-4964",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "0e6e-dc47-18aa-6798",
+            "id": "a1e4-2f13-c86c-cc76",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+18)",
-            "id": "fd31-5639-e2f1-1263",
+            "id": "bf2c-3132-d205-e6ca",
             "hidden": false,
             "targetId": "e561-e951-34aa-dd57",
             "type": "profile"
@@ -1953,7 +1953,7 @@
         "entryLinks": [
           {
             "name": "Heavy Flame Breath (6\", A1, AP(1), Blast(6), Reliable, Assault)",
-            "id": "c61e-9dbd-153a-9bc9",
+            "id": "8eda-99ca-1a7b-4715",
             "hidden": false,
             "targetId": "a579-d066-dbe4-618c",
             "type": "profile",
@@ -1971,7 +1971,7 @@
           },
           {
             "name": "Sharp Claws (A12, Rending)",
-            "id": "656d-91cf-f592-0a38",
+            "id": "cb18-4cab-daf2-6ba7",
             "hidden": false,
             "targetId": "8f92-b17a-4b38-4901",
             "type": "profile",
@@ -1989,7 +1989,7 @@
           },
           {
             "name": "Stomp (A6, AP(2))",
-            "id": "b13e-80f1-4d47-ff38",
+            "id": "ac59-79cd-73c8-a712",
             "hidden": false,
             "targetId": "dccf-7eed-bd9a-ae00",
             "type": "profile",
@@ -2016,21 +2016,21 @@
         "infoLinks": [
           {
             "name": "Fear (3)",
-            "id": "ff2b-6851-7ec5-41b2",
+            "id": "cc6e-9f67-f724-c25c",
             "hidden": false,
             "targetId": "dae7-9499-0b73-4964",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "1907-1894-c917-b9c8",
+            "id": "f83d-d943-3e04-a41f",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+18)",
-            "id": "7d6e-b462-dbb9-71ae",
+            "id": "231d-4662-8f08-333a",
             "hidden": false,
             "targetId": "e561-e951-34aa-dd57",
             "type": "profile"
@@ -2039,7 +2039,7 @@
         "entryLinks": [
           {
             "name": "Mystic Strike (A12, Rending)",
-            "id": "4b41-dc30-b483-07fe",
+            "id": "be9d-6296-974b-b63d",
             "hidden": false,
             "targetId": "ee7d-485e-d292-6f84",
             "type": "profile",
@@ -2057,7 +2057,7 @@
           },
           {
             "name": "Stomp (A6, AP(2))",
-            "id": "e7fb-7776-1a93-4ff5",
+            "id": "c91b-189b-b6ec-393a",
             "hidden": false,
             "targetId": "dccf-7eed-bd9a-ae00",
             "type": "profile",
@@ -2084,21 +2084,21 @@
         "infoLinks": [
           {
             "name": "Enhanced Primal Buff",
-            "id": "2806-a52c-84ff-d05d",
+            "id": "f962-142f-9683-16a9",
             "hidden": false,
             "targetId": "0B7GlGWBl7FF",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
-            "id": "2a5e-25b0-ea41-40a2",
+            "id": "c5e5-38e3-2ad5-0d52",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
             "name": "Tough (+12)",
-            "id": "c4b1-1a26-b042-338e",
+            "id": "d10b-80de-ef9f-caf1",
             "hidden": false,
             "targetId": "2b1e-b896-2e9d-1b2b",
             "type": "profile"
@@ -2107,7 +2107,7 @@
         "entryLinks": [
           {
             "name": "Crushing Jaws (A8, AP(2))",
-            "id": "1bd1-5640-87d1-e5e0",
+            "id": "51de-d863-f890-3ef1",
             "hidden": false,
             "targetId": "2f56-46c8-7dd0-a3ac",
             "type": "profile",
@@ -2125,7 +2125,7 @@
           },
           {
             "name": "Stomp (A4, AP(1))",
-            "id": "5186-4546-4d15-f0f6",
+            "id": "b6fa-3a53-18ab-9546",
             "hidden": false,
             "targetId": "7ae0-0f18-d46a-d8c3",
             "type": "profile",
@@ -2152,14 +2152,14 @@
         "infoLinks": [
           {
             "name": "Bounding",
-            "id": "155b-5d79-531a-bbc0",
+            "id": "a6ea-e959-ca81-cdd1",
             "hidden": false,
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "1330-b0bf-aed7-2867",
+            "id": "7958-1754-fe3e-4a65",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -2175,14 +2175,14 @@
         "infoLinks": [
           {
             "name": "Spell Conduit",
-            "id": "a839-a3d4-53e4-3746",
+            "id": "3f07-01da-0fbf-99c2",
             "hidden": false,
             "targetId": "a1d8-5014-270b-977a",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "9795-8f37-edb7-1d7d",
+            "id": "385b-cb46-2cff-fe06",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -2191,7 +2191,7 @@
         "entryLinks": [
           {
             "name": "Magic Pulse (A3, Unstoppable)",
-            "id": "708a-cfed-14af-d4f3",
+            "id": "562b-3b8f-1b91-669b",
             "hidden": false,
             "targetId": "bf0d-146d-8498-18b7",
             "type": "profile",
@@ -2218,21 +2218,21 @@
         "infoLinks": [
           {
             "name": "Flying",
-            "id": "96e1-c612-4b3a-0b28",
+            "id": "aa74-24a3-d24b-5e61",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Heavy Impact (3)",
-            "id": "ecc5-906c-0b1f-205e",
+            "id": "2f5c-f7e0-f024-f60a",
             "hidden": false,
             "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "53ae-b05c-ea41-6ddb",
+            "id": "454c-e9fe-3371-9c1b",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -2248,21 +2248,21 @@
         "infoLinks": [
           {
             "name": "Ambush",
-            "id": "c9ee-63c1-1b5a-71d8",
+            "id": "d420-0343-fb32-7260",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "4a4b-fce0-ba23-fad8",
+            "id": "50de-25cb-d3ab-7be4",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "89b8-929b-dabc-aedb",
+            "id": "df61-9205-b20c-edaf",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -2271,7 +2271,7 @@
         "entryLinks": [
           {
             "name": "Heavy Claws (A3, AP(1))",
-            "id": "f04e-d496-ba16-3e3e",
+            "id": "a44a-6e40-3daf-41d3",
             "hidden": false,
             "targetId": "cd56-7cc2-b5e1-f1bd",
             "type": "profile",
@@ -2298,14 +2298,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "3712-d59e-871e-c7ec",
+            "id": "2c0b-1d13-3fba-d90e",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "eae7-3bfd-3674-e32c",
+            "id": "78c8-b2a1-444c-7b37",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -2321,14 +2321,14 @@
         "infoLinks": [
           {
             "name": "Flying",
-            "id": "7b69-96e6-8f27-1a9a",
+            "id": "2630-2988-1d98-cfda",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "e12f-3c78-1f3a-eaee",
+            "id": "cba5-1e4c-3f3e-60f2",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -2337,7 +2337,7 @@
         "entryLinks": [
           {
             "name": "Heavy Claws (A3, AP(2))",
-            "id": "e8be-dc05-0bcf-d8c7",
+            "id": "e660-e5b0-0d4c-b63a",
             "hidden": false,
             "targetId": "a637-2434-3332-432f",
             "type": "profile",
@@ -2364,28 +2364,28 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "99e7-9e1c-c63c-1880",
+            "id": "f0e5-32c7-44d8-f2c4",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "e750-9cd0-75a6-2641",
+            "id": "12ac-5169-5d33-16ae",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Impact (3)",
-            "id": "5801-ba03-cf2c-40e2",
+            "id": "3f09-bc86-08ab-b95e",
             "hidden": false,
             "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "d941-478a-9ccb-3d54",
+            "id": "b20f-a676-75eb-5e26",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -2401,35 +2401,35 @@
         "infoLinks": [
           {
             "name": "Armor (4+)",
-            "id": "f34b-2218-8885-55ce",
+            "id": "1656-9f7a-465a-32f8",
             "hidden": false,
             "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
-            "id": "72fa-e275-7b2a-f0bf",
+            "id": "eb0f-9bbd-e533-7f04",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "29ec-b160-f12d-71c3",
+            "id": "8f13-710c-04ea-773f",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Regeneration",
-            "id": "ca2e-5cb0-8953-fff5",
+            "id": "4dab-545c-e96d-122b",
             "hidden": false,
             "targetId": "8KujvrTG8k9p",
             "type": "profile"
           },
           {
             "name": "Tough (+12)",
-            "id": "4c11-d75f-a32e-c6aa",
+            "id": "d9cc-c2a1-b203-7092",
             "hidden": false,
             "targetId": "2b1e-b896-2e9d-1b2b",
             "type": "profile"
@@ -2438,7 +2438,7 @@
         "entryLinks": [
           {
             "name": "Toxic Breath (6\", A1, Blast(3), Reliable, Assault, Bane)",
-            "id": "cde4-23bd-b5c3-4643",
+            "id": "d5f1-26e2-eca7-25cb",
             "hidden": false,
             "targetId": "4841-34e9-06de-5d91",
             "type": "profile",
@@ -2456,7 +2456,7 @@
           },
           {
             "name": "Sharp Claws (A8, Rending)",
-            "id": "7b93-f4e8-cf0b-c25d",
+            "id": "7396-a36f-263b-2522",
             "hidden": false,
             "targetId": "4ad2-aea3-29c9-ff40",
             "type": "profile",
@@ -2474,7 +2474,7 @@
           },
           {
             "name": "Stomp (A4, AP(1))",
-            "id": "6ecf-e1cc-7289-239f",
+            "id": "f2c1-8927-c520-08b7",
             "hidden": false,
             "targetId": "7ae0-0f18-d46a-d8c3",
             "type": "profile",
@@ -2501,21 +2501,21 @@
         "infoLinks": [
           {
             "name": "Fear (3)",
-            "id": "fdd8-9d5c-bd0f-07e1",
+            "id": "b9d1-de74-0de0-8847",
             "hidden": false,
             "targetId": "dae7-9499-0b73-4964",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "3995-df6f-e8e5-3260",
+            "id": "6a1f-e598-e477-e125",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+18)",
-            "id": "7324-d0f9-51ce-8137",
+            "id": "72a8-ad46-3ece-5633",
             "hidden": false,
             "targetId": "e561-e951-34aa-dd57",
             "type": "profile"
@@ -2524,7 +2524,7 @@
         "entryLinks": [
           {
             "name": "Heavy Claws (A12, AP(2))",
-            "id": "0bab-0383-26ea-e538",
+            "id": "f6ef-47da-bd28-3598",
             "hidden": false,
             "targetId": "1f41-92d0-c71c-35bf",
             "type": "profile",
@@ -2542,7 +2542,7 @@
           },
           {
             "name": "Stomp (A6, AP(2))",
-            "id": "51f7-a568-f31b-625a",
+            "id": "8c02-2bb0-4b2d-243e",
             "hidden": false,
             "targetId": "dccf-7eed-bd9a-ae00",
             "type": "profile",
@@ -2569,28 +2569,28 @@
         "infoLinks": [
           {
             "name": "Fear (3)",
-            "id": "da99-9a74-a085-6b58",
+            "id": "45df-dfdc-f902-779b",
             "hidden": false,
             "targetId": "dae7-9499-0b73-4964",
             "type": "profile"
           },
           {
             "name": "Fearless",
-            "id": "b988-6a05-0242-7b1a",
+            "id": "fd60-449f-df79-38f4",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
           },
           {
             "name": "Regeneration",
-            "id": "7b5a-7d7b-5d43-b580",
+            "id": "ab44-1483-5196-db69",
             "hidden": false,
             "targetId": "8KujvrTG8k9p",
             "type": "profile"
           },
           {
             "name": "Tough (+18)",
-            "id": "1069-1137-ca84-33a9",
+            "id": "66bf-2e73-ef10-7fde",
             "hidden": false,
             "targetId": "e561-e951-34aa-dd57",
             "type": "profile"
@@ -2599,7 +2599,7 @@
         "entryLinks": [
           {
             "name": "Infected Zombies (A18, Bane)",
-            "id": "dd01-9417-f80c-349e",
+            "id": "2f3e-1c98-e8aa-72a6",
             "hidden": false,
             "targetId": "8525-531f-b2cc-db54",
             "type": "profile",
@@ -2626,14 +2626,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "ff55-14e1-4ad1-c016",
+            "id": "676f-0b3b-d250-ddc3",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "1ade-8a90-4ac9-2dc4",
+            "id": "98f0-bbe0-a0b6-d9eb",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -2649,28 +2649,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "723c-3d6f-521a-1619",
+            "id": "7b37-72f9-71c5-fb53",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
-            "id": "3521-009f-a3d5-5a90",
+            "id": "2ed0-28c2-55bb-c42e",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Strider",
-            "id": "2f7c-d145-1129-8ea8",
+            "id": "b733-2bde-0236-e448",
             "hidden": false,
             "targetId": "JSKVyurtWIyW",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "0f55-3460-1a8f-0f12",
+            "id": "3ea2-44cd-5d47-88e5",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -2679,7 +2679,7 @@
         "entryLinks": [
           {
             "name": "Jagged Claws (A6, Shred)",
-            "id": "a85d-4515-0dcb-ef36",
+            "id": "aedb-85f0-2983-550a",
             "hidden": false,
             "targetId": "d2ab-48be-50f1-b19c",
             "type": "profile",
@@ -2706,21 +2706,21 @@
         "infoLinks": [
           {
             "name": "Flying",
-            "id": "eae2-3f31-a41c-583f",
+            "id": "f978-0377-806a-7303",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Impact (3)",
-            "id": "99fa-5924-8e90-9086",
+            "id": "a67c-c821-c797-f103",
             "hidden": false,
             "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "00f0-bfcd-0b02-e439",
+            "id": "cc0a-f645-d835-4a1a",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -2736,35 +2736,35 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "e333-b3d5-a868-3c4c",
+            "id": "07af-4208-3d66-07ac",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
-            "id": "3d47-e278-4a14-6293",
+            "id": "bff4-3133-39ca-b7f0",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "382e-5afd-abf2-7069",
+            "id": "a268-26e2-edc9-3678",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Furious",
-            "id": "78ed-824e-cfc4-e80f",
+            "id": "22e9-5919-da80-36c4",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "f929-6f7a-05f5-6c74",
+            "id": "0489-180a-3400-a070",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -2773,7 +2773,7 @@
         "entryLinks": [
           {
             "name": "Jagged Fangs (A6, Shred)",
-            "id": "2c04-d518-c354-504e",
+            "id": "5177-e8e4-b586-3904",
             "hidden": false,
             "targetId": "48d4-841b-9f9b-2a1c",
             "type": "profile",
@@ -2800,35 +2800,35 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "d8dd-d5a9-0345-949e",
+            "id": "042e-00a9-c4d5-3cc4",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
-            "id": "fe39-4e23-3c4b-0b7b",
+            "id": "5ef7-c383-ec3e-e31d",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "ed39-9d5b-3885-d536",
+            "id": "3b9e-e0f2-6eac-2ff2",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Furious",
-            "id": "3e4a-7218-d9b3-77a2",
+            "id": "ee03-77f6-dd7e-7185",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
           },
           {
             "name": "Tough (+12)",
-            "id": "6faa-ac1a-48ac-8c3b",
+            "id": "bf1d-e153-f44a-9f08",
             "hidden": false,
             "targetId": "2b1e-b896-2e9d-1b2b",
             "type": "profile"
@@ -2837,7 +2837,7 @@
         "entryLinks": [
           {
             "name": "Stomp (A4, AP(1))",
-            "id": "55dc-6b95-65f9-fe6a",
+            "id": "d67c-84cb-18cc-8978",
             "hidden": false,
             "targetId": "7ae0-0f18-d46a-d8c3",
             "type": "profile",
@@ -2855,7 +2855,7 @@
           },
           {
             "name": "Toxin Fangs (A8, Bane)",
-            "id": "6297-e302-04ea-f3be",
+            "id": "1507-deea-4526-4d07",
             "hidden": false,
             "targetId": "fc22-f45a-fa87-b84d",
             "type": "profile",
@@ -2882,7 +2882,7 @@
         "infoLinks": [
           {
             "name": "Bounding",
-            "id": "769d-38d0-afce-a350",
+            "id": "375b-b379-f2a1-c7a9",
             "hidden": false,
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
@@ -2891,7 +2891,7 @@
         "entryLinks": [
           {
             "name": "Sharp Teeth (A1, Rending)",
-            "id": "c4fc-55be-e545-8636",
+            "id": "ee9d-4730-0e3b-9364",
             "hidden": false,
             "targetId": "0c41-4fc2-bb81-8483",
             "type": "profile",
@@ -2918,7 +2918,7 @@
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "6423-ad3a-c9b8-aa2c",
+            "id": "15dc-a73f-c2b7-0caf",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -2927,7 +2927,7 @@
         "entryLinks": [
           {
             "name": "Poison Fangs (A1, Shred)",
-            "id": "a44d-d1f6-1006-42ab",
+            "id": "2dc9-f643-b990-48d1",
             "hidden": false,
             "targetId": "88e2-0d3c-6e1f-a21a",
             "type": "profile",
@@ -2954,7 +2954,7 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "061e-b564-2b92-f226",
+            "id": "1bee-d16f-6525-0d72",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
@@ -2963,7 +2963,7 @@
         "entryLinks": [
           {
             "name": "Heavy Bites (A1, AP(1))",
-            "id": "9916-10ac-07cc-f704",
+            "id": "2677-0b8f-d524-8ad3",
             "hidden": false,
             "targetId": "84d4-2da6-e26a-f34b",
             "type": "profile",
@@ -2990,14 +2990,14 @@
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "a336-6a47-7d3e-964b",
+            "id": "3589-f6ae-2f5e-a442",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "5c23-4cf3-366a-8490",
+            "id": "baca-8f9c-8075-4994",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -3006,7 +3006,7 @@
         "entryLinks": [
           {
             "name": "Poison Fangs (A3, Shred)",
-            "id": "976e-f539-3365-a4ab",
+            "id": "7685-79c1-8ea8-2560",
             "hidden": false,
             "targetId": "ed20-2501-898d-edd1",
             "type": "profile",
@@ -3033,14 +3033,14 @@
         "infoLinks": [
           {
             "name": "Bounding",
-            "id": "ada4-f77b-d5f8-b10a",
+            "id": "d4bb-e725-fca0-1b38",
             "hidden": false,
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "4e9e-f66c-1ad8-dc40",
+            "id": "7419-433c-a00f-3c90",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -3049,7 +3049,7 @@
         "entryLinks": [
           {
             "name": "Sharp Teeth (A3, Rending)",
-            "id": "3bfe-d9fa-b80f-224a",
+            "id": "340a-ae1f-4b72-2e07",
             "hidden": false,
             "targetId": "cb9c-1446-a0dc-c7c4",
             "type": "profile",
@@ -3076,14 +3076,14 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "ebfe-2974-44c6-a084",
+            "id": "9788-3d6b-51dd-1c76",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "1447-037a-ba1d-ce57",
+            "id": "f243-75fb-b5f3-4d43",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -3092,7 +3092,7 @@
         "entryLinks": [
           {
             "name": "Heavy Bites (A3, AP(1))",
-            "id": "22bb-9d64-485c-531e",
+            "id": "7313-570d-429e-16b3",
             "hidden": false,
             "targetId": "ded1-18e0-e9e5-25a5",
             "type": "profile",
@@ -3119,28 +3119,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "8aea-a558-0054-3e66",
+            "id": "d1dd-984d-f6b7-4229",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "7fe5-03b9-a051-b003",
+            "id": "a808-36a0-b37d-daa2",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (4)",
-            "id": "c6e0-b6b6-3b39-10c1",
+            "id": "a542-ffc3-6e7f-b1c2",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
           },
           {
             "name": "Tough (+6)",
-            "id": "4c47-cd32-62d9-34d0",
+            "id": "4af8-18cc-201f-6199",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -3149,7 +3149,7 @@
         "entryLinks": [
           {
             "name": "Heavy Bites (A2, AP(1))",
-            "id": "133d-7af3-f9c8-340a",
+            "id": "cb2d-f88d-677f-1375",
             "hidden": false,
             "targetId": "b66a-2bc4-be2d-6d77",
             "type": "profile",
@@ -3176,28 +3176,28 @@
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "4ea6-2017-ef65-c5b5",
+            "id": "cf59-7b66-6add-dbcc",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Bounding",
-            "id": "254a-482a-3076-8355",
+            "id": "c61a-3302-82af-ad33",
             "hidden": false,
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
-            "id": "ffff-becb-e69d-627b",
+            "id": "4254-1739-e797-16b0",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
             "name": "Tough (+12)",
-            "id": "7c86-fa33-fe64-4a28",
+            "id": "e1f3-74f3-5573-e69e",
             "hidden": false,
             "targetId": "2b1e-b896-2e9d-1b2b",
             "type": "profile"
@@ -3206,7 +3206,7 @@
         "entryLinks": [
           {
             "name": "Giant Sharp Teeth (A8, Rending)",
-            "id": "7621-4c5b-4ff3-f79d",
+            "id": "a7c8-4414-7eb7-2fb2",
             "hidden": false,
             "targetId": "2227-caa8-2fa3-d34c",
             "type": "profile",
@@ -3224,7 +3224,7 @@
           },
           {
             "name": "Stomp (A4, AP(1))",
-            "id": "b47e-38b6-aca2-2e20",
+            "id": "a855-ce3c-c38b-d8d6",
             "hidden": false,
             "targetId": "7ae0-0f18-d46a-d8c3",
             "type": "profile",

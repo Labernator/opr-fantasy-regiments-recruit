@@ -1,6 +1,6 @@
 import type { IOprRuleGain, IOprUpgradeSection, IOprWeaponGain } from "../opr/types";
 import type { IJsonRecord } from "../project/json";
-import type { ConstraintTypes, ProfileTypes } from "./constants";
+import type { ConstraintTypes, ModifierTypes, ProfileTypes } from "./constants";
 
 export interface INrGameSystem {
 	gameSystem: {
@@ -54,7 +54,7 @@ export interface INrConstraint {
 	includeChildSelections?: boolean;
 	scope: string;
 	shared: boolean;
-	type: ConstraintTypes;
+	type: `${ConstraintTypes}`;
 	value: number;
 }
 
@@ -77,6 +77,7 @@ export interface INrEntryLink extends INrLink {
 	costs?: INrCost[];
 	constraints?: INrConstraint[];
 	infoLinks?: INrLink[];
+	entryLinks?: INrEntryLink[]; // entries that come with this one
 }
 
 export interface INrSelectionEntry {
@@ -90,6 +91,7 @@ export interface INrSelectionEntry {
 	entryLinks?: INrEntryLink[];
 	selectionEntryGroups?: INrSelectionEntryGroup[];
 	constraints?: INrConstraint[];
+	modifiers?: INrModifier[];
 }
 
 export interface INrSelectionEntryGroup {
@@ -99,7 +101,7 @@ export interface INrSelectionEntryGroup {
 	sortIndex: number;
 	defaultSelectionEntryId?: string;
 	constraints?: INrConstraint[];
-	entryLinks: INrEntryLink[];
+	entryLinks?: INrEntryLink[];
 	selectionEntries?: INrSelectionEntry[];
 }
 
@@ -116,7 +118,7 @@ export interface INrCondition {
 
 /** Changes a field (a cost, a characteristic, a name, ...), always or only when its conditions are met. */
 export interface INrModifier {
-	type: "set" | "multiply" | "cumulative-add" | "increment";
+	type: `${ModifierTypes}`;
 	field: string;
 	value: string | number | boolean;
 	affects?: string;
@@ -179,6 +181,8 @@ export interface INrUnitStats {
 
 export interface INrEnhancedUnit {
 	name: string;
+	/** "Army:Unit": unit names repeat between armies ("Champion"), so ids are made from this, not from the name. */
+	key: string;
 	cost: number;
 	size: number;
 	items: INrUnitUpgrade[];

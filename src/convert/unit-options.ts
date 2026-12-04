@@ -1,10 +1,11 @@
-import { CharacteristicTypeIds, CostTypeIds, EntryIds } from "../nr/constants";
-import type { INrEnhancedUnit, INrEntryLink, INrModifier } from "../nr/types";
-import type { IOprUpgradeSection } from "../opr/types";
-import { asText, normalize } from "../project/json";
-import { generateRuleName } from "../opr/labels";
+import { CharacteristicTypeIds, ConstraintTypes, CostTypeIds, EntryIds, ModifierTypes, NrTypes } from "../nr/constants";
+import { createProfileLinkEntry, createSelectionEntryLink } from "../nr/entries";
 import { makeId } from "../nr/ids";
+import type { INrEnhancedUnit, INrEntryLink, INrModifier } from "../nr/types";
+import { generateRuleName } from "../opr/labels";
+import type { IOprUpgradeSection } from "../opr/types";
 import { GameSystemFiles } from "../project/files";
+import { asText, normalize } from "../project/json";
 
 export const collectAuraUpgradeOptions = (unit: INrEnhancedUnit, auraOptions: (IOprUpgradeSection)[]) => {
     const { Upgrades: upgrades } = GameSystemFiles.getLibraryMaps();
@@ -24,17 +25,17 @@ export const collectAuraUpgradeOptions = (unit: INrEnhancedUnit, auraOptions: (I
         }
         const optionEntry: INrEntryLink = {
             "name": option.label,
-            "id": makeId(`unit:${unit.name}:option:${normalize(option.label)}`),
+            "id": makeId(`unit:${unit.key}:option:${normalize(option.label)}`),
             "hidden": false,
             "targetId": foundUpgrade.id,
-            "type": "selectionEntry",
+            "type": NrTypes.SelectionEntry,
             "sortIndex": idx + 1,
             "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": option.costs[0].cost || 0 }],
             ...(unit.coreMultiplierId ? {
                 "modifiers": [
                     {
                         "field": CostTypeIds.Pts,
-                        "type": "multiply",
+                        "type": ModifierTypes.Multiply,
                         "value": 2,
                         "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
                     }
@@ -42,53 +43,26 @@ export const collectAuraUpgradeOptions = (unit: INrEnhancedUnit, auraOptions: (I
             } : {})
         };
         if (option.label.includes("Caster(")) {
-            optionEntry.infoLinks = [{ "name": armySpells.name, "id": makeId(`unit:${unit.name}:option:${normalize(option.label)}:spellsLink`), "hidden": false, "targetId": armySpells.id, "type": "infoGroup" }];
+            optionEntry.infoLinks = [{ "name": armySpells.name, "id": makeId(`unit:${unit.key}:option:${normalize(option.label)}:spellsLink`), "hidden": false, "targetId": armySpells.id, "type": "infoGroup" }];
         }
         return optionEntry;
     });
 };
-export const generateCommandSection = (unitName: string, unitId: string, section: IOprUpgradeSection[]) => {
+export const generateCommandSection = (unitKey: string, unitId: string, section: IOprUpgradeSection[]) => {
     const options = section[0].options;
     const sergeantCost = options.find((option) => option.label === "Sergeant")?.costs.find((costEntry) => costEntry.unitId === unitId)?.cost;
     const bannerCost = options.find((option) => option.label === "Banner")?.costs.find((costEntry) => costEntry.unitId === unitId)?.cost;
     const musicianCost = options.find((option) => option.label === "Musician")?.costs.find((costEntry) => costEntry.unitId === unitId)?.cost;
     return {
         "name": "Command",
-        "id": makeId(`unit:${unitName}:command`),
+        "id": makeId(`unit:${unitKey}:command`),
         "hidden": false,
         "sortIndex": 2,
-        "constraints": [{ "id": makeId(`unit:${unitName}:command:constraint`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3 }],
+        "constraints": [{ "id": makeId(`unit:${unitKey}:command:constraint`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3 }],
         "entryLinks": [
-            {
-                "name": "Sergeant",
-                "id": makeId(`unit:${unitName}:command:sergeant`),
-                "hidden": false,
-                "import": true,
-                "sortIndex": 1,
-                "targetId": EntryIds.Sergeant,
-                "type": "selectionEntry",
-                "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": sergeantCost }]
-            },
-            {
-                "name": "Musician",
-                "id": makeId(`unit:${unitName}:command:musician`),
-                "hidden": false,
-                "import": true,
-                "sortIndex": 2,
-                "targetId": EntryIds.Musician,
-                "type": "selectionEntry",
-                "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": musicianCost }]
-            },
-            {
-                "name": "Banner",
-                "id": makeId(`unit:${unitName}:command:banner`),
-                "hidden": false,
-                "import": true,
-                "sortIndex": 3,
-                "targetId": EntryIds.Banner,
-                "type": "selectionEntry",
-                "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": bannerCost }]
-            }
+            createSelectionEntryLink("Sergeant", makeId(`unit:${unitKey}:command:sergeant`), EntryIds.Sergeant, sergeantCost),
+            createSelectionEntryLink("Musician", makeId(`unit:${unitKey}:command:musician`), EntryIds.Musician, musicianCost, 2),
+            createSelectionEntryLink("Banner", makeId(`unit:${unitKey}:command:banner`), EntryIds.Banner, bannerCost, 3)
         ]
     };
 };
@@ -106,7 +80,7 @@ export const collectionMountsAndAbilities = (unit: INrEnhancedUnit, mountOptions
         }
         const optionEntry: INrEntryLink = {
             "name": option.label,
-            "id": makeId(`unit:${unit.name}:option:${normalize(option.label)}`),
+            "id": makeId(`unit:${unit.key}:option:${normalize(option.label)}`),
             "hidden": false,
             "targetId": foundUpgrade.id,
             "type": "selectionEntry",
@@ -116,7 +90,7 @@ export const collectionMountsAndAbilities = (unit: INrEnhancedUnit, mountOptions
                 "modifiers": [
                     {
                         "field": CostTypeIds.Pts,
-                        "type": "multiply",
+                        "type": ModifierTypes.Multiply,
                         "value": 2,
                         "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
                     }
@@ -127,7 +101,8 @@ export const collectionMountsAndAbilities = (unit: INrEnhancedUnit, mountOptions
     });
 };
 
-export const collectSpecialRulesInfoGroup = (unit: INrEnhancedUnit) => {
+/** The Special Rules of a unit. Rules in hiddenWhen (by rule name) get those modifiers, to hide them while replaced. */
+export const collectSpecialRulesInfoGroup = (unit: INrEnhancedUnit, hiddenWhen: Map<string, INrModifier[]> = new Map()) => {
     const { SpecialRules: specialRules } = GameSystemFiles.getLibraryMaps();
     const foundRules = unit.rules.map((rule) => specialRules.get(generateRuleName(rule))).filter((rule) => rule !== undefined);
     // a rule can come from the unit and from one of its items: list it once
@@ -135,17 +110,9 @@ export const collectSpecialRulesInfoGroup = (unit: INrEnhancedUnit) => {
     return [
         {
             "name": "Special Rules",
-            "id": makeId(`unit:${unit.name}:specialRules`),
+            "id": makeId(`unit:${unit.key}:specialRules`),
             "hidden": false,
-            "infoLinks": mappedRules.map((rule) => (
-                {
-                    "name": rule.name,
-                    "id": makeId(`unit:${unit.name}:rule:${rule.name}`),
-                    "hidden": false,
-                    "targetId": rule.id,
-                    "type": "profile",
-                })
-            )
+            "infoLinks": mappedRules.map((rule) => createProfileLinkEntry(rule.name, makeId(`unit:${unit.key}:rule:${normalize(rule.name)}`), rule.id, hiddenWhen.get(rule.name)))
         }
     ];
 };
@@ -161,7 +128,7 @@ export const getMountModifiers = (mountEntries: INrEntryLink[]): INrModifier[] =
         if (armor) {
             modifiers.push({
                 "field": CharacteristicTypeIds.Def,
-                "type": "set",
+                "type": ModifierTypes.Set,
                 "value": `${armor[1]}+`,
                 "conditions": [
                     {
@@ -171,7 +138,7 @@ export const getMountModifiers = (mountEntries: INrEntryLink[]): INrModifier[] =
                         "includeChildSelections": true,
                         "scope": "parent",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": ConstraintTypes.AtLeast,
                         "value": 1
                     }
                 ]
@@ -180,7 +147,7 @@ export const getMountModifiers = (mountEntries: INrEntryLink[]): INrModifier[] =
         if (tough) {
             modifiers.push({
                 "field": CharacteristicTypeIds.Tough,
-                "type": "cumulative-add",
+                "type": ModifierTypes.CumulativeAdd,
                 "value": `${tough[1]}`,
                 "conditions": [
                     {
@@ -190,7 +157,7 @@ export const getMountModifiers = (mountEntries: INrEntryLink[]): INrModifier[] =
                         "includeChildSelections": true,
                         "scope": "parent",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": ConstraintTypes.AtLeast,
                         "value": 1
                     }
                 ]
@@ -200,14 +167,17 @@ export const getMountModifiers = (mountEntries: INrEntryLink[]): INrModifier[] =
 
     return modifiers;
 };
-/** A link to the spells of the unit's army, for units that are casters themselves (Caster(X) or Caster Group). */
-export const collectSpellLinks = (unit: INrEnhancedUnit) => {
-    if (!unit.rules.some((rule) => rule.name === "Caster" || rule.name === "Caster Group")) {
+/**
+ * A link to the spells of the unit's army when the rules make a caster (Caster(X) or Caster Group): for units that are
+ * casters themselves, and for options that make them one ("Shaman (Caster(2))"). The link id is built from key.
+ */
+export const collectSpellLinks = (unit: INrEnhancedUnit, rules: { name: string; }[] = unit.rules, key = `unit:${unit.key}:spellsLink`, modifiers: INrModifier[] = []) => {
+    if (!rules.some((rule) => rule.name === "Caster" || rule.name === "Caster Group")) {
         return [];
     }
     const armySpells = GameSystemFiles.getSpellsMap().get(`${asText(unit.army)} Spells`);
     if (!armySpells) {
         throw new Error(`${unit.army} has no spells category`);
     }
-    return [{ "name": armySpells.name, "id": makeId(`unit:${unit.name}:spellsLink`), "hidden": false, "targetId": armySpells.id, "type": "infoGroup" }];
+    return [{ "name": armySpells.name, "id": makeId(key), "hidden": false, "targetId": armySpells.id, "type": "infoGroup", ...(modifiers.length > 0 ? { "modifiers": modifiers } : {}) }];
 };

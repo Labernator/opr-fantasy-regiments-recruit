@@ -1,5 +1,5 @@
 import { CostTypeIds } from "../nr/constants";
-import type { INrUnitUpgrade, INrEnhancedUnit } from "../nr/types";
+import type { INrCondition, INrEnhancedUnit, INrEntryLink, INrModifier, INrSelectionEntry, INrSelectionEntryGroup, INrUnitUpgrade } from "../nr/types";
 import type { IOprItemGain, IOprRuleGain, IOprWeaponGain } from "../opr/types";
 import { GameSystemFiles } from "../project/files";
 import { makeId } from "../nr/ids";
@@ -26,8 +26,9 @@ interface IReplaceTarget {
     name: string;
     profileId: string;
     profileName: string;
-    replaceOneOptions?: IReplacementEntry[]; // only present when there are any
+    replaceOneOptions?: IReplaceOption[]; // only present when there are any; a bundle when the option gives several things
     coTargets?: IReplaceTarget[]; // weapons that are replaced together with this one ("Throw Rocks and Strikes")
+    optionId?: string; // the OPR option this entry was gained from
 }
 
 // an entry that can be chosen instead of its target
@@ -40,6 +41,7 @@ interface IReplaceBundle {
     name: string;
     cost: number;
     entries: IReplaceBundleEntry[]; // everything this option adds
+    optionId?: string; // the OPR option this bundle was gained from
 }
 
 type IReplaceOption = IReplacementEntry | IReplaceBundle;
@@ -61,6 +63,7 @@ interface IBuildNode {
     options?: IBuildChoice[];
     replaceOneOptions?: IBuildChoice[];
     coTargets?: IReplaceEntry[];
+    optionId?: string;
 }
 
 type IBuildChoice = IBuildNode | IReplaceBundle;
@@ -106,9 +109,10 @@ const formatItem = (item: INrUnitUpgrade) => {
  * Profile name modifiers that show how many models carry a weapon ("5x Shaman Wand"): doubled when a core unit is
  * taken at double size. A single weapon of a unit that is not core keeps its plain name.
  */
-const weaponCountModifiers = (unit: INrEnhancedUnit, profileName: string, count: number) => {
-    if (unit.coreMultiplierId) {
-        const doubleSize = (value: 0 | 1) => [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": unit.refId, "shared": true, "type": "equalTo", "value": value }];
+const weaponCountModifiers = (unit: INrEnhancedUnit, profileName: string, count: number): INrModifier[] => {
+    const coreMultiplierId = unit.coreMultiplierId;
+    if (coreMultiplierId) {
+        const doubleSize = (value: 0 | 1): INrCondition[] => [{ "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": unit.refId, "shared": true, "type": "equalTo", "value": value }];
         return [
             { "affects": "profiles.Weapon", "field": "name", "type": "set", "value": `${count}x ${profileName}`, "conditions": doubleSize(0) },
             { "affects": "profiles.Weapon", "field": "name", "type": "set", "value": `${count * 2}x ${profileName}`, "conditions": doubleSize(1) },
@@ -118,7 +122,7 @@ const weaponCountModifiers = (unit: INrEnhancedUnit, profileName: string, count:
 };
 
 /** A link to a weapon that is always taken: min 1 and max 1, so New Recruit selects it and shows no choice for it. */
-const createAlwaysSelectedWeaponLink = (unit: INrEnhancedUnit, key: string, weapon: { id: string; name: string; profileName: string }, count: number) => {
+const createAlwaysSelectedWeaponLink = (unit: INrEnhancedUnit, key: string, weapon: { id: string; name: string; profileName: string }, count: number): INrEntryLink => {
     const modifiers = weaponCountModifiers(unit, weapon.profileName.trim(), count);
     return {
         "name": weapon.name,
@@ -141,7 +145,7 @@ export const createFixedWeaponLinks = (unit: INrEnhancedUnit) => {
     const replaceable = new Set((unit.replaceOptions ?? []).filter((section) => !isItemSection(section, itemNames)).flatMap((section) => section.targets.map(normalize)));
     return unit.weapons
         .filter((weapon) => !replaceable.has(normalize(weapon.name)))
-        .map((weapon) => createAlwaysSelectedWeaponLink(unit, `${unit.name}:fixedWeapon:${weapon.label || weapon.name}`, resolveGain(weapon), weapon.count));
+        .map((weapon) => createAlwaysSelectedWeaponLink(unit, `${unit.key}:fixedWeapon:${weapon.label || weapon.name}`, resolveGain(weapon), weapon.count));
 };
 
 export const formatWeaponOptions = (unit: INrEnhancedUnit): IReplaceGroup[] => {
@@ -188,6 +192,7 @@ export function buildReplaceTree(entries: IReplaceEntry[]): IReplaceGroup[] {
             profileId: entry.profileId,
             profileName: entry.profileName,
             cost: entry.cost,
+            optionId: entry.optionId,
         });
     }
 
@@ -206,6 +211,7 @@ export function buildReplaceTree(entries: IReplaceEntry[]): IReplaceGroup[] {
             name: node.name,
             profileId: node.profileId,
             profileName: node.profileName,
+            ...(node.optionId ? { optionId: node.optionId } : {}),
         };
         if (node.replaceOneOptions) {
             target.replaceOneOptions = node.replaceOneOptions.map((choice) => toOption(choice));
@@ -284,6 +290,7 @@ export function buildReplaceTree(entries: IReplaceEntry[]): IReplaceGroup[] {
                 name: optionEntries.map((entry) => entry.name).join(", "),
                 cost: optionEntries[0].cost, // every gain carries the full option cost
                 entries: [], // filled in step 4
+                optionId: optionEntries[0].optionId,
             };
             pendingBundles.push({ bundle, optionEntries });
             choice = bundle;
@@ -326,7 +333,7 @@ export const isGroup = (entry: IReplaceBundleEntry): entry is IReplaceGroup => {
  * just like a single option links to its weapon.
  */
 const createSharedBundleEntry = (unit: INrEnhancedUnit, bundle: IReplaceBundle) => {
-    const key = `${unit.name}:weapon:replaceOneBundle:${bundle.name}`;
+    const key = `${unit.key}:weapon:replaceOneBundle:${bundle.name}`;
     return {
         "name": bundle.name,
         "id": makeId(key),
@@ -350,24 +357,35 @@ const createSharedBundleEntry = (unit: INrEnhancedUnit, bundle: IReplaceBundle) 
     };
 };
 
+/** The entries generated for an OPR option, by option id: conditions use them to react to the option being chosen. */
+export type IOptionEntries = Map<string, { id: string; name: string }[]>;
+
+const addOptionEntry = (optionEntries: IOptionEntries, optionId: string | undefined, entry: { id: string; name: string }) => {
+    if (optionId) {
+        optionEntries.set(optionId, [...(optionEntries.get(optionId) ?? []), entry]);
+    }
+};
+
 /**
  * Creates the weapon groups of a unit: one per weapon that can be replaced. A unit with one such weapon gets a
  * single "Weapons" group; with several, each group is named after the weapon it replaces ("Stomp").
  * Entries that a group needs, but which have to live at the top of the catalogue (the shared entries of combined
- * "replace one" options), are added to sharedSelectionEntries.
+ * "replace one" options), are added to sharedSelectionEntries. The entry of each top level option is recorded in
+ * optionEntries.
  */
-export const createWeaponEntries = (unit: INrEnhancedUnit, groups: IReplaceGroup[], sharedSelectionEntries: unknown[]) =>
+export const createWeaponEntries = (unit: INrEnhancedUnit, groups: IReplaceGroup[], sharedSelectionEntries: unknown[], optionEntries: IOptionEntries = new Map()) =>
     groups.map((nodes) => groups.length === 1
-        ? createWeaponGroup(unit, nodes, sharedSelectionEntries, "Weapons", `${unit.name}:weapons`)
-        : createWeaponGroup(unit, nodes, sharedSelectionEntries, nodes[0].profileName.trim(), `${unit.name}:weapons:${nodes[0].profileName.trim()}`));
+        ? createWeaponGroup(unit, nodes, sharedSelectionEntries, optionEntries, "Weapons", `${unit.key}:weapons`)
+        : createWeaponGroup(unit, nodes, sharedSelectionEntries, optionEntries, nodes[0].profileName.trim(), `${unit.key}:weapons:${nodes[0].profileName.trim()}`));
 
-const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSelectionEntries: unknown[], groupName: string, groupKey: string) => {
-    const selectionEntries = []
-    const entryLinks = [];
+const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSelectionEntries: unknown[], optionEntries: IOptionEntries, groupName: string, groupKey: string): INrSelectionEntryGroup => {
+    const coreMultiplierId = unit.coreMultiplierId; // kept narrowed inside the callbacks below
+    const selectionEntries: INrSelectionEntry[] = [];
+    const entryLinks: INrEntryLink[] = [];
     for (const [index, node] of nodes.entries()) {
-        const selEntryGrps = [];
+        const selEntryGrps: INrSelectionEntryGroup[] = [];
         if (!isBundled(node)) {
-                const replaceOneEntryLinks = [];
+                const replaceOneEntryLinks: INrEntryLink[] = [];
             if (node.replaceOneOptions && node.replaceOneOptions.length > 0) {
                 for (const oneOption of node.replaceOneOptions) {
                     if (isBundled(oneOption)) {
@@ -375,7 +393,7 @@ const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSe
                         sharedSelectionEntries.push(sharedEntry);
                         replaceOneEntryLinks.push({
                             "name": oneOption.name,
-                            "id": makeId(`${unit.name}:weapon:replaceOneOption:${oneOption.name}`),
+                            "id": makeId(`${unit.key}:weapon:replaceOneOption:${oneOption.name}`),
                             "hidden": false,
                             "import": true,
                             "targetId": sharedEntry.id,
@@ -387,7 +405,7 @@ const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSe
                     replaceOneEntryLinks.push(
                         {
                             "name": oneOption.name,
-                            "id": makeId(`${unit.name}:weapon:replaceOneOption:${oneOption.name}`),
+                            "id": makeId(`${unit.key}:weapon:replaceOneOption:${oneOption.name}`),
                             "hidden": false,
                             "import": true,
                             "targetId": oneOption.id,
@@ -405,11 +423,13 @@ const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSe
                 }
             }
 
-            const coTargetLinks = (node.coTargets ?? []).map((coTarget) => createAlwaysSelectedWeaponLink(unit, `${unit.name}:weapon:${node.name}:with:${coTarget.name}`, coTarget, unit.size));
+            const coTargetLinks = (node.coTargets ?? []).map((coTarget) => createAlwaysSelectedWeaponLink(unit, `${unit.key}:weapon:${node.name}:with:${coTarget.name}`, coTarget, unit.size));
             const childLinks = [...replaceOneEntryLinks, ...coTargetLinks];
+            const linkId = makeId(`${unit.key}:weapon:${node.name}`);
+            addOptionEntry(optionEntries, node.optionId, { id: linkId, name: node.name });
             entryLinks.push({
                 "name": node.name,
-                "id": makeId(`${unit.name}:weapon:${node.name}`),
+                "id": linkId,
                 "hidden": false,
                 "import": true,
                 "sortIndex": index,
@@ -419,48 +439,48 @@ const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSe
                 ...(childLinks.length > 0 ? {
                     "entryLinks": childLinks
                 } : {}),
-                ...(unit.coreMultiplierId ? {
+                ...(coreMultiplierId ? {
                     "modifiers": [
                         {
                             "field": CostTypeIds.Pts,
                             "type": "multiply",
                             "value": 2,
-                            "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
+                            "conditions": [{ "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
                         },
                         {
                             "affects": "profiles.Weapon",
                             "field": "name",
                             "type": "set",
                             "value": `${unit.size}x ${node.profileName}`,
-                            "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 0 }]
+                            "conditions": [{ "childId": coreMultiplierId, "childName": `${unit.size} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 0 }]
                         },
                         {
                             "affects": "profiles.Weapon",
                             "field": "name",
                             "type": "set",
                             "value": `${unit.size * 2}x ${node.profileName}`,
-                            "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 1 }]
+                            "conditions": [{ "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 1 }]
                         },
-                        ...(replaceOneEntryLinks?.length > 0 ? replaceOneEntryLinks.map((replace) => {
+                        ...(replaceOneEntryLinks?.length > 0 ? replaceOneEntryLinks.map((replace): INrModifier => {
                             return {
                                 "affects": "profiles.Weapon",
                                 "field": "name",
                                 "type": "set",
                                 "value": `${(unit.size) - 1}x ${node.profileName}`,
                                 "conditions": [
-                                    { "childId": unit.coreMultiplierId, "childName": `${unit.size} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 0 },
+                                    { "childId": coreMultiplierId, "childName": `${unit.size} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 0 },
                                     { "childId": replace.id, "childName": replace.name, "includeChildSelections": true, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 1 }
                                 ]
                             }
                         }) : []),
-                        ...(replaceOneEntryLinks?.length > 0 ? replaceOneEntryLinks.map((replace) => {
+                        ...(replaceOneEntryLinks?.length > 0 ? replaceOneEntryLinks.map((replace): INrModifier => {
                             return {
                                 "affects": "profiles.Weapon",
                                 "field": "name",
                                 "type": "set",
                                 "value": `${(unit.size * 2) - 1}x ${node.profileName}`,
                                 "conditions": [
-                                    { "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 1 },
+                                    { "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 1 },
                                     { "childId": replace.id, "childName": replace.name, "includeChildSelections": true, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 1 }
                                 ]
                             }
@@ -471,15 +491,15 @@ const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSe
 
             continue;
         }
-        const selectionEntryLinks = [];
+        const selectionEntryLinks: INrEntryLink[] = [];
         for (const [idx, entry] of node.entries.entries()) {
             if (isGroup(entry)) {
-                const nestedEntryLinks = [];
+                const nestedEntryLinks: INrEntryLink[] = [];
                 for (const [i, option] of entry.entries()) {
                     if (!isBundled(option)) {
                         nestedEntryLinks.push({
                             "name": option.name,
-                            "id": makeId(`${unit.name}:weapon:${option.name}`),
+                            "id": makeId(`${unit.key}:weapon:${option.name}`),
                             "hidden": false,
                             "import": true,
                             "sortIndex": i,
@@ -487,29 +507,29 @@ const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSe
                             "type": "selectionEntry",
                             "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": getCost(option) }],
                             "constraints": [
-                                { "id": makeId(`${unit.name}:weapon:${option.name}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
+                                { "id": makeId(`${unit.key}:weapon:${option.name}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
                             ],
-                            ...(unit.coreMultiplierId ? {
+                            ...(coreMultiplierId ? {
                                 "modifiers": [
                                     {
                                         "field": CostTypeIds.Pts,
                                         "type": "multiply",
                                         "value": 2,
-                                        "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
+                                        "conditions": [{ "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
                                     },
                                     {
                                         "affects": "profiles.Weapon",
                                         "field": "name",
                                         "type": "set",
                                         "value": `${unit.size}x ${option.profileName}`,
-                                        "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 0 }]
+                                        "conditions": [{ "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 0 }]
                                     },
                                     {
                                         "affects": "profiles.Weapon",
                                         "field": "name",
                                         "type": "set",
                                         "value": `${unit.size * 2}x ${option.profileName}`,
-                                        "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 1 }]
+                                        "conditions": [{ "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "equalTo", "value": 1 }]
                                     }
                                 ]
                             } : {})
@@ -519,60 +539,60 @@ const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSe
                 }
                 selEntryGrps.push({
                     "name": entry[0].profileName,
-                    "id": makeId(`${unit.name}:weapon:${entry[0].profileName}`),
+                    "id": makeId(`${unit.key}:weapon:${entry[0].profileName}`),
                     "defaultSelectionEntryId": nestedEntryLinks[0].id,
                     "hidden": false,
                     "sortIndex": idx,
                     "constraints": [
-                        { "id": makeId(`${unit.name}:weapon:${entry[0].profileName}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
-                        { "id": makeId(`${unit.name}:weapon:${entry[0].profileName}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
+                        { "id": makeId(`${unit.key}:weapon:${entry[0].profileName}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
+                        { "id": makeId(`${unit.key}:weapon:${entry[0].profileName}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
                     ],
                     "entryLinks": nestedEntryLinks
                 });
             } else {
                 selectionEntryLinks.push({
                     "name": entry.name,
-                    "id": makeId(`${unit.name}:weapon:${entry.name}`),
+                    "id": makeId(`${unit.key}:weapon:${entry.name}`),
                     "hidden": false,
                     "import": true,
                     "sortIndex": index,
                     "targetId": entry.id,
                     "type": "selectionEntry",
                     "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": 0 }],
-                    ...(unit.coreMultiplierId ? {
+                    ...(coreMultiplierId ? {
                         "modifiers": [
                             {
                                 "field": CostTypeIds.Pts,
                                 "type": "multiply",
                                 "value": 2,
-                                "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
+                                "conditions": [{ "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
                             },
                             {
                                 "affects": "profiles.Weapon",
                                 "field": "name",
                                 "type": "set",
                                 "value": `${unit.size}x ${entry.profileName}`,
-                                "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": `${unit.refId}`, "shared": true, "type": "equalTo", "value": 0 }]
+                                "conditions": [{ "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": `${unit.refId}`, "shared": true, "type": "equalTo", "value": 0 }]
                             },
                             {
                                 "affects": "profiles.Weapon",
                                 "field": "name",
                                 "type": "set",
                                 "value": `${unit.size * 2}x ${entry.profileName}`,
-                                "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": `${unit.refId}`, "shared": true, "type": "equalTo", "value": 1 }]
+                                "conditions": [{ "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": `${unit.refId}`, "shared": true, "type": "equalTo", "value": 1 }]
                             }
                         ]
                     } : {}),
                     "constraints": [
-                        { "id": makeId(`${unit.name}:weapon:${entry.profileName}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
-                        { "id": makeId(`${unit.name}:weapon:${entry.profileName}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
+                        { "id": makeId(`${unit.key}:weapon:${entry.profileName}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
+                        { "id": makeId(`${unit.key}:weapon:${entry.profileName}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
                     ],
                 });
             }
         }
-        const selectionEntry = {
+        const selectionEntry: INrSelectionEntry = {
             "name": node.name,
-            "id": makeId(`${unit.name}:weaponSelectionGrp:${node.name}`),
+            "id": makeId(`${unit.key}:weaponSelectionGrp:${node.name}`),
             "hidden": false,
             "import": true,
             "sortIndex": index + 1,
@@ -580,17 +600,18 @@ const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSe
             "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": node.cost }],
             ...(selectionEntryLinks && selectionEntryLinks.length > 0 ? { "entryLinks": selectionEntryLinks } : {}),
             "selectionEntryGroups": selEntryGrps,
-            ...(unit.coreMultiplierId ? {
+            ...(coreMultiplierId ? {
                 "modifiers": [
                     {
                         "field": CostTypeIds.Pts,
                         "type": "multiply",
                         "value": 2,
-                        "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
+                        "conditions": [{ "childId": coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
                     }
                 ]
             } : {})
         }
+        addOptionEntry(optionEntries, node.optionId, { id: selectionEntry.id, name: selectionEntry.name });
         selectionEntries.push(selectionEntry)
     }
 

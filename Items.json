@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 2,
     "library": true,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -29,7 +29,7 @@
         "infoLinks": [
           {
             "name": "Furious",
-            "id": "a143-62b8-060f-8a96",
+            "id": "ad9b-7f05-5d29-2441",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -45,7 +45,7 @@
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "ce26-b07b-3e6e-7e2b",
+            "id": "11ec-bee5-06f7-3e3f",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -61,7 +61,7 @@
         "infoLinks": [
           {
             "name": "Impact (4)",
-            "id": "7510-571f-394f-9c71",
+            "id": "e96b-bc0c-c95a-ea16",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
@@ -77,21 +77,21 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "aab8-ee5d-4fe3-a99e",
+            "id": "6279-eb3e-a648-48fb",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           },
           {
             "name": "Fast",
-            "id": "13cc-6dc4-2683-276c",
+            "id": "28b4-cdca-aef8-3b90",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Unpredictable Fighter",
-            "id": "4e67-390d-3557-76f6",
+            "id": "9ee1-93d4-bd29-8dbd",
             "hidden": false,
             "targetId": "3c56-1e99-8606-9686",
             "type": "profile"
@@ -107,7 +107,7 @@
         "infoLinks": [
           {
             "name": "Furious Buff",
-            "id": "43cb-33b6-c567-dd55",
+            "id": "3b72-f748-09a3-bbd5",
             "hidden": false,
             "targetId": "13WU-Xq3Pu8E",
             "type": "profile"
@@ -123,7 +123,7 @@
         "infoLinks": [
           {
             "name": "Bravery Buff",
-            "id": "0a18-38b2-1b4d-02de",
+            "id": "b386-40b3-5b1c-dfd9",
             "hidden": false,
             "targetId": "pNjLAV6Ena15",
             "type": "profile"
@@ -139,7 +139,7 @@
         "infoLinks": [
           {
             "name": "Impact (1)",
-            "id": "97d2-e37d-ae09-e437",
+            "id": "f15e-570a-9f86-fd4e",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -155,7 +155,7 @@
         "infoLinks": [
           {
             "name": "Impact (4)",
-            "id": "cbb0-577a-8ff9-27fb",
+            "id": "efa5-5430-3831-0b2a",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
@@ -171,7 +171,7 @@
         "infoLinks": [
           {
             "name": "Precision Fighter Buff",
-            "id": "f126-02b1-f2cb-cd5a",
+            "id": "2aa7-84ff-9c49-b864",
             "hidden": false,
             "targetId": "7ec7-c259-e32a-300f",
             "type": "profile"
@@ -187,7 +187,7 @@
         "infoLinks": [
           {
             "name": "Spell Conduit",
-            "id": "61d9-ae6f-11ad-cc8b",
+            "id": "8e44-b0c2-0d89-2270",
             "hidden": false,
             "targetId": "a1d8-5014-270b-977a",
             "type": "profile"
@@ -203,14 +203,14 @@
         "infoLinks": [
           {
             "name": "Spell Accumulator (1)",
-            "id": "82e5-902f-51df-69fc",
+            "id": "24a6-303e-5c99-2b09",
             "hidden": false,
             "targetId": "c207-5975-9edc-1e23",
             "type": "profile"
           },
           {
             "name": "Spell Conduit",
-            "id": "fbe1-0d64-7c62-2696",
+            "id": "64b8-1270-fb95-1185",
             "hidden": false,
             "targetId": "a1d8-5014-270b-977a",
             "type": "profile"
@@ -226,7 +226,7 @@
         "infoLinks": [
           {
             "name": "Precision Charge",
-            "id": "876f-e868-30c9-6688",
+            "id": "3861-2505-08ed-980f",
             "hidden": false,
             "targetId": "sngB_5QsJLaW",
             "type": "profile"
@@ -242,7 +242,7 @@
         "infoLinks": [
           {
             "name": "Furious",
-            "id": "cd89-28b0-8bb6-4887",
+            "id": "7623-63be-fb91-e7a1",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -258,7 +258,7 @@
         "infoLinks": [
           {
             "name": "Strider",
-            "id": "2485-c490-5ea9-ba50",
+            "id": "3475-311b-a416-3c2c",
             "hidden": false,
             "targetId": "JSKVyurtWIyW",
             "type": "profile"
@@ -274,7 +274,7 @@
         "infoLinks": [
           {
             "name": "Furious",
-            "id": "0919-043c-0359-a41c",
+            "id": "ca4e-7237-59bd-fb09",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -290,14 +290,14 @@
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "38c9-1d17-d166-201d",
+            "id": "390f-4dfb-50a1-4029",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
           },
           {
             "name": "Strider",
-            "id": "edbe-b1ad-f2d0-b28f",
+            "id": "0e0d-5c16-51e3-0344",
             "hidden": false,
             "targetId": "JSKVyurtWIyW",
             "type": "profile"
@@ -313,7 +313,7 @@
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "a062-1c84-f219-aeab",
+            "id": "c1d9-23ca-2ae9-3b6f",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -329,7 +329,7 @@
         "infoLinks": [
           {
             "name": "Strider",
-            "id": "84cd-72c9-ad7b-ae18",
+            "id": "48e5-4997-1240-4ce5",
             "hidden": false,
             "targetId": "JSKVyurtWIyW",
             "type": "profile"
@@ -345,7 +345,7 @@
         "infoLinks": [
           {
             "name": "Fearless",
-            "id": "55aa-aafa-cd53-4620",
+            "id": "44d9-7ea2-9bc5-c5f1",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
@@ -361,7 +361,7 @@
         "infoLinks": [
           {
             "name": "Impact (4)",
-            "id": "ae2f-273d-894c-8816",
+            "id": "1622-014d-485c-48c5",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
@@ -385,7 +385,7 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "719c-ebf8-d79e-e1e0",
+            "id": "53f5-3e0d-d156-aad1",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
@@ -401,14 +401,14 @@
         "infoLinks": [
           {
             "name": "Bounding",
-            "id": "815c-2511-48b3-772a",
+            "id": "5262-efde-fadd-4afd",
             "hidden": false,
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
           },
           {
             "name": "Vanguard",
-            "id": "94a6-dd1e-e52d-7e2a",
+            "id": "f23d-9786-70c8-74b8",
             "hidden": false,
             "targetId": "ead9-4c4a-cfae-964e",
             "type": "profile"
@@ -424,7 +424,7 @@
         "infoLinks": [
           {
             "name": "Precision Debuff",
-            "id": "9c5e-707b-4f90-b758",
+            "id": "148f-e20f-e3a8-ff74",
             "hidden": false,
             "targetId": "7bc1-91ea-e2ee-d5fb",
             "type": "profile"
@@ -440,7 +440,7 @@
         "infoLinks": [
           {
             "name": "Fortified",
-            "id": "33eb-7ed9-c6d5-1c83",
+            "id": "c10a-7209-addd-f25e",
             "hidden": false,
             "targetId": "IyLY1212wacW",
             "type": "profile"
@@ -456,7 +456,7 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "4562-b375-c097-8ce3",
+            "id": "87eb-cd62-ea9f-aacd",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
@@ -472,7 +472,7 @@
         "infoLinks": [
           {
             "name": "Impact (2)",
-            "id": "94b2-ca0f-609d-66b5",
+            "id": "d9d1-82d3-b3b5-bdcb",
             "hidden": false,
             "targetId": "9766-388b-7268-cf6b",
             "type": "profile"
@@ -488,7 +488,7 @@
         "infoLinks": [
           {
             "name": "Caster (4)",
-            "id": "3a71-797b-e6d3-8f77",
+            "id": "914b-a168-e97b-3ea7",
             "hidden": false,
             "targetId": "7878-ee28-88b9-0520",
             "type": "profile"
@@ -504,7 +504,7 @@
         "infoLinks": [
           {
             "name": "Transport (11)",
-            "id": "882e-414a-f237-3589",
+            "id": "2d52-35e7-6587-4e4e",
             "hidden": false,
             "targetId": "a233-b209-701c-c407",
             "type": "profile"
@@ -520,14 +520,14 @@
         "infoLinks": [
           {
             "name": "Enhanced Primal Buff",
-            "id": "8bbe-3334-d473-afb3",
+            "id": "73e3-0f6b-84b2-18c0",
             "hidden": false,
             "targetId": "0B7GlGWBl7FF",
             "type": "profile"
           },
           {
             "name": "Unpredictable Fighter",
-            "id": "7165-11a9-1c00-e206",
+            "id": "9b46-2c94-7536-11bd",
             "hidden": false,
             "targetId": "3c56-1e99-8606-9686",
             "type": "profile"
@@ -543,7 +543,7 @@
         "infoLinks": [
           {
             "name": "Fear (1)",
-            "id": "e522-b437-ea3f-c2d1",
+            "id": "2597-6cd6-938d-f90e",
             "hidden": false,
             "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
@@ -559,7 +559,7 @@
         "infoLinks": [
           {
             "name": "Tough (+6)",
-            "id": "ac80-7fc8-5197-49aa",
+            "id": "c203-b509-b810-8aaa",
             "hidden": false,
             "targetId": "7430-8da5-d855-b627",
             "type": "profile"
@@ -575,7 +575,7 @@
         "infoLinks": [
           {
             "name": "Versatile Warrior",
-            "id": "53dc-6f1f-8d5f-f8d5",
+            "id": "7dcb-bc56-b642-04cf",
             "hidden": false,
             "targetId": "9Te72f48wJyw",
             "type": "profile"
@@ -591,7 +591,7 @@
         "infoLinks": [
           {
             "name": "Regeneration",
-            "id": "cf41-fbd0-4440-7596",
+            "id": "9cd8-8dd8-2a0e-0b22",
             "hidden": false,
             "targetId": "8KujvrTG8k9p",
             "type": "profile"
@@ -607,7 +607,7 @@
         "infoLinks": [
           {
             "name": "Mend",
-            "id": "710e-6e5a-8660-554a",
+            "id": "152c-2101-21c1-dae8",
             "hidden": false,
             "targetId": "mETdyZ__yMVj",
             "type": "profile"
@@ -623,7 +623,7 @@
         "infoLinks": [
           {
             "name": "Repel Ambushers",
-            "id": "f21c-c08c-ce25-b50b",
+            "id": "6e67-7193-e780-4d36",
             "hidden": false,
             "targetId": "ddca-40aa-1742-0c23",
             "type": "profile"
@@ -639,7 +639,7 @@
         "infoLinks": [
           {
             "name": "Ambush",
-            "id": "04d9-78ac-5299-308c",
+            "id": "61f9-6ad9-cf02-e4c2",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
@@ -655,7 +655,7 @@
         "infoLinks": [
           {
             "name": "Instinctive",
-            "id": "eb1e-e9c4-c2d9-a209",
+            "id": "6c9f-652c-2f45-a2b1",
             "hidden": false,
             "targetId": "r0MEI7V18zNs",
             "type": "profile"
@@ -671,14 +671,14 @@
         "infoLinks": [
           {
             "name": "Flying",
-            "id": "f55a-a42c-380a-a02d",
+            "id": "84a1-2003-4e40-20ad",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
           },
           {
             "name": "Tough (+3)",
-            "id": "fde2-f5cf-3a8f-8391",
+            "id": "6f2a-e54c-cf22-7cd6",
             "hidden": false,
             "targetId": "8d31-03c5-361a-3006",
             "type": "profile"
@@ -694,7 +694,7 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "6116-1a4e-8328-cc8e",
+            "id": "b7b8-9590-cf18-77e7",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
@@ -710,7 +710,7 @@
         "infoLinks": [
           {
             "name": "Fear (2)",
-            "id": "a6df-083b-35a6-f29f",
+            "id": "43d7-fe78-df99-7cc9",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
@@ -726,7 +726,7 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "6621-4cae-af1e-226a",
+            "id": "fbae-89c9-47f9-ddb3",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
@@ -742,7 +742,7 @@
         "infoLinks": [
           {
             "name": "Enhanced Cursed Undead Buff",
-            "id": "6442-cb8c-e2ca-5b82",
+            "id": "38c8-d9d1-fecc-57de",
             "hidden": false,
             "targetId": "8189-c80d-2e5e-d887",
             "type": "profile"
@@ -758,7 +758,7 @@
         "infoLinks": [
           {
             "name": "Mind Control",
-            "id": "406c-3519-7453-a98e",
+            "id": "dfb9-9e64-767c-1ca2",
             "hidden": false,
             "targetId": "0326-a8f6-f2ea-f091",
             "type": "profile"
@@ -774,7 +774,7 @@
         "infoLinks": [
           {
             "name": "Morale Debuff",
-            "id": "2336-64b6-4682-0260",
+            "id": "3fe7-7323-742c-22a0",
             "hidden": false,
             "targetId": "f953-f828-58c4-7e7c",
             "type": "profile"
@@ -790,7 +790,7 @@
         "infoLinks": [
           {
             "name": "Ravage (2)",
-            "id": "7af9-175d-ae8b-6c77",
+            "id": "5fd9-d6b1-b65e-f425",
             "hidden": false,
             "targetId": "5b43-4936-4e0d-e042",
             "type": "profile"
@@ -806,7 +806,7 @@
         "infoLinks": [
           {
             "name": "Fearless",
-            "id": "2287-b74d-3d40-8aea",
+            "id": "57df-dd4e-f591-e05d",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
