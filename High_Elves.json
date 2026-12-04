@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 20,
+    "revision": 21,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -4198,6 +4198,15 @@
                         "value": 1
                       }
                     ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "High Elves Spells",
+                    "id": "a5f7-acab-f6ba-052e",
+                    "hidden": false,
+                    "targetId": "c572-5674-3c4d-043a",
+                    "type": "infoGroup"
                   }
                 ]
               }

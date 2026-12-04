@@ -2,10 +2,24 @@ import { CharacteristicTypeIds, ConstraintTypes, CostTypeIds, EntryIds, Modifier
 import { createProfileLinkEntry, createSelectionEntryLink } from "../nr/entries";
 import { makeId } from "../nr/ids";
 import type { INrEnhancedUnit, INrEntryLink, INrModifier } from "../nr/types";
+import { isRule } from "../opr/guards";
 import { generateRuleName } from "../opr/labels";
-import type { IOprUpgradeSection } from "../opr/types";
+import type { IOprItemGain, IOprUpgradeOption, IOprUpgradeSection } from "../opr/types";
 import { GameSystemFiles } from "../project/files";
 import { asText, normalize } from "../project/json";
+
+/** The rules an option gives: its own, and those of the items it gives ("Apprentice Sorcerer": Caster(1)). */
+const getGrantedRules = (option: IOprUpgradeOption) => [
+    ...option.gains,
+    ...option.gains.filter((gain): gain is IOprItemGain => gain.type === "ArmyBookItem").flatMap((item) => item.content)
+].filter(isRule);
+
+/**
+ * A link to the army's spells for an option that makes the unit a caster: the linked library entry is shared by all
+ * armies, so the link is added here. Units that are casters themselves already link the spells.
+ */
+const optionSpellLinks = (unit: INrEnhancedUnit, option: IOprUpgradeOption) =>
+    isCasterUnit(unit) ? [] : collectSpellLinks(unit, getGrantedRules(option), `unit:${unit.key}:option:${normalize(option.label)}:spellsLink`);
 
 export const collectAuraUpgradeOptions = (unit: INrEnhancedUnit, auraOptions: (IOprUpgradeSection)[]) => {
     const { Upgrades: upgrades } = GameSystemFiles.getLibraryMaps();
@@ -17,11 +31,6 @@ export const collectAuraUpgradeOptions = (unit: INrEnhancedUnit, auraOptions: (I
         const foundUpgrade = upgrades.get(option.label);
         if (!foundUpgrade) {
             throw new Error(`${unit.name}: aura option "${option.label}" not found in Upgrades.`);
-        }
-        const spellMap = GameSystemFiles.getSpellsMap();
-        const armySpells = spellMap.get(`${asText(unit.army)} Spells`);
-        if (!armySpells) {
-            throw new Error(`${unit.army} has no spells category`);
         }
         const optionEntry: INrEntryLink = {
             "name": option.label,
@@ -42,8 +51,9 @@ export const collectAuraUpgradeOptions = (unit: INrEnhancedUnit, auraOptions: (I
                 ]
             } : {})
         };
-        if (option.label.includes("Caster(")) {
-            optionEntry.infoLinks = [{ "name": armySpells.name, "id": makeId(`unit:${unit.key}:option:${normalize(option.label)}:spellsLink`), "hidden": false, "targetId": armySpells.id, "type": "infoGroup" }];
+        const spellLinks = optionSpellLinks(unit, option);
+        if (spellLinks.length > 0) {
+            optionEntry.infoLinks = spellLinks;
         }
         return optionEntry;
     });
@@ -97,6 +107,10 @@ export const collectionMountsAndAbilities = (unit: INrEnhancedUnit, mountOptions
                 ]
             } : {})
         };
+        const spellLinks = optionSpellLinks(unit, option);
+        if (spellLinks.length > 0) {
+            optionEntry.infoLinks = spellLinks;
+        }
         return optionEntry;
     });
 };
@@ -171,6 +185,8 @@ export const getMountModifiers = (mountEntries: INrEntryLink[]): INrModifier[] =
  * A link to the spells of the unit's army when the rules make a caster (Caster(X) or Caster Group): for units that are
  * casters themselves, and for options that make them one ("Shaman (Caster(2))"). The link id is built from key.
  */
+const isCasterUnit = (unit: INrEnhancedUnit) => unit.rules.some((rule) => rule.name === "Caster" || rule.name === "Caster Group");
+
 export const collectSpellLinks = (unit: INrEnhancedUnit, rules: { name: string; }[] = unit.rules, key = `unit:${unit.key}:spellsLink`, modifiers: INrModifier[] = []) => {
     if (!rules.some((rule) => rule.name === "Caster" || rule.name === "Caster Group")) {
         return [];

@@ -10,7 +10,7 @@
     "gameSystemRevision": 1,
     "library": false,
     "readme": "official OPR support can be found on https://army-forge.onepagerules.com/",
-    "revision": 12,
+    "revision": 13,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -11218,6 +11218,15 @@
                         "value": 1
                       }
                     ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Dark Elves Spells",
+                    "id": "970f-8ccf-16d2-18eb",
+                    "hidden": false,
+                    "targetId": "993e-adcf-d6b5-9145",
+                    "type": "infoGroup"
                   }
                 ]
               }

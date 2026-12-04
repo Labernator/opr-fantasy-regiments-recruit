@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 16,
+    "revision": 17,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -8168,6 +8168,15 @@
                         "value": 1
                       }
                     ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Beastmen Spells",
+                    "id": "88bb-e9e1-8daa-cb75",
+                    "hidden": false,
+                    "targetId": "9738-fd2d-9780-e617",
+                    "type": "infoGroup"
                   }
                 ]
               }
