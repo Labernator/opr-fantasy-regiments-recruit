@@ -4,7 +4,7 @@
   // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
   "version": "0.2.0",
   "configurations": [
-            {
+    {
       "type": "node",
       "request": "launch",
       "name": "Debug fetch opr data",
@@ -19,8 +19,40 @@
       "skipFiles": [
         "<node_internals>/**"
       ]
-            },
+    },
         {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug extract-items",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "extract-items"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+      {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug extract-upgrades",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "extract-upgrades"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+    {
       "type": "node",
       "request": "launch",
       "name": "Debug extract-libraries",

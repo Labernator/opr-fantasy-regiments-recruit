@@ -1,8 +1,10 @@
-import type { INrUnitUpgrade } from "../types/nr.types";
-import type { INrEnhancedUnit } from "../types/nr.types";
-import type { IOprItemGain, IOprRuleGain, IOprWeaponGain } from "../types/opr.types";
-import { GameSystemFiles } from "../utils/FileUtilities";
-import { IdGuard } from "../utils/IdUtilities";
+import { CostTypeIds } from "../nr/constants";
+import type { INrUnitUpgrade, INrEnhancedUnit } from "../nr/types";
+import type { IOprItemGain, IOprRuleGain, IOprWeaponGain } from "../opr/types";
+import { GameSystemFiles } from "../project/files";
+import { makeId } from "../nr/ids";
+import { isItemSection } from "./unit-items";
+import { normalizeName } from "../opr/labels";
 
 interface IReplaceEntry {
     id: string;
@@ -13,6 +15,7 @@ interface IReplaceEntry {
     targets: IReplaceEntry[];
     optionId?: string; // gains from the same option share this id
     replaceOne?: boolean; // this option replaces only one weapon of the target
+    isItem?: boolean; // an item of the unit, not a weapon
 }
 
 // --- output ---
@@ -24,6 +27,7 @@ interface IReplaceTarget {
     profileId: string;
     profileName: string;
     replaceOneOptions?: IReplacementEntry[]; // only present when there are any
+    coTargets?: IReplaceTarget[]; // weapons that are replaced together with this one ("Throw Rocks and Strikes")
 }
 
 // an entry that can be chosen instead of its target
@@ -56,20 +60,16 @@ interface IBuildNode {
     cost: number;
     options?: IBuildChoice[];
     replaceOneOptions?: IBuildChoice[];
+    coTargets?: IReplaceEntry[];
 }
 
 type IBuildChoice = IBuildNode | IReplaceBundle;
 
 
-const normalize = (name: string) =>
-    name.toLowerCase()
-        .trim()
-        .split(/\s+/)
-        .map(weapon => (weapon.length > 3 && !weapon.endsWith("ss") ? weapon.replace(/s$/, "") : weapon))
-        .join(" ");
+const normalize = normalizeName;
 
-const resolveGain = async (gain: IOprWeaponGain | IOprItemGain | IOprRuleGain) => {
-    const { weapons, upgrades } = await GameSystemFiles.getLibraryMaps();
+const resolveGain = (gain: IOprWeaponGain | IOprItemGain | IOprRuleGain) => {
+    const { Weapons: weapons, Upgrades: upgrades } = GameSystemFiles.getLibraryMaps();
     const foundWeapon = weapons.get(gain.label || gain.name);
     if (foundWeapon) {
         return {
@@ -98,17 +98,62 @@ const formatItem = (item: INrUnitUpgrade) => {
         profileId: item.id,
         profileName: item.name.substring(0, item.name.indexOf("(")),
         cost: 0,
-        targets: []
+        targets: [],
+        isItem: true
     }
 }
-export const formatWeaponOptions = async (unit: INrEnhancedUnit): Promise<IReplaceGroup> => {
+/**
+ * Profile name modifiers that show how many models carry a weapon ("5x Shaman Wand"): doubled when a core unit is
+ * taken at double size. A single weapon of a unit that is not core keeps its plain name.
+ */
+const weaponCountModifiers = (unit: INrEnhancedUnit, profileName: string, count: number) => {
+    if (unit.coreMultiplierId) {
+        const doubleSize = (value: 0 | 1) => [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": unit.refId, "shared": true, "type": "equalTo", "value": value }];
+        return [
+            { "affects": "profiles.Weapon", "field": "name", "type": "set", "value": `${count}x ${profileName}`, "conditions": doubleSize(0) },
+            { "affects": "profiles.Weapon", "field": "name", "type": "set", "value": `${count * 2}x ${profileName}`, "conditions": doubleSize(1) },
+        ];
+    }
+    return count > 1 ? [{ "affects": "profiles.Weapon", "field": "name", "type": "set", "value": `${count}x ${profileName}` }] : [];
+};
 
-    const baseWeapons = await Promise.all(unit.weapons.map(async (baseWeapon) => {
-        const gain = await resolveGain(baseWeapon);
-        return { ...gain, cost: 0, targets: [] }
-    }));
+/** A link to a weapon that is always taken: min 1 and max 1, so New Recruit selects it and shows no choice for it. */
+const createAlwaysSelectedWeaponLink = (unit: INrEnhancedUnit, key: string, weapon: { id: string; name: string; profileName: string }, count: number) => {
+    const modifiers = weaponCountModifiers(unit, weapon.profileName.trim(), count);
+    return {
+        "name": weapon.name,
+        "id": makeId(key),
+        "hidden": false,
+        "import": true,
+        "targetId": weapon.id,
+        "type": "selectionEntry",
+        "constraints": [
+            { "id": makeId(`${key}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
+            { "id": makeId(`${key}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
+        ],
+        ...(modifiers.length > 0 ? { "modifiers": modifiers } : {})
+    };
+};
+
+/** Links to the weapons of a unit that no replace section can change: they are not part of any weapon group. */
+export const createFixedWeaponLinks = (unit: INrEnhancedUnit) => {
+    const itemNames = unit.items.map((item) => formatItem(item).profileName.trim());
+    const replaceable = new Set((unit.replaceOptions ?? []).filter((section) => !isItemSection(section, itemNames)).flatMap((section) => section.targets.map(normalize)));
+    return unit.weapons
+        .filter((weapon) => !replaceable.has(normalize(weapon.name)))
+        .map((weapon) => createAlwaysSelectedWeaponLink(unit, `${unit.name}:fixedWeapon:${weapon.label || weapon.name}`, resolveGain(weapon), weapon.count));
+};
+
+export const formatWeaponOptions = (unit: INrEnhancedUnit): IReplaceGroup[] => {
+
+    const baseWeapons = unit.weapons.map((baseWeapon) => {
+        const gain = resolveGain(baseWeapon);
+        return { ...gain, cost: 0, targets: [] };
+    });
     const gainedWeapons: IReplaceEntry[] = [...baseWeapons, ...unit.items.map((item) => formatItem(item))];
-    const sections = unit.replaceOptions ?? [];
+    // sections that only replace items become "Items" groups (unit-items.ts)
+    const itemNames = unit.items.map((item) => formatItem(item).profileName.trim());
+    const sections = (unit.replaceOptions ?? []).filter((section) => !isItemSection(section, itemNames));
     // collect gained weapons
     for (const section of sections) {
         const targets: IReplaceEntry[] = [];
@@ -121,7 +166,7 @@ export const formatWeaponOptions = async (unit: INrEnhancedUnit): Promise<IRepla
         }
         for (const option of section.options) {
             for (const gain of option.gains) {
-                const resolvedGain = await resolveGain(gain)
+                const resolvedGain = resolveGain(gain)
                 gainedWeapons.push({ ...resolvedGain, cost: option.costs[0].cost || 0, targets: targets, optionId: option.uid, ...(section.affects?.type === "exactly" && section.affects?.value === 1 ? { replaceOne: true } : {}) });
             }
         }
@@ -132,7 +177,7 @@ const isBundle = (choice: IBuildChoice): choice is IReplaceBundle => {
     return "entries" in choice;
 };
 
-export function buildReplaceTree(entries: IReplaceEntry[]): IReplaceGroup {
+export function buildReplaceTree(entries: IReplaceEntry[]): IReplaceGroup[] {
     const nodeByEntry = new Map<IReplaceEntry, IBuildNode>();
 
     // 1. one node per entry, without options for now
@@ -164,6 +209,9 @@ export function buildReplaceTree(entries: IReplaceEntry[]): IReplaceGroup {
         };
         if (node.replaceOneOptions) {
             target.replaceOneOptions = node.replaceOneOptions.map((choice) => toOption(choice));
+        }
+        if (node.coTargets) {
+            target.coTargets = node.coTargets.map((entry) => ({ id: entry.id, name: entry.name, profileId: entry.profileId, profileName: entry.profileName }));
         }
         return target;
     };
@@ -221,6 +269,12 @@ export function buildReplaceTree(entries: IReplaceEntry[]): IReplaceGroup {
         }
 
         const parentNode = getNode(parentEntry);
+        // the other weapons this option replaces come with the parent while it is chosen (items: not yet)
+        for (const coTarget of optionEntries[0].targets.slice(1).filter((target) => !target.isItem)) {
+            if (!parentNode.coTargets?.includes(coTarget)) {
+                parentNode.coTargets = [...(parentNode.coTargets ?? []), coTarget];
+            }
+        }
         let choice: IBuildChoice;
 
         if (optionEntries.length === 1) {
@@ -248,7 +302,7 @@ export function buildReplaceTree(entries: IReplaceEntry[]): IReplaceGroup {
         .filter((entry) => entry.targets.length === 0)
         .map((entry) => getNode(entry))
         .filter((node) => node.options !== undefined || node.replaceOneOptions !== undefined)
-        .map((node) => createGroup(node))[0];
+        .map((node) => createGroup(node));
 }
 type IGroupMember = IReplaceTarget | IReplaceOption;
 
@@ -271,71 +325,74 @@ export const isGroup = (entry: IReplaceBundleEntry): entry is IReplaceGroup => {
  * shared entry of the catalogue, with a link to each of them. The option itself then links to that entry,
  * just like a single option links to its weapon.
  */
-const createSharedBundleEntry = async (unit: INrEnhancedUnit, bundle: IReplaceBundle) => {
+const createSharedBundleEntry = (unit: INrEnhancedUnit, bundle: IReplaceBundle) => {
     const key = `${unit.name}:weapon:replaceOneBundle:${bundle.name}`;
     return {
         "name": bundle.name,
-        "id": await IdGuard.makeId(key),
+        "id": makeId(key),
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "entryLinks": await Promise.all(bundle.entries.map(async (entry, idx) => {
+        "entryLinks": bundle.entries.map((entry, idx) => {
             if (isGroup(entry)) {
                 throw new Error(`${unit.name}: "${bundle.name}" gives "${entry[0].name}", which has options of its own. That is not supported in a "replace one" option.`);
             }
             return {
                 "name": entry.name,
-                "id": await IdGuard.makeId(`${key}:link:${entry.name}`),
+                "id": makeId(`${key}:link:${entry.name}`),
                 "hidden": false,
                 "import": true,
                 "sortIndex": idx,
                 "targetId": entry.id,
                 "type": "selectionEntry",
             };
-        })),
+        }),
     };
 };
 
 /**
- * Creates the weapon group of a unit. Entries that the group needs, but which have to live at the top of the
- * catalogue (the shared entries of combined "replace one" options), are added to sharedSelectionEntries.
+ * Creates the weapon groups of a unit: one per weapon that can be replaced. A unit with one such weapon gets a
+ * single "Weapons" group; with several, each group is named after the weapon it replaces ("Stomp").
+ * Entries that a group needs, but which have to live at the top of the catalogue (the shared entries of combined
+ * "replace one" options), are added to sharedSelectionEntries.
  */
-export const createWeaponEntries = async (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSelectionEntries: unknown[]) => {
-    if (!nodes || nodes.length < 1) {
-        return [];
-    }
+export const createWeaponEntries = (unit: INrEnhancedUnit, groups: IReplaceGroup[], sharedSelectionEntries: unknown[]) =>
+    groups.map((nodes) => groups.length === 1
+        ? createWeaponGroup(unit, nodes, sharedSelectionEntries, "Weapons", `${unit.name}:weapons`)
+        : createWeaponGroup(unit, nodes, sharedSelectionEntries, nodes[0].profileName.trim(), `${unit.name}:weapons:${nodes[0].profileName.trim()}`));
+
+const createWeaponGroup = (unit: INrEnhancedUnit, nodes: IReplaceGroup, sharedSelectionEntries: unknown[], groupName: string, groupKey: string) => {
     const selectionEntries = []
     const entryLinks = [];
     for (const [index, node] of nodes.entries()) {
         const selEntryGrps = [];
         if (!isBundled(node)) {
-            const hasReplaceOnes = node.replaceOneOptions && node.replaceOneOptions.length > 0;
-            const replaceOneEntryLinks = [];
+                const replaceOneEntryLinks = [];
             if (node.replaceOneOptions && node.replaceOneOptions.length > 0) {
                 for (const oneOption of node.replaceOneOptions) {
                     if (isBundled(oneOption)) {
-                        const sharedEntry = await createSharedBundleEntry(unit, oneOption);
+                        const sharedEntry = createSharedBundleEntry(unit, oneOption);
                         sharedSelectionEntries.push(sharedEntry);
                         replaceOneEntryLinks.push({
                             "name": oneOption.name,
-                            "id": await IdGuard.makeId(`${unit.name}:weapon:replaceOneOption:${oneOption.name}`),
+                            "id": makeId(`${unit.name}:weapon:replaceOneOption:${oneOption.name}`),
                             "hidden": false,
                             "import": true,
                             "targetId": sharedEntry.id,
                             "type": "selectionEntry",
-                            "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": oneOption.cost }],
+                            "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": oneOption.cost }],
                         });
                         continue;
                     }
                     replaceOneEntryLinks.push(
                         {
                             "name": oneOption.name,
-                            "id": await IdGuard.makeId(`${unit.name}:weapon:replaceOneOption:${oneOption.name}`),
+                            "id": makeId(`${unit.name}:weapon:replaceOneOption:${oneOption.name}`),
                             "hidden": false,
                             "import": true,
                             "targetId": oneOption.id,
                             "type": "selectionEntry",
-                            "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": oneOption.cost }],
+                            "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": oneOption.cost }],
                             "modifiers": [
                                 {
                                     "affects": "profiles.Weapon",
@@ -348,22 +405,24 @@ export const createWeaponEntries = async (unit: INrEnhancedUnit, nodes: IReplace
                 }
             }
 
+            const coTargetLinks = (node.coTargets ?? []).map((coTarget) => createAlwaysSelectedWeaponLink(unit, `${unit.name}:weapon:${node.name}:with:${coTarget.name}`, coTarget, unit.size));
+            const childLinks = [...replaceOneEntryLinks, ...coTargetLinks];
             entryLinks.push({
                 "name": node.name,
-                "id": await IdGuard.makeId(`${unit.name}:weapon:${node.name}`),
+                "id": makeId(`${unit.name}:weapon:${node.name}`),
                 "hidden": false,
                 "import": true,
                 "sortIndex": index,
                 "targetId": node.id,
                 "type": "selectionEntry",
-                "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": getCost(node) }],
-                ...(hasReplaceOnes ? {
-                    "entryLinks": replaceOneEntryLinks
+                "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": getCost(node) }],
+                ...(childLinks.length > 0 ? {
+                    "entryLinks": childLinks
                 } : {}),
                 ...(unit.coreMultiplierId ? {
                     "modifiers": [
                         {
-                            "field": "f61f-dea7-5994-4a92",
+                            "field": CostTypeIds.Pts,
                             "type": "multiply",
                             "value": 2,
                             "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
@@ -420,20 +479,20 @@ export const createWeaponEntries = async (unit: INrEnhancedUnit, nodes: IReplace
                     if (!isBundled(option)) {
                         nestedEntryLinks.push({
                             "name": option.name,
-                            "id": await IdGuard.makeId(`${unit.name}:weapon:${option.name}`),
+                            "id": makeId(`${unit.name}:weapon:${option.name}`),
                             "hidden": false,
                             "import": true,
                             "sortIndex": i,
                             "targetId": option.id,
                             "type": "selectionEntry",
-                            "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": getCost(option) }],
+                            "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": getCost(option) }],
                             "constraints": [
-                                { "id": await IdGuard.makeId(`${unit.name}:weapon:${option.name}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
+                                { "id": makeId(`${unit.name}:weapon:${option.name}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
                             ],
                             ...(unit.coreMultiplierId ? {
                                 "modifiers": [
                                     {
-                                        "field": "f61f-dea7-5994-4a92",
+                                        "field": CostTypeIds.Pts,
                                         "type": "multiply",
                                         "value": 2,
                                         "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
@@ -460,30 +519,30 @@ export const createWeaponEntries = async (unit: INrEnhancedUnit, nodes: IReplace
                 }
                 selEntryGrps.push({
                     "name": entry[0].profileName,
-                    "id": await IdGuard.makeId(`${unit.name}:weapon:${entry[0].profileName}`),
+                    "id": makeId(`${unit.name}:weapon:${entry[0].profileName}`),
                     "defaultSelectionEntryId": nestedEntryLinks[0].id,
                     "hidden": false,
                     "sortIndex": idx,
                     "constraints": [
-                        { "id": await IdGuard.makeId(`${unit.name}:weapon:${entry[0].profileName}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
-                        { "id": await IdGuard.makeId(`${unit.name}:weapon:${entry[0].profileName}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
+                        { "id": makeId(`${unit.name}:weapon:${entry[0].profileName}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
+                        { "id": makeId(`${unit.name}:weapon:${entry[0].profileName}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
                     ],
                     "entryLinks": nestedEntryLinks
                 });
             } else {
                 selectionEntryLinks.push({
                     "name": entry.name,
-                    "id": await IdGuard.makeId(`${unit.name}:weapon:${entry.name}`),
+                    "id": makeId(`${unit.name}:weapon:${entry.name}`),
                     "hidden": false,
                     "import": true,
                     "sortIndex": index,
                     "targetId": entry.id,
                     "type": "selectionEntry",
-                    "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": 0 }],
+                    "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": 0 }],
                     ...(unit.coreMultiplierId ? {
                         "modifiers": [
                             {
-                                "field": "f61f-dea7-5994-4a92",
+                                "field": CostTypeIds.Pts,
                                 "type": "multiply",
                                 "value": 2,
                                 "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
@@ -505,26 +564,26 @@ export const createWeaponEntries = async (unit: INrEnhancedUnit, nodes: IReplace
                         ]
                     } : {}),
                     "constraints": [
-                        { "id": await IdGuard.makeId(`${unit.name}:weapon:${entry.profileName}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
-                        { "id": await IdGuard.makeId(`${unit.name}:weapon:${entry.profileName}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
+                        { "id": makeId(`${unit.name}:weapon:${entry.profileName}:min`), "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1 },
+                        { "id": makeId(`${unit.name}:weapon:${entry.profileName}:max`), "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1 }
                     ],
                 });
             }
         }
         const selectionEntry = {
             "name": node.name,
-            "id": await IdGuard.makeId(`${unit.name}:weaponSelectionGrp:${node.name}`),
+            "id": makeId(`${unit.name}:weaponSelectionGrp:${node.name}`),
             "hidden": false,
             "import": true,
             "sortIndex": index + 1,
             "type": "upgrade",
-            "costs": [{ "name": "pts", "typeId": "f61f-dea7-5994-4a92", "value": node.cost }],
+            "costs": [{ "name": "pts", "typeId": CostTypeIds.Pts, "value": node.cost }],
             ...(selectionEntryLinks && selectionEntryLinks.length > 0 ? { "entryLinks": selectionEntryLinks } : {}),
             "selectionEntryGroups": selEntryGrps,
             ...(unit.coreMultiplierId ? {
                 "modifiers": [
                     {
-                        "field": "f61f-dea7-5994-4a92",
+                        "field": CostTypeIds.Pts,
                         "type": "multiply",
                         "value": 2,
                         "conditions": [{ "childId": unit.coreMultiplierId, "childName": `${unit.size * 2} ${unit.name}`, "field": "selections", "scope": "parent", "shared": true, "type": "atLeast", "value": 1 }]
@@ -535,16 +594,15 @@ export const createWeaponEntries = async (unit: INrEnhancedUnit, nodes: IReplace
         selectionEntries.push(selectionEntry)
     }
 
-    return [
-        {
-            "name": "Weapons",
-            "id": await IdGuard.makeId(`${unit.name}:weapons`),
+    return {
+            "name": groupName,
+            "id": makeId(groupKey),
             "hidden": false,
             "sortIndex": 1,
             "defaultSelectionEntryId": nodes[0].id,
             "constraints": [
                 {
-                    "id": await IdGuard.makeId(`${unit.name}:weapons:constraint:min`),
+                    "id": makeId(`${groupKey}:constraint:min`),
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -552,7 +610,7 @@ export const createWeaponEntries = async (unit: INrEnhancedUnit, nodes: IReplace
                     "value": 1
                 },
                 {
-                    "id": await IdGuard.makeId(`${unit.name}:weapons:constraint:max`),
+                    "id": makeId(`${groupKey}:constraint:max`),
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -562,6 +620,5 @@ export const createWeaponEntries = async (unit: INrEnhancedUnit, nodes: IReplace
             ],
             ...(entryLinks && entryLinks.length > 0 ? { "entryLinks": entryLinks } : {}),
             "selectionEntries": selectionEntries
-        },
-    ]
+    };
 }

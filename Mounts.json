@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -44,7 +44,7 @@
             "name": "Impact (4)",
             "id": "6f0b-f863-c175-d66d",
             "hidden": false,
-            "targetId": "c75b-616a-6ec9-818a",
+            "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
           },
           {
@@ -94,7 +94,7 @@
             "name": "Armor (4+)",
             "id": "5d4c-b7ce-6d3d-413b",
             "hidden": false,
-            "targetId": "add8-949e-f1c5-05c8",
+            "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
@@ -108,7 +108,7 @@
             "name": "Impact (4)",
             "id": "49ed-d566-820d-d55a",
             "hidden": false,
-            "targetId": "c75b-616a-6ec9-818a",
+            "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
           },
           {
@@ -158,7 +158,7 @@
             "name": "Impact (1)",
             "id": "5b59-03d6-3409-a57f",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -181,7 +181,7 @@
             "name": "Impact (1)",
             "id": "6c9a-b5fa-1caf-4e73",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           },
           {
@@ -204,7 +204,7 @@
             "name": "Armor (3+)",
             "id": "6acc-7a18-e629-a6d3",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
@@ -218,7 +218,7 @@
             "name": "Impact (1)",
             "id": "76ff-9543-d39e-1a73",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           },
           {
@@ -241,7 +241,7 @@
             "name": "Armor (3+)",
             "id": "b81c-2959-afb4-1e9e",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
@@ -255,7 +255,7 @@
             "name": "Impact (1)",
             "id": "d617-d9da-5042-c3c6",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           },
           {
@@ -285,7 +285,7 @@
             "name": "Heavy Impact (3)",
             "id": "5d80-3240-422b-696d",
             "hidden": false,
-            "targetId": "b5d8-76c4-cebf-0758",
+            "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           },
           {
@@ -322,7 +322,7 @@
             "name": "Impact (3)",
             "id": "5ad6-9b9d-ef2a-f934",
             "hidden": false,
-            "targetId": "92dd-b939-f85a-9915",
+            "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
@@ -345,7 +345,7 @@
             "name": "Armor (3+)",
             "id": "aefc-15d7-7729-f25a",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
@@ -359,7 +359,7 @@
             "name": "Fear (1)",
             "id": "cf58-03eb-c0c8-4a07",
             "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
+            "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
@@ -416,7 +416,7 @@
             "name": "Impact (1)",
             "id": "177a-c898-26ce-642f",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -439,7 +439,7 @@
             "name": "Impact (1)",
             "id": "c2a3-3393-390c-f779",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           },
           {
@@ -469,7 +469,7 @@
             "name": "Heavy Impact (3)",
             "id": "0444-16b5-a981-f24a",
             "hidden": false,
-            "targetId": "b5d8-76c4-cebf-0758",
+            "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           },
           {
@@ -499,7 +499,7 @@
             "name": "Impact (1)",
             "id": "c430-cda9-455f-1a9d",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -522,7 +522,7 @@
             "name": "Impact (3)",
             "id": "6a64-a4ed-6fc5-e4b5",
             "hidden": false,
-            "targetId": "92dd-b939-f85a-9915",
+            "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
@@ -559,7 +559,7 @@
             "name": "Heavy Impact (3)",
             "id": "99ed-30bc-0859-6d1f",
             "hidden": false,
-            "targetId": "b5d8-76c4-cebf-0758",
+            "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           },
           {
@@ -582,14 +582,14 @@
             "name": "Armor (3+)",
             "id": "e39d-5793-33c3-c5f2",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
             "id": "5332-8109-a717-35d7",
             "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
+            "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
@@ -639,14 +639,14 @@
             "name": "Armor (3+)",
             "id": "363a-64fb-7024-1431",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
             "id": "c9be-8ee3-5b36-cc04",
             "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
+            "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
@@ -703,14 +703,14 @@
             "name": "Armor (3+)",
             "id": "3a0d-dcd0-d66d-8bd3",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
             "id": "7681-3e3e-f3e2-4f65",
             "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
+            "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
@@ -796,7 +796,7 @@
             "name": "Armor (4+)",
             "id": "483b-a23a-9e94-c7e7",
             "hidden": false,
-            "targetId": "add8-949e-f1c5-05c8",
+            "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
@@ -817,7 +817,7 @@
             "name": "Heavy Impact (3)",
             "id": "d88c-09cd-1f6b-ff33",
             "hidden": false,
-            "targetId": "b5d8-76c4-cebf-0758",
+            "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           },
           {
@@ -870,7 +870,7 @@
             "name": "Impact (3)",
             "id": "3e04-0125-95bc-cabc",
             "hidden": false,
-            "targetId": "92dd-b939-f85a-9915",
+            "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
@@ -893,7 +893,7 @@
             "name": "Fear (1)",
             "id": "fa2c-7884-81ac-65b8",
             "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
+            "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
@@ -943,7 +943,7 @@
             "name": "Fear (3)",
             "id": "46f6-4f57-05b5-6093",
             "hidden": false,
-            "targetId": "6a8a-e8c0-64de-0fd0",
+            "targetId": "dae7-9499-0b73-4964",
             "type": "profile"
           },
           {
@@ -1029,7 +1029,7 @@
             "name": "Ravage (1)",
             "id": "3450-869b-afd6-1e3b",
             "hidden": false,
-            "targetId": "30a4-f903-7b6a-a032",
+            "targetId": "e34b-5b1c-6673-802e",
             "type": "profile"
           },
           {
@@ -1052,7 +1052,7 @@
             "name": "Spell Accumulator (2)",
             "id": "c0bf-f50c-3b31-6da9",
             "hidden": false,
-            "targetId": "6e01-0db4-a02d-9989",
+            "targetId": "1900-bc70-8a34-d614",
             "type": "profile"
           },
           {
@@ -1111,7 +1111,7 @@
             "name": "Fear (2)",
             "id": "14ea-8de5-67b9-620c",
             "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
+            "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
@@ -1134,14 +1134,14 @@
             "name": "Armor (3+)",
             "id": "2137-0fac-ce40-77e8",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Impact (3)",
             "id": "9df2-fc45-79cd-aba6",
             "hidden": false,
-            "targetId": "92dd-b939-f85a-9915",
+            "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
@@ -1178,7 +1178,7 @@
             "name": "Impact (1)",
             "id": "6579-3479-2f96-3206",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -1194,7 +1194,7 @@
             "name": "Armor (3+)",
             "id": "5aa8-d5db-09a7-5ba6",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
@@ -1215,7 +1215,7 @@
             "name": "Impact (1)",
             "id": "9864-e5ce-f04b-a912",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -1231,14 +1231,14 @@
             "name": "Armor (3+)",
             "id": "4e5f-c4fc-03cf-577a",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
             "id": "2892-27bb-3c04-796e",
             "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
+            "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
@@ -1295,7 +1295,7 @@
             "name": "Fear (1)",
             "id": "0fe9-cda6-a22e-95af",
             "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
+            "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
@@ -1359,7 +1359,7 @@
             "name": "Armor (3+)",
             "id": "c0ce-e10c-959c-b1b2",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
@@ -1373,7 +1373,7 @@
             "name": "Fear (1)",
             "id": "2e29-a597-2722-f54c",
             "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
+            "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
@@ -1423,14 +1423,14 @@
             "name": "Armor (3+)",
             "id": "c909-a100-5cae-73c6",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
             "id": "3352-d86b-16f6-1fe2",
             "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
+            "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
@@ -1539,7 +1539,7 @@
             "name": "Armor (4+)",
             "id": "4cb4-c4bf-5b42-faa5",
             "hidden": false,
-            "targetId": "add8-949e-f1c5-05c8",
+            "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
@@ -1553,7 +1553,7 @@
             "name": "Impact (1)",
             "id": "c2b2-b67d-2003-cd92",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -1592,7 +1592,7 @@
             "name": "Armor (4+)",
             "id": "784b-2d6f-c857-b4f4",
             "hidden": false,
-            "targetId": "add8-949e-f1c5-05c8",
+            "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
@@ -1606,14 +1606,14 @@
             "name": "Fear (1)",
             "id": "5d3e-9d21-cfa4-a9d1",
             "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
+            "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
             "name": "Impact (3)",
             "id": "f66f-3a57-d2c2-0059",
             "hidden": false,
-            "targetId": "92dd-b939-f85a-9915",
+            "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
@@ -1636,7 +1636,7 @@
             "name": "Armor (4+)",
             "id": "2804-92d5-05c8-db7b",
             "hidden": false,
-            "targetId": "add8-949e-f1c5-05c8",
+            "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
@@ -1736,7 +1736,7 @@
             "name": "Impact (1)",
             "id": "81a9-66ea-0bcf-1c53",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           },
           {
@@ -1759,7 +1759,7 @@
             "name": "Impact (3)",
             "id": "1ed1-fcf5-b3c1-f70a",
             "hidden": false,
-            "targetId": "92dd-b939-f85a-9915",
+            "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
@@ -1782,7 +1782,7 @@
             "name": "Armor (3+)",
             "id": "0a95-62ef-2f99-f7dc",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
@@ -1796,7 +1796,7 @@
             "name": "Impact (4)",
             "id": "fff4-4baf-5e1b-753e",
             "hidden": false,
-            "targetId": "c75b-616a-6ec9-818a",
+            "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
           },
           {
@@ -1839,14 +1839,14 @@
             "name": "Armor (2+)",
             "id": "b84a-b92d-5580-f3b1",
             "hidden": false,
-            "targetId": "e697-b0f0-aa69-99ec",
+            "targetId": "f0e8-365e-211c-6a96",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
             "id": "6872-4ff7-8313-ebdd",
             "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
+            "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
@@ -1925,14 +1925,14 @@
             "name": "Armor (3+)",
             "id": "442c-05bd-894b-59fe",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (3)",
             "id": "ff19-49a8-64ec-711e",
             "hidden": false,
-            "targetId": "6a8a-e8c0-64de-0fd0",
+            "targetId": "dae7-9499-0b73-4964",
             "type": "profile"
           },
           {
@@ -2018,7 +2018,7 @@
             "name": "Fear (3)",
             "id": "ff2b-6851-7ec5-41b2",
             "hidden": false,
-            "targetId": "6a8a-e8c0-64de-0fd0",
+            "targetId": "dae7-9499-0b73-4964",
             "type": "profile"
           },
           {
@@ -2093,7 +2093,7 @@
             "name": "Fear (2)",
             "id": "2a5e-25b0-ea41-40a2",
             "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
+            "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
@@ -2161,7 +2161,7 @@
             "name": "Impact (1)",
             "id": "1330-b0bf-aed7-2867",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -2227,7 +2227,7 @@
             "name": "Heavy Impact (3)",
             "id": "ecc5-906c-0b1f-205e",
             "hidden": false,
-            "targetId": "b5d8-76c4-cebf-0758",
+            "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           },
           {
@@ -2307,7 +2307,7 @@
             "name": "Impact (1)",
             "id": "eae7-3bfd-3674-e32c",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -2380,7 +2380,7 @@
             "name": "Impact (3)",
             "id": "5801-ba03-cf2c-40e2",
             "hidden": false,
-            "targetId": "92dd-b939-f85a-9915",
+            "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
@@ -2403,14 +2403,14 @@
             "name": "Armor (4+)",
             "id": "f34b-2218-8885-55ce",
             "hidden": false,
-            "targetId": "add8-949e-f1c5-05c8",
+            "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
             "id": "72fa-e275-7b2a-f0bf",
             "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
+            "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
@@ -2503,7 +2503,7 @@
             "name": "Fear (3)",
             "id": "fdd8-9d5c-bd0f-07e1",
             "hidden": false,
-            "targetId": "6a8a-e8c0-64de-0fd0",
+            "targetId": "dae7-9499-0b73-4964",
             "type": "profile"
           },
           {
@@ -2571,7 +2571,7 @@
             "name": "Fear (3)",
             "id": "da99-9a74-a085-6b58",
             "hidden": false,
-            "targetId": "6a8a-e8c0-64de-0fd0",
+            "targetId": "dae7-9499-0b73-4964",
             "type": "profile"
           },
           {
@@ -2635,7 +2635,7 @@
             "name": "Impact (1)",
             "id": "1ade-8a90-4ac9-2dc4",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -2651,14 +2651,14 @@
             "name": "Armor (3+)",
             "id": "723c-3d6f-521a-1619",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
             "id": "3521-009f-a3d5-5a90",
             "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
+            "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
@@ -2715,7 +2715,7 @@
             "name": "Impact (3)",
             "id": "99fa-5924-8e90-9086",
             "hidden": false,
-            "targetId": "92dd-b939-f85a-9915",
+            "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           },
           {
@@ -2738,14 +2738,14 @@
             "name": "Armor (3+)",
             "id": "e333-b3d5-a868-3c4c",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (1)",
             "id": "3d47-e278-4a14-6293",
             "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
+            "targetId": "cff7-d636-3c78-4b5c",
             "type": "profile"
           },
           {
@@ -2802,14 +2802,14 @@
             "name": "Armor (3+)",
             "id": "d8dd-d5a9-0345-949e",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
             "name": "Fear (2)",
             "id": "fe39-4e23-3c4b-0b7b",
             "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
+            "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
@@ -3121,7 +3121,7 @@
             "name": "Armor (3+)",
             "id": "8aea-a558-0054-3e66",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
@@ -3135,7 +3135,7 @@
             "name": "Impact (4)",
             "id": "c6e0-b6b6-3b39-10c1",
             "hidden": false,
-            "targetId": "c75b-616a-6ec9-818a",
+            "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
           },
           {
@@ -3178,7 +3178,7 @@
             "name": "Armor (3+)",
             "id": "4ea6-2017-ef65-c5b5",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           },
           {
@@ -3192,7 +3192,7 @@
             "name": "Fear (2)",
             "id": "ffff-becb-e69d-627b",
             "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
+            "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {

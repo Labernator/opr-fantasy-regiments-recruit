@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 5,
+    "revision": 12,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -41,6 +41,12 @@
         "name": "Upgrades",
         "id": "b0f8-162c-4e9f-4f96",
         "targetId": "cddc-4b45-df0b-86d6",
+        "type": "catalogue"
+      },
+      {
+        "name": "Items",
+        "id": "8863-d5e3-dd34-5954",
+        "targetId": "6dbc-0910-d354-eed2",
         "type": "catalogue"
       }
     ],
@@ -867,6 +873,34 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Hammer of Konaghald (A1, Blast(3), Bane)",
+            "id": "361a-d2b3-7157-cb87",
+            "hidden": false,
+            "import": true,
+            "targetId": "5d42-3799-50c0-cef5",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "305c-96a0-e96e-b3f3",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "2bff-73d0-39a5-8144",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "8f40-54e0-9edf-7f8b",
@@ -961,14 +995,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "7dd0-8163-7355-c43c",
+            "name": "Items",
+            "id": "ee78-a8df-da8e-7209",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "ef8a-4a67-f278-49ac",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "c91e-6ac9-2cd4-6f66",
             "constraints": [
               {
-                "id": "48cf-c816-09f0-0dc8",
+                "id": "2090-8fe9-5250-d795",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -976,7 +1010,7 @@
                 "value": 1
               },
               {
-                "id": "9e17-11bc-cfe9-e0b0",
+                "id": "9c93-27d7-b78f-e73d",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -984,15 +1018,38 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Loyalist Guard (Precision Charge)",
-                "id": "cd0a-9e21-041c-ada8",
+                "id": "c91e-6ac9-2cd4-6f66",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "ef8a-4a67-f278-49ac",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Loyalist Guard",
+                    "id": "c20d-d644-f22d-9aa7",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Precision Charge",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Precision Charge",
+                    "id": "671a-e42c-b037-5f42",
+                    "hidden": false,
+                    "targetId": "sngB_5QsJLaW",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -1003,12 +1060,35 @@
               },
               {
                 "name": "Loyalist Guard - Leader (Precision Charge Aura)",
-                "id": "4c8f-9018-565c-3066",
+                "id": "29ea-69a9-2a22-9f39",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "44d1-75a1-14fe-dba4",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Loyalist Guard - Leader",
+                    "id": "e4c3-d3bc-d871-a3f7",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Precision Charge Aura",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Precision Charge Aura",
+                    "id": "714c-2e22-26da-ac70",
+                    "hidden": false,
+                    "targetId": "DETPYoIhE98G",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -1017,8 +1097,7 @@
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       },
@@ -8693,6 +8772,70 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Strike (A1)",
+            "id": "80b5-1a38-5352-8dbe",
+            "hidden": false,
+            "import": true,
+            "targetId": "a9cb-4a7a-4932-d530",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "1ca0-d8cb-bd53-4276",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "d138-b0b8-8b55-28fb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "5x Strike",
+                "conditions": [
+                  {
+                    "childId": "fa22-a966-8f00-a878",
+                    "childName": "10 Marksmen",
+                    "field": "selections",
+                    "scope": "b481-a9b2-9828-de45",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "10x Strike",
+                "conditions": [
+                  {
+                    "childId": "fa22-a966-8f00-a878",
+                    "childName": "10 Marksmen",
+                    "field": "selections",
+                    "scope": "b481-a9b2-9828-de45",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "470c-7b1c-95e2-18a6",
@@ -9561,6 +9704,68 @@
                         "value": "1x Giant Crossbow"
                       }
                     ]
+                  },
+                  {
+                    "name": "Strike (A1)",
+                    "id": "9a0a-f49b-437e-2a8c",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "a9cb-4a7a-4932-d530",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "8114-a1d4-a32e-27a1",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "228c-2324-5bcd-e381",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "5x Strike",
+                        "conditions": [
+                          {
+                            "childId": "780a-2b63-a978-f388",
+                            "childName": "10 Rangers",
+                            "field": "selections",
+                            "scope": "c597-1318-3ade-36d0",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "10x Strike",
+                        "conditions": [
+                          {
+                            "childId": "780a-2b63-a978-f388",
+                            "childName": "10 Rangers",
+                            "field": "selections",
+                            "scope": "c597-1318-3ade-36d0",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "modifiers": [
@@ -10242,6 +10447,68 @@
                         "value": 35
                       }
                     ]
+                  },
+                  {
+                    "name": "Strike (A1)",
+                    "id": "fd71-5456-1eba-c7c7",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "a9cb-4a7a-4932-d530",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "5114-1586-8f53-6649",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "c47a-75c8-ed9a-aded",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "5x Strike",
+                        "conditions": [
+                          {
+                            "childId": "108b-13c9-d3c6-89aa",
+                            "childName": "10 Iron Marksmen",
+                            "field": "selections",
+                            "scope": "6e0d-ab0f-7794-38f7",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "10x Strike",
+                        "conditions": [
+                          {
+                            "childId": "108b-13c9-d3c6-89aa",
+                            "childName": "10 Iron Marksmen",
+                            "field": "selections",
+                            "scope": "6e0d-ab0f-7794-38f7",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "modifiers": [
@@ -10645,7 +10912,7 @@
                 "name": "Ravage (1)",
                 "id": "8831-3072-13e6-0527",
                 "hidden": false,
-                "targetId": "30a4-f903-7b6a-a032",
+                "targetId": "e34b-5b1c-6673-802e",
                 "type": "profile"
               },
               {
@@ -11132,7 +11399,7 @@
                 "name": "Impact (3)",
                 "id": "81bb-41a7-48bb-2db0",
                 "hidden": false,
-                "targetId": "92dd-b939-f85a-9915",
+                "targetId": "e687-0411-f2e7-e2e3",
                 "type": "profile"
               },
               {
@@ -11824,6 +12091,60 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Bombing Run (A1, AP(1), Blast(3), Crossing Strike)",
+            "id": "3b12-6eb7-afd4-6394",
+            "hidden": false,
+            "import": true,
+            "targetId": "c899-4dd3-a0a1-6389",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "e1ae-a3ff-d3ad-abbe",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "e00c-8799-dcce-d778",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Overrun (A2, Thrust)",
+            "id": "6985-f939-4652-49a4",
+            "hidden": false,
+            "import": true,
+            "targetId": "be62-032e-89dd-259a",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "474e-357a-2722-126d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "c297-3dd5-5b8d-ccab",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "5226-bdb9-f769-2a71",
@@ -12079,6 +12400,34 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Overrun (A2, Thrust)",
+            "id": "d2b1-eef1-9846-596c",
+            "hidden": false,
+            "import": true,
+            "targetId": "be62-032e-89dd-259a",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "db21-f98b-b3ee-e6b3",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "a1e9-7d74-2cf9-26dc",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "bfe7-4543-e09e-2835",
@@ -12322,7 +12671,7 @@
                 "name": "Fear (2)",
                 "id": "669e-0441-9452-64ab",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -12352,6 +12701,34 @@
                 "hidden": false,
                 "targetId": "gD2_znglqhNw",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "2217-d32d-7625-d1f5",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "cd13-0069-04cf-c408",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "dd8e-c8a0-14c0-cda2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -12597,6 +12974,34 @@
                 "hidden": false,
                 "targetId": "Ldhtmr4H8b6G",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Crew (A3)",
+            "id": "b729-1ef9-9b4b-b13f",
+            "hidden": false,
+            "import": true,
+            "targetId": "9ab3-967b-4fb3-4bbe",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "fe85-d9e9-5399-773f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f891-3d56-1e5f-5b5a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -12876,7 +13281,7 @@
                 "name": "Fear (3)",
                 "id": "cc6e-67ad-7a74-c92e",
                 "hidden": false,
-                "targetId": "6a8a-e8c0-64de-0fd0",
+                "targetId": "dae7-9499-0b73-4964",
                 "type": "profile"
               },
               {
@@ -12906,6 +13311,34 @@
                 "hidden": false,
                 "targetId": "gD2_znglqhNw",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A6, AP(2))",
+            "id": "976c-2c7b-c42e-6f94",
+            "hidden": false,
+            "import": true,
+            "targetId": "dccf-7eed-bd9a-ae00",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "957d-ef50-9379-0eee",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "6ecb-db8d-027d-d5f2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -13166,6 +13599,86 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Steam-Gun Array (24\", A2, Blast(3))",
+            "id": "c1cd-fe34-9ca6-0a03",
+            "hidden": false,
+            "import": true,
+            "targetId": "f956-eee6-d4d0-725a",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "2d37-ae8e-9d7a-4295",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0e6d-af2d-1256-d529",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Great Burst Cannon (18\", A18, Ignores Cover, Surge)",
+            "id": "4760-a9f3-cf5f-2aa2",
+            "hidden": false,
+            "import": true,
+            "targetId": "3099-b9d2-d982-9d0d",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "dd57-459b-1553-dbbb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "1e47-f1aa-4cc6-64e3",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Overrun (A8, Thrust)",
+            "id": "1bf2-c228-6223-34ac",
+            "hidden": false,
+            "import": true,
+            "targetId": "445c-7405-ec96-244f",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "8ebe-ba23-dc13-9f88",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "c5c6-41bc-b925-a63d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "4089-cdb5-af2a-5a06",
@@ -13362,6 +13875,34 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Overrun (A8, Thrust)",
+            "id": "f8ad-e88f-9636-8cd7",
+            "hidden": false,
+            "import": true,
+            "targetId": "445c-7405-ec96-244f",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "97f1-9727-8a4c-18e7",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "41d7-e8dc-b22d-d7fe",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "ed57-1d68-64f6-0d5c",
@@ -13456,14 +13997,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "208b-fcdc-ed1b-a3b4",
+            "name": "Great Artillery Cannon",
+            "id": "3be1-2921-8cd0-c744",
             "hidden": false,
             "sortIndex": 1,
             "defaultSelectionEntryId": "995d-c6e8-3d9b-276c",
             "constraints": [
               {
-                "id": "8315-8153-1076-2ef5",
+                "id": "7241-608b-64ed-c00f",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -13471,7 +14012,7 @@
                 "value": 1
               },
               {
-                "id": "eee5-2add-c140-a16b",
+                "id": "97a8-08b5-bc19-e673",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -13509,6 +14050,82 @@
                     "name": "pts",
                     "typeId": "f61f-dea7-5994-4a92",
                     "value": 100
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": []
+          },
+          {
+            "name": "Mini-Cannon",
+            "id": "3b16-11dc-0f0d-ae91",
+            "hidden": false,
+            "sortIndex": 1,
+            "defaultSelectionEntryId": "c90b-e3f8-1603-e1f9",
+            "constraints": [
+              {
+                "id": "c59c-1fef-1e1e-fc14",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0f71-4bc4-0ad9-d391",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "2x Mini-Cannon (18\", A1, AP(1), Blast(3))",
+                "id": "b8e1-d637-7710-079c",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 0,
+                "targetId": "c90b-e3f8-1603-e1f9",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Heavy Flamethrower (12\", A1, AP(1), Blast(3), Reliable)",
+                "id": "982b-f14e-eb65-2296",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "e8dc-1d52-ab52-2d1c",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
+                  }
+                ]
+              },
+              {
+                "name": "Burst Gun (18\", A3, Ignores Cover, Surge)",
+                "id": "43df-e1c4-50ca-4bf7",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "targetId": "8e7c-e871-f91c-99a7",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
                   }
                 ]
               }

@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 3,
+    "revision": 12,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -41,6 +41,12 @@
         "name": "Upgrades",
         "id": "0820-48a3-cef2-1348",
         "targetId": "cddc-4b45-df0b-86d6",
+        "type": "catalogue"
+      },
+      {
+        "name": "Items",
+        "id": "59f5-e37f-56b2-e369",
+        "targetId": "6dbc-0910-d354-eed2",
         "type": "catalogue"
       }
     ],
@@ -875,6 +881,34 @@
                     "typeId": "f61f-dea7-5994-4a92",
                     "value": 0
                   }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Strike (A2)",
+                    "id": "cf13-2045-63d4-c4fe",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "c7b5-ced5-7654-7315",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "b513-f394-bac3-1abf",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "ae10-1e55-31b1-e588",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -1302,6 +1336,150 @@
                     "name": "pts",
                     "typeId": "f61f-dea7-5994-4a92",
                     "value": 35
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Items",
+            "id": "6494-65d6-2751-3cf2",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "7023-2b42-21a9-c230",
+            "constraints": [
+              {
+                "id": "b5af-6b41-d5ed-922d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "db66-2af4-493f-82dc",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Cave Tribe (Furious)",
+                "id": "7023-2b42-21a9-c230",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Cave Tribe",
+                    "id": "33f7-d3ce-a287-6d54",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Furious",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Furious",
+                    "id": "34f6-271e-3aec-347b",
+                    "hidden": false,
+                    "targetId": "JoOCVPx1xT1G",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Forest Tribe (Strider)",
+                "id": "899c-e49d-e069-69c6",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Forest Tribe",
+                    "id": "2150-579a-e03d-eda1",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Strider",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Strider",
+                    "id": "6095-e389-ab23-06cb",
+                    "hidden": false,
+                    "targetId": "JSKVyurtWIyW",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
+                  }
+                ]
+              },
+              {
+                "name": "Stone Tribe (Fearless)",
+                "id": "7d92-9f7f-92c5-351f",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Stone Tribe",
+                    "id": "2ff3-70da-6131-5ab7",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fearless",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fearless",
+                    "id": "dbd0-ca59-9b48-bab3",
+                    "hidden": false,
+                    "targetId": "2atvlmICQSCV",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 15
                   }
                 ]
               }
@@ -2411,6 +2589,150 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Items",
+            "id": "b69d-d4f8-fe56-bf81",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "c763-a3ce-7090-d732",
+            "constraints": [
+              {
+                "id": "1929-c23f-5b26-e03e",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "fc46-1c81-790a-16b3",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Spider Clan (Strider)",
+                "id": "c763-a3ce-7090-d732",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Spider Clan",
+                    "id": "b65a-3aa2-b0f7-252e",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Strider",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Strider",
+                    "id": "8f3f-451a-2b52-71a4",
+                    "hidden": false,
+                    "targetId": "JSKVyurtWIyW",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Bat Clan (Furious)",
+                "id": "9bca-292f-21a5-e1bf",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Bat Clan",
+                    "id": "6fcc-3802-29f1-4cb4",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Furious",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Furious",
+                    "id": "ccaf-61d4-8aa5-c524",
+                    "hidden": false,
+                    "targetId": "JoOCVPx1xT1G",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
+                  }
+                ]
+              },
+              {
+                "name": "Wolf Clan (Fearless)",
+                "id": "50a0-7e01-7157-3e15",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Wolf Clan",
+                    "id": "5b13-0eca-bdf1-b7aa",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fearless",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fearless",
+                    "id": "61b2-8b98-7faa-3690",
+                    "hidden": false,
+                    "targetId": "2atvlmICQSCV",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -2463,6 +2785,86 @@
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
                 "type": "profile"
+              },
+              {
+                "name": "Strider",
+                "id": "f900-27fc-968f-ff33",
+                "hidden": false,
+                "targetId": "JSKVyurtWIyW",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Goblins Spells",
+            "id": "7d80-a245-9f97-2f19",
+            "hidden": false,
+            "targetId": "c679-3380-ba33-c457",
+            "type": "infoGroup"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Shaman Wand (9\", A1, Assault, Unstoppable)",
+            "id": "be0e-a749-6ea9-5c34",
+            "hidden": false,
+            "import": true,
+            "targetId": "d835-02ad-d6a3-b8dc",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f2d5-4c1c-ffff-2ecd",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0e39-2777-b97f-e26c",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "5x Shaman Wand",
+                "conditions": [
+                  {
+                    "childId": "1744-e8b1-39fc-59af",
+                    "childName": "10 Shaman Circle",
+                    "field": "selections",
+                    "scope": "e32e-768d-c811-886e",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "10x Shaman Wand",
+                "conditions": [
+                  {
+                    "childId": "1744-e8b1-39fc-59af",
+                    "childName": "10 Shaman Circle",
+                    "field": "selections",
+                    "scope": "e32e-768d-c811-886e",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -2522,6 +2924,20 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Spider Clan",
+            "id": "26fd-3297-153d-b1e7",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Strider",
+                "typeId": "575c-cebe-fdd4-10da"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -2562,6 +2978,13 @@
                     "hidden": false,
                     "targetId": "c2d2-2547-3076-65da",
                     "type": "profile"
+                  },
+                  {
+                    "name": "Caster (5)",
+                    "id": "4c3f-e807-ffe8-de79",
+                    "hidden": false,
+                    "targetId": "756c-6d68-731c-9346",
+                    "type": "profile"
                   }
                 ],
                 "costs": [
@@ -2589,6 +3012,13 @@
                     "id": "e623-53f1-724e-e4fe",
                     "hidden": false,
                     "targetId": "c2d2-2547-3076-65da",
+                    "type": "profile"
+                  },
+                  {
+                    "name": "Caster (10)",
+                    "id": "2aa1-ce98-1ae6-85ba",
+                    "hidden": false,
+                    "targetId": "4d11-eb0f-4c1c-170b",
                     "type": "profile"
                   }
                 ],
@@ -3143,6 +3573,204 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Items",
+            "id": "5f8a-c595-c921-2d13",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "0b90-26bb-f38a-dd3b",
+            "constraints": [
+              {
+                "id": "d2fb-0b68-664f-3dcf",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f1a8-f380-082a-a95f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Spider Clan (Strider)",
+                "id": "0b90-26bb-f38a-dd3b",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Spider Clan",
+                    "id": "42f2-0d75-fa74-0583",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Strider",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Strider",
+                    "id": "19b2-cc2d-b217-b05d",
+                    "hidden": false,
+                    "targetId": "JSKVyurtWIyW",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "6bda-bf17-bf3b-b0d9",
+                        "childName": "20 Warriors",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Wolf Clan (Fearless)",
+                "id": "bb83-a25d-d71f-b389",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Wolf Clan",
+                    "id": "6af5-a88c-7c5b-d637",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fearless",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fearless",
+                    "id": "8b13-a3db-7d85-9782",
+                    "hidden": false,
+                    "targetId": "2atvlmICQSCV",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 10
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "6bda-bf17-bf3b-b0d9",
+                        "childName": "20 Warriors",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Bat Clan (Furious)",
+                "id": "123d-1499-3471-75fc",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Bat Clan",
+                    "id": "791d-c974-8c2c-237c",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Furious",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Furious",
+                    "id": "9e31-d81d-1e83-c0b8",
+                    "hidden": false,
+                    "targetId": "JoOCVPx1xT1G",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 15
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "6bda-bf17-bf3b-b0d9",
+                        "childName": "20 Warriors",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -3194,6 +3822,13 @@
                 "id": "f1dc-4ccd-0180-2f33",
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
+                "type": "profile"
+              },
+              {
+                "name": "Furious",
+                "id": "aea6-2536-fc58-0804",
+                "hidden": false,
+                "targetId": "JoOCVPx1xT1G",
                 "type": "profile"
               }
             ]
@@ -3252,6 +3887,20 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Bat Clan",
+            "id": "758b-7f8c-c4be-01e6",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Furious",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -3605,6 +4254,13 @@
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
                 "type": "profile"
+              },
+              {
+                "name": "Furious",
+                "id": "110c-91c5-98d3-7260",
+                "hidden": false,
+                "targetId": "JoOCVPx1xT1G",
+                "type": "profile"
               }
             ]
           }
@@ -3662,6 +4318,20 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Bat Clan",
+            "id": "2690-1194-1759-2c3f",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Furious",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -4022,6 +4692,77 @@
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
                 "type": "profile"
+              },
+              {
+                "name": "Strider",
+                "id": "fecb-cd63-1e48-5520",
+                "hidden": false,
+                "targetId": "JSKVyurtWIyW",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Poison Daggers (A3, Shred)",
+            "id": "1b2c-9916-f3df-d841",
+            "hidden": false,
+            "import": true,
+            "targetId": "92f6-76b7-5bcf-8afe",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "7207-bcb1-680c-9f95",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "98e0-33da-d7f0-d9f7",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "3x Poison Daggers",
+                "conditions": [
+                  {
+                    "childId": "808d-f3ed-e56b-9bf8",
+                    "childName": "6 Nasty Assassins",
+                    "field": "selections",
+                    "scope": "ac93-4651-07b3-4df0",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "6x Poison Daggers",
+                "conditions": [
+                  {
+                    "childId": "808d-f3ed-e56b-9bf8",
+                    "childName": "6 Nasty Assassins",
+                    "field": "selections",
+                    "scope": "ac93-4651-07b3-4df0",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -4079,6 +4820,20 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Spider Clan",
+            "id": "ad94-6761-8082-247e",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Strider",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -4315,6 +5070,13 @@
                 "hidden": false,
                 "targetId": "e7a6-1081-7746-7053",
                 "type": "profile"
+              },
+              {
+                "name": "Furious",
+                "id": "b31b-37fb-8633-8335",
+                "hidden": false,
+                "targetId": "JoOCVPx1xT1G",
+                "type": "profile"
               }
             ]
           }
@@ -4372,6 +5134,20 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Bat Clan",
+            "id": "387a-ebfa-a648-abf8",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Furious",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -4667,6 +5443,70 @@
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Strike (A1)",
+            "id": "b779-c90c-d1ca-2c43",
+            "hidden": false,
+            "import": true,
+            "targetId": "a9cb-4a7a-4932-d530",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "13ea-969b-73a8-ce1a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "1374-6deb-8cd1-0aeb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "5x Strike",
+                "conditions": [
+                  {
+                    "childId": "0463-882e-a39e-5031",
+                    "childName": "10 Shooters",
+                    "field": "selections",
+                    "scope": "befa-501b-5020-a309",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "10x Strike",
+                "conditions": [
+                  {
+                    "childId": "0463-882e-a39e-5031",
+                    "childName": "10 Shooters",
+                    "field": "selections",
+                    "scope": "befa-501b-5020-a309",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -5247,6 +6087,204 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Items",
+            "id": "f30c-2bf5-dc20-1c9b",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "cc82-bdef-ae0f-9223",
+            "constraints": [
+              {
+                "id": "7f55-dc50-3d8c-8408",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "bf95-d52a-2f39-d7f1",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Spider Clan (Strider)",
+                "id": "cc82-bdef-ae0f-9223",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Spider Clan",
+                    "id": "aca7-a18e-17c9-9a6e",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Strider",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Strider",
+                    "id": "87e3-20f9-5b90-0403",
+                    "hidden": false,
+                    "targetId": "JSKVyurtWIyW",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "0463-882e-a39e-5031",
+                        "childName": "10 Shooters",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Bat Clan (Furious)",
+                "id": "379d-1fb8-f315-268d",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Bat Clan",
+                    "id": "b79e-a571-e6d5-aa7d",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Furious",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Furious",
+                    "id": "5605-c7d7-3f30-2d74",
+                    "hidden": false,
+                    "targetId": "JoOCVPx1xT1G",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "0463-882e-a39e-5031",
+                        "childName": "10 Shooters",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Wolf Clan (Fearless)",
+                "id": "d7e2-d305-db3c-cd44",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Wolf Clan",
+                    "id": "8880-017b-0a81-27e1",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fearless",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fearless",
+                    "id": "8e87-5294-712c-a675",
+                    "hidden": false,
+                    "targetId": "2atvlmICQSCV",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "0463-882e-a39e-5031",
+                        "childName": "10 Shooters",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -5784,6 +6822,309 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Items",
+            "id": "3826-fb64-aece-518b",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "400d-e896-1f16-bde6",
+            "constraints": [
+              {
+                "id": "3b0b-48e7-d91e-c120",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "8da8-66aa-a38c-17f7",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Spider Mounts (Poison Fangs, Scout, Strider)",
+                "id": "400d-e896-1f16-bde6",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Spider Mounts",
+                    "id": "e4e0-98f6-f23c-5a50",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Poison Fangs, Scout, Strider",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Scout",
+                    "id": "3525-314f-7673-00ca",
+                    "hidden": false,
+                    "targetId": "FAMbscK5vhSu",
+                    "type": "profile"
+                  },
+                  {
+                    "name": "Strider",
+                    "id": "4918-0cba-edd6-97ae",
+                    "hidden": false,
+                    "targetId": "JSKVyurtWIyW",
+                    "type": "profile"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Poison Fangs (A1, Shred)",
+                    "id": "3a32-8731-4221-e985",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "88e2-0d3c-6e1f-a21a",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "5824-e6c9-5e65-1e2d",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "a72b-d8b5-82cd-63f2",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "7f65-bd39-926b-0bb9",
+                        "childName": "10 Beast Riders",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Wolf Mount (Heavy Bites (A1, AP(1)), Fast, Fearless)",
+                "id": "c734-e7b5-bbb9-7b4e",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Wolf Mount",
+                    "id": "868b-79e7-a4ff-b26d",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Heavy Bites, Fast, Fearless",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fast",
+                    "id": "3e30-2d24-84c2-5c46",
+                    "hidden": false,
+                    "targetId": "KdgwlPb8LuD2",
+                    "type": "profile"
+                  },
+                  {
+                    "name": "Fearless",
+                    "id": "4b72-b44d-e0c0-7bb4",
+                    "hidden": false,
+                    "targetId": "2atvlmICQSCV",
+                    "type": "profile"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Heavy Bites (A1, AP(1))",
+                    "id": "0fe2-70c3-63c0-1669",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "84d4-2da6-e26a-f34b",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "31cd-a020-ac97-f790",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "4c79-6d32-221f-f4f1",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "7f65-bd39-926b-0bb9",
+                        "childName": "10 Beast Riders",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Cave-Beast Mount (Sharp Teeth (A1, Rending), Bounding, Furious)",
+                "id": "ccef-d8eb-55d7-a417",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Cave-Beast Mount",
+                    "id": "d498-b692-074c-ecaa",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Sharp Teeth, Bounding, Furious",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Bounding",
+                    "id": "85d4-c083-358f-5cc2",
+                    "hidden": false,
+                    "targetId": "8f3d-e73f-55b5-5227",
+                    "type": "profile"
+                  },
+                  {
+                    "name": "Furious",
+                    "id": "891d-b8f2-7964-1931",
+                    "hidden": false,
+                    "targetId": "JoOCVPx1xT1G",
+                    "type": "profile"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Sharp Teeth (A1, Rending)",
+                    "id": "6019-f47d-74f0-d76f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "0c41-4fc2-bb81-8483",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "79db-ddea-0c6f-dc8d",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "ace0-7ee8-7e95-c06a",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 35
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "7f65-bd39-926b-0bb9",
+                        "childName": "10 Beast Riders",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -6032,6 +7373,70 @@
                     "name": "pts",
                     "typeId": "f61f-dea7-5994-4a92",
                     "value": 0
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Heavy Bites (A2, AP(1))",
+                    "id": "71c8-1195-b040-5254",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "b66a-2bc4-be2d-6d77",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "f054-24e1-bbdf-6dba",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "8050-dbdc-80c9-7001",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "3x Heavy Bites",
+                        "conditions": [
+                          {
+                            "childId": "a5b8-b076-bdaf-4845",
+                            "childName": "6 Great Wolf Riders",
+                            "field": "selections",
+                            "scope": "fd4d-a08a-1d87-b05b",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "6x Heavy Bites",
+                        "conditions": [
+                          {
+                            "childId": "a5b8-b076-bdaf-4845",
+                            "childName": "6 Great Wolf Riders",
+                            "field": "selections",
+                            "scope": "fd4d-a08a-1d87-b05b",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "modifiers": [
@@ -6616,6 +8021,13 @@
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
                 "type": "profile"
+              },
+              {
+                "name": "Strider",
+                "id": "11d5-e779-ffdb-ebf0",
+                "hidden": false,
+                "targetId": "JSKVyurtWIyW",
+                "type": "profile"
               }
             ]
           }
@@ -6673,6 +8085,20 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Spider Clan",
+            "id": "8553-172e-b7e9-86ed",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Strider",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -7166,6 +8592,70 @@
                     "value": 0
                   }
                 ],
+                "entryLinks": [
+                  {
+                    "name": "Strike (A1)",
+                    "id": "0fd2-d51a-eae9-6f84",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "a9cb-4a7a-4932-d530",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "4dde-d02a-f5d8-e049",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "2c21-b88c-c168-3d9d",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "3x Strike",
+                        "conditions": [
+                          {
+                            "childId": "2d9b-bf87-03a6-a335",
+                            "childName": "6 Trolls",
+                            "field": "selections",
+                            "scope": "6037-544b-4c73-7ddb",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "6x Strike",
+                        "conditions": [
+                          {
+                            "childId": "2d9b-bf87-03a6-a335",
+                            "childName": "6 Trolls",
+                            "field": "selections",
+                            "scope": "6037-544b-4c73-7ddb",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
                 "modifiers": [
                   {
                     "field": "f61f-dea7-5994-4a92",
@@ -7357,6 +8847,204 @@
               }
             ],
             "selectionEntries": []
+          },
+          {
+            "name": "Items",
+            "id": "f5a6-eece-c3fd-49e7",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "6245-899c-8913-3375",
+            "constraints": [
+              {
+                "id": "d104-e2d9-280e-978c",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "eece-2b67-0a11-6aaa",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Cave Tribe (Furious)",
+                "id": "6245-899c-8913-3375",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Cave Tribe",
+                    "id": "2990-7587-1ffb-c7fe",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Furious",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Furious",
+                    "id": "4b45-6724-5a49-5f49",
+                    "hidden": false,
+                    "targetId": "JoOCVPx1xT1G",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "2d9b-bf87-03a6-a335",
+                        "childName": "6 Trolls",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Forest Tribe (Strider)",
+                "id": "c5b1-5b35-f5ee-ad06",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Forest Tribe",
+                    "id": "5f45-3a32-d654-ce74",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Strider",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Strider",
+                    "id": "63c4-5bf7-9004-8fce",
+                    "hidden": false,
+                    "targetId": "JSKVyurtWIyW",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 10
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "2d9b-bf87-03a6-a335",
+                        "childName": "6 Trolls",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Stone Tribe (Fearless)",
+                "id": "a40e-0633-b699-3e1c",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Stone Tribe",
+                    "id": "b901-94cc-2799-44ef",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fearless",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fearless",
+                    "id": "f932-8270-6d7f-762c",
+                    "hidden": false,
+                    "targetId": "2atvlmICQSCV",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 20
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "2d9b-bf87-03a6-a335",
+                        "childName": "6 Trolls",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -7400,7 +9088,7 @@
                 "name": "Fear (2)",
                 "id": "5ae8-2013-9500-a96d",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -7416,6 +9104,57 @@
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
                 "type": "profile"
+              },
+              {
+                "name": "Strider",
+                "id": "a663-075e-f166-d35a",
+                "hidden": false,
+                "targetId": "JSKVyurtWIyW",
+                "type": "profile"
+              },
+              {
+                "name": "Caster (2)",
+                "id": "ea8b-32f3-2504-0721",
+                "hidden": false,
+                "targetId": "92ca-0db8-a57b-43c4",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Goblins Spells",
+            "id": "25ea-4fe8-8ffe-3d0d",
+            "hidden": false,
+            "targetId": "c679-3380-ba33-c457",
+            "type": "infoGroup"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "2aa3-5e57-b8a1-39ad",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "a169-47a9-4d5c-1453",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "2d72-afab-4f25-f73a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -7454,6 +9193,34 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Spider Clan",
+            "id": "0506-abf6-1a37-4f92",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Strider",
+                "typeId": "575c-cebe-fdd4-10da"
+              }
+            ]
+          },
+          {
+            "name": "Spider Shrine",
+            "id": "6521-9b72-54f1-ceb8",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Caster(2)",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -7790,7 +9557,7 @@
                 "name": "Fear (2)",
                 "id": "41ef-c867-3e55-f1da",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -7806,6 +9573,41 @@
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
                 "type": "profile"
+              },
+              {
+                "name": "Furious",
+                "id": "95dc-b6ed-5f49-de6e",
+                "hidden": false,
+                "targetId": "JoOCVPx1xT1G",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "f4f4-654f-9023-7b1c",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "da1b-76f7-5d79-d388",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "90d7-0df3-18db-e282",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -7844,6 +9646,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Bat Clan",
+            "id": "e01e-f10f-2407-3c73",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Furious",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -8054,7 +9870,7 @@
                 "name": "Fear (2)",
                 "id": "fdf9-7796-19b9-1b20",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -8077,6 +9893,34 @@
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "bcb9-4c88-ddb1-a3b6",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "2609-5657-4cdf-832f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "a846-4c31-a505-aa2e",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -8314,6 +10158,150 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Items",
+            "id": "4ff4-6eef-cd14-eb0c",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "b604-37fe-9e8e-5f54",
+            "constraints": [
+              {
+                "id": "7169-3034-81a5-8179",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "a774-afb8-9291-f26f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Forest Tribe (Strider)",
+                "id": "b604-37fe-9e8e-5f54",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Forest Tribe",
+                    "id": "e0e7-0855-0c96-42aa",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Strider",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Strider",
+                    "id": "a2fd-85a4-21d5-9a21",
+                    "hidden": false,
+                    "targetId": "JSKVyurtWIyW",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Cave Tribe (Furious)",
+                "id": "a776-c701-1e6e-8faa",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Cave Tribe",
+                    "id": "06e2-a011-121a-f358",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Furious",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Furious",
+                    "id": "f137-0e0c-79e5-bd58",
+                    "hidden": false,
+                    "targetId": "JoOCVPx1xT1G",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 10
+                  }
+                ]
+              },
+              {
+                "name": "Stone Tribe (Fearless)",
+                "id": "45ef-c7e5-644e-8d52",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Stone Tribe",
+                    "id": "774a-1fd1-534c-4c9f",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fearless",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fearless",
+                    "id": "4d9f-8b7c-d09b-d125",
+                    "hidden": false,
+                    "targetId": "2atvlmICQSCV",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 15
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -8373,6 +10361,41 @@
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
                 "type": "profile"
+              },
+              {
+                "name": "Fearless",
+                "id": "b157-147b-3d22-5213",
+                "hidden": false,
+                "targetId": "2atvlmICQSCV",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Bites (A2, AP(1))",
+            "id": "cdf1-4edf-1b8b-dd04",
+            "hidden": false,
+            "import": true,
+            "targetId": "b66a-2bc4-be2d-6d77",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "e030-243b-de53-8b07",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "33f3-8376-5eac-f00a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -8411,6 +10434,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Wolf Clan",
+            "id": "21cf-1ec7-25bf-2323",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Fearless",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -8666,7 +10703,7 @@
                 "name": "Fear (1)",
                 "id": "e4f1-1336-4f47-25e0",
                 "hidden": false,
-                "targetId": "e881-07f4-2314-3e22",
+                "targetId": "cff7-d636-3c78-4b5c",
                 "type": "profile"
               },
               {
@@ -8682,6 +10719,48 @@
                 "hidden": false,
                 "targetId": "7430-8da5-d855-b627",
                 "type": "profile"
+              },
+              {
+                "name": "Fearless",
+                "id": "48f6-12d9-d232-8c98",
+                "hidden": false,
+                "targetId": "2atvlmICQSCV",
+                "type": "profile"
+              },
+              {
+                "name": "Impact (4)",
+                "id": "ae19-4258-b0b7-15bc",
+                "hidden": false,
+                "targetId": "28fa-b612-c03e-6061",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Great Roller (A2, AP(1))",
+            "id": "97ed-4097-e8eb-d1b4",
+            "hidden": false,
+            "import": true,
+            "targetId": "61ba-94bb-fea6-0c94",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "3584-a577-a85c-f3f5",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "20cf-e051-23f4-49fe",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -8720,6 +10799,34 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Wolf Clan",
+            "id": "4a4e-74d4-bdfa-e774",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Fearless",
+                "typeId": "575c-cebe-fdd4-10da"
+              }
+            ]
+          },
+          {
+            "name": "Pester Charge",
+            "id": "77b9-9f98-db54-644c",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Impact(4)",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -8975,6 +11082,41 @@
                 "hidden": false,
                 "targetId": "43c5-1e5a-d19c-3b9e",
                 "type": "profile"
+              },
+              {
+                "name": "Fearless",
+                "id": "44b2-5f79-1871-657b",
+                "hidden": false,
+                "targetId": "2atvlmICQSCV",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Crazed Pilot (A1)",
+            "id": "e2ea-32f1-98d2-f016",
+            "hidden": false,
+            "import": true,
+            "targetId": "af9b-d067-089b-7677",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "9a53-421a-8c25-a6f0",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "c7f3-0924-c797-80bb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -9013,6 +11155,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Wolf Clan",
+            "id": "87fd-6c37-e4fb-2d4b",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Fearless",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -9073,14 +11229,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "e03a-4120-40f9-9984",
+            "name": "Items",
+            "id": "7e99-0a5e-2de2-5761",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "051e-7679-851e-08bf",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "8779-27cd-bc00-3a43",
             "constraints": [
               {
-                "id": "1ce6-a45a-45d8-9f52",
+                "id": "ed51-879e-950f-63af",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -9088,7 +11244,7 @@
                 "value": 1
               },
               {
-                "id": "e5f1-466c-e1c8-6d3c",
+                "id": "cc45-f4ee-c179-6e72",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -9096,15 +11252,57 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Bomber Plane (Bombing Run)",
-                "id": "8ba3-6cba-9066-df96",
+                "id": "8779-27cd-bc00-3a43",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "051e-7679-851e-08bf",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Bomber Plane",
+                    "id": "6348-be08-7ff4-abb9",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Bombing Run",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Bombing Run (A2, AP(1), Blast(3), Crossing Strike)",
+                    "id": "0ea5-702b-c934-cd36",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "cb55-fc79-1b11-7b09",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "8ff4-78ea-7ab0-99f1",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "db07-a9d3-02be-024d",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -9115,12 +11313,54 @@
               },
               {
                 "name": "Fighter Plane (Volley Gun (18\", A6, Ignores Cover, Surge))",
-                "id": "ee47-8c2f-beb6-63c7",
+                "id": "f669-5d87-2904-f94b",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "f45f-47aa-ac30-c393",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Fighter Plane",
+                    "id": "7153-d13a-386f-2c9f",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Volley Gun",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Volley Gun (18\", A6, Ignores Cover, Surge)",
+                    "id": "b55e-9fb8-a30e-a65f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "631b-d30d-45c1-2867",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "b0f9-d633-655b-d1a0",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "5937-f774-8bc0-7b55",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -9129,8 +11369,7 @@
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       },
@@ -9197,6 +11436,41 @@
                 "hidden": false,
                 "targetId": "8a5d-3196-9516-c0c7",
                 "type": "profile"
+              },
+              {
+                "name": "Fearless",
+                "id": "a4da-2463-da4b-e638",
+                "hidden": false,
+                "targetId": "2atvlmICQSCV",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Crew (A3)",
+            "id": "1056-6d69-cb9d-b2f3",
+            "hidden": false,
+            "import": true,
+            "targetId": "9ab3-967b-4fb3-4bbe",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "6b99-b50a-b428-7766",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "9e77-d115-cfb4-dcfc",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -9235,6 +11509,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Wolf Clan",
+            "id": "fa8f-d569-7483-e858",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Fearless",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }

@@ -101,11 +101,10 @@ export interface IOprUnit {
 		defense: string;
 		upgrades: string[];
 		weapons: IOprWeaponGain[];
-		items: IOprRuleGain[];
+		items: IOprItemGain[];
 }
 
 export interface IOprRuleGain extends IOprArmyBookRule {
-	label?: string;
 	count?: number;
 	bases?: never;
 }

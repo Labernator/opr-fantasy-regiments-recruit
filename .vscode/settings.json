@@ -7,8 +7,16 @@
     },
     "[typescript][javascript]": {
         "editor.insertSpaces": false,
-        "editor.tabSize": 4
+        "editor.tabSize": 4,
+        "editor.defaultFormatter": "TypeScriptTeam.native-preview",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        }
     },
+    "js/ts.format.semicolons": "insert",
+    "typescript.format.semicolons": "insert",
+    "javascript.format.semicolons": "insert",
     "js/ts.experimental.useTsgo": true,
     "js/ts.tsdk.path": "node_modules/typescript"
 }

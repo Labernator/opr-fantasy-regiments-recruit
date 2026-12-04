@@ -5,7 +5,7 @@
   "description": "Node.js utilities for working with OPR army and library data",
   "type": "module",
   "engines": {
-    "node": ">=24"
+    "node": ">=26"
   },
   "scripts": {
     "extract-army-categories": "tsx src/scripts/extract-army-categories.ts",
@@ -15,16 +15,20 @@
     "extract-weapons": "tsx src/scripts/extract-weapons.ts",
     "extract-mounts": "tsx src/scripts/extract-mounts.ts",
     "extract-upgrades": "tsx src/scripts/extract-upgrades.ts",
+    "extract-items": "tsx src/scripts/extract-items.ts",
     "extract-units": "tsx src/scripts/extract-units.ts",
-    "extract-libraries": "npm run extract-army-categories && npm run extract-spells && npm run extract-upgrades && npm run extract-special-rules && npm run extract-weapons && npm run extract-mounts",
+    "extract-libraries": "npm run extract-army-categories && npm run extract-spells && npm run extract-special-rules && npm run extract-upgrades && npm run extract-items && npm run extract-weapons && npm run extract-mounts",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint src",
     "lint:fix": "oxlint src --fix"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.11",
     "oxlint": "^1.96.0",
-    "tsx": "^4.20.6",
+    "tsx": "^4.23.15",
     "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   }
 }

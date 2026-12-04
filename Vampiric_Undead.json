@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 4,
+    "revision": 12,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -41,6 +41,12 @@
         "name": "Upgrades",
         "id": "d1eb-3a6d-714a-61f3",
         "targetId": "cddc-4b45-df0b-86d6",
+        "type": "catalogue"
+      },
+      {
+        "name": "Items",
+        "id": "00b7-8be0-fc21-b78b",
+        "targetId": "6dbc-0910-d354-eed2",
         "type": "catalogue"
       }
     ],
@@ -1259,6 +1265,67 @@
                 "hidden": false,
                 "targetId": "aad1-021c-0428-7344",
                 "type": "profile"
+              },
+              {
+                "name": "Repel Ambushers",
+                "id": "f40b-49ae-afd2-8dbd",
+                "hidden": false,
+                "targetId": "ddca-40aa-1742-0c23",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Telen Hunting Dagger (9\", A3, Assault, Bane)",
+            "id": "0157-ec93-aa01-b635",
+            "hidden": false,
+            "import": true,
+            "targetId": "13bf-4413-b9ae-b591",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "1cc5-7b36-2372-7eec",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "c0b0-33d5-daf7-21a7",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Scythes of Zhenye (A6, AP(2))",
+            "id": "f6e5-392f-15bb-6dac",
+            "hidden": false,
+            "import": true,
+            "targetId": "21e5-8363-382d-4f00",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "695c-6384-1e28-50d1",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f1d7-784d-89fc-30b8",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -1297,6 +1364,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Look-Out",
+            "id": "e8e5-8871-392b-60e4",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Repel Ambushers",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -1357,14 +1438,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "1d01-887e-08ae-1934",
+            "name": "Items",
+            "id": "a9fe-7e29-6012-54a2",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "0938-7961-99ec-e3e7",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "3424-2e49-3ba0-57a7",
             "constraints": [
               {
-                "id": "0487-3d79-166d-4a49",
+                "id": "9ce7-65b6-5e5f-20d5",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1372,7 +1453,7 @@
                 "value": 1
               },
               {
-                "id": "addd-399c-2066-53d5",
+                "id": "7dc6-8c6c-397c-04ee",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1380,15 +1461,38 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Hunting Tactics (Ambush)",
-                "id": "68a5-9f71-ead6-405b",
+                "id": "3424-2e49-3ba0-57a7",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "0938-7961-99ec-e3e7",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Hunting Tactics",
+                    "id": "1cf6-6eae-9b2b-8731",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Ambush",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Ambush",
+                    "id": "544a-09ba-f0a3-de33",
+                    "hidden": false,
+                    "targetId": "6mJw5IdqSqNC",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -1399,12 +1503,35 @@
               },
               {
                 "name": "Hunting Tactics - Leader (Ambush Aura)",
-                "id": "c1a1-0b20-a5c0-5202",
+                "id": "59eb-d27c-aef4-d821",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "bffe-f673-761a-2cc5",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Hunting Tactics - Leader",
+                    "id": "e80d-1ae2-a4d2-3e86",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Ambush Aura",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Ambush Aura",
+                    "id": "f868-0cd5-6085-b764",
+                    "hidden": false,
+                    "targetId": "b1af-48a7-b5dd-44b6",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -1413,8 +1540,7 @@
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       },
@@ -1481,6 +1607,48 @@
                 "hidden": false,
                 "targetId": "JoOCVPx1xT1G",
                 "type": "profile"
+              },
+              {
+                "name": "Instinctive",
+                "id": "d318-298d-05f3-ec43",
+                "hidden": false,
+                "targetId": "r0MEI7V18zNs",
+                "type": "profile"
+              },
+              {
+                "name": "Flying",
+                "id": "f614-9db7-237e-298f",
+                "hidden": false,
+                "targetId": "-QJdqJEKjIpE",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Forlorn Falchion (A4, AP(1), Surge)",
+            "id": "9aa2-2e35-5e16-6f1c",
+            "hidden": false,
+            "import": true,
+            "targetId": "0bc4-8c96-eed9-31ce",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "50fd-fc90-4acc-05aa",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "7804-3274-ab7b-5672",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -1519,6 +1687,34 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Blinding Hatred",
+            "id": "9a1c-aa33-fefd-6ed1",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Instinctive",
+                "typeId": "575c-cebe-fdd4-10da"
+              }
+            ]
+          },
+          {
+            "name": "Ravanez",
+            "id": "bdfb-3961-b387-f0c2",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Flying, Tough(3), Sharp Claws",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -1647,6 +1843,60 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Gravedust Pistols (9\", A2, AP(1), Assault)",
+            "id": "a96d-e04a-839e-4625",
+            "hidden": false,
+            "import": true,
+            "targetId": "96d8-b305-7d87-d857",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "09ed-268f-ae98-eda5",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "82f7-e248-02e1-2afa",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Cursed Cutlass (A2, Fragment)",
+            "id": "228a-c8c7-7c15-d89a",
+            "hidden": false,
+            "import": true,
+            "targetId": "fff0-fde9-b3ae-8f5b",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "0826-a0ea-a313-4432",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "93c1-4c23-7c93-8717",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "fb85-2877-cc5d-11f6",
@@ -1741,14 +1991,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "6ca4-a7fc-f831-5b49",
+            "name": "Items",
+            "id": "85b2-c85f-28db-74ff",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "b02b-4a8f-da3c-919c",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "e9ac-f681-17b5-b63c",
             "constraints": [
               {
-                "id": "c1b8-2c2f-0d36-6f65",
+                "id": "d4aa-4a56-980f-b969",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1756,7 +2006,7 @@
                 "value": 1
               },
               {
-                "id": "01d9-9ddd-c17f-b5e2",
+                "id": "6a54-0770-de04-6db8",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1764,15 +2014,38 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Greedy Pirate (Fast)",
-                "id": "db3e-346f-9ff7-5e23",
+                "id": "e9ac-f681-17b5-b63c",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "b02b-4a8f-da3c-919c",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Greedy Pirate",
+                    "id": "68c6-7d5a-8ad0-6653",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fast",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fast",
+                    "id": "51dd-cfca-797f-7a39",
+                    "hidden": false,
+                    "targetId": "KdgwlPb8LuD2",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -1783,12 +2056,35 @@
               },
               {
                 "name": "Greedy Pirate - Leader (Fast Aura)",
-                "id": "8675-7f76-d95a-b09f",
+                "id": "cdea-4a6e-a6e0-f36c",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "e56f-3b76-6bd9-7cbb",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Greedy Pirate - Leader",
+                    "id": "220a-d467-0988-86d4",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fast Aura",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fast Aura",
+                    "id": "8c1e-49f7-9aa5-97fa",
+                    "hidden": false,
+                    "targetId": "Q9DOQswzCth8",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -1797,8 +2093,7 @@
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       },
@@ -1858,6 +2153,60 @@
                 "hidden": false,
                 "targetId": "aad1-021c-0428-7344",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Grasping Skeletons (A4)",
+            "id": "0963-b99e-85b0-3893",
+            "hidden": false,
+            "import": true,
+            "targetId": "c5ef-82dd-b37f-9f0c",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "3014-afa5-b359-b785",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0d33-fea1-13d5-d428",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Pet Experiment (A3, Limited, Shred)",
+            "id": "42c8-9795-e1e7-4ac9",
+            "hidden": false,
+            "import": true,
+            "targetId": "14e9-65de-134c-f550",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "5174-52c5-3df4-7fdb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "9996-4b2a-53aa-3002",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -1956,14 +2305,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "7209-300a-3fa6-62cc",
+            "name": "Items",
+            "id": "d906-2de0-60cd-5e2c",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "92e0-7cc8-0a63-52e9",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "c915-b51a-904f-3711",
             "constraints": [
               {
-                "id": "57d1-0390-47f9-4324",
+                "id": "3647-5837-1eac-a83e",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1971,7 +2320,7 @@
                 "value": 1
               },
               {
-                "id": "3611-53e1-f628-faac",
+                "id": "36a7-b248-ee9d-fa15",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1979,15 +2328,38 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Skeletal Gravestone (Fear(2))",
-                "id": "69b2-5053-88f8-aa03",
+                "id": "c915-b51a-904f-3711",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "92e0-7cc8-0a63-52e9",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Skeletal Gravestone",
+                    "id": "829b-411c-c6d8-527a",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fear(2)",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fear (2)",
+                    "id": "5dbf-f408-7d90-ebc3",
+                    "hidden": false,
+                    "targetId": "5bfc-de6a-c079-cefe",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -1998,12 +2370,35 @@
               },
               {
                 "name": "Necromancer (Caster(2))",
-                "id": "e8aa-9a36-b41e-130f",
+                "id": "eb70-fd25-c149-ad68",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "070f-5208-8ffa-6470",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Necromancer",
+                    "id": "e8cd-bb50-f709-8760",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Caster(2)",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Caster (2)",
+                    "id": "72dc-5d9c-5bf0-82b8",
+                    "hidden": false,
+                    "targetId": "92ca-0db8-a57b-43c4",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -2012,8 +2407,7 @@
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       },
@@ -7916,6 +8310,132 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Bow (24\", A1)",
+            "id": "50e9-5dc3-915c-8b16",
+            "hidden": false,
+            "import": true,
+            "targetId": "238b-68f8-8161-13c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "2210-6616-afc9-11ca",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "7dd7-faf7-c9a2-c60a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "5x Bow",
+                "conditions": [
+                  {
+                    "childId": "6e37-51ec-378e-7c63",
+                    "childName": "10 Drained Archers",
+                    "field": "selections",
+                    "scope": "1ab9-1952-4846-f033",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "10x Bow",
+                "conditions": [
+                  {
+                    "childId": "6e37-51ec-378e-7c63",
+                    "childName": "10 Drained Archers",
+                    "field": "selections",
+                    "scope": "1ab9-1952-4846-f033",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Strike (A1)",
+            "id": "2b69-4a15-2ebb-4217",
+            "hidden": false,
+            "import": true,
+            "targetId": "a9cb-4a7a-4932-d530",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "df8c-5b3b-9b9d-4c2f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "835c-ca05-98fe-f3a7",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "5x Strike",
+                "conditions": [
+                  {
+                    "childId": "6e37-51ec-378e-7c63",
+                    "childName": "10 Drained Archers",
+                    "field": "selections",
+                    "scope": "1ab9-1952-4846-f033",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "10x Strike",
+                "conditions": [
+                  {
+                    "childId": "6e37-51ec-378e-7c63",
+                    "childName": "10 Drained Archers",
+                    "field": "selections",
+                    "scope": "1ab9-1952-4846-f033",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "df63-8415-0438-9a85",
@@ -9132,6 +9652,147 @@
               }
             ],
             "selectionEntries": []
+          },
+          {
+            "name": "Items",
+            "id": "644f-1e81-e1d3-0fc3",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "cfae-4dac-f922-9874",
+            "constraints": [
+              {
+                "id": "d96b-f0cd-fed2-4efd",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "8c48-8696-2eed-68b1",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Blood-Scent Tracker (Fast)",
+                "id": "cfae-4dac-f922-9874",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Blood-Scent Tracker",
+                    "id": "6db0-5702-44a9-19a2",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fast",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fast",
+                    "id": "9192-3521-965e-e7ff",
+                    "hidden": false,
+                    "targetId": "KdgwlPb8LuD2",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "80b6-a8f5-2280-7634",
+                        "childName": "10 Zombie Wolves",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Territorial Beast (Scout)",
+                "id": "7d3b-4356-123f-b327",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Territorial Beast",
+                    "id": "b46e-a984-fe60-0e4f",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Scout",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Scout",
+                    "id": "d55a-14fc-7393-fee6",
+                    "hidden": false,
+                    "targetId": "FAMbscK5vhSu",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "80b6-a8f5-2280-7634",
+                        "childName": "10 Zombie Wolves",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -9177,6 +9838,70 @@
                 "hidden": false,
                 "targetId": "aad1-021c-0428-7344",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Strike (A1)",
+            "id": "b63d-3cba-bef7-fabd",
+            "hidden": false,
+            "import": true,
+            "targetId": "a9cb-4a7a-4932-d530",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "a8ed-7e9b-7a0b-c3c6",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "9060-fc58-98d2-097a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "5x Strike",
+                "conditions": [
+                  {
+                    "childId": "01de-f31a-50bd-38e1",
+                    "childName": "10 Skeleton Watch",
+                    "field": "selections",
+                    "scope": "fc3b-dbea-495d-b1a7",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "10x Strike",
+                "conditions": [
+                  {
+                    "childId": "01de-f31a-50bd-38e1",
+                    "childName": "10 Skeleton Watch",
+                    "field": "selections",
+                    "scope": "fc3b-dbea-495d-b1a7",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -10262,7 +10987,7 @@
                 "name": "Impact (1)",
                 "id": "2d73-c642-ec8a-e1ff",
                 "hidden": false,
-                "targetId": "d1c2-855d-0ed3-cf7d",
+                "targetId": "d97e-d864-a8f5-f584",
                 "type": "profile"
               },
               {
@@ -10837,7 +11562,7 @@
                 "name": "Impact (1)",
                 "id": "a0a9-e281-7cf6-1f51",
                 "hidden": false,
-                "targetId": "d1c2-855d-0ed3-cf7d",
+                "targetId": "d97e-d864-a8f5-f584",
                 "type": "profile"
               },
               {
@@ -12501,7 +13226,7 @@
                 "name": "Ravage (2)",
                 "id": "ec73-5d04-5d62-f6db",
                 "hidden": false,
-                "targetId": "21f0-0653-2caf-0555",
+                "targetId": "5b43-4936-4e0d-e042",
                 "type": "profile"
               },
               {
@@ -13322,7 +14047,7 @@
                 "name": "Impact (3)",
                 "id": "7d3b-4b0e-934b-24ab",
                 "hidden": false,
-                "targetId": "92dd-b939-f85a-9915",
+                "targetId": "e687-0411-f2e7-e2e3",
                 "type": "profile"
               },
               {
@@ -14687,7 +15412,7 @@
                 "name": "Fear (1)",
                 "id": "d43c-e412-eab5-e2f2",
                 "hidden": false,
-                "targetId": "e881-07f4-2314-3e22",
+                "targetId": "cff7-d636-3c78-4b5c",
                 "type": "profile"
               },
               {
@@ -14973,6 +15698,13 @@
                 "hidden": false,
                 "targetId": "aad1-021c-0428-7344",
                 "type": "profile"
+              },
+              {
+                "name": "Enhanced Cursed Undead Buff",
+                "id": "feef-1dac-0842-317e",
+                "hidden": false,
+                "targetId": "8189-c80d-2e5e-d887",
+                "type": "profile"
               }
             ]
           }
@@ -15011,6 +15743,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Corpse Master",
+            "id": "d34b-df8e-91da-4b81",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Enhanced Cursed Undead Buff",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -15249,7 +15995,7 @@
                 "name": "Ravage (4)",
                 "id": "59a1-fb89-31e9-4ff5",
                 "hidden": false,
-                "targetId": "a4c4-1277-99b9-1d76",
+                "targetId": "60aa-074c-29e4-b946",
                 "type": "profile"
               },
               {
@@ -15258,6 +16004,67 @@
                 "hidden": false,
                 "targetId": "7430-8da5-d855-b627",
                 "type": "profile"
+              },
+              {
+                "name": "Mind Control",
+                "id": "0106-c41a-824d-94f2",
+                "hidden": false,
+                "targetId": "0326-a8f6-f2ea-f091",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Hooves (A2, AP(1))",
+            "id": "83ed-7cd9-c6f3-6bef",
+            "hidden": false,
+            "import": true,
+            "targetId": "3d6a-7a4a-471a-9d14",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "6bb0-8ccf-f294-7e8e",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "13c9-d0f6-df92-a8eb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Toxin Dagger Crew (A3, Bane)",
+            "id": "4b2b-ea0e-03b3-bd4f",
+            "hidden": false,
+            "import": true,
+            "targetId": "6c74-fdc3-894d-646f",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "1f9f-db2b-0a20-471a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "39c8-4f54-8e20-8fc3",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -15296,6 +16103,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Twisted Seduction",
+            "id": "fce1-d443-caa9-6445",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Mind Control",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -15474,14 +16295,14 @@
                 "name": "Fear (2)",
                 "id": "02b9-ad0e-1d75-09e8",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
                 "name": "Impact (4)",
                 "id": "6f8d-e48d-1b6e-4481",
                 "hidden": false,
-                "targetId": "c75b-616a-6ec9-818a",
+                "targetId": "28fa-b612-c03e-6061",
                 "type": "profile"
               },
               {
@@ -15490,6 +16311,34 @@
                 "hidden": false,
                 "targetId": "7430-8da5-d855-b627",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Hooves (A2, AP(1))",
+            "id": "520a-e5ec-68d5-f6e3",
+            "hidden": false,
+            "import": true,
+            "targetId": "3d6a-7a4a-471a-9d14",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "4d99-b1f1-d10f-26fb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "1e89-8b33-d6cc-1396",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -15703,7 +16552,7 @@
                 "name": "Impact (4)",
                 "id": "200c-58c2-024d-35d0",
                 "hidden": false,
-                "targetId": "c75b-616a-6ec9-818a",
+                "targetId": "28fa-b612-c03e-6061",
                 "type": "profile"
               },
               {
@@ -15712,6 +16561,41 @@
                 "hidden": false,
                 "targetId": "7430-8da5-d855-b627",
                 "type": "profile"
+              },
+              {
+                "name": "Morale Debuff",
+                "id": "5918-95eb-a731-cbd2",
+                "hidden": false,
+                "targetId": "f953-f828-58c4-7e7c",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Hooves (A2, AP(1))",
+            "id": "11ad-8d2c-5215-809b",
+            "hidden": false,
+            "import": true,
+            "targetId": "3d6a-7a4a-471a-9d14",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "4723-e95a-82c5-dfeb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "2a07-988b-af0e-71b2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -15750,6 +16634,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Macabre Casket",
+            "id": "cc64-20c0-b095-cf22",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Morale Debuff",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -15911,7 +16809,7 @@
                 "name": "Fear (2)",
                 "id": "d543-3c15-c136-99c9",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -15941,6 +16839,34 @@
                 "hidden": false,
                 "targetId": "aad1-021c-0428-7344",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "012f-c61e-d149-0305",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "ebf6-2ba8-d2dc-5e77",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "bd51-6997-2dd2-72d9",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -16188,7 +17114,7 @@
                 "name": "Fear (2)",
                 "id": "6dbf-163d-9cf6-5dfa",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -16218,6 +17144,34 @@
                 "hidden": false,
                 "targetId": "aad1-021c-0428-7344",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "4695-3caa-0031-cee2",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "646a-360c-6992-8c63",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0651-b307-54a2-0f0a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -16477,6 +17431,34 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Crew (A3)",
+            "id": "8b09-6cf3-082f-0c4e",
+            "hidden": false,
+            "import": true,
+            "targetId": "9ab3-967b-4fb3-4bbe",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "20da-4137-071b-2185",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "bbab-d12f-2ab5-c580",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "87c0-baec-10a7-d5a7",
@@ -16672,7 +17654,7 @@
                 "name": "Fear (3)",
                 "id": "4674-45b5-333b-1f5c",
                 "hidden": false,
-                "targetId": "6a8a-e8c0-64de-0fd0",
+                "targetId": "dae7-9499-0b73-4964",
                 "type": "profile"
               },
               {
@@ -16702,6 +17684,34 @@
                 "hidden": false,
                 "targetId": "aad1-021c-0428-7344",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A6, AP(2))",
+            "id": "eba3-078f-02c0-eb94",
+            "hidden": false,
+            "import": true,
+            "targetId": "dccf-7eed-bd9a-ae00",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "6671-aefb-da91-c530",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "21c0-3794-6016-ec92",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -16800,14 +17810,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "e00f-a4e4-a48a-cf94",
+            "name": "Infected Zombies",
+            "id": "972a-4591-e47c-2599",
             "hidden": false,
             "sortIndex": 1,
             "defaultSelectionEntryId": "9b44-9b8a-c41f-8737",
             "constraints": [
               {
-                "id": "1968-4eec-8725-4c01",
+                "id": "c918-1e0f-0b3e-22c3",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -16815,7 +17825,7 @@
                 "value": 1
               },
               {
-                "id": "2061-eef6-3cc2-91e0",
+                "id": "8337-e4ee-73e6-10fd",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -16853,6 +17863,66 @@
                     "name": "pts",
                     "typeId": "f61f-dea7-5994-4a92",
                     "value": 10
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": []
+          },
+          {
+            "name": "Titan Carving Tool",
+            "id": "80bd-12e9-f9aa-26bb",
+            "hidden": false,
+            "sortIndex": 1,
+            "defaultSelectionEntryId": "1c6b-ad5b-8eec-a639",
+            "constraints": [
+              {
+                "id": "6c8f-c716-e824-f29a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f3ab-ec80-0bd5-4aa2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Titan Carving Tool (A9, Shred)",
+                "id": "16e3-7523-ad83-31c4",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 0,
+                "targetId": "1c6b-ad5b-8eec-a639",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Titan Slicing Blade (A9, AP(1), Surge)",
+                "id": "4da5-cf14-0c2b-db5f",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "d465-22ba-a066-60d1",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 25
                   }
                 ]
               }
@@ -16917,6 +17987,41 @@
                 "hidden": false,
                 "targetId": "aad1-021c-0428-7344",
                 "type": "profile"
+              },
+              {
+                "name": "Ravage (2)",
+                "id": "6498-e61e-1bbb-8374",
+                "hidden": false,
+                "targetId": "5b43-4936-4e0d-e042",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Snarling Staff (9\", A3, Assault, Shred)",
+            "id": "9a94-2226-2659-ae35",
+            "hidden": false,
+            "import": true,
+            "targetId": "be36-a76a-c00e-8ccb",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "94f5-b5d9-6559-9770",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "4ab9-a6ec-0448-80e5",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -16955,6 +18060,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Stitched Minions",
+            "id": "73d8-51a1-da67-3785",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Ravage(2)",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -17109,6 +18228,34 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Ravager Mace (A3, AP(4))",
+            "id": "5318-fed2-3bc2-3bde",
+            "hidden": false,
+            "import": true,
+            "targetId": "f7d2-5028-7168-40b3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "47db-3c13-a396-0931",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "4e3d-0449-c7fd-fe70",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "483c-b7f4-3ad7-5168",
@@ -17203,14 +18350,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "5124-4a68-bc4e-f655",
+            "name": "Items",
+            "id": "70ec-de78-cb6c-3b18",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "2b1f-9506-a73e-5bfa",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "a87f-03f7-eac9-ba35",
             "constraints": [
               {
-                "id": "0472-3261-00fb-3020",
+                "id": "2ce6-f9a5-a011-0354",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -17218,7 +18365,7 @@
                 "value": 1
               },
               {
-                "id": "f035-91e4-8701-e58a",
+                "id": "27de-5757-c95d-3da0",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -17226,15 +18373,38 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Tyrant of Svalidraz (Fearless)",
-                "id": "a249-b81f-6f32-d899",
+                "id": "a87f-03f7-eac9-ba35",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "2b1f-9506-a73e-5bfa",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Tyrant of Svalidraz",
+                    "id": "6398-a8e5-1a71-b0d9",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fearless",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fearless",
+                    "id": "e45c-d74b-7e35-b30e",
+                    "hidden": false,
+                    "targetId": "2atvlmICQSCV",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -17245,12 +18415,35 @@
               },
               {
                 "name": "Tyrant of Svalidraz - Leader (Fearless Aura)",
-                "id": "1e2b-6b51-b5ef-987f",
+                "id": "754f-3f98-54e7-a864",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "b47e-8777-f7b6-2b2b",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Tyrant of Svalidraz - Leader",
+                    "id": "3293-7a4e-3d41-3d42",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fearless Aura",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fearless Aura",
+                    "id": "98bc-b57f-c5e1-a6ea",
+                    "hidden": false,
+                    "targetId": "fa71-59fc-e923-167d",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -17259,8 +18452,7 @@
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       }

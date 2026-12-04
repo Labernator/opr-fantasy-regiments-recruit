@@ -1,6 +1,6 @@
-import type { ConstraintTypes, ProfileTypes, Types } from "../const";
-import type { IJsonRecord } from "../utils";
-import type { IOprRuleGain, IOprUpgradeSection, IOprWeaponGain } from "./opr.types";
+import type { IOprRuleGain, IOprUpgradeSection, IOprWeaponGain } from "../opr/types";
+import type { IJsonRecord } from "../project/json";
+import type { ConstraintTypes, ProfileTypes } from "./constants";
 
 export interface INrGameSystem {
 	gameSystem: {
@@ -8,49 +8,27 @@ export interface INrGameSystem {
 		profileTypes: INrProfileType[];
 		categoryEntries: INrCategoryEntry[];
 		sharedSelectionEntries: {
-			"name": string;
-			"id": string;
-			"hidden": false,
-			"import": true,
-			"type": string;
-			"constraints": [
-				{
-					"id": string;
-					"field": string;
-					"scope": string;
-					"shared": true,
-					"type": string;
-					"value": 1
-				}
-			],
-			"profiles": [
-				{
-					"name": string;
-					"id": string;
-					"hidden": false,
-					"typeId": string;
-					"typeName": "Special Rule",
-					"characteristics": [
-						{
-							"name": string;
-							"$text": string;
-							"typeId": string;
-						}
-					]
-				}
-			]
+			name: string;
+			id: string;
+			hidden: boolean;
+			import: boolean;
+			type: string;
+			constraints: INrConstraint[];
+			profiles: INrSpecialRuleProfile[];
 		}[];
-	}
+	};
 }
 
 export interface INrGameSystemLibraries {
-	gameSystem: INrGameSystem;
-	upgrades: Map<string, INrUnitUpgrade>;
-	spells: Map<string, INrSpellBook>;
-	weapons: Map<string, INrWeapon>;
-	mounts: Map<string, INrUnitUpgrade>;
-	specialRules: Map<string, INrSpecialRuleProfile>;
-	weaponSpecialRules: Map<string, INrWeaponSpecialRuleProfile>;
+	GameSystem: INrGameSystem;
+	Items: Map<string, INrUnitUpgrade>;
+	Mounts: Map<string, INrUnitUpgrade>;
+	SpecialRules: Map<string, INrSpecialRuleProfile>;
+	Spells: Map<string, INrSpellBook>;
+	Upgrades: Map<string, INrUnitUpgrade>;
+	Weapons: Map<string, INrWeapon>;
+	WeaponSpecialRules: Map<string, INrWeaponSpecialRuleProfile>;
+	Armies: Map<string, IJsonRecord>;
 }
 
 export interface INrProfileType {
@@ -80,48 +58,25 @@ export interface INrConstraint {
 	value: number;
 }
 
-export interface INrOptionLink {
-	"name": string;
-	"id": string;
-	"hidden": boolean;
-	"import"?: boolean;
-	"sortIndex": number;
-	"targetId": string;
-	"type": string;
-	"costs": { "name": string; "typeId": string; "value": number; }[];
-	"infoLinks"?: { "name": string; "id": string; "hidden": boolean; "targetId": string; "type": string; }[];
-}
-
-export interface INrModelModifier {
-	"field": string;
-	"type": string;
-	"value": string;
-	"conditions": [
-		{
-			"childId": string;
-			"childName": string;
-			"field": string;
-			"includeChildSelections": boolean;
-			"scope": string;
-			"shared": boolean;
-			"type": string;
-			"value": number;
-		}
-	]
-};
-
 export interface INrCost { name: string; typeId: string; value: number; }
 
-export interface INrEntryLink {
+/** What every link has. Used as it is for info links (to a profile or an info group). */
+export interface INrLink {
 	name: string;
 	id: string;
 	hidden: boolean;
-	import: boolean;
-	sortIndex?: number;
 	targetId: string;
 	type: string;
+	modifiers?: INrModifier[];
+}
+
+/** A link to a selection entry, with what a selection can carry: costs, constraints, its own info links. */
+export interface INrEntryLink extends INrLink {
+	import?: boolean;
+	sortIndex?: number;
 	costs?: INrCost[];
 	constraints?: INrConstraint[];
+	infoLinks?: INrLink[];
 }
 
 export interface INrSelectionEntry {
@@ -150,28 +105,23 @@ export interface INrSelectionEntryGroup {
 
 export interface INrCondition {
 	childId: string;
-	field: "selections";
+	childName?: string;
+	field: string;
 	scope: string;                       // "parent" | entry id
 	shared: boolean;
-	includeChildSelections: boolean;
-	type: ConstraintTypes;
+	includeChildSelections?: boolean;
+	type: `${ConstraintTypes}`;
 	value: number;
 }
 
+/** Changes a field (a cost, a characteristic, a name, ...), always or only when its conditions are met. */
 export interface INrModifier {
-	type: "set";
-	field: "hidden" | "name";
-	value: boolean | string;
-	conditions: INrCondition[];
-}
-
-export interface INrInfoLink {
-	name: string;
-	id: string;
-	hidden: boolean;
-	targetId: string;
-	type: Types.Profile;
-	modifiers?: INrModifier[];
+	type: "set" | "multiply" | "cumulative-add" | "increment";
+	field: string;
+	value: string | number | boolean;
+	affects?: string;
+	repeats?: unknown[];
+	conditions?: INrCondition[];
 }
 
 export interface INrWeapon {
@@ -181,7 +131,7 @@ export interface INrWeapon {
 	"import": true;
 	"type": string;
 	"constraints": INrConstraint[];
-	"infoLinks"?: INrInfoLink[];
+	"infoLinks"?: INrLink[];
 	"profiles": INrWeaponProfile[];
 }
 
@@ -190,7 +140,7 @@ export interface INrProfile {
 	"id": string;
 	"hidden": boolean,
 	"typeId": string;
-	"characteristics": INrWeaponCharacteristic[];
+	"characteristics": INrCharacteristic[];
 }
 
 export interface INrWeaponProfile extends INrProfile {
@@ -215,7 +165,7 @@ export interface INrSpellBook {
 	"profiles": INrSpellProfile[];
 }
 
-export interface INrWeaponCharacteristic {
+export interface INrCharacteristic {
 	"name": string;
 	"$text": string;
 	"typeId": string;
@@ -245,16 +195,9 @@ export interface INrEnhancedUnit {
 	army: string;
 }
 
-/** A catalogue object of a book file, before its shape is checked. */
-export interface INrCatalogue {
-	[key: string]: unknown;
-}
-
-/** The library file as read from disk (or newly created). */
+/** A library file as read from disk: its catalogue, before its shape is checked. */
 export interface INrLibrary {
-	/** The whole JSON file. It is either { catalogue: ... } or the catalogue itself. */
-	document: IJsonRecord;
-	catalogue: INrCatalogue;
+	catalogue: IJsonRecord;
 }
 
 export interface INrUnitUpgrade {
@@ -263,17 +206,6 @@ export interface INrUnitUpgrade {
 	hidden: boolean;
 	import: boolean;
 	type: string;
-	entryLinks?: INrProfileLink[];
-	infoLinks: INrProfileLink[];
-}
-
-export interface INrProfileLink {
-	name: string;
-	id: string;
-	hidden: boolean;
-	targetId: string;
-	type: string;
-	typeId: string;
-	typeName: string;
-	constraints?: INrConstraint[]
+	entryLinks?: INrEntryLink[];
+	infoLinks: INrLink[];
 }

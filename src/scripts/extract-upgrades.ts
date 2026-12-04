@@ -1,22 +1,23 @@
-import type { INrUnitUpgrade } from "../types/nr.types";
-import { asText, createProfileLinkEntry, extractGains, generateRuleName, isNonMountUpgrade, isRecord, isRule, normalize } from "../utils";
-import { IdGuard } from "../utils/IdUtilities";
-import { GameSystemFiles } from "../utils/FileUtilities";
-import type { IOprArmyDoc } from "../types/opr.types";
-import { Libraries } from "../const";
-import { getItemLabel } from "../utils/UnitCollectionUtils";
+import { makeId } from "../nr/ids";
+import { createProfileLinkEntry } from "../nr/links";
+import type { INrUnitUpgrade } from "../nr/types";
+import { extractGains, isNonMountUpgrade, isRule } from "../opr/guards";
+import { generateRuleName, getItemLabel } from "../opr/labels";
+import type { IOprArmyDoc } from "../opr/types";
+import { Libraries } from "../project/config";
+import { GameSystemFiles } from "../project/files";
+import { asText, normalize } from "../project/json";
 
-async function collectUpgrades(armyDoc: IOprArmyDoc, existingUpgradeMap: Map<string, INrUnitUpgrade>): Promise<void> {
-	const { specialRules } = await GameSystemFiles.getLibraryMaps();
-	// Items come from upgrade options (with a label) and from the default items of units (without a label).
-	const unitItems = armyDoc.units.flatMap((unit) => unit.items as unknown[]);
-	for (const item of [...extractGains(armyDoc), ...unitItems]) {
+/** Adds the upgrades of an army to upgrades. Ids come from this run first, then from the stored library, so they stay stable. */
+function collectUpgrades(armyDoc: IOprArmyDoc, storedUpgrades: Map<string, INrUnitUpgrade>, upgrades: Map<string, INrUnitUpgrade>): void {
+	const { SpecialRules } = GameSystemFiles.getLibraryMaps();
+	for (const item of extractGains(armyDoc)) {
 		if (isNonMountUpgrade(item)) {
 			const label = item.label || getItemLabel(item);
-			const foundUpgrade = existingUpgradeMap.get(label);
+			const foundUpgrade = upgrades.get(label) ?? storedUpgrades.get(label);
 			const upgrade: INrUnitUpgrade = {
 				"name": label,
-				"id": foundUpgrade?.id || await IdGuard.makeId(`mount:${normalize(asText(item.name))}:link:${normalize(item.name)}`),
+				"id": foundUpgrade?.id || makeId(`mount:${normalize(asText(item.name))}:link:${normalize(item.name)}`),
 				"hidden": false,
 				"import": true,
 				"type": "upgrade",
@@ -26,10 +27,10 @@ async function collectUpgrades(armyDoc: IOprArmyDoc, existingUpgradeMap: Map<str
 			for (const entry of content) {
 				if (isRule(entry)) {
 					const name = generateRuleName(entry);
-					if (specialRules.has(name)) {
-						const foundSpecialRule = specialRules.get(name);
+					if (SpecialRules.has(name)) {
+						const foundSpecialRule = SpecialRules.get(name);
 						if (foundSpecialRule) {
-							const rule = await createProfileLinkEntry(upgrade.name, name, foundSpecialRule.id);
+							const rule = createProfileLinkEntry(upgrade.name, name, foundSpecialRule.id);
 							upgrade.infoLinks.push(rule);
 						}
 					} else {
@@ -37,10 +38,10 @@ async function collectUpgrades(armyDoc: IOprArmyDoc, existingUpgradeMap: Map<str
 					}
 					if (name.includes("Aura") && name !== "Precision Shooter Aura") {
 						const baseRuleName = name.substring(0, name.indexOf("Aura") - 1);
-						if (specialRules.has(baseRuleName)) {
-							const foundSpecialRule = specialRules.get(baseRuleName);
+						if (SpecialRules.has(baseRuleName)) {
+							const foundSpecialRule = SpecialRules.get(baseRuleName);
 							if (foundSpecialRule) {
-								const rule = await createProfileLinkEntry(upgrade.name, baseRuleName, foundSpecialRule.id);
+								const rule = createProfileLinkEntry(upgrade.name, baseRuleName, foundSpecialRule.id);
 								upgrade.infoLinks.push(rule);
 							}
 						} else {
@@ -49,30 +50,18 @@ async function collectUpgrades(armyDoc: IOprArmyDoc, existingUpgradeMap: Map<str
 					}
 				}
 			}
-			existingUpgradeMap.set(label, upgrade);
+			upgrades.set(label, upgrade);
 		}
 	}
 };
 
-/** Runs the whole extraction: read, collect the weapons of every army, merge, write the library. */
-async function main(): Promise<void> {
-
-	const ArmyMap = await GameSystemFiles.getArmyMap();
-	const { upgrades } = await GameSystemFiles.getLibraryMaps();
-	for (const armyDoc of ArmyMap.values()) {
-
-		if (!isRecord(armyDoc) || !asText(armyDoc.name)) {
-			console.warn(`Skipping: no army name found.`);
-			continue;
-		}
-		await collectUpgrades(armyDoc, upgrades);
-	}
-	const upgradeCatalogue = await GameSystemFiles.getLibraryCatalogue(Libraries.Upgrades);
-	const newCatalogue = { catalogue: { ...upgradeCatalogue, sharedSelectionEntries: Array.from(upgrades.values()) } };
-	await GameSystemFiles.writeLibrary(Libraries.Upgrades, newCatalogue);
+// Collects the upgrades of every army and writes the Upgrades library. Only what is collected here is written:
+// entries that are no longer upgrade options (now in Items.json) drop out.
+const { Upgrades: storedUpgrades } = GameSystemFiles.getLibraryMaps();
+const upgrades = new Map<string, INrUnitUpgrade>();
+for (const armyDoc of GameSystemFiles.getArmyMap().values()) {
+	collectUpgrades(armyDoc, storedUpgrades, upgrades);
 }
-
-main().catch((error: unknown) => {
-	console.error("Failed to extract upgrades:", error instanceof Error ? error.message : error);
-	process.exitCode = 1;
+await GameSystemFiles.writeLibrary(Libraries.Upgrades, {
+	catalogue: { ...GameSystemFiles.getLibraryCatalogue(Libraries.Upgrades), sharedSelectionEntries: [...upgrades.values()] },
 });

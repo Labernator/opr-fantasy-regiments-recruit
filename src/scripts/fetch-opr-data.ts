@@ -1,7 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import path from "node:path";
-import { Armies } from "../const";
-import { isRecord } from "../utils";
+import { Armies } from "../project/config";
+import { isRecord } from "../project/json";
 
 const API_BASE_URL = "https://army-forge.onepagerules.com/api/army-books";
 const GAME_SYSTEM_ID = "6";
@@ -26,6 +26,8 @@ function safeFilePart(value: string): string {
 	return value
 		.trim()
 		.replace(/\s+/g, "_")
+		// control characters are matched on purpose: they are invalid in file names
+		// oxlint-disable-next-line no-control-regex
 		.replace(/[<>:"/\\|?*\u0000-\u001F]/g, "_");
 }
 
@@ -62,17 +64,4 @@ async function fetchArmy(armyUuid: string): Promise<void> {
 	console.log(`Saved: ${path.relative(process.cwd(), outputPath)}`);
 }
 
-async function main(): Promise<void> {
-	const armyUuids = Armies.map((army) => army.uuid);
-	await Promise.all(armyUuids.map(async (uuid) => {
-		await fetchArmy(uuid);
-	}));
-}
-
-main().catch((error: unknown) => {
-	console.error(
-		"Failed to fetch army:",
-		error instanceof Error ? error.message : error,
-	);
-	process.exitCode = 1;
-});
+await Promise.all(Armies.map((army) => fetchArmy(army.uuid)));

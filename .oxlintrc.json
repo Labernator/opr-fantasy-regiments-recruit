@@ -10,10 +10,10 @@
     "suspicious": "warn"
   },
   "rules": {
-    "no-unused-vars": "warn",
+    "no-unused-vars": "error",
     "eqeqeq": "error",
-    "typescript/no-explicit-any": "warn",
-    "typescript/consistent-type-imports": "warn"
+    "typescript/no-explicit-any": "error",
+    "typescript/consistent-type-imports": "error"
   },
   "ignorePatterns": ["node_modules", "armies", "armyArchive", "mapped-armies", "libraries"]
 }

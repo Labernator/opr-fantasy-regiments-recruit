@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 4,
+    "revision": 13,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -41,6 +41,12 @@
         "name": "Upgrades",
         "id": "7b05-0841-4684-8f43",
         "targetId": "cddc-4b45-df0b-86d6",
+        "type": "catalogue"
+      },
+      {
+        "name": "Items",
+        "id": "3511-2785-1ff3-3798",
+        "targetId": "6dbc-0910-d354-eed2",
         "type": "catalogue"
       }
     ],
@@ -922,6 +928,34 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Crescent Blades (A4, AP(2))",
+            "id": "bef3-38db-81ca-1371",
+            "hidden": false,
+            "import": true,
+            "targetId": "d902-bdc3-be65-f7ce",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "5716-eb5a-b589-3e9d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "28e5-0efd-001b-bfec",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "881e-bca1-b5b6-973e",
@@ -1016,14 +1050,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "4e9d-e6df-26d2-f551",
+            "name": "Items",
+            "id": "28d4-c16c-f0e4-6dba",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "552e-da26-9e82-e092",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "6bcc-682e-7e83-9c8a",
             "constraints": [
               {
-                "id": "512c-c50c-8ce3-68d3",
+                "id": "7d7a-b84d-1faa-7a14",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1031,7 +1065,7 @@
                 "value": 1
               },
               {
-                "id": "d2a9-8c5b-226c-a0a9",
+                "id": "c9b5-da26-de85-b004",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -1039,15 +1073,38 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Gleaming Armour (Fortified)",
-                "id": "ec45-2aab-7473-eee4",
+                "id": "6bcc-682e-7e83-9c8a",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "552e-da26-9e82-e092",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Gleaming Armour",
+                    "id": "f60f-b8f3-de07-50ef",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fortified",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fortified",
+                    "id": "4299-96fa-390b-d6e7",
+                    "hidden": false,
+                    "targetId": "IyLY1212wacW",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -1058,12 +1115,35 @@
               },
               {
                 "name": "Gleaming Armour - Leader (Fortified Aura)",
-                "id": "ec29-05cf-5356-8fa5",
+                "id": "d36b-bb01-d169-1562",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "e528-6cd0-e5cc-4904",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Gleaming Armour - Leader",
+                    "id": "5149-b909-2694-1d87",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fortified Aura",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fortified Aura",
+                    "id": "eaee-99a1-9f47-9c44",
+                    "hidden": false,
+                    "targetId": "B-9jnnFp54f9",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -1072,8 +1152,7 @@
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       },
@@ -3987,6 +4066,70 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Strike (A1)",
+            "id": "c1d2-aab0-fb2a-b09e",
+            "hidden": false,
+            "import": true,
+            "targetId": "a9cb-4a7a-4932-d530",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "7109-7c49-7ca1-15da",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "eefd-2cd4-df2a-52cf",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "5x Strike",
+                "conditions": [
+                  {
+                    "childId": "e8df-788e-d311-5640",
+                    "childName": "10 Skeleton Archers",
+                    "field": "selections",
+                    "scope": "37ed-017a-0ec6-ac9c",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "10x Strike",
+                "conditions": [
+                  {
+                    "childId": "e8df-788e-d311-5640",
+                    "childName": "10 Skeleton Archers",
+                    "field": "selections",
+                    "scope": "37ed-017a-0ec6-ac9c",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "842c-496a-bed2-0ae0",
@@ -4641,6 +4784,70 @@
                     "name": "pts",
                     "typeId": "f61f-dea7-5994-4a92",
                     "value": 0
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Strike (A1)",
+                    "id": "6f86-62c4-fb9d-c322",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "a9cb-4a7a-4932-d530",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "5442-5ab4-5ce5-31f6",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "597f-5df0-e858-36cc",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "5x Strike",
+                        "conditions": [
+                          {
+                            "childId": "58d5-1ec4-9f5b-f5f6",
+                            "childName": "10 Skeleton Horsemen",
+                            "field": "selections",
+                            "scope": "1f25-3928-e4f1-3609",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "10x Strike",
+                        "conditions": [
+                          {
+                            "childId": "58d5-1ec4-9f5b-f5f6",
+                            "childName": "10 Skeleton Horsemen",
+                            "field": "selections",
+                            "scope": "1f25-3928-e4f1-3609",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "modifiers": [
@@ -6623,6 +6830,70 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Heavy Claws (A1, AP(1))",
+            "id": "3abb-10d2-bf32-8ef1",
+            "hidden": false,
+            "import": true,
+            "targetId": "4523-09cd-2c2f-8af1",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "9c77-71fc-03ab-38d4",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "42c1-6ae3-6e83-1dfd",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "5x Heavy Claws",
+                "conditions": [
+                  {
+                    "childId": "05db-54cb-2560-cf8b",
+                    "childName": "10 Beast Riders",
+                    "field": "selections",
+                    "scope": "ee23-55e8-5839-5f41",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "10x Heavy Claws",
+                "conditions": [
+                  {
+                    "childId": "05db-54cb-2560-cf8b",
+                    "childName": "10 Beast Riders",
+                    "field": "selections",
+                    "scope": "ee23-55e8-5839-5f41",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "6f82-903c-ed26-a8c1",
@@ -7987,6 +8258,70 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Snake Fangs (A3, Bane)",
+            "id": "d1f6-2561-3578-20da",
+            "hidden": false,
+            "import": true,
+            "targetId": "b65c-3ee9-ed3e-5805",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "fca3-6910-cb21-a652",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "7c25-a997-81eb-7799",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "3x Snake Fangs",
+                "conditions": [
+                  {
+                    "childId": "9080-f02f-feec-be84",
+                    "childName": "6 Great Snakes",
+                    "field": "selections",
+                    "scope": "092d-f7eb-b600-8221",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "6x Snake Fangs",
+                "conditions": [
+                  {
+                    "childId": "9080-f02f-feec-be84",
+                    "childName": "6 Great Snakes",
+                    "field": "selections",
+                    "scope": "092d-f7eb-b600-8221",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "53a1-1956-5826-0d95",
@@ -8128,14 +8463,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "af77-d75c-1e31-c7c2",
+            "name": "Items",
+            "id": "169d-41c0-7059-69f0",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "f6ce-86b5-ebab-cf88",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "6f6d-1a9c-20d7-ffa7",
             "constraints": [
               {
-                "id": "9c36-6d2a-1633-c3eb",
+                "id": "42b3-b8b2-6f96-105c",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -8143,7 +8478,7 @@
                 "value": 1
               },
               {
-                "id": "d809-ba61-70f0-0338",
+                "id": "38e6-4b54-a5ae-62f2",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -8151,15 +8486,38 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Dune Hunter (Fast)",
-                "id": "5940-5702-19e3-b952",
+                "id": "6f6d-1a9c-20d7-ffa7",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "f6ce-86b5-ebab-cf88",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Dune Hunter",
+                    "id": "164e-6638-b8f9-de4a",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fast",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fast",
+                    "id": "680a-828b-23d3-b32d",
+                    "hidden": false,
+                    "targetId": "KdgwlPb8LuD2",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -8183,51 +8541,40 @@
                         "value": 1
                       }
                     ]
-                  },
-                  {
-                    "affects": "profiles.Weapon",
-                    "field": "name",
-                    "type": "set",
-                    "value": "3x Dune Hunter ",
-                    "conditions": [
-                      {
-                        "childId": "9080-f02f-feec-be84",
-                        "childName": "3 Great Snakes",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 0
-                      }
-                    ]
-                  },
-                  {
-                    "affects": "profiles.Weapon",
-                    "field": "name",
-                    "type": "set",
-                    "value": "6x Dune Hunter ",
-                    "conditions": [
-                      {
-                        "childId": "9080-f02f-feec-be84",
-                        "childName": "6 Great Snakes",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 1
-                      }
-                    ]
                   }
                 ]
               },
               {
                 "name": "Heavy Armor (Armor(3))",
-                "id": "85fd-bff0-cbd0-470c",
+                "id": "ee30-c452-db6f-8e9b",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "5b52-aaee-2727-1951",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Heavy Armor",
+                    "id": "17b7-4535-ce0d-2385",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Armor(3)",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Armor (3+)",
+                    "id": "cf23-64ef-1eeb-bcd1",
+                    "hidden": false,
+                    "targetId": "723a-0229-174e-910a",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -8251,51 +8598,40 @@
                         "value": 1
                       }
                     ]
-                  },
-                  {
-                    "affects": "profiles.Weapon",
-                    "field": "name",
-                    "type": "set",
-                    "value": "3x ",
-                    "conditions": [
-                      {
-                        "childId": "9080-f02f-feec-be84",
-                        "childName": "3 Great Snakes",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 0
-                      }
-                    ]
-                  },
-                  {
-                    "affects": "profiles.Weapon",
-                    "field": "name",
-                    "type": "set",
-                    "value": "6x ",
-                    "conditions": [
-                      {
-                        "childId": "9080-f02f-feec-be84",
-                        "childName": "6 Great Snakes",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 1
-                      }
-                    ]
                   }
                 ]
               },
               {
                 "name": "Burrower (Ambush)",
-                "id": "e662-4960-95d0-87db",
+                "id": "a2b7-a894-3316-58c2",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 2,
-                "targetId": "41db-a7a7-dbb1-aeac",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Burrower",
+                    "id": "0964-d1a3-5da1-196c",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Ambush",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Ambush",
+                    "id": "a7c2-55ae-4752-a92c",
+                    "hidden": false,
+                    "targetId": "6mJw5IdqSqNC",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -8319,45 +8655,10 @@
                         "value": 1
                       }
                     ]
-                  },
-                  {
-                    "affects": "profiles.Weapon",
-                    "field": "name",
-                    "type": "set",
-                    "value": "3x ",
-                    "conditions": [
-                      {
-                        "childId": "9080-f02f-feec-be84",
-                        "childName": "3 Great Snakes",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 0
-                      }
-                    ]
-                  },
-                  {
-                    "affects": "profiles.Weapon",
-                    "field": "name",
-                    "type": "set",
-                    "value": "6x ",
-                    "conditions": [
-                      {
-                        "childId": "9080-f02f-feec-be84",
-                        "childName": "6 Great Snakes",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "equalTo",
-                        "value": 1
-                      }
-                    ]
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       },
@@ -8409,6 +8710,13 @@
                 "id": "dcf9-0aef-63b6-c8c2",
                 "hidden": false,
                 "targetId": "Ny2MXltMVejS",
+                "type": "profile"
+              },
+              {
+                "name": "Impact (2)",
+                "id": "96cb-42ac-469a-dee0",
+                "hidden": false,
+                "targetId": "9766-388b-7268-cf6b",
                 "type": "profile"
               }
             ]
@@ -8467,6 +8775,20 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Snake Charge",
+            "id": "b0c2-4805-cc65-39f2",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Impact(2)",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -8920,6 +9242,204 @@
                     "name": "pts",
                     "typeId": "f61f-dea7-5994-4a92",
                     "value": 20
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Items",
+            "id": "17fb-f300-21bd-febd",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "87f0-8f3b-f8f5-e541",
+            "constraints": [
+              {
+                "id": "007b-129b-4824-966d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "8878-ec22-e332-613e",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Dune Hunter (Fast)",
+                "id": "87f0-8f3b-f8f5-e541",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Dune Hunter",
+                    "id": "429a-6bff-7965-cd02",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fast",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fast",
+                    "id": "6c2f-6f0e-3ee0-3459",
+                    "hidden": false,
+                    "targetId": "KdgwlPb8LuD2",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "a06f-f72e-ee01-9289",
+                        "childName": "6 Snake Riders",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Heavy Armor (Armor(3))",
+                "id": "360b-6efb-6744-f700",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Heavy Armor",
+                    "id": "c77c-e10a-7227-0812",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Armor(3)",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Armor (3+)",
+                    "id": "fa15-139d-41b1-1ba3",
+                    "hidden": false,
+                    "targetId": "723a-0229-174e-910a",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "a06f-f72e-ee01-9289",
+                        "childName": "6 Snake Riders",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Burrower (Ambush)",
+                "id": "d183-f829-1a38-2172",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Burrower",
+                    "id": "4da4-9b37-c26f-0a87",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Ambush",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Ambush",
+                    "id": "2465-a216-5582-aee3",
+                    "hidden": false,
+                    "targetId": "6mJw5IdqSqNC",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 10
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "a06f-f72e-ee01-9289",
+                        "childName": "6 Snake Riders",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -10161,6 +10681,147 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Items",
+            "id": "616d-5e21-721f-9144",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "ee0c-a062-714a-4dc7",
+            "constraints": [
+              {
+                "id": "c732-cc04-ee1f-e7d2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "44d4-ce90-0cdd-db2c",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Dune Hunter (Fast)",
+                "id": "ee0c-a062-714a-4dc7",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Dune Hunter",
+                    "id": "949e-bed0-f619-58e9",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Fast",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Fast",
+                    "id": "0bfa-320e-83fc-c17c",
+                    "hidden": false,
+                    "targetId": "KdgwlPb8LuD2",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "ab11-9a1f-df10-36d9",
+                        "childName": "6 Snakemen",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Burrower (Ambush)",
+                "id": "5199-5103-0cf6-5269",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Burrower",
+                    "id": "a81d-0961-7b04-da9c",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Ambush",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Ambush",
+                    "id": "5414-eae3-bbc1-7b5e",
+                    "hidden": false,
+                    "targetId": "6mJw5IdqSqNC",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 10
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "f61f-dea7-5994-4a92",
+                    "type": "multiply",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "ab11-9a1f-df10-36d9",
+                        "childName": "6 Snakemen",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -10227,6 +10888,34 @@
                 "hidden": false,
                 "targetId": "Ny2MXltMVejS",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Casket Crew (A2)",
+            "id": "2d13-5eec-7fa5-492d",
+            "hidden": false,
+            "import": true,
+            "targetId": "14fe-531f-0ce2-c9e2",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "05aa-e0a1-9fe8-a91d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "4735-4e6f-75a8-80dd",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -10482,7 +11171,7 @@
                 "name": "Fear (1)",
                 "id": "3e7f-8534-9eb9-46fe",
                 "hidden": false,
-                "targetId": "e881-07f4-2314-3e22",
+                "targetId": "cff7-d636-3c78-4b5c",
                 "type": "profile"
               },
               {
@@ -10596,14 +11285,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "f6ab-45c3-1361-4db5",
+            "name": "Infected Pincers",
+            "id": "f630-6b55-d7f8-9db6",
             "hidden": false,
             "sortIndex": 1,
             "defaultSelectionEntryId": "4ca8-db6d-3bc1-33eb",
             "constraints": [
               {
-                "id": "d094-7341-3c4e-c82d",
+                "id": "f078-3f21-b3a6-5f33",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10611,7 +11300,7 @@
                 "value": 1
               },
               {
-                "id": "07d0-bf23-00f6-25d9",
+                "id": "5f62-cee2-d072-8d69",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -10643,6 +11332,66 @@
                 "import": true,
                 "sortIndex": 1,
                 "targetId": "b6f2-dae6-5790-13c0",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 10
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": []
+          },
+          {
+            "name": "Infected Stinger",
+            "id": "e1bb-3165-cb2a-6003",
+            "hidden": false,
+            "sortIndex": 1,
+            "defaultSelectionEntryId": "274a-2669-afaf-a678",
+            "constraints": [
+              {
+                "id": "319f-c3b8-3ce8-b9f4",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "98a8-f931-dfc4-44c2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Infected Stinger (A3, Bane)",
+                "id": "08a2-39eb-9601-a188",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 0,
+                "targetId": "274a-2669-afaf-a678",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Piercing Stinger (A1, AP(4), Deadly(3))",
+                "id": "99ae-1a46-8302-b5c5",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "f68d-eb20-27a8-74a5",
                 "type": "selectionEntry",
                 "costs": [
                   {
@@ -10746,6 +11495,41 @@
                 "hidden": false,
                 "targetId": "Ny2MXltMVejS",
                 "type": "profile"
+              },
+              {
+                "name": "Impact (4)",
+                "id": "aeb0-6739-6ac7-ff94",
+                "hidden": false,
+                "targetId": "28fa-b612-c03e-6061",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Hooves (A2, AP(1))",
+            "id": "a7cf-6442-d6fc-c823",
+            "hidden": false,
+            "import": true,
+            "targetId": "3d6a-7a4a-471a-9d14",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f106-1f1f-c30b-d775",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "a204-9157-afd3-10db",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -10784,6 +11568,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Chariot Shock",
+            "id": "cca4-1274-18ea-fa7a",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Impact(4)",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -10994,7 +11792,7 @@
                 "name": "Fear (2)",
                 "id": "f911-a7f1-64cf-95f4",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -11010,6 +11808,34 @@
                 "hidden": false,
                 "targetId": "Ny2MXltMVejS",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "5549-1744-db32-9339",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "b2f7-42d4-078f-e327",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "344d-174c-4647-0038",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -11273,7 +12099,7 @@
                 "name": "Fear (2)",
                 "id": "5d16-c4a4-08fc-7ee9",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -11289,6 +12115,34 @@
                 "hidden": false,
                 "targetId": "Ny2MXltMVejS",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "64a9-047b-cf06-31c8",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f379-f3fd-049a-c924",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "7044-9f49-bb90-60b9",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -11552,14 +12406,14 @@
                 "name": "Caster (2)",
                 "id": "b3d5-bb82-9e70-5249",
                 "hidden": false,
-                "targetId": "2314-1aa4-a4c0-ac52",
+                "targetId": "92ca-0db8-a57b-43c4",
                 "type": "profile"
               },
               {
                 "name": "Fear (2)",
                 "id": "b52c-9b4b-fcc6-e960",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -11575,6 +12429,43 @@
                 "hidden": false,
                 "targetId": "Ny2MXltMVejS",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Mummified Undead Spells",
+            "id": "8d53-362f-ef4e-132d",
+            "hidden": false,
+            "targetId": "8356-53d2-fcad-987e",
+            "type": "infoGroup"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "1c15-686e-4191-bcdb",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "c40d-2101-657a-4fcc",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "bcfb-8cb3-7e92-a1b3",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -11807,7 +12698,7 @@
                 "name": "Fear (2)",
                 "id": "60e5-7f80-6329-5136",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -11823,6 +12714,34 @@
                 "hidden": false,
                 "targetId": "Ny2MXltMVejS",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "f05e-f2be-6e94-4eaa",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "97d9-afa8-a79f-5558",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "4fd4-5852-cf17-72af",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -12113,6 +13032,34 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Crew (A3)",
+            "id": "939c-f574-bc7e-796e",
+            "hidden": false,
+            "import": true,
+            "targetId": "9ab3-967b-4fb3-4bbe",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "b6b0-f901-67b1-8b8b",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "fdc0-a050-3ea6-63bc",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "43a7-552a-5bc7-3c00",
@@ -12321,11 +13268,46 @@
             "hidden": false,
             "infoLinks": [
               {
+                "name": "Fear (4)",
+                "id": "2c61-cbce-2fb6-44e9",
+                "hidden": false,
+                "targetId": "ad03-cc92-3f79-51d9",
+                "type": "profile"
+              },
+              {
                 "name": "Royal Legion",
                 "id": "afde-01d4-ce79-4d9a",
                 "hidden": false,
                 "targetId": "Ny2MXltMVejS",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A8, AP(2))",
+            "id": "e7d8-0f67-fee0-223e",
+            "hidden": false,
+            "import": true,
+            "targetId": "f4ac-1676-2c7d-2944",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "e533-d0a1-36d4-22d3",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0092-cb2c-856b-e058",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -12545,6 +13527,157 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Items",
+            "id": "d1f9-f09f-f822-bdfe",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "574d-654d-73db-ecd7",
+            "constraints": [
+              {
+                "id": "4992-ee37-ca0b-0d74",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "787e-d67d-6a74-40d1",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Ammut Titan (Caster(4))",
+                "id": "574d-654d-73db-ecd7",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Ammut Titan",
+                    "id": "74d1-86dc-2127-9270",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Caster(4)",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Caster (4)",
+                    "id": "6e14-bd5f-269a-7828",
+                    "hidden": false,
+                    "targetId": "7878-ee28-88b9-0520",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Scorpion Titan (Ambush, Bane in Melee)",
+                "id": "a0d9-f0c0-7082-a6f4",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Scorpion Titan",
+                    "id": "7f54-9ff6-4e12-ed04",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Ambush, Bane in Melee",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Ambush",
+                    "id": "7074-4f47-e718-1cee",
+                    "hidden": false,
+                    "targetId": "6mJw5IdqSqNC",
+                    "type": "profile"
+                  },
+                  {
+                    "name": "Bane in Melee",
+                    "id": "d4bd-a235-8642-ef48",
+                    "hidden": false,
+                    "targetId": "7d9yvTiP6UR5",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 55
+                  }
+                ]
+              },
+              {
+                "name": "Skeleton Titan (Surprise Attack(8))",
+                "id": "1c7a-95d2-0288-54a7",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Skeleton Titan",
+                    "id": "2519-ee9c-b960-bf25",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Surprise Attack(8)",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Surprise Attack (8)",
+                    "id": "8042-15b3-300c-6380",
+                    "hidden": false,
+                    "targetId": "5e81-26c8-c520-ebdb",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 85
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -12585,6 +13718,13 @@
             "hidden": false,
             "infoLinks": [
               {
+                "name": "Fear (4)",
+                "id": "8ba7-b420-d08d-39e4",
+                "hidden": false,
+                "targetId": "ad03-cc92-3f79-51d9",
+                "type": "profile"
+              },
+              {
                 "name": "Flying",
                 "id": "7305-41a9-83d5-098a",
                 "hidden": false,
@@ -12597,6 +13737,34 @@
                 "hidden": false,
                 "targetId": "Ny2MXltMVejS",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A8, AP(2))",
+            "id": "a048-2792-9259-a34f",
+            "hidden": false,
+            "import": true,
+            "targetId": "f4ac-1676-2c7d-2944",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "249f-1a1f-dbc4-89ac",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "990c-78f0-f820-015d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }

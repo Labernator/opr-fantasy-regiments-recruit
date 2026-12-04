@@ -4,8 +4,13 @@
 - TypeScript project for generating New Recruit-compatible army catalogues.
 - `opr-recruit.json` defines the game system.
 - `opr-armies/` contains source army data from one-page-rules.
-- The New Recruit books are all in the repository root: the army catalogues (e.g. `Beastmen.json`) and the shared libraries (e.g. `Weapons.json`). New Recruit only reads the top level of a GitHub repository, so they must not be moved into folders. Their paths are listed in `src/const.ts` (`Armies`, `Libraries`).
-- `src/` contains extraction and generation logic.
+- The New Recruit books are all in the repository root: the army catalogues (e.g. `Beastmen.json`) and the shared libraries (e.g. `Weapons.json`). New Recruit only reads the top level of a GitHub repository, so they must not be moved into folders. Their paths are listed in `src/project/config.ts` (`Armies`, `Libraries`).
+- `src/` contains extraction and generation logic:
+  - `scripts/`: the entry points run from package.json (fetch, extract-*).
+  - `opr/`: One Page Rules side: source types, type guards, labels/names, unit checks.
+  - `nr/`: New Recruit side: catalogue types, fixed game-system IDs (`constants.ts`), IdGuard (`ids.ts`), link helpers.
+  - `convert/`: turns OPR units into NR entries (weapons, upgrades, options).
+  - `project/`: this repo's config (book paths), reading/writing books, JSON helpers.
 - the end goal is to have a sequence of scripts (in src/scripts) that can be run to generate New Recruit-compatible army catalogues from one-page-rules data, with minimal manual intervention
 - Github repository https://github.com/Labernator/opr-fantasy-regiments-recruit
 

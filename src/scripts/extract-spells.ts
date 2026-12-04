@@ -1,12 +1,12 @@
-import { normalize } from "path";
-import type { INrSpellBook, INrSpellProfile } from "../types/nr.types";
-import type { IOprArmyDoc, IOprSpell } from "../types/opr.types";
-import { isRecord, asText } from "../utils";
-import { GameSystemFiles } from "../utils/FileUtilities";
-import { IdGuard } from "../utils/IdUtilities";
-import { Libraries, ProfileTypes } from "../const";
+import { CharacteristicTypeIds, ProfileTypeIds, ProfileTypes } from "../nr/constants";
+import { makeId } from "../nr/ids";
+import type { INrSpellBook, INrSpellProfile } from "../nr/types";
+import type { IOprArmyDoc, IOprSpell } from "../opr/types";
+import { Libraries } from "../project/config";
+import { GameSystemFiles } from "../project/files";
+import { normalize } from "../project/json";
 
-const collectSpells = async (armyDoc: IOprArmyDoc, spells: Map<string, INrSpellBook>) => {
+const collectSpells = (armyDoc: IOprArmyDoc, spells: Map<string, INrSpellBook>): void => {
 	const spellBookName = `${armyDoc.name} Spells`;
 	const oprSpells = Array.isArray(armyDoc.spells) ? (armyDoc.spells as IOprSpell[]) : [];
 	if (oprSpells.length === 0) {
@@ -16,11 +16,11 @@ const collectSpells = async (armyDoc: IOprArmyDoc, spells: Map<string, INrSpellB
 	const newSpellBook = !!armySpells;
 	if (!armySpells) {
 		armySpells = {
-				"id": await IdGuard.makeId(`army:${normalize(armyDoc.name)}:spells`),
-				"name": spellBookName,
-				"hidden": false,
-				"profiles": []
-		}
+			"id": makeId(`army:${normalize(armyDoc.name)}:spells`),
+			"name": spellBookName,
+			"hidden": false,
+			"profiles": []
+		};
 		spells.set(spellBookName, armySpells);
 	}
 	const newProfiles: INrSpellProfile[] = [];
@@ -29,20 +29,20 @@ const collectSpells = async (armyDoc: IOprArmyDoc, spells: Map<string, INrSpellB
 		const oldSpell = armySpells.profiles.find((profile) => profile.name === spellName);
 		newProfiles.push({
 			"name": spellName,
-			"id": oldSpell ? oldSpell.id : await IdGuard.makeId(`army:${normalize(armyDoc.name)}:spell:${normalize(spellName)}`),
+			"id": oldSpell ? oldSpell.id : makeId(`army:${normalize(armyDoc.name)}:spell:${normalize(spellName)}`),
 			"hidden": false,
-			"typeId": "1499-0c6d-eb35-8779",
+			"typeId": ProfileTypeIds.Spells,
 			"typeName": ProfileTypes.Spell,
 			"characteristics": [
 				{
 					"name": "Spell Tokens",
 					"$text": String(newSpell.threshold),
-					"typeId": "3956-f433-3f2e-4074"
+					"typeId": CharacteristicTypeIds.SpellTokens
 				},
 				{
 					"name": "Description",
 					"$text": String(newSpell.effect),
-					"typeId": "f357-4082-566a-1f31"
+					"typeId": CharacteristicTypeIds.Description
 				}
 			]
 		});
@@ -51,31 +51,17 @@ const collectSpells = async (armyDoc: IOprArmyDoc, spells: Map<string, INrSpellB
 	if (newSpellBook) {
 		spells.set(spellBookName, armySpells);
 	}
-}
+};
 
 // ---------------------------------------------------------------------------
 // Main
 // ---------------------------------------------------------------------------
 
-/** Runs the whole extraction: read, add the spells of every army, write the library. */
-async function main(): Promise<void> {
-
-	const ArmyMap = await GameSystemFiles.getArmyMap();
-	const { spells } = await GameSystemFiles.getLibraryMaps();
-	for (const armyDoc of ArmyMap.values()) {
-
-		if (!isRecord(armyDoc) || !asText(armyDoc.name)) {
-			console.warn(`Skipping: no army name found.`);
-			continue;
-		}
-		await collectSpells(armyDoc, spells);
-	}
-	const spellsCatalogue = await GameSystemFiles.getLibraryCatalogue(Libraries.Spells);
-	const newCatalogue = { catalogue: { ...spellsCatalogue, sharedInfoGroups: Array.from(spells.values()) } };
-	await GameSystemFiles.writeLibrary(Libraries.Spells, newCatalogue);
+// Collects the spells of every army and writes the Spells library.
+const { Spells } = GameSystemFiles.getLibraryMaps();
+for (const armyDoc of GameSystemFiles.getArmyMap().values()) {
+	collectSpells(armyDoc, Spells);
 }
-
-main().catch((error: unknown) => {
-	console.error("Failed to extract spells:", error instanceof Error ? error.message : error);
-	process.exitCode = 1;
+await GameSystemFiles.writeLibrary(Libraries.Spells, {
+	catalogue: { ...GameSystemFiles.getLibraryCatalogue(Libraries.Spells), sharedInfoGroups: [...Spells.values()] },
 });

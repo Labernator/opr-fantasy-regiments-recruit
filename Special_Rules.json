@@ -9,26 +9,16 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 2,
+    "revision": 4,
     "type": "catalogue",
     "catalogueLinks": [
-      {
-        "name": "Spells",
-        "id": "b328-192d-d136-4878",
-        "targetId": "ece0-7aea-fdc2-6ab5",
-        "type": "catalogue"
-      },
-      {
-        "name": "Weapon Special Rules",
-        "id": "bc35-ec7a-fa16-b010",
-        "targetId": "d222-6746-940f-b95a",
-        "type": "catalogue"
-      }
+      {"name": "Spells", "id": "b328-192d-d136-4878", "targetId": "ece0-7aea-fdc2-6ab5", "type": "catalogue"},
+      {"name": "Weapon Special Rules", "id": "bc35-ec7a-fa16-b010", "targetId": "d222-6746-940f-b95a", "type": "catalogue"}
     ],
     "sharedProfiles": [
       {
         "name": "Tough (3)",
-        "id": "a399-8665-775c-3f4f",
+        "id": "b30d-4eaf-c0a3-e574",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -42,7 +32,7 @@
       },
       {
         "name": "Caster (2)",
-        "id": "2314-1aa4-a4c0-ac52",
+        "id": "92ca-0db8-a57b-43c4",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -56,7 +46,7 @@
       },
       {
         "name": "Caster (3)",
-        "id": "778f-9b72-53e5-e8dd",
+        "id": "75d3-109b-cf0e-7712",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -88,17 +78,11 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Melee Shrouding.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Melee Shrouding.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Retreating Strike (1)",
-        "id": "3e88-f6db-8336-636c",
+        "id": "9874-0c1b-b3d3-cb30",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -116,41 +100,23 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Increases the Tough value by the number in the brackets",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Increases the Tough value by the number in the brackets", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Armor (4+)",
-        "id": "add8-949e-f1c5-05c8",
+        "id": "6128-29cb-2a7b-2793",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as having Defense 4+.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as having Defense 4+.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Armor (3+)",
-        "id": "ef19-c6a5-1da3-7326",
+        "id": "723a-0229-174e-910a",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as having Defense 3+.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as having Defense 3+.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Rapid Charge Aura",
@@ -158,13 +124,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit moves +4\" when using Charge actions.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit moves +4\" when using Charge actions.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Piercing Frenzy",
@@ -186,13 +146,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Once per round, this model may move by up to 3\" after shooting or being in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Once per round, this model may move by up to 3\" after shooting or being in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Aircraft",
@@ -228,13 +182,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Targets get -X to Defense rolls when blocking hits.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Targets get -X to Defense rolls when blocking hits.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Artillery",
@@ -256,13 +204,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get +1 to Morale Test rolls triggered by shooting/melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get +1 to Morale Test rolls triggered by shooting/melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Blast",
@@ -312,13 +254,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Moves +2” when using Advance, and +4” when using Rush/Charge.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Moves +2” when using Advance, and +4” when using Rush/Charge.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Fear",
@@ -396,13 +332,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "May only use Hold actions.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "May only use Hold actions.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Impact",
@@ -424,13 +354,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "May only be used once per game.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "May only be used once per game.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Morale",
@@ -438,13 +362,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Gets +X to morale test rolls.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Gets +X to morale test rolls.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Musician",
@@ -452,13 +370,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit moves +1\" when using move actions.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit moves +1\" when using move actions.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Regeneration",
@@ -494,13 +406,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Attacks at Quality 2+.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Attacks at Quality 2+.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Scout",
@@ -536,13 +442,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Moves -2” when using Advance, and -4” when using Rush/Charge.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Moves -2” when using Advance, and -4” when using Rush/Charge.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Stealth",
@@ -564,13 +464,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "May ignore the effects of Difficult terrain.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "May ignore the effects of Difficult terrain.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Thrust",
@@ -578,13 +472,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "When charging, gets +1 to hit rolls and AP(+1) in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "When charging, gets +1 to hit rolls and AP(+1) in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Tough",
@@ -616,7 +504,7 @@
       },
       {
         "name": "Impact (1)",
-        "id": "d1c2-855d-0ed3-cf7d",
+        "id": "d97e-d864-a8f5-f584",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -634,13 +522,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get 'Harassing Boost'",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get 'Harassing Boost'", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Quick Shot Aura",
@@ -648,13 +530,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Quick Shot.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Quick Shot.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Ambush Aura",
@@ -662,17 +538,11 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Ambush.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Ambush.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Takedown Strike (1)",
-        "id": "be2d-d968-b6db-6fe9",
+        "id": "02f3-ae11-09c8-cf04",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -686,7 +556,7 @@
       },
       {
         "name": "Fear (2)",
-        "id": "3b38-2e1b-a282-bf0f",
+        "id": "5bfc-de6a-c079-cefe",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -700,7 +570,7 @@
       },
       {
         "name": "Ravage (1)",
-        "id": "30a4-f903-7b6a-a032",
+        "id": "e34b-5b1c-6673-802e",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -732,13 +602,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Increases the Tough value by the number in the brackets",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Increases the Tough value by the number in the brackets", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Tough (+6)",
@@ -746,13 +610,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Increases the Tough value by the number in the brackets",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Increases the Tough value by the number in the brackets", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Harassing Boost",
@@ -760,13 +618,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "If most models in this unit have , they may move by up to 6\" from (instead of only 3\").",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "If most models in this unit have , they may move by up to 6\" from (instead of only 3\").", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Retreating Strike (X)",
@@ -816,13 +668,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets AP(+1) on its weapons when charging.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets AP(+1) on its weapons when charging.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Piercing Charge Buff",
@@ -854,7 +700,7 @@
       },
       {
         "name": "Caster (1)",
-        "id": "a216-f909-b23a-327b",
+        "id": "b69d-b857-4f81-c149",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -872,13 +718,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model moves +4\" when using Charge actions.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model moves +4\" when using Charge actions.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Rapid Charge Mark",
@@ -896,7 +736,7 @@
       },
       {
         "name": "Retreating Strike (3)",
-        "id": "0ac9-1d2d-6cb2-1747",
+        "id": "77ea-1690-9326-149c",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -938,7 +778,7 @@
       },
       {
         "name": "Tough (9)",
-        "id": "a38c-b031-7464-4c72",
+        "id": "dd7f-db4b-7aa3-5f96",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -952,7 +792,7 @@
       },
       {
         "name": "Tough (12)",
-        "id": "a2d8-01d3-bb99-6a29",
+        "id": "8725-3200-9768-f489",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -966,7 +806,7 @@
       },
       {
         "name": "Tough (6)",
-        "id": "4ab3-a0ab-55b8-e70d",
+        "id": "5eb3-10a2-6ca3-5810",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -980,7 +820,7 @@
       },
       {
         "name": "Fear (1)",
-        "id": "e881-07f4-2314-3e22",
+        "id": "cff7-d636-3c78-4b5c",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -994,7 +834,7 @@
       },
       {
         "name": "Impact (4)",
-        "id": "c75b-616a-6ec9-818a",
+        "id": "28fa-b612-c03e-6061",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -1008,7 +848,7 @@
       },
       {
         "name": "Fear (3)",
-        "id": "6a8a-e8c0-64de-0fd0",
+        "id": "dae7-9499-0b73-4964",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -1022,7 +862,7 @@
       },
       {
         "name": "Tough (18)",
-        "id": "60c4-99eb-1f0e-500d",
+        "id": "b118-d481-aa51-fe37",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -1040,13 +880,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "May only use Hold or Advance actions, but can’t shoot when moving.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "May only use Hold or Advance actions, but can’t shoot when moving.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Cursed Undead",
@@ -1078,7 +912,7 @@
       },
       {
         "name": "Ravage (4)",
-        "id": "a4c4-1277-99b9-1d76",
+        "id": "60aa-074c-29e4-b946",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -1092,7 +926,7 @@
       },
       {
         "name": "Ravage (2)",
-        "id": "21f0-0653-2caf-0555",
+        "id": "5b43-4936-4e0d-e042",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -1138,13 +972,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets Bane on its weapons when shooting.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets Bane on its weapons when shooting.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Brace in Melee",
@@ -1152,13 +980,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets Brace(1) on its weapons in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets Brace(1) on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Brace (1)",
@@ -1194,13 +1016,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Stealth.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Stealth.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "No Retreat",
@@ -1222,13 +1038,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get 'No Retreat'.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get 'No Retreat'.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Repel Ambushers",
@@ -1236,13 +1046,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Enemy units using Ambush must be set up over 12\" away from this model's unit.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Enemy units using Ambush must be set up over 12\" away from this model's unit.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Scout Aura",
@@ -1250,13 +1054,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Scout.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Scout.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Casting Buff",
@@ -1306,13 +1104,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Reanimation.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Reanimation.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Reanimation",
@@ -1334,13 +1126,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Piercing Marksman.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Piercing Marksman.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Piercing Marksman",
@@ -1348,13 +1134,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "When shooting at enemies over 9\" away, this model's weapons get AP(+1).",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "When shooting at enemies over 9\" away, this model's weapons get AP(+1).", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Morale Debuff",
@@ -1376,13 +1156,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "For each unmodified result of 1 to block hits, this weapon deals 1 extra wound.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "For each unmodified result of 1 to block hits, this weapon deals 1 extra wound.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Tough (+18)",
@@ -1390,13 +1164,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Increases the Tough value by the number in the brackets",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Increases the Tough value by the number in the brackets", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Relentless Aura",
@@ -1404,13 +1172,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Relentless.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Relentless.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Shielded Aura",
@@ -1418,13 +1180,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Shielded.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Shielded.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Spell Conduit",
@@ -1446,17 +1202,11 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Fearless.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Fearless.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Piercing Tag (2)",
-        "id": "0080-ea5f-d974-5c36",
+        "id": "2974-656f-a031-b521",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -1488,13 +1238,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Once per round, this model may move by up to 3\" after shooting or being in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Once per round, this model may move by up to 3\" after shooting or being in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Highborn",
@@ -1502,13 +1246,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets +4\"/+2\" range when shooting/charging.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets +4\"/+2\" range when shooting/charging.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Vanguard",
@@ -1531,11 +1269,7 @@
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
         "characteristics": [
-          {
-            "name": "Description",
-            "$text": "When this unit is activated, you may move all models with this rule in it by up to D3+1\".",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
+          {"name": "Description", "$text": "When this unit is activated, you may move all models with this rule in it by up to D3+1\".", "typeId": "1eb5-296a-bd06-a87a"}
         ]
       },
       {
@@ -1624,7 +1358,7 @@
       },
       {
         "name": "Retreating Strike (8)",
-        "id": "9291-e95e-297b-9ff3",
+        "id": "4739-1a4b-a2c8-45c8",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -1638,7 +1372,7 @@
       },
       {
         "name": "Impact (3)",
-        "id": "92dd-b939-f85a-9915",
+        "id": "e687-0411-f2e7-e2e3",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -1652,17 +1386,11 @@
       },
       {
         "name": "Heavy Impact (3)",
-        "id": "b5d8-76c4-cebf-0758",
+        "id": "d128-bd45-f243-2d19",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as having Impact(3) with hits that have AP(1).",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as having Impact(3) with hits that have AP(1).", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Melee Slayer Aura",
@@ -1670,13 +1398,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Melee Slayer.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Melee Slayer.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Re-Deployment",
@@ -1740,13 +1462,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Enhanced Royal Warrior.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Enhanced Royal Warrior.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Indirect Mark",
@@ -1778,31 +1494,19 @@
       },
       {
         "name": "Armor (5+)",
-        "id": "6b09-a29e-4797-bc32",
+        "id": "1546-713f-ce8e-9747",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as having Defense 5+.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as having Defense 5+.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Armor (2+)",
-        "id": "e697-b0f0-aa69-99ec",
+        "id": "f0e8-365e-211c-6a96",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as having Defense 2+.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as having Defense 2+.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Assault",
@@ -1810,13 +1514,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as both a ranged weapon and a melee weapon.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as both a ranged weapon and a melee weapon.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Parry",
@@ -1838,13 +1536,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Gets +1 to casting rolls.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Gets +1 to casting rolls.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Parry (1)",
@@ -1880,13 +1572,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets AP(+1) when attacking.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets AP(+1) when attacking.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Armor",
@@ -1894,13 +1580,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as having Defense X+.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as having Defense X+.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Precision Shooter Aura",
@@ -1908,13 +1588,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get +1 to hit rolls when shooting.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get +1 to hit rolls when shooting.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Bestial",
@@ -1936,13 +1610,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Piercing Charge.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Piercing Charge.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Ravage",
@@ -1964,13 +1632,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Furious.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Furious.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Melee Evasion Aura",
@@ -1978,13 +1640,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Melee Evasion.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Melee Evasion.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Bestial Aura",
@@ -1992,13 +1648,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Enhanced Bestial.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Enhanced Bestial.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Bestial",
@@ -2020,13 +1670,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as having Hero, and this model may only be taken once per army.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as having Hero, and this model may only be taken once per army.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Spell Drain",
@@ -2090,13 +1734,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets +X to Defense rolls.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets +X to Defense rolls.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Melee Evasion",
@@ -2105,11 +1743,7 @@
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
         "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Enemies get -1 to hit rolls in melee when attacking units where most models have this rule.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
+          {"name": "Description", "$text": "Enemies get -1 to hit rolls in melee when attacking units where most models have this rule.", "typeId": "1eb5-296a-bd06-a87a"}
         ]
       },
       {
@@ -2132,13 +1766,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Ranged Slayer.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Ranged Slayer.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Fortified",
@@ -2160,13 +1788,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Rapid Rush.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Rapid Rush.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Vale Oath Aura",
@@ -2174,13 +1796,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Enhanced Vale Oath.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Enhanced Vale Oath.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Furious Buff",
@@ -2272,13 +1888,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as having Impact(X) with hits that have AP(1).",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as having Impact(X) with hits that have AP(1).", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Steadfast",
@@ -2328,13 +1938,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model moves +6\" when using Rush actions.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model moves +6\" when using Rush actions.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Harassing",
@@ -2356,13 +1960,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Enhanced Harassing.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Enhanced Harassing.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Retreating Strike",
@@ -2398,13 +1996,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Moves +2\" when using Advance, and +2\" when using Rush/Charge.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Moves +2\" when using Advance, and +2\" when using Rush/Charge.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Spell Accumulator",
@@ -2440,13 +2032,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Unpredictable Shooter.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Unpredictable Shooter.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Predator",
@@ -2510,13 +2096,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Spell Resistance.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Spell Resistance.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Swift",
@@ -2524,13 +2104,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model may ignore the Slow rule.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model may ignore the Slow rule.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Sturdy",
@@ -2552,13 +2126,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Swift.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Swift.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Precision Charge Aura",
@@ -2566,13 +2134,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get +1 to hit rolls when charging.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get +1 to hit rolls when charging.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Rending in Melee Aura",
@@ -2580,13 +2142,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Rending on its weapons in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Rending on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Precision Frenzy",
@@ -2622,13 +2178,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Enhanced Sturdy.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Enhanced Sturdy.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Speed Debuff",
@@ -2650,13 +2200,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets +1 to hit rolls when charging.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets +1 to hit rolls when charging.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Guarded",
@@ -2692,13 +2236,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Shred on its weapons in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Shred on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Highborn",
@@ -2720,13 +2258,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Enhanced Highborn.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Enhanced Highborn.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Piercing Tag",
@@ -2748,13 +2280,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets +4\"/+2\" range when shooting/charging.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets +4\"/+2\" range when shooting/charging.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Extra Reach",
@@ -2790,13 +2316,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets +4\"/+2\" range when shooting/charging.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets +4\"/+2\" range when shooting/charging.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Indirect when Shooting Aura",
@@ -2804,13 +2324,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Indirect on its weapons when shooting.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Indirect on its weapons when shooting.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Mend",
@@ -2832,13 +2346,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Fortified.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Fortified.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Bane in Melee Aura",
@@ -2846,13 +2354,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Bane on its weapons in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Bane on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Bane in Melee",
@@ -2860,13 +2362,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets Bane on its weapons in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets Bane on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Royal Legion",
@@ -2888,13 +2384,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get No Retreat.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get No Retreat.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Difficult Terrain Debuff",
@@ -2916,13 +2406,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Enhanced Royal Legion.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Enhanced Royal Legion.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Piercing Spotter",
@@ -2972,13 +2456,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Enemies get -1 to hit rolls when attacking units where most models have this rule.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Enemies get -1 to hit rolls when attacking units where most models have this rule.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Counter in Melee Aura",
@@ -2986,13 +2464,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Counter on its weapons in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Counter on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Regeneration Aura",
@@ -3000,13 +2472,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Regeneration.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Regeneration.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Hit & Run Shooter Aura",
@@ -3014,13 +2480,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Hit & Run Shooter.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Hit & Run Shooter.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Versatile Warrior Aura",
@@ -3028,13 +2488,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Versatile Warrior.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Versatile Warrior.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Primal",
@@ -3056,13 +2510,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets Takedown on its weapons when shooting.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets Takedown on its weapons when shooting.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Precision Target",
@@ -3098,13 +2546,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets +1 to hit rolls when shooting.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets +1 to hit rolls when shooting.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Primal Buff",
@@ -3140,13 +2582,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Once per round, this model may move by up to 3\" after shooting.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Once per round, this model may move by up to 3\" after shooting.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Fast Aura",
@@ -3220,7 +2656,7 @@
       },
       {
         "name": "Surprise Attack (8)",
-        "id": "c361-fbf8-9943-5cc3",
+        "id": "5e81-26c8-c520-ebdb",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -3234,7 +2670,7 @@
       },
       {
         "name": "Transport (21)",
-        "id": "8f1b-c42f-55ff-1f69",
+        "id": "f47c-f154-0370-7e7f",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -3248,7 +2684,7 @@
       },
       {
         "name": "Precision Target (1)",
-        "id": "b730-e404-81c8-a976",
+        "id": "4aab-cdc0-1fa5-8d50",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -3318,7 +2754,7 @@
       },
       {
         "name": "Ravage (6)",
-        "id": "bac8-da9d-dd70-dc78",
+        "id": "17ed-7b5d-e928-8218",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -3332,7 +2768,7 @@
       },
       {
         "name": "Ravage (8)",
-        "id": "ef4b-0554-7fd8-c952",
+        "id": "1693-c3ae-4c79-8bb2",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -3346,7 +2782,7 @@
       },
       {
         "name": "Ravage (16)",
-        "id": "ed05-148e-2436-1f76",
+        "id": "a2bc-cfc9-d8dd-fa90",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -3360,7 +2796,7 @@
       },
       {
         "name": "Caster (4)",
-        "id": "3862-2724-b9e9-941b",
+        "id": "7878-ee28-88b9-0520",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -3374,7 +2810,7 @@
       },
       {
         "name": "Precision Tag (2)",
-        "id": "eb69-18be-0180-f9b2",
+        "id": "ac96-fc5f-c53b-cc0e",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -3388,7 +2824,7 @@
       },
       {
         "name": "Spell Accumulator (2)",
-        "id": "6e01-0db4-a02d-9989",
+        "id": "1900-bc70-8a34-d614",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -3402,21 +2838,15 @@
       },
       {
         "name": "Heavy Impact (4)",
-        "id": "18d8-9dfe-9e6c-360e",
+        "id": "b6d9-0487-7931-f0f1",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "Counts as having Impact(4) with hits that have AP(1).",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "Counts as having Impact(4) with hits that have AP(1).", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Surprise Attack (1)",
-        "id": "5943-a5de-55ec-144c",
+        "id": "0328-eca2-f0a9-570b",
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
@@ -3448,13 +2878,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "May move through friendly and enemy units.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "May move through friendly and enemy units.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Mischievous",
@@ -3504,13 +2928,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Enhanced Mischievous.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Enhanced Mischievous.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Thrust in Melee Aura",
@@ -3518,13 +2936,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model and its unit get Thrust on its weapons in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model and its unit get Thrust on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Caster Group",
@@ -3546,13 +2958,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets AP(+1) on its weapons in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets AP(+1) on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Enhanced Mischievous",
@@ -3602,13 +3008,7 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "This model gets +1 to hit rolls in melee.",
-            "typeId": "1eb5-296a-bd06-a87a"
-          }
-        ]
+        "characteristics": [{"name": "Description", "$text": "This model gets +1 to hit rolls in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
       },
       {
         "name": "Heavy Impact (2)",
@@ -3616,10 +3016,114 @@
         "hidden": false,
         "typeId": "3557-8ab4-304c-4f6a",
         "typeName": "Special Rule",
+        "characteristics": [{"name": "Description", "$text": "Counts as having Impact(2) with hits that have AP(1).", "typeId": "1eb5-296a-bd06-a87a"}]
+      },
+      {
+        "name": "Rending in Melee",
+        "id": "1eda-3a64-9178-344a",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [{"name": "Description", "$text": "This model gets Rending on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
+      },
+      {
+        "name": "Shred in Melee",
+        "id": "d95e-fe67-ad8a-ed0e",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [{"name": "Description", "$text": "This model gets Shred on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
+      },
+      {
+        "name": "Indirect when Shooting",
+        "id": "f774-df9d-f4fb-293d",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [{"name": "Description", "$text": "This model gets Indirect on its weapons when shooting.", "typeId": "1eb5-296a-bd06-a87a"}]
+      },
+      {
+        "name": "Counter in Melee",
+        "id": "bec7-98e3-e7e7-6a88",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [{"name": "Description", "$text": "This model gets Counter on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
+      },
+      {
+        "name": "Thrust in Melee",
+        "id": "08d3-75cf-b4df-a79e",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [{"name": "Description", "$text": "This model gets Thrust on its weapons in melee.", "typeId": "1eb5-296a-bd06-a87a"}]
+      },
+      {
+        "name": "Fear (4)",
+        "id": "ad03-cc92-3f79-51d9",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Counts as having Impact(2) with hits that have AP(1).",
+            "$text": "When in melee with this model, enemies count as having taken +4 wounds when checking who won.",
+            "typeId": "1eb5-296a-bd06-a87a"
+          }
+        ]
+      },
+      {
+        "name": "Impact (2)",
+        "id": "9766-388b-7268-cf6b",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "When charging, before either unit attacks, models in the two front rows roll 2 dice, unless this unit is Fatigued. For each 2+ the target takes 1 hit.",
+            "typeId": "1eb5-296a-bd06-a87a"
+          }
+        ]
+      },
+      {
+        "name": "Transport (11)",
+        "id": "a233-b209-701c-c407",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "May transport up to 11 friendly models or Heroes with up to Tough(6), and non-Heroes with up to Tough(3) which occupy 3 spaces each. Transports may deploy with units inside, and units may enter/exit by using any move action, getting within 2” to enter, and staying fully within 6” when exiting. Units inside/outside transports may not target other units that are outside/inside, but may target the transport itself. When a transport is destroyed, units inside must take a Dangerous Terrain Test, are Shaken, and must be placed fully within 6” of the transport before it’s removed.",
+            "typeId": "1eb5-296a-bd06-a87a"
+          }
+        ]
+      },
+      {
+        "name": "Caster (5)",
+        "id": "756c-6d68-731c-9346",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Gets 5 spell tokens at the start of each round, but can’t have more than 6 at once. Once per activation, before attacking, spend as many tokens as the spell’s value to try casting one or more spells (only one try per spell). Pick a target and roll one die, and on 4+ resolve the spell’s effect. Models within 18” of the Caster may spend any number of spell tokens at the same time before rolling to give the Caster +1/-1 to the roll per token.",
+            "typeId": "1eb5-296a-bd06-a87a"
+          }
+        ]
+      },
+      {
+        "name": "Caster (10)",
+        "id": "4d11-eb0f-4c1c-170b",
+        "hidden": false,
+        "typeId": "3557-8ab4-304c-4f6a",
+        "typeName": "Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Gets 10 spell tokens at the start of each round, but can’t have more than 6 at once. Once per activation, before attacking, spend as many tokens as the spell’s value to try casting one or more spells (only one try per spell). Pick a target and roll one die, and on 4+ resolve the spell’s effect. Models within 18” of the Caster may spend any number of spell tokens at the same time before rolling to give the Caster +1/-1 to the roll per token.",
             "typeId": "1eb5-296a-bd06-a87a"
           }
         ]

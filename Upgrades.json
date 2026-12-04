@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 2,
+    "revision": 5,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -32,29 +32,6 @@
       }
     ],
     "sharedSelectionEntries": [
-      {
-        "name": "Ambassador (Fearless Aura)",
-        "id": "7d3c-5c47-c511-efa2",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fearless Aura",
-            "id": "9640-300a-5bf2-b3ab",
-            "hidden": false,
-            "targetId": "fa71-59fc-e923-167d",
-            "type": "profile"
-          },
-          {
-            "name": "Fearless",
-            "id": "8898-819d-fe74-8817",
-            "hidden": false,
-            "targetId": "2atvlmICQSCV",
-            "type": "profile"
-          }
-        ]
-      },
       {
         "name": "Beast Companion (Repel Ambushers)",
         "id": "2b09-31da-17fa-14e1",
@@ -98,7 +75,7 @@
             "name": "Ravage (6)",
             "id": "4caa-3659-2a87-eea9",
             "hidden": false,
-            "targetId": "bac8-da9d-dd70-dc78",
+            "targetId": "17ed-7b5d-e928-8218",
             "type": "profile"
           }
         ]
@@ -114,7 +91,7 @@
             "name": "Ravage (2)",
             "id": "10fd-915c-fd43-f19e",
             "hidden": false,
-            "targetId": "21f0-0653-2caf-0555",
+            "targetId": "5b43-4936-4e0d-e042",
             "type": "profile"
           }
         ]
@@ -146,7 +123,7 @@
             "name": "Caster (1)",
             "id": "8e0d-faa1-0b28-0114",
             "hidden": false,
-            "targetId": "a216-f909-b23a-327b",
+            "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
           }
         ]
@@ -160,9 +137,9 @@
         "infoLinks": [
           {
             "name": "Impact (4)",
-            "id": "83d1-3eeb-b1c9-4896",
+            "id": "0c37-88a7-494c-6736",
             "hidden": false,
-            "targetId": "c75b-616a-6ec9-818a",
+            "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
           }
         ]
@@ -178,7 +155,7 @@
             "name": "Precision Tag (2)",
             "id": "b351-6bd2-72a6-19b8",
             "hidden": false,
-            "targetId": "eb69-18be-0180-f9b2",
+            "targetId": "ac96-fc5f-c53b-cc0e",
             "type": "profile"
           }
         ]
@@ -242,7 +219,7 @@
             "name": "Ravage (8)",
             "id": "fdd1-83aa-4dd3-2b7a",
             "hidden": false,
-            "targetId": "ef4b-0554-7fd8-c952",
+            "targetId": "1693-c3ae-4c79-8bb2",
             "type": "profile"
           }
         ]
@@ -258,7 +235,7 @@
             "name": "Ravage (16)",
             "id": "841d-eee3-0df2-b62d",
             "hidden": false,
-            "targetId": "ed05-148e-2436-1f76",
+            "targetId": "a2bc-cfc9-d8dd-fa90",
             "type": "profile"
           },
           {
@@ -288,7 +265,7 @@
             "name": "Caster (4)",
             "id": "6298-a843-6fa1-9013",
             "hidden": false,
-            "targetId": "3862-2724-b9e9-941b",
+            "targetId": "7878-ee28-88b9-0520",
             "type": "profile"
           },
           {
@@ -396,7 +373,7 @@
             "name": "Caster (2)",
             "id": "6dac-657b-fcfb-ff51",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           }
         ]
@@ -412,7 +389,7 @@
             "name": "Caster (3)",
             "id": "8099-be87-ab12-3d4b",
             "hidden": false,
-            "targetId": "778f-9b72-53e5-e8dd",
+            "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
           }
         ]
@@ -467,7 +444,7 @@
             "name": "Fear (2)",
             "id": "24b1-4f4a-c83a-4fb7",
             "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
+            "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           }
         ]
@@ -568,9 +545,9 @@
         "infoLinks": [
           {
             "name": "Impact (1)",
-            "id": "3512-8ca2-4954-5157",
+            "id": "efb9-a885-49cf-78a7",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -717,7 +694,7 @@
             "name": "Caster (2)",
             "id": "369c-2c53-5f09-54a1",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           }
         ]
@@ -859,7 +836,7 @@
             "name": "Caster (1)",
             "id": "8d44-d2d8-627a-840a",
             "hidden": false,
-            "targetId": "a216-f909-b23a-327b",
+            "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
           }
         ]
@@ -875,7 +852,7 @@
             "name": "Retreating Strike (8)",
             "id": "5fd6-340f-c09c-5d5b",
             "hidden": false,
-            "targetId": "9291-e95e-297b-9ff3",
+            "targetId": "4739-1a4b-a2c8-45c8",
             "type": "profile"
           }
         ]
@@ -905,9 +882,9 @@
         "infoLinks": [
           {
             "name": "Impact (4)",
-            "id": "0084-c0df-a864-a14a",
+            "id": "766f-32aa-f320-da3f",
             "hidden": false,
-            "targetId": "c75b-616a-6ec9-818a",
+            "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
           }
         ]
@@ -923,7 +900,7 @@
             "name": "Retreating Strike (1)",
             "id": "2392-8cf5-6dd5-c71e",
             "hidden": false,
-            "targetId": "3e88-f6db-8336-636c",
+            "targetId": "9874-0c1b-b3d3-cb30",
             "type": "profile"
           }
         ]
@@ -952,29 +929,6 @@
         ]
       },
       {
-        "name": "Freebooter Captain (Quick Shot Aura)",
-        "id": "06ce-ee0c-4b66-e4e5",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Quick Shot Aura",
-            "id": "a366-4224-15d9-3caf",
-            "hidden": false,
-            "targetId": "8c8f-fede-aadd-5b7f",
-            "type": "profile"
-          },
-          {
-            "name": "Quick Shot",
-            "id": "5bb5-d9a1-b309-f10b",
-            "hidden": false,
-            "targetId": "dd07-de12-37c7-a831",
-            "type": "profile"
-          }
-        ]
-      },
-      {
         "name": "Dark Tyrant (Rapid Charge Aura)",
         "id": "ae3a-8f42-3b28-07cf",
         "hidden": false,
@@ -993,6 +947,29 @@
             "id": "b18f-16fe-de26-09ea",
             "hidden": false,
             "targetId": "f28e-3205-7c74-bfa5",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Freebooter Captain (Quick Shot Aura)",
+        "id": "06ce-ee0c-4b66-e4e5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Quick Shot Aura",
+            "id": "a366-4224-15d9-3caf",
+            "hidden": false,
+            "targetId": "8c8f-fede-aadd-5b7f",
+            "type": "profile"
+          },
+          {
+            "name": "Quick Shot",
+            "id": "5bb5-d9a1-b309-f10b",
+            "hidden": false,
+            "targetId": "dd07-de12-37c7-a831",
             "type": "profile"
           }
         ]
@@ -1031,7 +1008,7 @@
             "name": "Caster (2)",
             "id": "b375-f5d7-c626-953b",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           }
         ]
@@ -1047,7 +1024,7 @@
             "name": "Caster (3)",
             "id": "789f-98b9-0d62-7959",
             "hidden": false,
-            "targetId": "778f-9b72-53e5-e8dd",
+            "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
           }
         ]
@@ -1063,7 +1040,7 @@
             "name": "Takedown Strike (1)",
             "id": "4027-b923-f012-6c95",
             "hidden": false,
-            "targetId": "be2d-d968-b6db-6fe9",
+            "targetId": "02f3-ae11-09c8-cf04",
             "type": "profile"
           }
         ]
@@ -1126,7 +1103,7 @@
             "name": "Retreating Strike (3)",
             "id": "c470-134b-1576-41b2",
             "hidden": false,
-            "targetId": "0ac9-1d2d-6cb2-1747",
+            "targetId": "77ea-1690-9326-149c",
             "type": "profile"
           }
         ]
@@ -1211,7 +1188,7 @@
             "name": "Caster (2)",
             "id": "e5bc-1996-d436-1bf3",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           }
         ]
@@ -1227,7 +1204,7 @@
             "name": "Caster (3)",
             "id": "8f27-e59c-8040-ecdb",
             "hidden": false,
-            "targetId": "778f-9b72-53e5-e8dd",
+            "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
           }
         ]
@@ -1275,7 +1252,7 @@
             "name": "Armor (5+)",
             "id": "93e8-5641-a018-dd8a",
             "hidden": false,
-            "targetId": "6b09-a29e-4797-bc32",
+            "targetId": "1546-713f-ce8e-9747",
             "type": "profile"
           }
         ]
@@ -1339,7 +1316,7 @@
             "name": "Fear (2)",
             "id": "7109-3f5a-bc26-dd6f",
             "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
+            "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
           },
           {
@@ -1401,7 +1378,7 @@
             "name": "Armor (4+)",
             "id": "8425-17ff-5d93-1957",
             "hidden": false,
-            "targetId": "add8-949e-f1c5-05c8",
+            "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           }
         ]
@@ -1433,7 +1410,7 @@
             "name": "Armor (4+)",
             "id": "80ad-f008-8ba1-a3a7",
             "hidden": false,
-            "targetId": "add8-949e-f1c5-05c8",
+            "targetId": "6128-29cb-2a7b-2793",
             "type": "profile"
           },
           {
@@ -1462,15 +1439,15 @@
         ]
       },
       {
-        "name": "Aura of Pain (Precision Fighter Buff)",
-        "id": "6483-99a0-8460-aca5",
+        "name": "War Drum (Precision Fighter Buff)",
+        "id": "3736-e05c-7986-d49f",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Precision Fighter Buff",
-            "id": "3b75-903e-e2c7-0056",
+            "id": "f23c-d6db-81fd-0b0e",
             "hidden": false,
             "targetId": "7ec7-c259-e32a-300f",
             "type": "profile"
@@ -1488,7 +1465,7 @@
             "name": "Armor (2+)",
             "id": "a2fb-e563-f2dd-7f56",
             "hidden": false,
-            "targetId": "e697-b0f0-aa69-99ec",
+            "targetId": "f0e8-365e-211c-6a96",
             "type": "profile"
           }
         ]
@@ -1662,7 +1639,7 @@
             "name": "Caster (2)",
             "id": "7b78-637e-4dad-c5f9",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           }
         ]
@@ -1726,6 +1703,13 @@
             "hidden": false,
             "targetId": "-05w6vRgH2k9",
             "type": "profile"
+          },
+          {
+            "name": "Rending in Melee",
+            "id": "8850-f323-01b0-b5dd",
+            "hidden": false,
+            "targetId": "1eda-3a64-9178-344a",
+            "type": "profile"
           }
         ]
       },
@@ -1785,6 +1769,383 @@
         ]
       },
       {
+        "name": "Bat Clan (Furious)",
+        "id": "6ef6-b6ce-aa2d-e82d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Furious",
+            "id": "da00-3b30-ed76-2e3b",
+            "hidden": false,
+            "targetId": "JoOCVPx1xT1G",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Wolf Clan (Fearless)",
+        "id": "b43d-5030-1bbc-c994",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fearless",
+            "id": "3d0b-28cf-80a6-ad55",
+            "hidden": false,
+            "targetId": "2atvlmICQSCV",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Pet Cave-Beast (Repel Ambushers)",
+        "id": "be34-c3bd-424f-5d33",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Repel Ambushers",
+            "id": "dcd8-464d-6560-e610",
+            "hidden": false,
+            "targetId": "ddca-40aa-1742-0c23",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Forest Tribe (Strider)",
+        "id": "5c78-558d-f3a6-a89a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Strider",
+            "id": "48bb-84cc-b7b3-3344",
+            "hidden": false,
+            "targetId": "JSKVyurtWIyW",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Stone Tribe (Fearless)",
+        "id": "162d-4ca6-b9ae-7c87",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fearless",
+            "id": "3db2-61d1-0180-29b0",
+            "hidden": false,
+            "targetId": "2atvlmICQSCV",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Goblin Herder (Unpredictable Fighter)",
+        "id": "ceaf-3274-aebb-6b74",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Unpredictable Fighter",
+            "id": "a9b4-1f08-4c4f-1746",
+            "hidden": false,
+            "targetId": "3c56-1e99-8606-9686",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Wolf Mount (Heavy Bites (A1, AP(1)), Fast, Fearless)",
+        "id": "db92-17d0-95b1-0108",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "bfa6-c0f5-4807-a5c4",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Fearless",
+            "id": "05e3-923a-a0ef-1cc3",
+            "hidden": false,
+            "targetId": "2atvlmICQSCV",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Cave-Beast Mount (Sharp Teeth (A1, Rending), Bounding, Furious)",
+        "id": "14fd-0518-8f30-5482",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Bounding",
+            "id": "2bec-aeb3-b7af-e78f",
+            "hidden": false,
+            "targetId": "8f3d-e73f-55b5-5227",
+            "type": "profile"
+          },
+          {
+            "name": "Furious",
+            "id": "a6f7-d890-c1e4-0bef",
+            "hidden": false,
+            "targetId": "JoOCVPx1xT1G",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Cave Tribe (Furious)",
+        "id": "a919-0eb6-4a03-fa8b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Furious",
+            "id": "b22c-4f0c-3d49-9f84",
+            "hidden": false,
+            "targetId": "JoOCVPx1xT1G",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Roller Shock (Heavy Impact(4))",
+        "id": "8b53-ff47-accd-fe49",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy Impact (4)",
+            "id": "12fe-c183-4f67-0471",
+            "hidden": false,
+            "targetId": "b6d9-0487-7931-f0f1",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Nasty Ambush (Surprise Attack(1))",
+        "id": "9dc3-180f-bb95-6d4a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Surprise Attack (1)",
+            "id": "6c22-d40d-4e6c-05ca",
+            "hidden": false,
+            "targetId": "0328-eca2-f0a9-570b",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Headhunter (Takedown Strike(1))",
+        "id": "2cee-55d2-d2d8-79d1",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Takedown Strike (1)",
+            "id": "20cf-6ad0-029e-64a2",
+            "hidden": false,
+            "targetId": "02f3-ae11-09c8-cf04",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Power Shrooms (Precision Fighter Buff)",
+        "id": "6cb1-968d-d152-09da",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Precision Fighter Buff",
+            "id": "fa31-a202-f831-b4c2",
+            "hidden": false,
+            "targetId": "7ec7-c259-e32a-300f",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Trailmaster (Rapid Charge Aura)",
+        "id": "3caa-86b7-5f67-62de",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Rapid Charge Aura",
+            "id": "16ab-7976-d451-5a2f",
+            "hidden": false,
+            "targetId": "cf81-eb9c-7ed7-d3cb",
+            "type": "profile"
+          },
+          {
+            "name": "Rapid Charge",
+            "id": "ca64-50f9-8bd5-f466",
+            "hidden": false,
+            "targetId": "f28e-3205-7c74-bfa5",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Skirmisher (Quick Shot Aura)",
+        "id": "8da9-922a-21e9-4179",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Quick Shot Aura",
+            "id": "c796-014b-2c3b-4122",
+            "hidden": false,
+            "targetId": "8c8f-fede-aadd-5b7f",
+            "type": "profile"
+          },
+          {
+            "name": "Quick Shot",
+            "id": "ccbf-603e-ada7-1cdb",
+            "hidden": false,
+            "targetId": "dd07-de12-37c7-a831",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Brewer (Melee Evasion Aura)",
+        "id": "66ce-a1ca-f1c8-b8ef",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Melee Evasion Aura",
+            "id": "506f-3457-5f42-e0ff",
+            "hidden": false,
+            "targetId": "fOIa9S1t0q7S",
+            "type": "profile"
+          },
+          {
+            "name": "Melee Evasion",
+            "id": "83c9-f960-7ea8-3277",
+            "hidden": false,
+            "targetId": "EgdF_3MSddXR",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Big Boss (Thrust in Melee Aura)",
+        "id": "a436-9a20-3254-84fd",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Thrust in Melee Aura",
+            "id": "6775-6ae8-30f7-da06",
+            "hidden": false,
+            "targetId": "0f42-b266-c58e-57e4",
+            "type": "profile"
+          },
+          {
+            "name": "Thrust in Melee",
+            "id": "4a16-89c3-7639-db6e",
+            "hidden": false,
+            "targetId": "08d3-75cf-b4df-a79e",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Mob Madness (Instinctive)",
+        "id": "90ab-c424-4be5-41ab",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Instinctive",
+            "id": "584e-1b05-9016-ea46",
+            "hidden": false,
+            "targetId": "r0MEI7V18zNs",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Instigator (Enhanced Mischievous Aura)",
+        "id": "92b2-79fc-864e-efeb",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Enhanced Mischievous Aura",
+            "id": "cc3c-ffb3-3426-0972",
+            "hidden": false,
+            "targetId": "8432-8a71-df4c-9ba3",
+            "type": "profile"
+          },
+          {
+            "name": "Enhanced Mischievous",
+            "id": "7508-3644-4d50-c575",
+            "hidden": false,
+            "targetId": "37c0-5bd7-e016-42d2",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Fighter Plane (Volley Gun (18\", A6, Ignores Cover, Surge))",
+        "id": "f45f-47aa-ac30-c393",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": []
+      },
+      {
+        "name": "Sniff Out Threats (Piercing Fighting Mark)",
+        "id": "89f4-55d0-3693-e3e7",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Piercing Fighting Mark",
+            "id": "47d5-bb66-c748-9964",
+            "hidden": false,
+            "targetId": "8261-b5d6-67c3-17b1",
+            "type": "profile"
+          }
+        ]
+      },
+      {
         "name": "Weapon Master (Furious)",
         "id": "9492-8d26-43f6-c4b4",
         "hidden": false,
@@ -1825,14 +2186,14 @@
         "infoLinks": [
           {
             "name": "Bounding",
-            "id": "e993-6b4d-79ae-26b6",
+            "id": "8cfc-390e-7ed5-efb8",
             "hidden": false,
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
           },
           {
             "name": "Vanguard",
-            "id": "da53-030d-1723-2cf0",
+            "id": "c3de-e939-2b3a-6769",
             "hidden": false,
             "targetId": "ead9-4c4a-cfae-964e",
             "type": "profile"
@@ -1880,7 +2241,7 @@
             "name": "Impact (1)",
             "id": "75fc-aeb6-a591-4073",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -1896,7 +2257,7 @@
             "name": "Caster (1)",
             "id": "b53c-64e3-7725-e72e",
             "hidden": false,
-            "targetId": "a216-f909-b23a-327b",
+            "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
           }
         ]
@@ -1960,6 +2321,13 @@
             "hidden": false,
             "targetId": "muH3OhuC6eK4",
             "type": "profile"
+          },
+          {
+            "name": "Shred in Melee",
+            "id": "5398-3f16-0866-38b5",
+            "hidden": false,
+            "targetId": "d95e-fe67-ad8a-ed0e",
+            "type": "profile"
           }
         ]
       },
@@ -1974,7 +2342,7 @@
             "name": "Caster (2)",
             "id": "9021-c551-bc37-37c9",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           }
         ]
@@ -2013,7 +2381,7 @@
             "name": "Caster (3)",
             "id": "4ad7-5383-d56e-12b8",
             "hidden": false,
-            "targetId": "778f-9b72-53e5-e8dd",
+            "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
           }
         ]
@@ -2029,7 +2397,7 @@
             "name": "Piercing Tag (2)",
             "id": "41f6-a9a6-427a-4b98",
             "hidden": false,
-            "targetId": "0080-ea5f-d974-5c36",
+            "targetId": "2974-656f-a031-b521",
             "type": "profile"
           }
         ]
@@ -2046,6 +2414,29 @@
             "id": "b729-0730-60c2-69a2",
             "hidden": false,
             "targetId": "a1d8-5014-270b-977a",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Ambassador (Fearless Aura)",
+        "id": "7d3c-5c47-c511-efa2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fearless Aura",
+            "id": "9640-300a-5bf2-b3ab",
+            "hidden": false,
+            "targetId": "fa71-59fc-e923-167d",
+            "type": "profile"
+          },
+          {
+            "name": "Fearless",
+            "id": "8898-819d-fe74-8817",
+            "hidden": false,
+            "targetId": "2atvlmICQSCV",
             "type": "profile"
           }
         ]
@@ -2068,7 +2459,7 @@
             "name": "Impact (1)",
             "id": "82c2-3b32-9b52-7311",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -2091,7 +2482,7 @@
             "name": "Impact (1)",
             "id": "d1ac-60ec-a832-1da6",
             "hidden": false,
-            "targetId": "d1c2-855d-0ed3-cf7d",
+            "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
           }
         ]
@@ -2155,7 +2546,7 @@
             "name": "Armor (3+)",
             "id": "6f72-624b-20f0-809c",
             "hidden": false,
-            "targetId": "ef19-c6a5-1da3-7326",
+            "targetId": "723a-0229-174e-910a",
             "type": "profile"
           }
         ]
@@ -2169,7 +2560,7 @@
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "35ba-1b45-0727-2862",
+            "id": "9e58-1db5-eed2-4d61",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
@@ -2297,7 +2688,7 @@
             "name": "Surprise Attack (8)",
             "id": "14fa-bb66-1eeb-116b",
             "hidden": false,
-            "targetId": "c361-fbf8-9943-5cc3",
+            "targetId": "5e81-26c8-c520-ebdb",
             "type": "profile"
           }
         ]
@@ -2337,6 +2728,13 @@
             "id": "f843-a59a-8ce7-4122",
             "hidden": false,
             "targetId": "3RJ8ZvQphXk5",
+            "type": "profile"
+          },
+          {
+            "name": "Indirect when Shooting",
+            "id": "3021-5ead-b3b2-59d3",
+            "hidden": false,
+            "targetId": "f774-df9d-f4fb-293d",
             "type": "profile"
           }
         ]
@@ -2398,7 +2796,7 @@
             "name": "Caster (2)",
             "id": "efd9-1ad6-90fd-fe87",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           }
         ]
@@ -2430,7 +2828,7 @@
             "name": "Caster (3)",
             "id": "3d3b-7a9f-39a1-139d",
             "hidden": false,
-            "targetId": "778f-9b72-53e5-e8dd",
+            "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
           }
         ]
@@ -2547,7 +2945,7 @@
             "name": "Impact (3)",
             "id": "9557-46e7-d476-2884",
             "hidden": false,
-            "targetId": "92dd-b939-f85a-9915",
+            "targetId": "e687-0411-f2e7-e2e3",
             "type": "profile"
           }
         ]
@@ -2579,7 +2977,7 @@
             "name": "Caster (1)",
             "id": "8f35-e453-bf70-8562",
             "hidden": false,
-            "targetId": "a216-f909-b23a-327b",
+            "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
           },
           {
@@ -2696,7 +3094,7 @@
             "name": "Caster (2)",
             "id": "b400-f65e-ff1a-6d4f",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           }
         ]
@@ -2712,7 +3110,7 @@
             "name": "Caster (2)",
             "id": "6ce4-0170-382b-269f",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           }
         ]
@@ -2728,7 +3126,7 @@
             "name": "Heavy Impact (3)",
             "id": "8c77-1de3-3dc2-6c98",
             "hidden": false,
-            "targetId": "b5d8-76c4-cebf-0758",
+            "targetId": "d128-bd45-f243-2d19",
             "type": "profile"
           }
         ]
@@ -2760,7 +3158,7 @@
             "name": "Caster (2)",
             "id": "1901-f993-2a4b-49a2",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           },
           {
@@ -2806,7 +3204,7 @@
             "name": "Transport (21)",
             "id": "0d07-6616-4689-354f",
             "hidden": false,
-            "targetId": "8f1b-c42f-55ff-1f69",
+            "targetId": "f47c-f154-0370-7e7f",
             "type": "profile"
           }
         ]
@@ -2822,7 +3220,7 @@
             "name": "Precision Target (1)",
             "id": "e604-a81e-29a9-be9d",
             "hidden": false,
-            "targetId": "b730-e404-81c8-a976",
+            "targetId": "4aab-cdc0-1fa5-8d50",
             "type": "profile"
           }
         ]
@@ -2879,6 +3277,13 @@
             "hidden": false,
             "targetId": "Aw2kbPkBywee",
             "type": "profile"
+          },
+          {
+            "name": "Counter in Melee",
+            "id": "e5e6-bc6f-4d44-880b",
+            "hidden": false,
+            "targetId": "bec7-98e3-e7e7-6a88",
+            "type": "profile"
           }
         ]
       },
@@ -2894,6 +3299,13 @@
             "id": "1c96-220c-23fa-5894",
             "hidden": false,
             "targetId": "-05w6vRgH2k9",
+            "type": "profile"
+          },
+          {
+            "name": "Rending in Melee",
+            "id": "4068-5e17-590f-3b9c",
+            "hidden": false,
+            "targetId": "1eda-3a64-9178-344a",
             "type": "profile"
           }
         ]
@@ -2932,7 +3344,7 @@
             "name": "Caster (1)",
             "id": "95e6-cd3e-87fd-69a7",
             "hidden": false,
-            "targetId": "a216-f909-b23a-327b",
+            "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
           }
         ]
@@ -3234,6 +3646,13 @@
             "hidden": false,
             "targetId": "muH3OhuC6eK4",
             "type": "profile"
+          },
+          {
+            "name": "Shred in Melee",
+            "id": "a3c2-f7c8-4fe4-f9c0",
+            "hidden": false,
+            "targetId": "d95e-fe67-ad8a-ed0e",
+            "type": "profile"
           }
         ]
       },
@@ -3294,7 +3713,7 @@
             "name": "Caster (2)",
             "id": "4382-c8c2-e9cc-f7f2",
             "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
+            "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
           }
         ]
@@ -3310,7 +3729,7 @@
             "name": "Caster (3)",
             "id": "2e46-a0c8-afff-2f7c",
             "hidden": false,
-            "targetId": "778f-9b72-53e5-e8dd",
+            "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
           }
         ]
@@ -3324,7 +3743,7 @@
         "infoLinks": [
           {
             "name": "Mind Control",
-            "id": "b26e-a6eb-4e93-a898",
+            "id": "3379-f8fe-68b2-7542",
             "hidden": false,
             "targetId": "0326-a8f6-f2ea-f091",
             "type": "profile"
@@ -3372,32 +3791,9 @@
         "infoLinks": [
           {
             "name": "Enhanced Cursed Undead Buff",
-            "id": "81a5-59a7-1466-c039",
+            "id": "b357-5110-5275-0012",
             "hidden": false,
             "targetId": "8189-c80d-2e5e-d887",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Great Corpse Master (Reanimation Aura)",
-        "id": "0d4a-3e86-ce50-a025",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Reanimation Aura",
-            "id": "2b2f-c49c-f455-1dc0",
-            "hidden": false,
-            "targetId": "405c-6527-56ec-9769",
-            "type": "profile"
-          },
-          {
-            "name": "Reanimation",
-            "id": "2b1f-f860-f685-8255",
-            "hidden": false,
-            "targetId": "484e-0297-1bdd-88b2",
             "type": "profile"
           }
         ]
@@ -3421,6 +3817,29 @@
             "id": "9f84-a88b-4127-9d30",
             "hidden": false,
             "targetId": "d5c0-f09d-bdf0-cc00",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Great Corpse Master (Reanimation Aura)",
+        "id": "0d4a-3e86-ce50-a025",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Reanimation Aura",
+            "id": "2b2f-c49c-f455-1dc0",
+            "hidden": false,
+            "targetId": "405c-6527-56ec-9769",
+            "type": "profile"
+          },
+          {
+            "name": "Reanimation",
+            "id": "2b1f-f860-f685-8255",
+            "hidden": false,
+            "targetId": "484e-0297-1bdd-88b2",
             "type": "profile"
           }
         ]
@@ -3459,7 +3878,7 @@
             "name": "Caster (1)",
             "id": "39b6-1f08-afaa-43d6",
             "hidden": false,
-            "targetId": "a216-f909-b23a-327b",
+            "targetId": "b69d-b857-4f81-c149",
             "type": "profile"
           }
         ]
@@ -3493,6 +3912,13 @@
             "hidden": false,
             "targetId": "muH3OhuC6eK4",
             "type": "profile"
+          },
+          {
+            "name": "Shred in Melee",
+            "id": "e81e-16b4-92fa-43ae",
+            "hidden": false,
+            "targetId": "d95e-fe67-ad8a-ed0e",
+            "type": "profile"
           }
         ]
       },
@@ -3508,6 +3934,13 @@
             "id": "030a-c92e-4f28-44b0",
             "hidden": false,
             "targetId": "muH3OhuC6eK4",
+            "type": "profile"
+          },
+          {
+            "name": "Shred in Melee",
+            "id": "60a1-412b-a192-a56b",
+            "hidden": false,
+            "targetId": "d95e-fe67-ad8a-ed0e",
             "type": "profile"
           }
         ]
@@ -3547,6 +3980,13 @@
             "id": "8058-d747-99b8-db9a",
             "hidden": false,
             "targetId": "muH3OhuC6eK4",
+            "type": "profile"
+          },
+          {
+            "name": "Shred in Melee",
+            "id": "0abf-2cdf-8c84-4b5c",
+            "hidden": false,
+            "targetId": "d95e-fe67-ad8a-ed0e",
             "type": "profile"
           }
         ]
@@ -3614,440 +4054,6 @@
         ]
       },
       {
-        "name": "Sergeant",
-        "id": "d7ff-c323-e64c-6727",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Sergeant",
-            "id": "a9ea-b23d-bf39-7fc5",
-            "hidden": false,
-            "targetId": "8HWdOwMYcI0p",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Musician",
-        "id": "465c-a99e-9a28-8f43",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Musician",
-            "id": "a434-b735-ca29-4cd7",
-            "hidden": false,
-            "targetId": "qrG_DXJez5Dg",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Banner",
-        "id": "c90e-b4a9-d85a-c812",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Banner",
-            "id": "7a33-87a1-5e39-27f3",
-            "hidden": false,
-            "targetId": "ywXKQKPOLjTF",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "War Drum (Precision Fighter Buff)",
-        "id": "3736-e05c-7986-d49f",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Precision Fighter Buff",
-            "id": "f23c-d6db-81fd-0b0e",
-            "hidden": false,
-            "targetId": "7ec7-c259-e32a-300f",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Bat Clan (Furious)",
-        "id": "6ef6-b6ce-aa2d-e82d",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Furious",
-            "id": "8e3d-0c7f-c622-0b1c",
-            "hidden": false,
-            "targetId": "JoOCVPx1xT1G",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Wolf Clan (Fearless)",
-        "id": "b43d-5030-1bbc-c994",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fearless",
-            "id": "dbe0-bb34-6560-723b",
-            "hidden": false,
-            "targetId": "2atvlmICQSCV",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Pet Cave-Beast (Repel Ambushers)",
-        "id": "be34-c3bd-424f-5d33",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Repel Ambushers",
-            "id": "dcd8-464d-6560-e610",
-            "hidden": false,
-            "targetId": "ddca-40aa-1742-0c23",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Forest Tribe (Strider)",
-        "id": "5c78-558d-f3a6-a89a",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Strider",
-            "id": "e665-612e-272c-8f29",
-            "hidden": false,
-            "targetId": "JSKVyurtWIyW",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Stone Tribe (Fearless)",
-        "id": "162d-4ca6-b9ae-7c87",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fearless",
-            "id": "3db2-61d1-0180-29b0",
-            "hidden": false,
-            "targetId": "2atvlmICQSCV",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Goblin Herder (Unpredictable Fighter)",
-        "id": "ceaf-3274-aebb-6b74",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Unpredictable Fighter",
-            "id": "a9b4-1f08-4c4f-1746",
-            "hidden": false,
-            "targetId": "3c56-1e99-8606-9686",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Wolf Mount (Heavy Bites (A1, AP(1)), Fast, Fearless)",
-        "id": "db92-17d0-95b1-0108",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fast",
-            "id": "bfa6-c0f5-4807-a5c4",
-            "hidden": false,
-            "targetId": "KdgwlPb8LuD2",
-            "type": "profile"
-          },
-          {
-            "name": "Fearless",
-            "id": "05e3-923a-a0ef-1cc3",
-            "hidden": false,
-            "targetId": "2atvlmICQSCV",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Cave-Beast Mount (Sharp Teeth (A1, Rending), Bounding, Furious)",
-        "id": "14fd-0518-8f30-5482",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Bounding",
-            "id": "2bec-aeb3-b7af-e78f",
-            "hidden": false,
-            "targetId": "8f3d-e73f-55b5-5227",
-            "type": "profile"
-          },
-          {
-            "name": "Furious",
-            "id": "a6f7-d890-c1e4-0bef",
-            "hidden": false,
-            "targetId": "JoOCVPx1xT1G",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Cave Tribe (Furious)",
-        "id": "a919-0eb6-4a03-fa8b",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Furious",
-            "id": "cb3c-6e8a-0156-01d2",
-            "hidden": false,
-            "targetId": "JoOCVPx1xT1G",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Roller Shock (Heavy Impact(4))",
-        "id": "8b53-ff47-accd-fe49",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Heavy Impact (4)",
-            "id": "12fe-c183-4f67-0471",
-            "hidden": false,
-            "targetId": "18d8-9dfe-9e6c-360e",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Nasty Ambush (Surprise Attack(1))",
-        "id": "9dc3-180f-bb95-6d4a",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Surprise Attack (1)",
-            "id": "6c22-d40d-4e6c-05ca",
-            "hidden": false,
-            "targetId": "5943-a5de-55ec-144c",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Headhunter (Takedown Strike(1))",
-        "id": "2cee-55d2-d2d8-79d1",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Takedown Strike (1)",
-            "id": "20cf-6ad0-029e-64a2",
-            "hidden": false,
-            "targetId": "be2d-d968-b6db-6fe9",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Power Shrooms (Precision Fighter Buff)",
-        "id": "6cb1-968d-d152-09da",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Precision Fighter Buff",
-            "id": "fa31-a202-f831-b4c2",
-            "hidden": false,
-            "targetId": "7ec7-c259-e32a-300f",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Trailmaster (Rapid Charge Aura)",
-        "id": "3caa-86b7-5f67-62de",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Rapid Charge Aura",
-            "id": "16ab-7976-d451-5a2f",
-            "hidden": false,
-            "targetId": "cf81-eb9c-7ed7-d3cb",
-            "type": "profile"
-          },
-          {
-            "name": "Rapid Charge",
-            "id": "ca64-50f9-8bd5-f466",
-            "hidden": false,
-            "targetId": "f28e-3205-7c74-bfa5",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Skirmisher (Quick Shot Aura)",
-        "id": "8da9-922a-21e9-4179",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Quick Shot Aura",
-            "id": "c796-014b-2c3b-4122",
-            "hidden": false,
-            "targetId": "8c8f-fede-aadd-5b7f",
-            "type": "profile"
-          },
-          {
-            "name": "Quick Shot",
-            "id": "ccbf-603e-ada7-1cdb",
-            "hidden": false,
-            "targetId": "dd07-de12-37c7-a831",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Brewer (Melee Evasion Aura)",
-        "id": "66ce-a1ca-f1c8-b8ef",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Melee Evasion Aura",
-            "id": "506f-3457-5f42-e0ff",
-            "hidden": false,
-            "targetId": "fOIa9S1t0q7S",
-            "type": "profile"
-          },
-          {
-            "name": "Melee Evasion",
-            "id": "83c9-f960-7ea8-3277",
-            "hidden": false,
-            "targetId": "EgdF_3MSddXR",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Big Boss (Thrust in Melee Aura)",
-        "id": "a436-9a20-3254-84fd",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Thrust in Melee Aura",
-            "id": "6775-6ae8-30f7-da06",
-            "hidden": false,
-            "targetId": "0f42-b266-c58e-57e4",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Mob Madness (Instinctive)",
-        "id": "90ab-c424-4be5-41ab",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Instinctive",
-            "id": "584e-1b05-9016-ea46",
-            "hidden": false,
-            "targetId": "r0MEI7V18zNs",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Instigator (Enhanced Mischievous Aura)",
-        "id": "92b2-79fc-864e-efeb",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Enhanced Mischievous Aura",
-            "id": "cc3c-ffb3-3426-0972",
-            "hidden": false,
-            "targetId": "8432-8a71-df4c-9ba3",
-            "type": "profile"
-          },
-          {
-            "name": "Enhanced Mischievous",
-            "id": "7508-3644-4d50-c575",
-            "hidden": false,
-            "targetId": "37c0-5bd7-e016-42d2",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Fighter Plane (Volley Gun (18\", A6, Ignores Cover, Surge))",
-        "id": "f45f-47aa-ac30-c393",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": []
-      },
-      {
-        "name": "Sniff Out Threats (Piercing Fighting Mark)",
-        "id": "89f4-55d0-3693-e3e7",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Piercing Fighting Mark",
-            "id": "47d5-bb66-c748-9964",
-            "hidden": false,
-            "targetId": "8261-b5d6-67c3-17b1",
-            "type": "profile"
-          }
-        ]
-      },
-      {
         "name": "Endless Horde (Spawn(Stitched Zombies [10]))",
         "id": "0999-f7a7-cc60-d706",
         "hidden": false,
@@ -4080,584 +4086,6 @@
           {
             "name": "Fearless",
             "id": "d1a6-1f06-ca66-a715",
-            "hidden": false,
-            "targetId": "2atvlmICQSCV",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Buried Hatred (Furious)",
-        "id": "22fb-4cee-ac83-f118",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Furious",
-            "id": "11e9-ab3a-5085-1c07",
-            "hidden": false,
-            "targetId": "JoOCVPx1xT1G",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Bounding Advance (Scout)",
-        "id": "1a33-4463-0a78-159d",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Scout",
-            "id": "36ce-69fb-d500-0cb6",
-            "hidden": false,
-            "targetId": "FAMbscK5vhSu",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Centaur Titan (Caster(2), Fast, Unpredictable Fighter)",
-        "id": "85bc-f00c-fe83-6f25",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Caster (2)",
-            "id": "3fa8-bbd8-521c-41ab",
-            "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
-            "type": "profile"
-          },
-          {
-            "name": "Fast",
-            "id": "6690-de0f-6f81-418a",
-            "hidden": false,
-            "targetId": "KdgwlPb8LuD2",
-            "type": "profile"
-          },
-          {
-            "name": "Unpredictable Fighter",
-            "id": "dacf-7233-f441-2448",
-            "hidden": false,
-            "targetId": "3c56-1e99-8606-9686",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Battle Zeal (Furious Buff)",
-        "id": "8caf-842c-df39-1e30",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Furious Buff",
-            "id": "3b38-e0de-70df-d5d1",
-            "hidden": false,
-            "targetId": "13WU-Xq3Pu8E",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Inspiring Relic (Bravery Buff)",
-        "id": "c0d1-42f4-b266-2c9b",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Bravery Buff",
-            "id": "0fee-9d65-0817-3c16",
-            "hidden": false,
-            "targetId": "pNjLAV6Ena15",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Spirit Beacon (Spell Conduit)",
-        "id": "9989-bb0a-7b78-c4e8",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Spell Conduit",
-            "id": "bb6a-3b25-fb66-bedc",
-            "hidden": false,
-            "targetId": "a1d8-5014-270b-977a",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Great Spirit Beacon (Spell Accumulator(1), Spell Conduit)",
-        "id": "11dc-8df7-4e2b-2102",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Spell Accumulator (1)",
-            "id": "87f8-2680-eae7-de23",
-            "hidden": false,
-            "targetId": "c207-5975-9edc-1e23",
-            "type": "profile"
-          },
-          {
-            "name": "Spell Conduit",
-            "id": "8a61-8e5d-18d7-db75",
-            "hidden": false,
-            "targetId": "a1d8-5014-270b-977a",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Loyalist Guard (Precision Charge)",
-        "id": "ef8a-4a67-f278-49ac",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Precision Charge",
-            "id": "566b-cb06-00d2-037c",
-            "hidden": false,
-            "targetId": "sngB_5QsJLaW",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Spider Clan (Strider)",
-        "id": "5d1e-d006-25a9-b4ae",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Strider",
-            "id": "fa75-8075-5937-270b",
-            "hidden": false,
-            "targetId": "JSKVyurtWIyW",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Spider Mounts (Poison Fangs, Scout, Strider)",
-        "id": "4474-3584-55ee-de03",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Scout",
-            "id": "0ba9-ff9f-829b-2c83",
-            "hidden": false,
-            "targetId": "FAMbscK5vhSu",
-            "type": "profile"
-          },
-          {
-            "name": "Strider",
-            "id": "e265-c052-41ea-f70e",
-            "hidden": false,
-            "targetId": "JSKVyurtWIyW",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Spider Shrine (Caster(2))",
-        "id": "59a4-7604-9a43-361c",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Caster (2)",
-            "id": "e963-64b6-1853-fe73",
-            "hidden": false,
-            "targetId": "2314-1aa4-a4c0-ac52",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Pester Charge (Impact(4))",
-        "id": "4a15-d658-34f6-9391",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Impact (4)",
-            "id": "e47d-b49d-0572-83d5",
-            "hidden": false,
-            "targetId": "c75b-616a-6ec9-818a",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Bomber Plane (Bombing Run)",
-        "id": "051e-7679-851e-08bf",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": []
-      },
-      {
-        "name": "Reaver Steed (Fast)",
-        "id": "5e6d-b5b9-ddf2-369b",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fast",
-            "id": "8fea-89ff-8595-1170",
-            "hidden": false,
-            "targetId": "KdgwlPb8LuD2",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Frost Blizzard (Precision Debuff)",
-        "id": "9eb0-bcd1-eb1f-cb6a",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Precision Debuff",
-            "id": "513c-4f1b-c2c4-1072",
-            "hidden": false,
-            "targetId": "7bc1-91ea-e2ee-d5fb",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Gleaming Armour (Fortified)",
-        "id": "552e-da26-9e82-e092",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fortified",
-            "id": "91b8-4c38-e211-2577",
-            "hidden": false,
-            "targetId": "IyLY1212wacW",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Snake Charge (Impact(2))",
-        "id": "3347-1f45-3b19-9729",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": []
-      },
-      {
-        "name": "Ammut Titan (Caster(4))",
-        "id": "dd5b-1f8f-8f05-6738",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Caster (4)",
-            "id": "f5e0-dc92-e5a1-e1ab",
-            "hidden": false,
-            "targetId": "3862-2724-b9e9-941b",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Carrier Platform (Transport(11))",
-        "id": "3153-e3fb-d6e9-3ec8",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": []
-      },
-      {
-        "name": "Dread Gator (Enhanced Primal Buff, Unpredictable Fighter)",
-        "id": "308f-45d0-de41-656d",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Enhanced Primal Buff",
-            "id": "5b25-b815-2467-0c17",
-            "hidden": false,
-            "targetId": "0B7GlGWBl7FF",
-            "type": "profile"
-          },
-          {
-            "name": "Unpredictable Fighter",
-            "id": "c154-ce99-c0c2-c8e4",
-            "hidden": false,
-            "targetId": "3c56-1e99-8606-9686",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Daemon Skullhelm (Fear(1))",
-        "id": "2c53-0088-e6dc-0fca",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fear (1)",
-            "id": "df17-9391-0777-dfe6",
-            "hidden": false,
-            "targetId": "e881-07f4-2314-3e22",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Sika (Tough(6), Molten Spit, Heavy Claws)",
-        "id": "792e-a577-0902-3f0d",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Tough (+6)",
-            "id": "8171-757e-c831-0c82",
-            "hidden": false,
-            "targetId": "7430-8da5-d855-b627",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Scarred Veteran (Versatile Warrior)",
-        "id": "e9c4-5f38-005d-b118",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Versatile Warrior",
-            "id": "116f-22ab-eb2a-a3aa",
-            "hidden": false,
-            "targetId": "9Te72f48wJyw",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Twin Serpent Totems (Regeneration)",
-        "id": "370c-91c1-8357-4540",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Regeneration",
-            "id": "a4d5-7f4e-13c0-64a2",
-            "hidden": false,
-            "targetId": "8KujvrTG8k9p",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Healing Bond (Mend)",
-        "id": "cd6b-7083-a22d-67b7",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Mend",
-            "id": "fc04-c45d-b029-a2a3",
-            "hidden": false,
-            "targetId": "mETdyZ__yMVj",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Look-Out (Repel Ambushers)",
-        "id": "dc54-b813-2361-2464",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Repel Ambushers",
-            "id": "1383-d29d-7591-dac8",
-            "hidden": false,
-            "targetId": "ddca-40aa-1742-0c23",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Hunting Tactics (Ambush)",
-        "id": "0938-7961-99ec-e3e7",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Ambush",
-            "id": "acfc-bd92-31b0-560e",
-            "hidden": false,
-            "targetId": "6mJw5IdqSqNC",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Blinding Hatred (Instinctive)",
-        "id": "9b29-1963-b4a0-5fcb",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Instinctive",
-            "id": "ae41-5317-739d-35e8",
-            "hidden": false,
-            "targetId": "r0MEI7V18zNs",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Ravanez (Flying, Tough(3), Sharp Claws)",
-        "id": "74d7-2c70-154a-c71b",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Flying",
-            "id": "4967-0879-598b-c725",
-            "hidden": false,
-            "targetId": "-QJdqJEKjIpE",
-            "type": "profile"
-          },
-          {
-            "name": "Tough (+3)",
-            "id": "5d63-810f-14e6-04d6",
-            "hidden": false,
-            "targetId": "8d31-03c5-361a-3006",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Greedy Pirate (Fast)",
-        "id": "b02b-4a8f-da3c-919c",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fast",
-            "id": "6e9d-124e-2873-e4a8",
-            "hidden": false,
-            "targetId": "KdgwlPb8LuD2",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Skeletal Gravestone (Fear(2))",
-        "id": "92e0-7cc8-0a63-52e9",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fear (2)",
-            "id": "5e53-4adf-8347-ca83",
-            "hidden": false,
-            "targetId": "3b38-2e1b-a282-bf0f",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Blood-Scent Tracker (Fast)",
-        "id": "2d9a-0159-0ba1-fdcb",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fast",
-            "id": "ea14-0623-c978-db94",
-            "hidden": false,
-            "targetId": "KdgwlPb8LuD2",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Macabre Casket (Morale Debuff)",
-        "id": "9a0a-eb42-2de2-aa7c",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Morale Debuff",
-            "id": "5fbe-2aee-860f-9813",
-            "hidden": false,
-            "targetId": "f953-f828-58c4-7e7c",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Stitched Minions (Ravage(2))",
-        "id": "aa23-c22e-a223-8844",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Ravage (2)",
-            "id": "d266-a694-b0b6-147d",
-            "hidden": false,
-            "targetId": "21f0-0653-2caf-0555",
-            "type": "profile"
-          }
-        ]
-      },
-      {
-        "name": "Tyrant of Svalidraz (Fearless)",
-        "id": "2b1f-9506-a73e-5bfa",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Fearless",
-            "id": "b13d-456a-d082-0858",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"

@@ -1,87 +1,88 @@
-import type { IJsonRecord } from "../utils";
-import { asText, isRecord, normalize } from "../utils";
-import { IdGuard } from "../utils/IdUtilities";
-import { GameSystemFiles, writeBook } from "../utils/FileUtilities";
-import type { IOprArmyBookRule, IOprArmyDoc } from "../types/opr.types";
 import path from "path";
-import { collectSpecialRulesInfoGroup, getItemLabel } from "../utils/UnitCollectionUtils";
-import { getUnitCategory, isCore } from "../checks/checks";
-import { generateSelectionEntryGroups } from "../units/UpgradeOptions";
-import type { INrEnhancedUnit, INrSelectionEntryGroup, INrUnitStats } from "../types/nr.types";
-import { createWeaponEntries, formatWeaponOptions } from "../units/Weapons";
-import { Armies } from "../const";
-
-export function generateRuleName(entry: IOprArmyBookRule): string {
-	if (!entry.rating) {
-		return entry.name;
-	}
-	if (entry.name === "Armor") {
-		return `${entry.name} (${entry.rating}+)`;
-	}
-	return `${entry.name} (${entry.rating})`;
-}
+import { collectSpecialRulesInfoGroup, collectSpellLinks } from "../convert/unit-options";
+import { createItemGroups, generateItemProfile, getReplaceableItemNames } from "../convert/unit-items";
+import { generateSelectionEntryGroups } from "../convert/unit-upgrades";
+import { createFixedWeaponLinks, createWeaponEntries, formatWeaponOptions } from "../convert/unit-weapons";
+import { CategoryIds, CharacteristicTypeIds, ProfileTypeIds } from "../nr/constants";
+import { makeId } from "../nr/ids";
+import type { INrEnhancedUnit, INrSelectionEntryGroup, INrUnitStats } from "../nr/types";
+import { isRule } from "../opr/guards";
+import { getItemLabel } from "../opr/labels";
+import type { IOprArmyDoc } from "../opr/types";
+import { getUnitCategory, isCore } from "../opr/unit-checks";
+import { Armies } from "../project/config";
+import { GameSystemFiles, writeBooks } from "../project/files";
+import type { IJsonRecord } from "../project/json";
+import { asText, isRecord, normalize } from "../project/json";
 
 const generateUnitSharedProfile = (name: string, refId: string, stats: INrUnitStats) => {
 	return {
 		"name": name,
 		"id": refId,
 		"hidden": false,
-		"typeId": "2b92-21f0-d11f-c379",
+		"typeId": ProfileTypeIds.Model,
 		"typeName": "Model",
 		"characteristics": [
-			{ "name": "Qua", "$text": `${stats.qua}+`, "typeId": "a4b0-474d-784e-ef6d" },
-			{ "name": "Def", "$text": `${stats.def}+`, "typeId": "71cd-3fd6-1491-f35f" },
-			{ "name": "Tough", "$text": `${stats.tough}`, "typeId": "f189-96d1-49af-ec67" }
+			{ "name": "Qua", "$text": `${stats.qua}+`, "typeId": CharacteristicTypeIds.Qua },
+			{ "name": "Def", "$text": `${stats.def}+`, "typeId": CharacteristicTypeIds.Def },
+			{ "name": "Tough", "$text": `${stats.tough}`, "typeId": CharacteristicTypeIds.Tough }
 		]
-	}
-}
+	};
+};
 
-async function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord): Promise<void> {
-	const gamesSystem = await GameSystemFiles.getGameSystem();
+function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord): void {
+	const gamesSystem = GameSystemFiles.getGameSystem();
 
 	const armyFactionCategory = gamesSystem.gameSystem.categoryEntries.find((entry) => entry.name === `Faction: ${armyDoc.name}`);
 	if (!armyFactionCategory) {
 		throw new Error(`${armyDoc.name} has no faction category`);
 	}
 	const units = armyDoc.units;
-	const sharedProfiles = []
+	const sharedProfiles = [];
 	const sharedSelectionEntries = [];
 	const entryLinks = [];
 	for (const unit of units) {
+		const replaceSections = unit.upgrades.map((upg) => armyDoc.upgradePackages.find((upg2) => upg2.uid === upg)).flatMap((group) => group?.sections.filter((section) => section.variant === "replace")).filter((group) => group !== undefined);
+		// items that can be replaced get their profile and rules from the entry chosen in their "Items" group
+		const replaceableItems = new Set(getReplaceableItemNames(replaceSections, unit.items));
+		const fixedItems = unit.items.filter((item) => !replaceableItems.has(item.name));
 		const unitInfo: INrEnhancedUnit = {
 			name: unit.name,
 			cost: unit.cost,
 			size: unit.size,
 			oprId: unit.id,
-			items: await Promise.all(unit.items.map(async (item) => {
-				const { upgrades } = await GameSystemFiles.getLibraryMaps();
+			items: unit.items.map((item) => {
+				const { Items } = GameSystemFiles.getLibraryMaps();
 				const itemLabel = getItemLabel(item);
-				const libraryItem = upgrades.get(itemLabel);
+				const libraryItem = Items.get(itemLabel);
 				if (!libraryItem) {
 					throw new Error(`Item with label ${itemLabel} not found.`);
 				}
 				return libraryItem;
-			})),
+			}),
 			category: getUnitCategory(unit),
 			upgrades: unit.upgrades.map((upg) => armyDoc.upgradePackages.find((upg2) => upg2.uid === upg)).flatMap((group) => group?.sections.filter((section) => section.variant === "upgrade")).filter((group) => group !== undefined),
-			replaceOptions: unit.upgrades.map((upg) => armyDoc.upgradePackages.find((upg2) => upg2.uid === upg)).flatMap((group) => group?.sections.filter((section) => section.variant === "replace")).filter((group) => group !== undefined),
+			replaceOptions: replaceSections,
 			weapons: unit.weapons,
-			rules: unit.rules,
+			// The rules of the unit's default items are listed with the unit's own rules, so they show up in printouts.
+			rules: [...unit.rules, ...fixedItems.flatMap((item) => item.content.filter(isRule))],
 			stats: {
 				def: unit.defense,
 				qua: unit.quality,
 				tough: unit.rules.find((rule) => rule.name === "Tough")?.rating || 1
 			},
-			refId: await IdGuard.makeId(`unit:${unit.name}:unitReferenceId`),
-			coreMultiplierId: isCore(unit.size) ? await IdGuard.makeId(`unit:${unit.name}:unitSizeSelectionEntry:size2`) : undefined,
-			profileRefId: await IdGuard.makeId(`unit:${unit.name}:unitProfileId`),
+			refId: makeId(`unit:${unit.name}:unitReferenceId`),
+			coreMultiplierId: isCore(unit.size) ? makeId(`unit:${unit.name}:unitSizeSelectionEntry:size2`) : undefined,
+			profileRefId: makeId(`unit:${unit.name}:unitProfileId`),
 			army: armyDoc.name
-		}
+		};
 		let weaponEntries: INrSelectionEntryGroup[];
-		const something = await formatWeaponOptions(unitInfo)
-		weaponEntries = await createWeaponEntries(unitInfo, something, sharedSelectionEntries);
-		const selectionGroupEntries = await generateSelectionEntryGroups(unitInfo, weaponEntries);
-		const entryLink = { "name": unitInfo.name, "id": await IdGuard.makeId(`unit:${unitInfo.name}:entryLink`), "hidden": false, "targetId": unitInfo.refId, "type": "selectionEntry" };
+		const something = formatWeaponOptions(unitInfo);
+		weaponEntries = createWeaponEntries(unitInfo, something, sharedSelectionEntries);
+		const selectionGroupEntries = generateSelectionEntryGroups(unitInfo, weaponEntries);
+		const fixedWeapons = createFixedWeaponLinks(unitInfo);
+		const spellLinks = collectSpellLinks(unitInfo);
+		const entryLink = { "name": unitInfo.name, "id": makeId(`unit:${unitInfo.name}:entryLink`), "hidden": false, "targetId": unitInfo.refId, "type": "selectionEntry" };
 		const unitSharedSelectionEntries = {
 			"name": unitInfo.name,
 			"id": unitInfo.refId,
@@ -90,15 +91,18 @@ async function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord
 			"sortIndex": 1,
 			"type": "unit",
 			"categoryLinks": [
-				{ "name": armyFactionCategory.name, "id": await IdGuard.makeId(`unit:${unitInfo.name}:armyFactionCategory`), "hidden": false, "primary": false, "targetId": armyFactionCategory.id },
-				{ "name": unitInfo.category.displayName, "id": await IdGuard.makeId(`unit:${unitInfo.name}:categoryType`), "hidden": false, "primary": true, "targetId": unitInfo.category.id },
-				{ "name": "Units: 1 per 150 pts", "id": await IdGuard.makeId(`unit:${unitInfo.name}:unitper150Category`), "hidden": false, "primary": false, "targetId": "9ab5-461a-e290-bb99" },
-				...(unitInfo.category.displayName === "Heroes" ? [{ "name": "Heroes: 1 per 375 pts", "id": await IdGuard.makeId(`unit:${unitInfo.name}:sharedSelectionEntries`), "hidden": false, "primary": false, "targetId": "9ab5-461a-e290-bb98" }] : [])
+				{ "name": armyFactionCategory.name, "id": makeId(`unit:${unitInfo.name}:armyFactionCategory`), "hidden": false, "primary": false, "targetId": armyFactionCategory.id },
+				{ "name": unitInfo.category.displayName, "id": makeId(`unit:${unitInfo.name}:categoryType`), "hidden": false, "primary": true, "targetId": unitInfo.category.id },
+				{ "name": "Units: 1 per 150 pts", "id": makeId(`unit:${unitInfo.name}:unitper150Category`), "hidden": false, "primary": false, "targetId": CategoryIds.UnitsPer150Pts },
+				...(unitInfo.category.displayName === "Heroes" ? [{ "name": "Heroes: 1 per 375 pts", "id": makeId(`unit:${unitInfo.name}:sharedSelectionEntries`), "hidden": false, "primary": false, "targetId": CategoryIds.HeroesPer375Pts }] : [])
 			],
-			"infoGroups": await collectSpecialRulesInfoGroup(unitInfo),
+			"infoGroups": collectSpecialRulesInfoGroup(unitInfo),
+			...(spellLinks.length > 0 ? { "infoLinks": spellLinks } : {}),
+			// weapons that cannot be replaced are always taken; the others are chosen in the weapon groups
+			...(fixedWeapons.length > 0 ? { "entryLinks": fixedWeapons } : {}),
 			"constraints": [
 				{
-					"id": await IdGuard.makeId(`unit:${unitInfo.name}:unitConstraint:max2`),
+					"id": makeId(`unit:${unitInfo.name}:unitConstraint:max2`),
 					"field": "selections",
 					"includeChildForces": true,
 					"includeChildSelections": true,
@@ -108,7 +112,7 @@ async function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord
 					"value": 2
 				},
 				{
-					"id": await IdGuard.makeId(`unit:${unitInfo.name}:unitConstraint:max35percent`),
+					"id": makeId(`unit:${unitInfo.name}:unitConstraint:max35percent`),
 					"field": "limit::f61f-dea7-5994-4a92",
 					"includeChildSelections": true,
 					"percentValue": true,
@@ -121,15 +125,15 @@ async function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord
 			"profiles": [
 				{
 					"name": unitInfo.name,
-					"id": await IdGuard.makeId(`unit:${unitInfo.name}:unitSizeProfile`),
+					"id": makeId(`unit:${unitInfo.name}:unitSizeProfile`),
 					"hidden": false,
-					"typeId": "f839-edd9-126a-4c7c",
+					"typeId": ProfileTypeIds.Unit,
 					"typeName": "Unit",
-					"characteristics": [{ "name": "Unit Size", "$text": `${unitInfo.size}`, "typeId": "708d-4f8f-54c2-9e2b" }],
+					"characteristics": [{ "name": "Unit Size", "$text": `${unitInfo.size}`, "typeId": CharacteristicTypeIds.UnitSize }],
 					...(isCore(unitInfo.size) ? {
 						"modifiers": [
 							{
-								"field": "708d-4f8f-54c2-9e2b",
+								"field": CharacteristicTypeIds.UnitSize,
 								"type": "multiply",
 								"value": "2",
 								"conditions": [
@@ -147,10 +151,11 @@ async function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord
 							}
 						]
 					} : {})
-				}
+				},
+				...fixedItems.map((item) => generateItemProfile(unitInfo.name, item))
 			],
-			"selectionEntryGroups": selectionGroupEntries
-		}
+			"selectionEntryGroups": [...selectionGroupEntries, ...createItemGroups(unitInfo, unit.items)]
+		};
 		sharedProfiles.push(generateUnitSharedProfile(unitInfo.name, unitInfo.profileRefId, unitInfo.stats));
 		sharedSelectionEntries.push(unitSharedSelectionEntries);
 		entryLinks.push(entryLink);
@@ -161,33 +166,25 @@ async function collectUnits(armyDoc: IOprArmyDoc, newRecruitArmyDoc: IJsonRecord
 	newRecruitArmyDoc.sharedSelectionEntries = sharedSelectionEntries;
 };
 
-/** Runs the whole extraction: read, collect the weapons of every army, merge, write the library. */
-async function main(): Promise<void> {
-
-	const allArmies = await GameSystemFiles.getArmyMap();
-	for (const army of allArmies.values()) {
-		const newRecruitArmy = await GameSystemFiles.getNewRecruitArmy(army.name);
-		if (!army || !newRecruitArmy || !isRecord(army) || !asText(army.name)) {
-			console.warn(`Skipping: no army name found.`);
-			continue;
-		}
-		await collectUnits(army, newRecruitArmy);
-		// Every catalogue link needs an id of its own: they were copied between armies, and so shared ids.
-		const catalogueLinks = Array.isArray(newRecruitArmy.catalogueLinks) ? newRecruitArmy.catalogueLinks.filter(isRecord) : [];
-		for (const link of catalogueLinks) {
-			link.id = await IdGuard.makeId(`army:${normalize(army.name)}:catalogueLink:${asText(link.targetId)}`);
-		}
-		const newCatalogue = { catalogue: { ...newRecruitArmy } };
-		const targetArmy = Armies.find((a) => a.name === army.name);
-		if (targetArmy) {
-			await writeBook(path.resolve(`${targetArmy.path}`), newCatalogue);
-		} else {
-			console.warn(`Skipping: no target path found for army ${army.name}.`);
-		}
+// Generates the units of every army, then writes all army catalogues together.
+const armyBooks: { filePath: string; content: IJsonRecord }[] = [];
+for (const army of GameSystemFiles.getArmyMap().values()) {
+	const newRecruitArmy = GameSystemFiles.getNewRecruitArmy(army.name);
+	if (!newRecruitArmy) {
+		console.warn(`Skipping ${army.name}: no New Recruit catalogue found.`);
+		continue;
 	}
+	collectUnits(army, newRecruitArmy);
+	// Every catalogue link needs an id of its own: they were copied between armies, and so shared ids.
+	const catalogueLinks = Array.isArray(newRecruitArmy.catalogueLinks) ? newRecruitArmy.catalogueLinks.filter(isRecord) : [];
+	for (const link of catalogueLinks) {
+		link.id = makeId(`army:${normalize(army.name)}:catalogueLink:${asText(link.targetId)}`);
+	}
+	const targetArmy = Armies.find((a) => a.name === army.name);
+	if (!targetArmy) {
+		console.warn(`Skipping ${army.name}: no target path found.`);
+		continue;
+	}
+	armyBooks.push({ filePath: path.resolve(targetArmy.path), content: { catalogue: { ...newRecruitArmy } } });
 }
-
-main().catch((error: unknown) => {
-	console.error("Failed to extract units:", error instanceof Error ? error.message : error);
-	process.exitCode = 1;
-});
+await writeBooks(armyBooks);

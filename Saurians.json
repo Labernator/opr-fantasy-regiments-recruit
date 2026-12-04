@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 4,
+    "revision": 12,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -41,6 +41,12 @@
         "name": "Upgrades",
         "id": "6656-aba0-be9e-a83a",
         "targetId": "cddc-4b45-df0b-86d6",
+        "type": "catalogue"
+      },
+      {
+        "name": "Items",
+        "id": "c2b8-b0f0-0bbc-3ceb",
+        "targetId": "6dbc-0910-d354-eed2",
         "type": "catalogue"
       }
     ],
@@ -933,14 +939,14 @@
                 "name": "Caster (3)",
                 "id": "1b6d-52f7-a580-1402",
                 "hidden": false,
-                "targetId": "778f-9b72-53e5-e8dd",
+                "targetId": "75d3-109b-cf0e-7712",
                 "type": "profile"
               },
               {
                 "name": "Fear (1)",
                 "id": "cfe9-a696-a54a-8b64",
                 "hidden": false,
-                "targetId": "e881-07f4-2314-3e22",
+                "targetId": "cff7-d636-3c78-4b5c",
                 "type": "profile"
               },
               {
@@ -979,6 +985,15 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Saurians Spells",
+            "id": "0111-54a4-f6e8-5571",
+            "hidden": false,
+            "targetId": "8b2d-307e-13c8-cc6c",
+            "type": "infoGroup"
           }
         ],
         "constraints": [
@@ -1712,7 +1727,7 @@
                 "name": "Fear (1)",
                 "id": "3945-68e0-57ab-f82c",
                 "hidden": false,
-                "targetId": "e881-07f4-2314-3e22",
+                "targetId": "cff7-d636-3c78-4b5c",
                 "type": "profile"
               },
               {
@@ -6195,6 +6210,70 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Strike (A1)",
+            "id": "27de-21bc-3ad7-ad36",
+            "hidden": false,
+            "import": true,
+            "targetId": "a9cb-4a7a-4932-d530",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "701b-5007-2944-ea53",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "02ca-f020-6c18-6651",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "5x Strike",
+                "conditions": [
+                  {
+                    "childId": "fe63-a4cb-e04f-9561",
+                    "childName": "10 Chameleons",
+                    "field": "selections",
+                    "scope": "786a-46fe-15ab-b495",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "10x Strike",
+                "conditions": [
+                  {
+                    "childId": "fe63-a4cb-e04f-9561",
+                    "childName": "10 Chameleons",
+                    "field": "selections",
+                    "scope": "786a-46fe-15ab-b495",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "c149-7ade-172b-5120",
@@ -7033,7 +7112,7 @@
                 "name": "Impact (1)",
                 "id": "f923-fcd9-6fb7-54bf",
                 "hidden": false,
-                "targetId": "d1c2-855d-0ed3-cf7d",
+                "targetId": "d97e-d864-a8f5-f584",
                 "type": "profile"
               },
               {
@@ -7488,6 +7567,70 @@
                 "hidden": false,
                 "targetId": "8d31-03c5-361a-3006",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Heavy Claws (A1, AP(1))",
+            "id": "b6a8-70fe-fc9e-514f",
+            "hidden": false,
+            "import": true,
+            "targetId": "4523-09cd-2c2f-8af1",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "05ff-9e29-6be9-b962",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "4f32-d232-7f31-9d74",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "3x Heavy Claws",
+                "conditions": [
+                  {
+                    "childId": "deb7-cead-081f-4944",
+                    "childName": "6 Pterodactyl Riders",
+                    "field": "selections",
+                    "scope": "663b-7921-f209-f031",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "6x Heavy Claws",
+                "conditions": [
+                  {
+                    "childId": "deb7-cead-081f-4944",
+                    "childName": "6 Pterodactyl Riders",
+                    "field": "selections",
+                    "scope": "663b-7921-f209-f031",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -8595,7 +8738,7 @@
                 "name": "Impact (3)",
                 "id": "9a38-2077-cbc0-a9f0",
                 "hidden": false,
-                "targetId": "92dd-b939-f85a-9915",
+                "targetId": "e687-0411-f2e7-e2e3",
                 "type": "profile"
               },
               {
@@ -9203,6 +9346,70 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Toxin Fangs (A3, Bane)",
+            "id": "297a-f430-b846-2f1b",
+            "hidden": false,
+            "import": true,
+            "targetId": "f562-35da-264e-b12a",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "c247-bac9-b154-00e8",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0cb9-25d2-c863-a9a3",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "3x Toxin Fangs",
+                "conditions": [
+                  {
+                    "childId": "82ca-a741-8946-d9d9",
+                    "childName": "6 Snake Swarms",
+                    "field": "selections",
+                    "scope": "b116-1ba4-cd1f-c502",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "6x Toxin Fangs",
+                "conditions": [
+                  {
+                    "childId": "82ca-a741-8946-d9d9",
+                    "childName": "6 Snake Swarms",
+                    "field": "selections",
+                    "scope": "b116-1ba4-cd1f-c502",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "72ea-9cb7-0f23-2e22",
@@ -9485,6 +9692,70 @@
                 "hidden": false,
                 "targetId": "8d31-03c5-361a-3006",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Jagged Claws (A3, Shred)",
+            "id": "188a-f232-7222-dc31",
+            "hidden": false,
+            "import": true,
+            "targetId": "cc7a-5811-d1de-3db6",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "2c4a-ad98-c814-77ec",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "92be-b10c-b93e-d965",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "3x Jagged Claws",
+                "conditions": [
+                  {
+                    "childId": "41a8-9cb0-35b7-15a8",
+                    "childName": "6 Vulturedactyls",
+                    "field": "selections",
+                    "scope": "7a85-eacc-c0b2-aa4b",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "6x Jagged Claws",
+                "conditions": [
+                  {
+                    "childId": "41a8-9cb0-35b7-15a8",
+                    "childName": "6 Vulturedactyls",
+                    "field": "selections",
+                    "scope": "7a85-eacc-c0b2-aa4b",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -9789,6 +10060,60 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Flame Burst (12\", A2, AP(1), Blast(3), Reliable)",
+            "id": "f7cb-2094-e867-6929",
+            "hidden": false,
+            "import": true,
+            "targetId": "161f-6423-7bc3-1bf3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "5bdd-615d-bb3a-bd4e",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "3a73-0174-82ee-042b",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Heavy Claws (A2, AP(1))",
+            "id": "92f0-f140-bda4-40ce",
+            "hidden": false,
+            "import": true,
+            "targetId": "4bf0-cf35-6519-a955",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "b787-cd13-a0c3-777b",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "5006-f1ef-39e0-7bf2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "2ef9-aee7-aff8-ed8f",
@@ -10006,6 +10331,60 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Shoot Spikes (18\", A2, AP(1), Blast(3), Indirect)",
+            "id": "5b05-8fd3-b9e1-6e77",
+            "hidden": false,
+            "import": true,
+            "targetId": "f088-ba8d-31f8-e0b0",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "e6cf-5263-3bf3-4de1",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "e832-6dd5-03ab-2d98",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Heavy Claws (A2, AP(1))",
+            "id": "7b31-33ba-051b-d4fe",
+            "hidden": false,
+            "import": true,
+            "targetId": "4bf0-cf35-6519-a955",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "ca76-a8ec-ec48-84e2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "eb5f-d9fc-d452-793f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "8dcf-873d-7e48-3f0e",
@@ -10189,7 +10568,7 @@
                 "name": "Fear (2)",
                 "id": "897b-daa2-85ae-b463",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -10212,6 +10591,60 @@
                 "hidden": false,
                 "targetId": "PBP94ujaST4y",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "d9ac-dffe-e9f6-8e78",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "128f-b512-a8ad-1d76",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "d802-1b0b-3291-570f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Toxin Bite (A8, Bane)",
+            "id": "edf9-3919-777d-cce1",
+            "hidden": false,
+            "import": true,
+            "targetId": "ad87-5185-0053-e2d9",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "07eb-37c2-64f2-f085",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "e6a2-7961-75ab-9db6",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -10414,7 +10847,7 @@
                 "name": "Fear (2)",
                 "id": "5337-d667-c948-7e6b",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -10437,6 +10870,41 @@
                 "hidden": false,
                 "targetId": "PBP94ujaST4y",
                 "type": "profile"
+              },
+              {
+                "name": "Transport (11)",
+                "id": "c05f-4a96-7e2f-dbab",
+                "hidden": false,
+                "targetId": "a233-b209-701c-c407",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A4, AP(1))",
+            "id": "1d9f-cc39-7b1a-57ce",
+            "hidden": false,
+            "import": true,
+            "targetId": "7ae0-0f18-d46a-d8c3",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "5070-23a9-42c3-052a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "4f02-0e57-cc2a-8796",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -10475,6 +10943,20 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Carrier Platform",
+            "id": "5ef0-88d5-a24e-4a40",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Transport(11)",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -10954,7 +11436,7 @@
                 "name": "Fear (2)",
                 "id": "a875-001d-cbc1-1245",
                 "hidden": false,
-                "targetId": "3b38-2e1b-a282-bf0f",
+                "targetId": "5bfc-de6a-c079-cefe",
                 "type": "profile"
               },
               {
@@ -11075,14 +11557,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "9e90-1bc2-00ba-a9be",
+            "name": "Solar Beam",
+            "id": "307c-6ec4-1bb0-f018",
             "hidden": false,
             "sortIndex": 1,
             "defaultSelectionEntryId": "ec73-07c0-dc64-7012",
             "constraints": [
               {
-                "id": "d567-aae7-edd8-351a",
+                "id": "71d1-1bfd-7aca-a73e",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11090,7 +11572,7 @@
                 "value": 1
               },
               {
-                "id": "8f60-3bae-0e71-1f7a",
+                "id": "ca9d-13b9-4438-ad84",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11238,6 +11720,66 @@
             ]
           },
           {
+            "name": "Stomp",
+            "id": "b986-3084-c884-b801",
+            "hidden": false,
+            "sortIndex": 1,
+            "defaultSelectionEntryId": "7ae0-0f18-d46a-d8c3",
+            "constraints": [
+              {
+                "id": "ce91-83cc-d963-add6",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "48f6-ca44-fe58-5fb6",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Stomp (A4, AP(1))",
+                "id": "6a3d-c8d7-1b7e-ce3c",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 0,
+                "targetId": "7ae0-0f18-d46a-d8c3",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Mace Tail (A1, AP(4), Deadly(3))",
+                "id": "4fc7-9683-5110-7d5f",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "b262-3ca2-dfc4-287a",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 5
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": []
+          },
+          {
             "name": "Upgrades",
             "id": "e500-fcfa-a090-ce40",
             "hidden": false,
@@ -11312,7 +11854,7 @@
                 "name": "Fear (3)",
                 "id": "25bf-7cb2-9ad0-3bd4",
                 "hidden": false,
-                "targetId": "6a8a-e8c0-64de-0fd0",
+                "targetId": "dae7-9499-0b73-4964",
                 "type": "profile"
               },
               {
@@ -11335,6 +11877,34 @@
                 "hidden": false,
                 "targetId": "PBP94ujaST4y",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Stomp (A6, AP(2))",
+            "id": "392e-8cd1-3576-8f84",
+            "hidden": false,
+            "import": true,
+            "targetId": "dccf-7eed-bd9a-ae00",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "5058-5312-af01-7499",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "104e-237d-8e5d-68bc",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -11433,14 +12003,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "8619-1b31-80f3-6534",
+            "name": "Great Dread Tail",
+            "id": "dff2-5d1b-e8d3-fdd9",
             "hidden": false,
             "sortIndex": 1,
             "defaultSelectionEntryId": "faee-f437-cdd2-0674",
             "constraints": [
               {
-                "id": "bdc6-8d82-e2c1-3e11",
+                "id": "f166-7fb8-fa5e-0858",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11448,7 +12018,7 @@
                 "value": 1
               },
               {
-                "id": "0db1-8cd9-d0b8-434a",
+                "id": "6eca-1ba0-ea60-0723",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -11491,6 +12061,326 @@
               }
             ],
             "selectionEntries": []
+          },
+          {
+            "name": "Vicious Jaws",
+            "id": "5493-c658-6ccd-1de2",
+            "hidden": false,
+            "sortIndex": 1,
+            "defaultSelectionEntryId": "57e1-833b-0191-1c04",
+            "constraints": [
+              {
+                "id": "baeb-57bb-b055-decc",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "2d59-0322-c829-8a3d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Vicious Jaws (A6, Bane)",
+                "id": "6a93-2172-e106-51aa",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 0,
+                "targetId": "57e1-833b-0191-1c04",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Dread Claws (A6, Rending)",
+                "id": "3ea8-bd5a-68a4-1be1",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "3ee5-a5b6-e65b-5814",
+                "type": "selectionEntry",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 10
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": []
+          },
+          {
+            "name": "Items",
+            "id": "20da-fa30-907d-aff6",
+            "hidden": false,
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "4035-5241-2b83-33ab",
+            "constraints": [
+              {
+                "id": "7bc0-5668-99c0-d33f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0317-806a-8319-97e0",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Dread Gator (Enhanced Primal Buff, Unpredictable Fighter)",
+                "id": "4035-5241-2b83-33ab",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Dread Gator",
+                    "id": "0e0d-6887-5d9a-9427",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Enhanced Primal Buff, Unpredictable Fighter",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Enhanced Primal Buff",
+                    "id": "1f37-54e1-ffc0-6fc3",
+                    "hidden": false,
+                    "targetId": "0B7GlGWBl7FF",
+                    "type": "profile"
+                  },
+                  {
+                    "name": "Unpredictable Fighter",
+                    "id": "8923-c06d-1552-7a85",
+                    "hidden": false,
+                    "targetId": "3c56-1e99-8606-9686",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "name": "Dread Pterodactyl (Drop Rocks (A2, AP(1), Blast(3), Crossing Strike), Caster(2), Flying)",
+                "id": "a977-bda8-c6e9-4df7",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Dread Pterodactyl",
+                    "id": "148d-ec57-6df2-92e8",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Drop Rocks, Caster(2), Flying",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Caster (2)",
+                    "id": "d362-cbe4-6561-f897",
+                    "hidden": false,
+                    "targetId": "92ca-0db8-a57b-43c4",
+                    "type": "profile"
+                  },
+                  {
+                    "name": "Flying",
+                    "id": "bfe9-6e10-2fde-45e4",
+                    "hidden": false,
+                    "targetId": "-QJdqJEKjIpE",
+                    "type": "profile"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Drop Rocks (A2, AP(1), Blast(3), Crossing Strike)",
+                    "id": "b06f-66a6-a4f3-75a3",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "1435-f73f-88e1-23d9",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "5465-e3d2-84e2-6c8e",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "161a-bf19-80fd-a41c",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 65
+                  }
+                ]
+              },
+              {
+                "name": "Dread Behemoth Fighter (Behemoth Strike (A6, Shred), Tough(6))",
+                "id": "1529-ab9c-81d4-58f4",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Dread Behemoth Fighter",
+                    "id": "0b32-5df8-f260-16dc",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Behemoth Strike, Tough(6)",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Tough (+6)",
+                    "id": "7677-1f85-3a7a-6458",
+                    "hidden": false,
+                    "targetId": "7430-8da5-d855-b627",
+                    "type": "profile"
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Behemoth Strike (A6, Shred)",
+                    "id": "a51b-a6d3-cbb8-cc4c",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "8d12-c6a5-6a57-a726",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "6b6d-f42f-e997-22a7",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "28b3-a241-1ecb-d768",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 155
+                  }
+                ]
+              },
+              {
+                "name": "Dread Behemoth Carrier (Tough(6), Transport(21))",
+                "id": "2737-9b5a-3547-9804",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Dread Behemoth Carrier",
+                    "id": "e292-183a-33a7-960c",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Tough(6), Transport(21)",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Tough (+6)",
+                    "id": "af88-3d34-ad4b-357e",
+                    "hidden": false,
+                    "targetId": "7430-8da5-d855-b627",
+                    "type": "profile"
+                  },
+                  {
+                    "name": "Transport (21)",
+                    "id": "b49b-43e7-07b4-0800",
+                    "hidden": false,
+                    "targetId": "f47c-f154-0370-7e7f",
+                    "type": "profile"
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "f61f-dea7-5994-4a92",
+                    "value": 170
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -11534,14 +12424,14 @@
                 "name": "Caster (3)",
                 "id": "3c57-c4b7-3d10-19cd",
                 "hidden": false,
-                "targetId": "778f-9b72-53e5-e8dd",
+                "targetId": "75d3-109b-cf0e-7712",
                 "type": "profile"
               },
               {
                 "name": "Fear (1)",
                 "id": "2cf9-a6ae-5187-02b2",
                 "hidden": false,
-                "targetId": "e881-07f4-2314-3e22",
+                "targetId": "cff7-d636-3c78-4b5c",
                 "type": "profile"
               },
               {
@@ -11578,6 +12468,43 @@
                 "hidden": false,
                 "targetId": "rqBYj1yANC3J",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Saurians Spells",
+            "id": "d3c5-fa5b-4e85-be92",
+            "hidden": false,
+            "targetId": "8b2d-307e-13c8-cc6c",
+            "type": "infoGroup"
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Magic Pulse (A3, Unstoppable)",
+            "id": "a92f-94e5-a61d-a09e",
+            "hidden": false,
+            "import": true,
+            "targetId": "bf0d-146d-8498-18b7",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "6466-e213-53a0-3670",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f25d-b177-902c-7bee",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -11833,6 +12760,48 @@
                 "hidden": false,
                 "targetId": "PBP94ujaST4y",
                 "type": "profile"
+              },
+              {
+                "name": "Fear (1)",
+                "id": "e939-7c78-63f9-f970",
+                "hidden": false,
+                "targetId": "cff7-d636-3c78-4b5c",
+                "type": "profile"
+              },
+              {
+                "name": "Tough (+6)",
+                "id": "b34a-e598-469b-5098",
+                "hidden": false,
+                "targetId": "7430-8da5-d855-b627",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Bonesmasher Mace (A4, AP(2))",
+            "id": "f83a-b7ea-80fe-bd7c",
+            "hidden": false,
+            "import": true,
+            "targetId": "ef33-5cfe-c599-3d72",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f0cd-16ec-0a9e-37d4",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "310a-8fb5-ac2e-a0eb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -11871,6 +12840,34 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Daemon Skullhelm",
+            "id": "9fbf-b36d-6658-cd74",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Fear(1)",
+                "typeId": "575c-cebe-fdd4-10da"
+              }
+            ]
+          },
+          {
+            "name": "Sika",
+            "id": "11ac-e65b-1e61-2771",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Tough(6), Molten Spit, Heavy Claws",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -11972,7 +12969,7 @@
                 "name": "Fear (1)",
                 "id": "68ec-4444-5c41-1026",
                 "hidden": false,
-                "targetId": "e881-07f4-2314-3e22",
+                "targetId": "cff7-d636-3c78-4b5c",
                 "type": "profile"
               },
               {
@@ -12002,6 +12999,34 @@
                 "hidden": false,
                 "targetId": "PBP94ujaST4y",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Sun Clubs (A8, AP(2))",
+            "id": "515d-bad1-711f-1d9b",
+            "hidden": false,
+            "import": true,
+            "targetId": "aec6-50b7-adb2-ebc5",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "dbb3-35b0-f564-d13d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "786e-822e-1c24-73f0",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -12100,14 +13125,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "3d27-1d62-b262-3a97",
+            "name": "Items",
+            "id": "25e5-6767-fd76-5af1",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "e9c4-5f38-005d-b118",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "f625-75b7-6a51-2054",
             "constraints": [
               {
-                "id": "9784-6d76-e01e-e68f",
+                "id": "4fae-8a4d-45a1-56dd",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12115,7 +13140,7 @@
                 "value": 1
               },
               {
-                "id": "c81f-702a-04bf-b3ec",
+                "id": "9a5f-f955-4bef-5e52",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12123,15 +13148,38 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Scarred Veteran (Versatile Warrior)",
-                "id": "08b1-2f56-dd33-d8f0",
+                "id": "f625-75b7-6a51-2054",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "e9c4-5f38-005d-b118",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Scarred Veteran",
+                    "id": "c48a-ac36-bf69-c2ef",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Versatile Warrior",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Versatile Warrior",
+                    "id": "8ebb-e4f8-8f17-5042",
+                    "hidden": false,
+                    "targetId": "9Te72f48wJyw",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -12142,12 +13190,35 @@
               },
               {
                 "name": "Scarred Veteran - Leader (Versatile Warrior Aura)",
-                "id": "d49e-429d-b4a7-1939",
+                "id": "6d23-0f0c-1a43-cb36",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "819e-82d0-c71e-8f07",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Scarred Veteran - Leader",
+                    "id": "219f-f3c1-394a-f0af",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Versatile Warrior Aura",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Versatile Warrior Aura",
+                    "id": "b583-e6e8-e970-9765",
+                    "hidden": false,
+                    "targetId": "ymrWMYEn2noy",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -12156,8 +13227,7 @@
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       },
@@ -12245,6 +13315,60 @@
                 "hidden": false,
                 "targetId": "JSKVyurtWIyW",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Deathspitter Blowpipes (18\", A6, Bane)",
+            "id": "9b8f-9079-ca31-bcfb",
+            "hidden": false,
+            "import": true,
+            "targetId": "79a3-7fef-6713-573c",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "731a-e3ac-1173-610f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "e57e-9299-84b7-ceee",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Strike (A2)",
+            "id": "d94d-f4a2-5675-0792",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7b5-ced5-7654-7315",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "e837-cf8b-bcbf-6722",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "d398-2ff8-27aa-62cd",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -12459,6 +13583,34 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Dual Axes of Lanaxiqi (A4, AP(1), Surge)",
+            "id": "2bd2-0ec5-14b5-871c",
+            "hidden": false,
+            "import": true,
+            "targetId": "48b9-88df-fbcd-20ca",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f722-4f80-a8ba-d20b",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "aa71-ff90-2315-4be6",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "953c-b99d-bbb9-400b",
@@ -12553,14 +13705,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "d674-405e-d743-365a",
+            "name": "Items",
+            "id": "8f62-3fce-39f1-f577",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "370c-91c1-8357-4540",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "c2d9-54ee-8e47-8f39",
             "constraints": [
               {
-                "id": "36da-ba57-817d-75e9",
+                "id": "7bce-0905-b207-721a",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12568,7 +13720,7 @@
                 "value": 1
               },
               {
-                "id": "52fa-f995-23e3-79fc",
+                "id": "adc5-e2c4-7e09-8b0c",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12576,15 +13728,38 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Twin Serpent Totems (Regeneration)",
-                "id": "6970-caae-a219-57c1",
+                "id": "c2d9-54ee-8e47-8f39",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "370c-91c1-8357-4540",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Twin Serpent Totems",
+                    "id": "4b92-9896-cc4d-43b0",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Regeneration",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Regeneration",
+                    "id": "b36b-f7d5-c24a-d2c2",
+                    "hidden": false,
+                    "targetId": "8KujvrTG8k9p",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -12595,12 +13770,35 @@
               },
               {
                 "name": "Twin Serpent Totems - Leader (Regeneration Aura)",
-                "id": "e915-4b0d-81e4-30ad",
+                "id": "3fbd-229f-1d90-d2a3",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "50b6-0a69-f1b5-629d",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Twin Serpent Totems - Leader",
+                    "id": "61ce-25bf-77a2-4070",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Regeneration Aura",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Regeneration Aura",
+                    "id": "ec1d-b458-fcc6-a9a8",
+                    "hidden": false,
+                    "targetId": "V3YzPPkZm8at",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -12609,8 +13807,7 @@
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       },
@@ -12677,6 +13874,34 @@
                 "hidden": false,
                 "targetId": "rqBYj1yANC3J",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Celestial Staff (9\", A4, Assault, Bane)",
+            "id": "cd1f-e3e3-1e02-f652",
+            "hidden": false,
+            "import": true,
+            "targetId": "33d6-4688-763d-c9a8",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "985b-118b-87bd-4750",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "374f-b5b8-195b-dc52",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -12775,14 +14000,14 @@
             ]
           },
           {
-            "name": "Weapons",
-            "id": "2b66-e119-2f24-9e82",
+            "name": "Items",
+            "id": "6b6f-f7f0-06d2-0cce",
             "hidden": false,
-            "sortIndex": 1,
-            "defaultSelectionEntryId": "cd6b-7083-a22d-67b7",
+            "sortIndex": 2,
+            "defaultSelectionEntryId": "0c8a-303d-f53c-949b",
             "constraints": [
               {
-                "id": "c05c-f1da-aa09-cb36",
+                "id": "bf14-ddee-fdbd-c047",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12790,7 +14015,7 @@
                 "value": 1
               },
               {
-                "id": "d967-af3d-9d24-f355",
+                "id": "e812-b06b-0cd1-3375",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -12798,15 +14023,38 @@
                 "value": 1
               }
             ],
-            "entryLinks": [
+            "selectionEntries": [
               {
                 "name": "Healing Bond (Mend)",
-                "id": "98b5-8f67-5f40-e5ce",
+                "id": "0c8a-303d-f53c-949b",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 0,
-                "targetId": "cd6b-7083-a22d-67b7",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Healing Bond",
+                    "id": "e880-a6b7-816d-f20c",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Mend",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Mend",
+                    "id": "c6a9-b58c-6a7a-faf3",
+                    "hidden": false,
+                    "targetId": "mETdyZ__yMVj",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -12817,12 +14065,35 @@
               },
               {
                 "name": "Priest (Caster(2))",
-                "id": "ff86-03f5-8e08-82f2",
+                "id": "4d90-d53a-4e55-c608",
                 "hidden": false,
                 "import": true,
-                "sortIndex": 1,
-                "targetId": "7c19-998d-1d73-d882",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "profiles": [
+                  {
+                    "name": "Priest",
+                    "id": "38a0-368a-786d-fadd",
+                    "hidden": false,
+                    "typeId": "53ce-63e3-bc34-e4dd",
+                    "typeName": "Items",
+                    "characteristics": [
+                      {
+                        "name": "Special Rules",
+                        "$text": "Caster(2)",
+                        "typeId": "575c-cebe-fdd4-10da"
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Caster (2)",
+                    "id": "99b4-5578-2283-ca29",
+                    "hidden": false,
+                    "targetId": "92ca-0db8-a57b-43c4",
+                    "type": "profile"
+                  }
+                ],
                 "costs": [
                   {
                     "name": "pts",
@@ -12831,8 +14102,7 @@
                   }
                 ]
               }
-            ],
-            "selectionEntries": []
+            ]
           }
         ]
       }

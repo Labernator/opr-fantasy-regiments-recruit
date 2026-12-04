@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 4,
+    "revision": 8,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -41,6 +41,12 @@
         "name": "Upgrades",
         "id": "e5e4-67d6-384f-4e8b",
         "targetId": "cddc-4b45-df0b-86d6",
+        "type": "catalogue"
+      },
+      {
+        "name": "Items",
+        "id": "5c61-4ebd-9b0f-36da",
+        "targetId": "6dbc-0910-d354-eed2",
         "type": "catalogue"
       }
     ],
@@ -3999,6 +4005,70 @@
             ]
           }
         ],
+        "entryLinks": [
+          {
+            "name": "Strike (A1)",
+            "id": "eea5-0753-79e1-8506",
+            "hidden": false,
+            "import": true,
+            "targetId": "a9cb-4a7a-4932-d530",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "e74e-4d36-dfcf-c7a9",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0523-fcce-6af1-0a10",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "5x Strike",
+                "conditions": [
+                  {
+                    "childId": "3b47-c6b2-ba34-a564",
+                    "childName": "10 Peasant Bowmen",
+                    "field": "selections",
+                    "scope": "4134-2f37-2007-f3ca",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "affects": "profiles.Weapon",
+                "field": "name",
+                "type": "set",
+                "value": "10x Strike",
+                "conditions": [
+                  {
+                    "childId": "3b47-c6b2-ba34-a564",
+                    "childName": "10 Peasant Bowmen",
+                    "field": "selections",
+                    "scope": "4134-2f37-2007-f3ca",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "constraints": [
           {
             "id": "e6bc-d429-3a1b-d143",
@@ -4721,6 +4791,70 @@
                     "value": 0
                   }
                 ],
+                "entryLinks": [
+                  {
+                    "name": "Strike (A1)",
+                    "id": "7d8a-9ac6-d4b4-b51b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "a9cb-4a7a-4932-d530",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "81a9-1b98-3975-c26f",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "62e6-535e-b5b3-b0c2",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "5x Strike",
+                        "conditions": [
+                          {
+                            "childId": "cd29-4c45-6108-11c0",
+                            "childName": "10 Mounted Peasants",
+                            "field": "selections",
+                            "scope": "8fb0-1c0e-3239-a0cd",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      {
+                        "affects": "profiles.Weapon",
+                        "field": "name",
+                        "type": "set",
+                        "value": "10x Strike",
+                        "conditions": [
+                          {
+                            "childId": "cd29-4c45-6108-11c0",
+                            "childName": "10 Mounted Peasants",
+                            "field": "selections",
+                            "scope": "8fb0-1c0e-3239-a0cd",
+                            "shared": true,
+                            "type": "equalTo",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
                 "modifiers": [
                   {
                     "field": "f61f-dea7-5994-4a92",
@@ -5101,7 +5235,7 @@
                 "name": "Impact (1)",
                 "id": "31e5-a81e-b4c4-2326",
                 "hidden": false,
-                "targetId": "d1c2-855d-0ed3-cf7d",
+                "targetId": "d97e-d864-a8f5-f584",
                 "type": "profile"
               },
               {
@@ -5540,7 +5674,7 @@
                 "name": "Impact (1)",
                 "id": "a5e2-b877-5339-43da",
                 "hidden": false,
-                "targetId": "d1c2-855d-0ed3-cf7d",
+                "targetId": "d97e-d864-a8f5-f584",
                 "type": "profile"
               },
               {
@@ -6047,7 +6181,7 @@
                 "name": "Impact (1)",
                 "id": "2e75-f704-59b4-c62b",
                 "hidden": false,
-                "targetId": "d1c2-855d-0ed3-cf7d",
+                "targetId": "d97e-d864-a8f5-f584",
                 "type": "profile"
               },
               {
@@ -6479,7 +6613,7 @@
                 "name": "Impact (1)",
                 "id": "b835-5352-fa88-fb7f",
                 "hidden": false,
-                "targetId": "d1c2-855d-0ed3-cf7d",
+                "targetId": "d97e-d864-a8f5-f584",
                 "type": "profile"
               },
               {
@@ -7074,7 +7208,7 @@
                 "name": "Impact (1)",
                 "id": "cb8d-9244-5c3c-3a56",
                 "hidden": false,
-                "targetId": "d1c2-855d-0ed3-cf7d",
+                "targetId": "d97e-d864-a8f5-f584",
                 "type": "profile"
               },
               {
@@ -7744,7 +7878,7 @@
                 "name": "Impact (3)",
                 "id": "6c74-0cc7-c7a1-82ae",
                 "hidden": false,
-                "targetId": "92dd-b939-f85a-9915",
+                "targetId": "e687-0411-f2e7-e2e3",
                 "type": "profile"
               },
               {
@@ -8484,7 +8618,7 @@
                 "name": "Heavy Impact (3)",
                 "id": "ca49-19e3-f855-e07e",
                 "hidden": false,
-                "targetId": "b5d8-76c4-cebf-0758",
+                "targetId": "d128-bd45-f243-2d19",
                 "type": "profile"
               },
               {
@@ -9140,7 +9274,7 @@
                 "name": "Fear (1)",
                 "id": "52e7-5876-fc38-5e21",
                 "hidden": false,
-                "targetId": "e881-07f4-2314-3e22",
+                "targetId": "cff7-d636-3c78-4b5c",
                 "type": "profile"
               },
               {
@@ -9163,6 +9297,48 @@
                 "hidden": false,
                 "targetId": "09_5wJQE8j1s",
                 "type": "profile"
+              },
+              {
+                "name": "Furious Buff",
+                "id": "43b1-75a7-2e22-229f",
+                "hidden": false,
+                "targetId": "13WU-Xq3Pu8E",
+                "type": "profile"
+              },
+              {
+                "name": "Bravery Buff",
+                "id": "2033-8182-1f37-3d1f",
+                "hidden": false,
+                "targetId": "pNjLAV6Ena15",
+                "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Pilgrim Crew (A6, Parry(3))",
+            "id": "49c1-db33-0568-d552",
+            "hidden": false,
+            "import": true,
+            "targetId": "01e4-7a65-a1a5-6800",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "1701-a392-9722-b2d9",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "7ba0-7536-20f6-722f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }
@@ -9201,6 +9377,34 @@
                 "name": "Unit Size",
                 "$text": "1",
                 "typeId": "708d-4f8f-54c2-9e2b"
+              }
+            ]
+          },
+          {
+            "name": "Battle Zeal",
+            "id": "1588-357f-d67f-2333",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Furious Buff",
+                "typeId": "575c-cebe-fdd4-10da"
+              }
+            ]
+          },
+          {
+            "name": "Inspiring Relic",
+            "id": "b921-18be-89bf-f468",
+            "hidden": false,
+            "typeId": "53ce-63e3-bc34-e4dd",
+            "typeName": "Items",
+            "characteristics": [
+              {
+                "name": "Special Rules",
+                "$text": "Bravery Buff",
+                "typeId": "575c-cebe-fdd4-10da"
               }
             ]
           }
@@ -9388,6 +9592,34 @@
                 "hidden": false,
                 "targetId": "8a5d-3196-9516-c0c7",
                 "type": "profile"
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Crew (A3)",
+            "id": "fc31-2a0c-5fcf-2f57",
+            "hidden": false,
+            "import": true,
+            "targetId": "9ab3-967b-4fb3-4bbe",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "54f8-3025-abcd-0818",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "4e29-53a3-c1b2-7083",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
               }
             ]
           }

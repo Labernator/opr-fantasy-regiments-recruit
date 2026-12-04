@@ -1,12 +1,16 @@
-import type { INrUnitUpgrade } from "../types/nr.types";
-import { asText, createProfileLinkEntry, extractGains, generateRuleName, generateWeaponName, isMount, isRecord, isRule, isWeapon, normalize } from "../utils";
-import { IdGuard } from "../utils/IdUtilities";
-import { GameSystemFiles } from "../utils/FileUtilities";
-import type { IOprArmyDoc } from "../types/opr.types";
-import { ConstraintTypes, Libraries } from "../const";
+import { ConstraintTypes } from "../nr/constants";
+import { makeId } from "../nr/ids";
+import { createProfileLinkEntry } from "../nr/links";
+import type { INrUnitUpgrade } from "../nr/types";
+import { extractGains, isMount, isRule, isWeapon } from "../opr/guards";
+import { generateRuleName, generateWeaponName } from "../opr/labels";
+import type { IOprArmyDoc } from "../opr/types";
+import { Libraries } from "../project/config";
+import { GameSystemFiles } from "../project/files";
+import { asText, normalize } from "../project/json";
 
-async function collectMounts(armyDoc: IOprArmyDoc, existingMountsMap: Map<string, INrUnitUpgrade>): Promise<void> {
-	const { specialRules, weapons } = await GameSystemFiles.getLibraryMaps();
+function collectMounts(armyDoc: IOprArmyDoc, existingMountsMap: Map<string, INrUnitUpgrade>): void {
+	const { SpecialRules, Weapons } = GameSystemFiles.getLibraryMaps();
 	for (const item of extractGains(armyDoc)) {
 
 		if (!isMount(item)) {
@@ -18,7 +22,7 @@ async function collectMounts(armyDoc: IOprArmyDoc, existingMountsMap: Map<string
 		const foundMount = existingMountsMap.get(item.label);
 		const mount: INrUnitUpgrade = {
 			"name": item.label || "",
-			"id": foundMount?.id || await IdGuard.makeId(`mount:${normalize(asText(item.name))}:link:${normalize(item.name)}`),
+			"id": foundMount?.id || makeId(`mount:${normalize(asText(item.name))}:link:${normalize(item.name)}`),
 			"hidden": false,
 			"import": true,
 			"type": "upgrade",
@@ -28,21 +32,22 @@ async function collectMounts(armyDoc: IOprArmyDoc, existingMountsMap: Map<string
 		for (const entry of content) {
 			if (isWeapon(entry)) {
 				const name = generateWeaponName(entry);
-				if (weapons.has(name)) {
-					const foundWeapon = weapons.get(name);
+				if (Weapons.has(name)) {
+					const foundWeapon = Weapons.get(name);
 					if (foundWeapon) {
-						const weapon = await createProfileLinkEntry(mount.name, name, foundWeapon.id)
-						weapon.constraints = [{ "id": await IdGuard.makeId(`mount:${normalize(mount.name)}:weapon:${normalize(name)}:constraint:min`), "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": ConstraintTypes.Min, "value": 1 }];
-						!mount.entryLinks ? mount.entryLinks = [weapon] : mount.entryLinks.push(weapon);
+						const weapon = createProfileLinkEntry(mount.name, name, foundWeapon.id);
+						weapon.constraints = [{ "id": makeId(`mount:${normalize(mount.name)}:weapon:${normalize(name)}:constraint:min`), "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": ConstraintTypes.Min, "value": 1 }];
+						mount.entryLinks ??= [];
+						mount.entryLinks.push(weapon);
 					}
 				}
 			}
 			if (isRule(entry)) {
 				const name = generateRuleName(entry);
-				if (specialRules.has(name)) {
-					const foundSpecialRule = specialRules.get(name);
+				if (SpecialRules.has(name)) {
+					const foundSpecialRule = SpecialRules.get(name);
 					if (foundSpecialRule) {
-						const rule = await createProfileLinkEntry(mount.name, name, foundSpecialRule.id)
+						const rule = createProfileLinkEntry(mount.name, name, foundSpecialRule.id);
 						mount.infoLinks.push(rule);
 					}
 				} else {
@@ -59,24 +64,11 @@ async function collectMounts(armyDoc: IOprArmyDoc, existingMountsMap: Map<string
 // Main
 // ---------------------------------------------------------------------------
 
-async function main(): Promise<void> {
-
-	const ArmyMap = await GameSystemFiles.getArmyMap();
-	const { mounts } = await GameSystemFiles.getLibraryMaps();
-	for (const armyDoc of ArmyMap.values()) {
-
-		if (!isRecord(armyDoc) || !asText(armyDoc.name)) {
-			console.warn(`Skipping: no army name found.`);
-			continue;
-		}
-		await collectMounts(armyDoc, mounts);
-	}
-	const mountCatalogue = await GameSystemFiles.getLibraryCatalogue(Libraries.Mounts);
-	const newCatalogue = { catalogue: { ...mountCatalogue, sharedSelectionEntries: Array.from(mounts.values()) } };
-	await GameSystemFiles.writeLibrary(Libraries.Mounts, newCatalogue);
+// Collects the mounts of every army and writes the Mounts library.
+const { Mounts } = GameSystemFiles.getLibraryMaps();
+for (const armyDoc of GameSystemFiles.getArmyMap().values()) {
+	collectMounts(armyDoc, Mounts);
 }
-
-main().catch((error: unknown) => {
-	console.error("Failed to extract mounts:", error instanceof Error ? error.message : error);
-	process.exitCode = 1;
+await GameSystemFiles.writeLibrary(Libraries.Mounts, {
+	catalogue: { ...GameSystemFiles.getLibraryCatalogue(Libraries.Mounts), sharedSelectionEntries: [...Mounts.values()] },
 });
