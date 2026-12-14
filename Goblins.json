@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 16,
+    "revision": 17,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -1259,7 +1259,7 @@
                 "name": "Trailmaster (Rapid Charge Aura)",
                 "id": "c622-1218-6ceb-1964",
                 "hidden": false,
-                "targetId": "3caa-86b7-5f67-62de",
+                "targetId": "c585-b870-5d26-cd8c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -1274,7 +1274,7 @@
                 "name": "Instigator (Enhanced Mischievous Aura)",
                 "id": "f568-d8b9-ef35-693d",
                 "hidden": false,
-                "targetId": "92b2-79fc-864e-efeb",
+                "targetId": "23c6-a843-ce03-6f97",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -1289,7 +1289,7 @@
                 "name": "Brewer (Melee Evasion Aura)",
                 "id": "80e7-7ce3-84cf-6c77",
                 "hidden": false,
-                "targetId": "66ce-a1ca-f1c8-b8ef",
+                "targetId": "0aea-03b2-5123-5483",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -1304,7 +1304,7 @@
                 "name": "Shaman (Caster(2))",
                 "id": "e58f-d9b8-bbd4-2a5c",
                 "hidden": false,
-                "targetId": "37ec-69fc-9d18-5633",
+                "targetId": "d819-98aa-cec2-f122",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -1328,7 +1328,7 @@
                 "name": "Big Boss (Thrust in Melee Aura)",
                 "id": "c5d8-dcbc-0032-58ea",
                 "hidden": false,
-                "targetId": "a436-9a20-3254-84fd",
+                "targetId": "083a-6435-06b7-cd80",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -2340,7 +2340,7 @@
                 "name": "Trailmaster (Rapid Charge Aura)",
                 "id": "8afc-fc20-a016-d873",
                 "hidden": false,
-                "targetId": "3caa-86b7-5f67-62de",
+                "targetId": "c585-b870-5d26-cd8c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2355,7 +2355,7 @@
                 "name": "Skirmisher (Quick Shot Aura)",
                 "id": "79ce-b2e1-dd87-7fe2",
                 "hidden": false,
-                "targetId": "8da9-922a-21e9-4179",
+                "targetId": "d820-e196-426f-6d2d",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2370,7 +2370,7 @@
                 "name": "Army Standard Bearer (Fear(2))",
                 "id": "9b71-c28d-fd5b-41e4",
                 "hidden": false,
-                "targetId": "4da5-e5c1-3094-8d8b",
+                "targetId": "ccd7-988c-c6d7-775a",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2385,7 +2385,7 @@
                 "name": "Brewer (Melee Evasion Aura)",
                 "id": "c675-240f-4dc5-db26",
                 "hidden": false,
-                "targetId": "66ce-a1ca-f1c8-b8ef",
+                "targetId": "0aea-03b2-5123-5483",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -2400,7 +2400,7 @@
                 "name": "Shaman (Caster(2))",
                 "id": "e229-26cc-5032-f21f",
                 "hidden": false,
-                "targetId": "37ec-69fc-9d18-5633",
+                "targetId": "d819-98aa-cec2-f122",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -2424,7 +2424,7 @@
                 "name": "Big Boss (Thrust in Melee Aura)",
                 "id": "0da9-a89c-345b-954c",
                 "hidden": false,
-                "targetId": "a436-9a20-3254-84fd",
+                "targetId": "083a-6435-06b7-cd80",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -2487,7 +2487,7 @@
                 "name": "Pet Cave-Beast (Repel Ambushers)",
                 "id": "6ea4-da93-d6b9-ca19",
                 "hidden": false,
-                "targetId": "be34-c3bd-424f-5d33",
+                "targetId": "f379-fc7a-5ab2-fe3f",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -3543,7 +3543,7 @@
                 "name": "Mob Madness (Instinctive)",
                 "id": "3b93-b887-923b-4f15",
                 "hidden": false,
-                "targetId": "90ab-c424-4be5-41ab",
+                "targetId": "1bdf-625d-a48e-f0f5",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4172,7 +4172,7 @@
                 "name": "Power Shrooms (Precision Fighter Buff)",
                 "id": "19bf-1cae-3687-4526",
                 "hidden": false,
-                "targetId": "6cb1-968d-d152-09da",
+                "targetId": "ebd9-af2f-c6d9-4ff5",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4603,7 +4603,7 @@
                 "name": "Goblin Herder (Unpredictable Fighter)",
                 "id": "acfe-779e-a101-c53c",
                 "hidden": false,
-                "targetId": "ceaf-3274-aebb-6b74",
+                "targetId": "c521-6e92-45e8-ce36",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4941,7 +4941,7 @@
                 "name": "Nasty Ambush (Surprise Attack(1))",
                 "id": "5983-9fbd-8827-2943",
                 "hidden": false,
-                "targetId": "9dc3-180f-bb95-6d4a",
+                "targetId": "43c7-6555-3b1c-1a81",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4974,7 +4974,7 @@
                 "name": "Headhunter (Takedown Strike(1))",
                 "id": "bd2a-eacb-8275-14c1",
                 "hidden": false,
-                "targetId": "2cee-55d2-d2d8-79d1",
+                "targetId": "b706-1f3d-2a14-0e73",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -6057,7 +6057,7 @@
                 "name": "Mob Madness (Instinctive)",
                 "id": "c961-2f6c-25a7-aaac",
                 "hidden": false,
-                "targetId": "90ab-c424-4be5-41ab",
+                "targetId": "1bdf-625d-a48e-f0f5",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -6792,7 +6792,7 @@
                 "name": "Mob Madness (Instinctive)",
                 "id": "67ea-558c-bc92-8152",
                 "hidden": false,
-                "targetId": "90ab-c424-4be5-41ab",
+                "targetId": "1bdf-625d-a48e-f0f5",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -7932,7 +7932,7 @@
                 "name": "Mob Madness (Instinctive)",
                 "id": "3265-09c7-27c9-e438",
                 "hidden": false,
-                "targetId": "90ab-c424-4be5-41ab",
+                "targetId": "1bdf-625d-a48e-f0f5",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -9705,7 +9705,7 @@
                 "name": "Sniff Out Threats (Piercing Fighting Mark)",
                 "id": "8d0c-0ab5-20ef-1ad3",
                 "hidden": false,
-                "targetId": "89f4-55d0-3693-e3e7",
+                "targetId": "3cf4-cf40-8737-4157",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10025,7 +10025,7 @@
                 "name": "Sniff Out Threats (Piercing Fighting Mark)",
                 "id": "abc6-ae1f-59fe-4c03",
                 "hidden": false,
-                "targetId": "89f4-55d0-3693-e3e7",
+                "targetId": "3cf4-cf40-8737-4157",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10356,7 +10356,7 @@
                 "name": "Sniff Out Threats (Piercing Fighting Mark)",
                 "id": "23a3-ac26-e06c-e68c",
                 "hidden": false,
-                "targetId": "89f4-55d0-3693-e3e7",
+                "targetId": "3cf4-cf40-8737-4157",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10831,7 +10831,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "c327-8041-84fd-d8c5",
+                    "targetId": "6692-b125-3a00-fb9c",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -11232,7 +11232,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "8b53-ff47-accd-fe49",
+                    "targetId": "adfe-0288-e0ad-fddc",
                     "type": "selectionEntry",
                     "costs": [
                       {

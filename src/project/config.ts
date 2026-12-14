@@ -15,7 +15,10 @@ export const Armies: IArmy[] = [
     { name: "Dwarves", uuid: "RJDq2ZD7wjlAcUVB", path: "Dwarves.json" },
     { name: "Saurians", uuid: "BubhE1kUpgYbqZvW", path: "Saurians.json" },
     { name: "Mummified Undead", uuid: "t-sIke2snonFSL6Q", path: "Mummified_Undead.json" },
-    { name: "Goblins", uuid: "q9BQlBp583ZuuOnQ", path: "Goblins.json" }
+    { name: "Goblins", uuid: "q9BQlBp583ZuuOnQ", path: "Goblins.json" },
+    { name: "Havoc Warriors", uuid: "PGxKcq4R571OtwqD", path: "Havoc_Warriors.json" },
+    { name: "Ogres", uuid: "lpRj9EBwROpO1um7", path: "Ogres.json" },
+    { name: "Orcs", uuid: "AQSDPFVL1DiNNnSU", path: "Orcs.json" },
 ];
 
 export enum Libraries {

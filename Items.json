@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 2,
     "library": true,
-    "revision": 7,
+    "revision": 8,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -38,14 +38,14 @@
       },
       {
         "name": "Bounding Advance (Scout)",
-        "id": "356f-127f-bbc8-74b7",
+        "id": "80e7-db98-ab0c-b9d9",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Scout",
-            "id": "11ec-bee5-06f7-3e3f",
+            "id": "34ba-f198-4851-ad51",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -54,14 +54,14 @@
       },
       {
         "name": "Chariot Shock (Impact(4))",
-        "id": "eaaa-7a38-bf75-4181",
+        "id": "e7f5-afc5-e04f-45bb",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Impact (4)",
-            "id": "e96b-bc0c-c95a-ea16",
+            "id": "c4a3-1cfc-1cbc-c0b3",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
@@ -132,14 +132,14 @@
       },
       {
         "name": "Trample (Impact(1))",
-        "id": "c4d8-1126-16ea-7574",
+        "id": "0cc5-7f58-3fc2-a9e0",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Impact (1)",
-            "id": "f15e-570a-9f86-fd4e",
+            "id": "45bc-ef44-5116-cfcb",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -809,6 +809,118 @@
             "id": "57df-dd4e-f591-e05d",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Raid Master (Scout)",
+        "id": "9122-e4da-2451-5939",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Scout",
+            "id": "1e9e-247c-44cb-96a7",
+            "hidden": false,
+            "targetId": "FAMbscK5vhSu",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Trample (Heavy Impact(2))",
+        "id": "fb6d-a39d-52aa-b8e8",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy Impact (2)",
+            "id": "1fd6-810f-93a0-61d7",
+            "hidden": false,
+            "targetId": "63da-d2da-8c7c-7ed0",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Trample (Impact(4))",
+        "id": "2dee-d3e5-353b-e043",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Impact (4)",
+            "id": "bde8-4ecd-0b2f-4a3f",
+            "hidden": false,
+            "targetId": "28fa-b612-c03e-6061",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Iron Master (Defense(4))",
+        "id": "ff22-6fa5-572e-c192",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Defense (4)",
+            "id": "27e1-361f-b4f5-854d",
+            "hidden": false,
+            "targetId": "844c-291b-400e-ca1a",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Iron Master (Defense(5))",
+        "id": "9271-b14a-d342-0a17",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Defense (5)",
+            "id": "9df4-1530-e4b0-4ce8",
+            "hidden": false,
+            "targetId": "340e-0f2c-907d-1696",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Trample (Impact(2))",
+        "id": "9500-1f4d-2af2-f2cd",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Impact (2)",
+            "id": "381b-2c6f-b77a-077a",
+            "hidden": false,
+            "targetId": "9766-388b-7268-cf6b",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Draining Miasma (Speed Debuff)",
+        "id": "d5cb-eaf8-9f58-6e1e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Speed Debuff",
+            "id": "9c73-4169-100e-57b4",
+            "hidden": false,
+            "targetId": "r4zhsx3_3tKJ",
             "type": "profile"
           }
         ]

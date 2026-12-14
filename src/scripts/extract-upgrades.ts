@@ -6,18 +6,20 @@ import { generateRuleName, getItemLabel } from "../opr/labels";
 import type { IOprArmyDoc } from "../opr/types";
 import { Libraries } from "../project/config";
 import { GameSystemFiles } from "../project/files";
-import { asText, normalize } from "../project/json";
+import { normalize } from "../project/json";
 
-/** Adds the upgrades of an army to upgrades. Ids come from this run first, then from the stored library, so they stay stable. */
-function collectUpgrades(armyDoc: IOprArmyDoc, storedUpgrades: Map<string, INrUnitUpgrade>, upgrades: Map<string, INrUnitUpgrade>): void {
+/** Adds the upgrades of an army to upgrades. An upgrade is identified by its label: armies that share it share its entry. */
+function collectUpgrades(armyDoc: IOprArmyDoc, upgrades: Map<string, INrUnitUpgrade>): void {
 	const { SpecialRules } = GameSystemFiles.getLibraryMaps();
 	for (const item of extractGains(armyDoc)) {
 		if (isNonMountUpgrade(item)) {
 			const label = item.label || getItemLabel(item);
-			const foundUpgrade = upgrades.get(label) ?? storedUpgrades.get(label);
+			if (upgrades.has(label)) {
+				continue;
+			}
 			const upgrade: INrUnitUpgrade = {
 				"name": label,
-				"id": foundUpgrade?.id || makeId(`mount:${normalize(asText(item.name))}:link:${normalize(item.name)}`),
+				"id": makeId(`upgrade:${normalize(label)}`),
 				"hidden": false,
 				"import": true,
 				"type": "upgrade",
@@ -44,7 +46,8 @@ function collectUpgrades(armyDoc: IOprArmyDoc, storedUpgrades: Map<string, INrUn
 								const rule = createProfileLinkEntry(baseRuleName, makeId(`upgrade:${normalize(upgrade.name)}:rule:${normalize(baseRuleName)}`), foundSpecialRule.id);
 								upgrade.infoLinks.push(rule);
 							}
-						} else {
+						} else if (SpecialRules.get(name)?.characteristics[0]?.$text.includes(baseRuleName)) {
+							// an aura that names its base rule ("gets Furious") needs it; one that describes its effect ("Bravery Aura") does not
 							console.warn(`Warning: base Rule "${baseRuleName}" not found in Special_Rules.json.`);
 						}
 					}
@@ -57,10 +60,9 @@ function collectUpgrades(armyDoc: IOprArmyDoc, storedUpgrades: Map<string, INrUn
 
 // Collects the upgrades of every army and writes the Upgrades library. Only what is collected here is written:
 // entries that are no longer upgrade options (now in Items.json) drop out.
-const { Upgrades: storedUpgrades } = GameSystemFiles.getLibraryMaps();
 const upgrades = new Map<string, INrUnitUpgrade>();
 for (const armyDoc of GameSystemFiles.getArmyMap().values()) {
-	collectUpgrades(armyDoc, storedUpgrades, upgrades);
+	collectUpgrades(armyDoc, upgrades);
 }
 await GameSystemFiles.writeLibrary(Libraries.Upgrades, {
 	catalogue: { ...GameSystemFiles.getLibraryCatalogue(Libraries.Upgrades), sharedSelectionEntries: [...upgrades.values()] },

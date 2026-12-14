@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 14,
+    "revision": 15,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -1664,7 +1664,7 @@
                 "name": "War Master (Melee Slayer Aura)",
                 "id": "5d9e-1a64-977d-1f73",
                 "hidden": false,
-                "targetId": "41bc-cea6-113c-09c2",
+                "targetId": "04c0-f903-b00a-8ddb",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -1679,7 +1679,7 @@
                 "name": "Blood-Keeper (Enhanced Royal Warrior Aura)",
                 "id": "9133-fa1b-71ca-2281",
                 "hidden": false,
-                "targetId": "9a2b-bc5c-e473-a358",
+                "targetId": "ead7-03e6-f619-bb22",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -1694,7 +1694,7 @@
                 "name": "Artificer (Unpredictable Shooter Aura)",
                 "id": "0421-d5ba-c54a-f77d",
                 "hidden": false,
-                "targetId": "4e95-c1a8-d2b2-94e6",
+                "targetId": "56c0-7a95-7c34-8364",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -1709,7 +1709,7 @@
                 "name": "Spirit Host (Caster(2))",
                 "id": "cde8-2431-31ac-e7bc",
                 "hidden": false,
-                "targetId": "770b-ab99-d007-3f13",
+                "targetId": "3714-fa0d-35f5-7c70",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -1733,7 +1733,7 @@
                 "name": "Master Spirit Host (Caster(3))",
                 "id": "7622-b175-fe70-9b60",
                 "hidden": false,
-                "targetId": "fc47-f692-cdd3-f5e7",
+                "targetId": "54fb-4aad-2d2b-591d",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -1757,7 +1757,7 @@
                 "name": "Bastion Guardian (Re-Deployment)",
                 "id": "b9c8-66d3-807e-ec53",
                 "hidden": false,
-                "targetId": "bd8d-5bae-969a-4aff",
+                "targetId": "6632-5d27-f180-fe78",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -2686,7 +2686,7 @@
                 "name": "Ceramicist (Shielded Aura)",
                 "id": "8f94-0e20-be55-14e1",
                 "hidden": false,
-                "targetId": "8a77-b0be-2e01-3c56",
+                "targetId": "821c-1c6d-ddaf-4ba2",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2701,7 +2701,7 @@
                 "name": "Army Standard Bearer (Fear(2))",
                 "id": "9151-e8f5-c6d8-9750",
                 "hidden": false,
-                "targetId": "4da5-e5c1-3094-8d8b",
+                "targetId": "ccd7-988c-c6d7-775a",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2716,7 +2716,7 @@
                 "name": "Blood-Keeper (Enhanced Royal Warrior Aura)",
                 "id": "3369-3837-8e02-9a12",
                 "hidden": false,
-                "targetId": "9a2b-bc5c-e473-a358",
+                "targetId": "ead7-03e6-f619-bb22",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2731,7 +2731,7 @@
                 "name": "Artificer (Unpredictable Shooter Aura)",
                 "id": "452b-e3de-25f5-41f4",
                 "hidden": false,
-                "targetId": "4e95-c1a8-d2b2-94e6",
+                "targetId": "56c0-7a95-7c34-8364",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -2746,7 +2746,7 @@
                 "name": "Spirit Host (Caster(2))",
                 "id": "c28a-7869-03c9-2af6",
                 "hidden": false,
-                "targetId": "770b-ab99-d007-3f13",
+                "targetId": "3714-fa0d-35f5-7c70",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -2770,7 +2770,7 @@
                 "name": "Bastion Guardian (Re-Deployment)",
                 "id": "9373-9c6a-8ad3-e1e8",
                 "hidden": false,
-                "targetId": "bd8d-5bae-969a-4aff",
+                "targetId": "6632-5d27-f180-fe78",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -2833,7 +2833,7 @@
                 "name": "Pet Myth-Lizard (Repel Ambushers)",
                 "id": "237a-56ea-5f84-1747",
                 "hidden": false,
-                "targetId": "9e0f-0f82-db55-1393",
+                "targetId": "2153-1490-c9b1-db6a",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -3284,7 +3284,7 @@
                 "name": "Reinforced Clay (Armor(5))",
                 "id": "1a36-41d1-bf0f-36a0",
                 "hidden": false,
-                "targetId": "f644-2b54-f8a2-6445",
+                "targetId": "9a60-d873-daa2-1e11",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3977,7 +3977,7 @@
                 "name": "Spirit Balance (Vengeance)",
                 "id": "5f2a-8b45-9e58-cbdd",
                 "hidden": false,
-                "targetId": "8305-0575-af51-bb18",
+                "targetId": "b401-80bd-f693-458c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4387,7 +4387,7 @@
                 "name": "Raven Assault (Scout)",
                 "id": "d3ba-12ca-a6cc-494c",
                 "hidden": false,
-                "targetId": "e440-ebc6-da11-4df9",
+                "targetId": "7386-be70-125e-a376",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -5087,7 +5087,7 @@
                 "name": "Spirit Balance (Vengeance)",
                 "id": "df7e-d60b-be03-9207",
                 "hidden": false,
-                "targetId": "8305-0575-af51-bb18",
+                "targetId": "b401-80bd-f693-458c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -5774,7 +5774,7 @@
                 "name": "Reinforced Clay (Armor(4))",
                 "id": "d6ef-f28b-1ee7-c848",
                 "hidden": false,
-                "targetId": "836c-bad4-e5e6-aeb8",
+                "targetId": "7283-f97a-61d6-1c53",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -6307,7 +6307,7 @@
                 "name": "Defensive Stakes (Brace in Melee)",
                 "id": "02a2-b46a-0ed6-29b0",
                 "hidden": false,
-                "targetId": "2e44-20a9-f44d-a7ba",
+                "targetId": "d319-5df0-c5ee-6efb",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -6340,7 +6340,7 @@
                 "name": "Fire Braziers (Bane when Shooting)",
                 "id": "82b2-5fa9-967f-8665",
                 "hidden": false,
-                "targetId": "a7a3-a8d6-1aca-3675",
+                "targetId": "0ac2-fc1c-111b-9c71",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -6373,7 +6373,7 @@
                 "name": "Reinforced Clay (Armor(5))",
                 "id": "8140-a5af-64f6-697c",
                 "hidden": false,
-                "targetId": "f644-2b54-f8a2-6445",
+                "targetId": "9a60-d873-daa2-1e11",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -6915,7 +6915,7 @@
                 "name": "Reinforced Clay (Armor(5))",
                 "id": "8aa6-3a80-87e6-80d7",
                 "hidden": false,
-                "targetId": "f644-2b54-f8a2-6445",
+                "targetId": "9a60-d873-daa2-1e11",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -7457,7 +7457,7 @@
                 "name": "Reinforced Clay (Armor(5))",
                 "id": "0344-82f1-c64c-1bad",
                 "hidden": false,
-                "targetId": "f644-2b54-f8a2-6445",
+                "targetId": "9a60-d873-daa2-1e11",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -8146,7 +8146,7 @@
                 "name": "Spirit Balance (Vengeance)",
                 "id": "3340-ff71-496b-2e24",
                 "hidden": false,
-                "targetId": "8305-0575-af51-bb18",
+                "targetId": "b401-80bd-f693-458c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -8978,7 +8978,7 @@
                 "name": "Spirit Balance (Vengeance)",
                 "id": "9372-c556-7fff-e546",
                 "hidden": false,
-                "targetId": "8305-0575-af51-bb18",
+                "targetId": "b401-80bd-f693-458c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -9452,7 +9452,7 @@
                 "name": "Pavise Shield (Armor(4), Slow)",
                 "id": "6f34-7db9-0af1-d327",
                 "hidden": false,
-                "targetId": "fa09-5b77-aec2-b80b",
+                "targetId": "6ad8-5e7a-1f33-e216",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -9485,7 +9485,7 @@
                 "name": "Reinforced Clay (Armor(5))",
                 "id": "3a9a-a4e4-9542-fc35",
                 "hidden": false,
-                "targetId": "f644-2b54-f8a2-6445",
+                "targetId": "9a60-d873-daa2-1e11",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -9977,7 +9977,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "f575-d91e-e6ee-8566",
+                    "targetId": "a39e-16f4-43e2-9cb1",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -10374,7 +10374,7 @@
                 "name": "Reinforced Clay (Armor(5))",
                 "id": "1f40-aa39-d20c-5e99",
                 "hidden": false,
-                "targetId": "f644-2b54-f8a2-6445",
+                "targetId": "9a60-d873-daa2-1e11",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10429,7 +10429,7 @@
             "hidden": false,
             "import": true,
             "sortIndex": 1,
-            "targetId": "f575-d91e-e6ee-8566",
+            "targetId": "a39e-16f4-43e2-9cb1",
             "type": "selectionEntry"
           }
         ]
@@ -11046,7 +11046,7 @@
                 "name": "Spirit Balance (Vengeance)",
                 "id": "23f6-8e2e-9e3e-832f",
                 "hidden": false,
-                "targetId": "8305-0575-af51-bb18",
+                "targetId": "b401-80bd-f693-458c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -11706,7 +11706,7 @@
                 "name": "Spirit Balance (Vengeance)",
                 "id": "fe16-a5f3-58fd-ac6d",
                 "hidden": false,
-                "targetId": "8305-0575-af51-bb18",
+                "targetId": "b401-80bd-f693-458c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -12306,7 +12306,7 @@
                 "name": "Spirit Blizzard (Precision Debuff)",
                 "id": "c078-07b4-2037-e6c7",
                 "hidden": false,
-                "targetId": "8ff6-2f5d-4177-d908",
+                "targetId": "30d9-3aa6-d2b5-df7c",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -12813,7 +12813,7 @@
                 "name": "Spirit Guidance (Indirect Mark)",
                 "id": "916f-905b-3f84-4441",
                 "hidden": false,
-                "targetId": "2763-cc3f-19d6-7b94",
+                "targetId": "6796-44b9-3922-7bfb",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -13256,7 +13256,7 @@
                 "name": "Forward Deployment (Scout)",
                 "id": "5462-bed4-4ef9-1d0e",
                 "hidden": false,
-                "targetId": "6fea-36ee-a7c2-b5bb",
+                "targetId": "88fa-569b-b982-50c1",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -13286,7 +13286,7 @@
                 "name": "Spirit Guidance (Indirect Mark)",
                 "id": "8fde-1e99-d872-4cea",
                 "hidden": false,
-                "targetId": "2763-cc3f-19d6-7b94",
+                "targetId": "6796-44b9-3922-7bfb",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -13594,7 +13594,7 @@
                 "name": "Reinforced Clay (Armor(2))",
                 "id": "4bf4-879d-9652-9065",
                 "hidden": false,
-                "targetId": "364e-4523-3137-440d",
+                "targetId": "9466-6974-a9f2-8a7d",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [

@@ -64,4 +64,11 @@ async function fetchArmy(armyUuid: string): Promise<void> {
 	console.log(`Saved: ${path.relative(process.cwd(), outputPath)}`);
 }
 
-await Promise.all(Armies.map((army) => fetchArmy(army.uuid)));
+// Fetches every army, or only the armies named as arguments: npm run fetch-opr-data -- "Orcs" "Ogres"
+const requested = process.argv.slice(2);
+const unknown = requested.filter((name) => !Armies.some((army) => army.name === name));
+if (unknown.length > 0) {
+	throw new Error(`Unknown army: ${unknown.join(", ")}. Known armies: ${Armies.map((army) => army.name).join(", ")}.`);
+}
+const armies = requested.length > 0 ? Armies.filter((army) => requested.includes(army.name)) : Armies;
+await Promise.all(armies.map((army) => fetchArmy(army.uuid)));

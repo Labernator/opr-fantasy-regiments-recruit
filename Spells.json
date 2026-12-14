@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "sharedInfoGroups": [
       {
@@ -24,7 +24,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one friendly unit within 12\", which gets Enhanced Harassing once (next time the effect would apply).",
@@ -39,8 +43,16 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
-              {"name": "Description", "$text": "Pick one enemy unit within 6\", which takes 1 hit with AP(2) and Deadly(3).", "typeId": "f357-4082-566a-1f31"}
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 6\", which takes 1 hit with AP(2) and Deadly(3).",
+                "typeId": "f357-4082-566a-1f31"
+              }
             ]
           },
           {
@@ -50,7 +62,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to two enemy units within 18\" in line of sight in any direction, which friendly units gets Rapid Charge against once (next time the effect would apply).",
@@ -65,7 +81,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 2 hits with Blast(3).",
@@ -80,7 +100,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to three friendly units within 18\", which get Regeneration once (next time the effect would apply).",
@@ -95,7 +119,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 24\" in line of sight in any direction, which takes 6 hits with Lacerate.",
@@ -117,7 +145,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which gets -1 to Morale Test rolls once (next time the effect would apply).",
@@ -132,7 +164,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy model within 24\" in line of sight in any direction, which takes 2 hits with Disintegrate. This effect is resolved as if the target was a unit of [1].",
@@ -147,7 +183,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to two friendly units within 12\", which get Enhanced Bestial once (next time the effect would apply).",
@@ -162,7 +202,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 4 hits with Surge. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.",
@@ -177,7 +221,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to three friendly units within 18\", which get Regeneration once (next time the effect would apply).",
@@ -192,8 +240,16 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
-              {"name": "Description", "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 9 hits.", "typeId": "f357-4082-566a-1f31"}
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 9 hits.",
+                "typeId": "f357-4082-566a-1f31"
+              }
             ]
           }
         ]
@@ -210,7 +266,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one friendly unit within 12\", which gets Fortified once (next time the effect would apply).",
@@ -225,8 +285,16 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
-              {"name": "Description", "$text": "Pick one enemy unit within 6\", which takes 3 hits with Bane.", "typeId": "f357-4082-566a-1f31"}
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 6\", which takes 3 hits with Bane.",
+                "typeId": "f357-4082-566a-1f31"
+              }
             ]
           },
           {
@@ -236,7 +304,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to two enemy units within 18\" in line of sight in any direction, which friendly units gets Surge on their weapons against once (next time the effect would apply).",
@@ -251,7 +323,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 4 hits with AP(2).",
@@ -266,7 +342,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to three friendly units within 18\", which get Enhanced Vale Oath once (next time the effect would apply).",
@@ -281,7 +361,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy model within 24\" in line of sight in any direction, which takes 3 hits with AP(3) and Obliterate. This effect is resolved as if the target was a unit of [1].",
@@ -303,7 +387,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one friendly unit within 12\", which gets Rapid Rush once (next time the effect would apply).",
@@ -318,7 +406,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy model within 18\" in line of sight in any direction, which takes 2 hits with Demolish. This effect is resolved as if the target was a unit of [1].",
@@ -333,7 +425,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to two enemy units within 18\" in line of sight in any direction, which friendly units Indirect on their weapons against once (next time the effect would apply).",
@@ -348,7 +444,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 4 hits with Surge. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.",
@@ -363,7 +463,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to three friendly units within 18\", which get Enhanced Royal Warrior once (next time the effect would apply).",
@@ -378,8 +482,16 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
-              {"name": "Description", "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 9 hits.", "typeId": "f357-4082-566a-1f31"}
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 9 hits.",
+                "typeId": "f357-4082-566a-1f31"
+              }
             ]
           }
         ]
@@ -396,7 +508,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which moves -2\" when using Advance actions and -4\" when using Rush/Charge actions once (next time the effect would apply).",
@@ -411,7 +527,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy model within 18\" in line of sight in any direction, which takes 2 hits with AP(1). This effect is resolved as if the target was a unit of [1].",
@@ -426,7 +546,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to two friendly units within 12\", which get Enhanced Sturdy once (next time the effect would apply).",
@@ -441,7 +565,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 2 hits with Blast(3).",
@@ -456,7 +584,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to three friendly units within 18\", which get Rapid Charge once (next time the effect would apply).",
@@ -471,7 +603,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 6 hits with Scourge.",
@@ -493,7 +629,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one friendly unit within 12\", which gets Enhanced Highborn once (next time the effect would apply).",
@@ -508,7 +648,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 1 hit with Blast(3).",
@@ -523,7 +667,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to two enemy units within 18\" in line of sight in any direction, which friendly units get +1 to hit rolls when shooting against once (next time the effect would apply).",
@@ -538,8 +686,16 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
-              {"name": "Description", "$text": "Pick up to two enemy units within 9\", which take 4 hits each.", "typeId": "f357-4082-566a-1f31"}
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick up to two enemy units within 9\", which take 4 hits each.",
+                "typeId": "f357-4082-566a-1f31"
+              }
             ]
           },
           {
@@ -549,7 +705,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to three friendly units within 18\", which get Bane on its weapons in melee once (next time the effect would apply).",
@@ -564,7 +724,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 24\" in line of sight in any direction, which takes 6 hits with Fracture. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.",
@@ -586,7 +750,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which counts as being in Difficult Terrain once (next time the effect would apply).",
@@ -601,7 +769,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 1 hit with Blast(3).",
@@ -616,7 +788,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to two friendly units within 12\", which get Enhanced Royal Legion once (next time the effect would apply).",
@@ -631,7 +807,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 4 hits with AP(1) and Pierce.",
@@ -646,7 +826,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to three friendly units within 18\", which get Shred on its weapons when shooting once (next time the effect would apply).",
@@ -661,7 +845,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy model within 24\" in line of sight in any direction, which takes 3 hits with AP(4). This effect is resolved as if the target was a unit of [1].",
@@ -683,7 +871,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one friendly unit within 12\", which gets Steadfast once (next time the effect would apply).",
@@ -698,7 +890,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 2 hits with Puncture.",
@@ -713,7 +909,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to two enemy units within 18\" in line of sight in any direction, which friendly units gets Shred on their weapons when attacking against once (next time the effect would apply).",
@@ -728,7 +928,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy model within 18\" in line of sight in any direction, which takes 4 hits with AP(1). This effect is resolved as if the target was a unit of [1].",
@@ -743,7 +947,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to three friendly units within 18\", which get Enhanced Primal once (next time the effect would apply).",
@@ -758,8 +966,16 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
-              {"name": "Description", "$text": "Pick one enemy unit within 12\", which takes 9 hits with Bane.", "typeId": "f357-4082-566a-1f31"}
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 12\", which takes 9 hits with Bane.",
+                "typeId": "f357-4082-566a-1f31"
+              }
             ]
           }
         ]
@@ -776,7 +992,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which must take a Morale Test. If failed you may move it by up to 6\" in a straight line in any direction. Each unit may only be moved once per round in this way.",
@@ -791,8 +1011,16 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
-              {"name": "Description", "$text": "Pick one enemy unit within 6\", which takes 3 hits with Fragment.", "typeId": "f357-4082-566a-1f31"}
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 6\", which takes 3 hits with Fragment.",
+                "typeId": "f357-4082-566a-1f31"
+              }
             ]
           },
           {
@@ -802,7 +1030,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to two friendly units within 12\", which get Teleport once (next time the effect would apply).",
@@ -817,8 +1049,16 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
-              {"name": "Description", "$text": "Pick one enemy unit within 6\", which takes 2 hits with AP(2) and Deadly(3).", "typeId": "f357-4082-566a-1f31"}
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 6\", which takes 2 hits with AP(2) and Deadly(3).",
+                "typeId": "f357-4082-566a-1f31"
+              }
             ]
           },
           {
@@ -828,7 +1068,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to three friendly units within 18\", which get Enhanced Cursed Undead once (next time the effect would apply).",
@@ -843,7 +1087,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 6 hits with AP(2).",
@@ -865,7 +1113,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one friendly unit within 12\", which gets +1 to Defense rolls once (next time the effect would apply).",
@@ -880,8 +1132,16 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "1", "typeId": "3956-f433-3f2e-4074"},
-              {"name": "Description", "$text": "Pick one enemy unit within 6\", which takes 1 hit with Deadly(3) and Hazardous.", "typeId": "f357-4082-566a-1f31"}
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 6\", which takes 1 hit with Deadly(3) and Hazardous.",
+                "typeId": "f357-4082-566a-1f31"
+              }
             ]
           },
           {
@@ -891,7 +1151,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to two enemy units within 18\" in line of sight in any direction, which friendly units gets Piercing Fighter against once (next time the effect would apply).",
@@ -906,8 +1170,16 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "2", "typeId": "3956-f433-3f2e-4074"},
-              {"name": "Description", "$text": "Pick one enemy unit within 6\", which takes 6 hits with Bane.", "typeId": "f357-4082-566a-1f31"}
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 6\", which takes 6 hits with Bane.",
+                "typeId": "f357-4082-566a-1f31"
+              }
             ]
           },
           {
@@ -917,7 +1189,11 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick up to three friendly units within 18\", which get Enhanced Mischievous once (next time the effect would apply).",
@@ -932,7 +1208,374 @@
             "typeId": "1499-0c6d-eb35-8779",
             "typeName": "Spells",
             "characteristics": [
-              {"name": "Spell Tokens", "$text": "3", "typeId": "3956-f433-3f2e-4074"},
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 6 hits with AP(2).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "873e-fed6-66fa-575e",
+        "name": "Havoc Warriors Spells",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Cursed Stride",
+            "id": "7c14-a32b-46a6-5e0f",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which counts as being in Dangerous Terrain once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Impaling Spike",
+            "id": "daba-eab0-86cb-5d74",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy model within 18\" in line of sight in any direction, which takes 2 hits with AP(1). This effect is resolved as if the target was a unit of [1].",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Dark Shielding",
+            "id": "d7ba-a170-b3c5-188c",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick up to two friendly units within 12\", which get Fortified once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Thorn Field",
+            "id": "c3ea-8672-0d5f-2a00",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 4 hits with Scourge.",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Havoc Boost",
+            "id": "6edb-1ab1-e19b-81f4",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick up to three friendly units within 18\", which get Enhanced Havocbound once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Barbed Chains",
+            "id": "e525-73a6-7795-ca8b",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 24\" in line of sight in any direction, which takes 6 hits.",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "098e-de9b-ebb5-24d7",
+        "name": "Ogres Spells",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Crack Spirits",
+            "id": "58a4-04f8-0d75-8702",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which gets Unwieldy on its weapons in melee once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Gobble Up",
+            "id": "77f0-9df3-0f9f-54ae",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy model within 18\" in line of sight in any direction, which takes 2 hits with AP(1). This effect is resolved as if the target was a unit of [1].",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Battle Guts",
+            "id": "fa74-8061-7ebf-8fcf",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick up to two friendly units within 12\", which get Spell Resistance once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Great Trampling",
+            "id": "9e30-b472-51b8-c5d5",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 4 hits with Fragment.",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Gorging Feast",
+            "id": "ee54-ec15-b811-b540",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick up to three friendly units within 18\", which get Enhanced Destroyer once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Ice Maw",
+            "id": "b165-280a-ef8a-7325",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 6 hits with AP(2).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "920c-63f8-1a39-0f4b",
+        "name": "Orcs Spells",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Evil Gaze",
+            "id": "c9fe-39f7-8b89-8ceb",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one friendly unit within 12\", which gets Counter in Melee once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Bone Strike",
+            "id": "22bb-f9bc-ae44-3ca7",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "1",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 6\", which takes 3 hits with Bane.",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Magic Fists",
+            "id": "04dc-b7ce-7166-cd80",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick up to two enemy units within 18\" in line of sight in any direction, which friendly units gets Rending on their weapons in melee against once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Godly Smash",
+            "id": "20fd-12ef-678b-1205",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "2",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick one enemy unit within 12\" in line of sight in any direction, which takes 4 hits with AP(1) and Pierce.",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Way-Clan Chant",
+            "id": "ea8e-d179-8080-08ba",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
+              {
+                "name": "Description",
+                "$text": "Pick up to three friendly units within 18\", which get Enhanced Ferocious once (next time the effect would apply).",
+                "typeId": "f357-4082-566a-1f31"
+              }
+            ]
+          },
+          {
+            "name": "Iron Burst",
+            "id": "ccc4-9f1e-3fb6-b1e6",
+            "hidden": false,
+            "typeId": "1499-0c6d-eb35-8779",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Spell Tokens",
+                "$text": "3",
+                "typeId": "3956-f433-3f2e-4074"
+              },
               {
                 "name": "Description",
                 "$text": "Pick one enemy unit within 18\" in line of sight in any direction, which takes 6 hits with AP(2).",

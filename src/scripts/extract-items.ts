@@ -44,7 +44,8 @@ function collectItems(armyDoc: IOprArmyDoc, existingItemsMap: Map<string, INrUni
 							const rule = createProfileLinkEntry(baseRuleName, makeId(`item:${normalize(asText(item.name))}:rule:${normalize(baseRuleName)}`), foundSpecialRule.id);
 							upgrade.infoLinks.push(rule);
 						}
-					} else {
+					} else if (SpecialRules.get(name)?.characteristics[0]?.$text.includes(baseRuleName)) {
+						// an aura that names its base rule ("gets Furious") needs it; one that describes its effect ("Bravery Aura") does not
 						console.warn(`Warning: base Rule "${baseRuleName}" not found in Special_Rules.json.`);
 					}
 				}

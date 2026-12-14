@@ -71,6 +71,22 @@ const addRatedRules = (armyDocs: IOprArmyDoc[], existingSpecialRulesMap: Map<str
 					"typeId": '1eb5-296a-bd06-a87a',
 				}]
 			});
+			if (baseRule.name === "Tough") {
+				// what mounts and upgrades give: "Tough (+3)" adds to the model's Tough value
+				const bonusName = `Tough (+${rating})`;
+				existingSpecialRulesMap.set(bonusName, {
+					"name": bonusName,
+					"id": existingSpecialRulesMap.get(bonusName)?.id ?? makeId(`specialRule:${normalize(bonusName)}`),
+					"hidden": false,
+					"typeId": '3557-8ab4-304c-4f6a',
+					"typeName": ProfileTypes.SpecialRule,
+					"characteristics": [{
+						"name": "Description",
+						"$text": "Increases the Tough value by the number in the brackets",
+						"typeId": '1eb5-296a-bd06-a87a',
+					}]
+				});
+			}
 		}
 	}
 };
@@ -108,6 +124,55 @@ const addConditionalBaseRules = (existingSpecialRulesMap: Map<string, INrSpecial
 	}
 };
 
+/** Collects the ratings a weapon rule is used with ("Parry(6)"): the special rules of every weapon of the army files. */
+const collectWeaponRatings = (node: unknown, ruleName: string, ratings = new Set<number>()): Set<number> => {
+	if (Array.isArray(node)) {
+		node.forEach((child) => collectWeaponRatings(child, ruleName, ratings));
+	} else if (isRecord(node)) {
+		if (node.type === "ArmyBookWeapon" && Array.isArray(node.specialRules)) {
+			for (const rule of node.specialRules.filter(isRecord)) {
+				if (rule.name === ruleName && typeof rule.rating === "number") {
+					ratings.add(rule.rating);
+				}
+			}
+		}
+		Object.values(node).forEach((child) => collectWeaponRatings(child, ruleName, ratings));
+	}
+	return ratings;
+};
+
+/**
+ * Adds a weapon rule with its rating ("Parry(6)") for every rating any weapon uses, for every rule with an X in its
+ * description. Named like the rules in weapon labels, without a space. Existing entries keep their id.
+ * Some rules that weapons use are unit rules in OPR (Parry): their description is taken from the special rules.
+ */
+const addRatedWeaponRules = (armyDocs: IOprArmyDoc[], existingWeaponRulesMap: Map<string, INrWeaponSpecialRuleProfile>, specialRulesMap: Map<string, INrSpecialRuleProfile>): void => {
+	const baseRules = [
+		...existingWeaponRulesMap.values(),
+		...[...specialRulesMap.values()].filter((rule) => !existingWeaponRulesMap.has(rule.name))
+	];
+	const ratedBaseRules = baseRules.filter((rule) => /\bX\b/.test(rule.characteristics[0]?.$text ?? ""));
+	for (const baseRule of ratedBaseRules) {
+		const ratings = new Set<number>();
+		armyDocs.forEach((armyDoc) => collectWeaponRatings(armyDoc, baseRule.name, ratings));
+		for (const rating of [...ratings].toSorted((a, b) => a - b)) {
+			const name = `${baseRule.name}(${rating})`;
+			existingWeaponRulesMap.set(name, {
+				"name": name,
+				"id": existingWeaponRulesMap.get(name)?.id ?? makeId(`weaponSpecialRule:${normalize(name)}`),
+				"hidden": false,
+				"typeId": '16b9-5fbc-9708-1125',
+				"typeName": ProfileTypes.WeaponSpecialRule,
+				"characteristics": [{
+					"name": "Description",
+					"$text": describeWithRating(baseRule.characteristics[0].$text, rating),
+					"typeId": '6fe7-c31b-ee10-2876',
+				}]
+			});
+		}
+	}
+};
+
 const collectWeaponRules = (armyDoc: IOprArmyDoc, existingSpecialRulesMap: Map<string, INrWeaponSpecialRuleProfile>): void => {
 	const armyWeaponRules = (armyDoc.specialRules || []).filter((rule) => rule.targetType === 2); // Filter for weapon special rules only
 	for (const apiRule of armyWeaponRules) {
@@ -135,6 +200,7 @@ for (const armyDoc of armyDocs) {
 	collectWeaponRules(armyDoc, WeaponSpecialRules);
 }
 addRatedRules(armyDocs, SpecialRules);
+addRatedWeaponRules(armyDocs, WeaponSpecialRules, SpecialRules);
 addConditionalBaseRules(SpecialRules);
 await GameSystemFiles.writeLibrary(Libraries.SpecialRules, {
 	catalogue: { ...GameSystemFiles.getLibraryCatalogue(Libraries.SpecialRules), sharedProfiles: [...SpecialRules.values()] },

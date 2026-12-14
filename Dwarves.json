@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 15,
+    "revision": 16,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -1389,7 +1389,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 2,
-                    "targetId": "a540-ac61-2cd1-1080",
+                    "targetId": "c63a-0636-35dd-80dd",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -1561,7 +1561,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 4,
-                    "targetId": "a540-ac61-2cd1-1080",
+                    "targetId": "c63a-0636-35dd-80dd",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -1614,7 +1614,7 @@
                 "name": "Iron Forger (Enhanced Sturdy Aura)",
                 "id": "7352-3298-a8b8-5d17",
                 "hidden": false,
-                "targetId": "39f2-695e-498d-d0f9",
+                "targetId": "1cf1-b550-beb4-e764",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -1629,7 +1629,7 @@
                 "name": "Pathfinder (Swift Aura)",
                 "id": "3561-b5c9-2352-05fa",
                 "hidden": false,
-                "targetId": "66ad-580f-02a8-52d1",
+                "targetId": "741e-c501-30ca-bc8c",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -1644,7 +1644,7 @@
                 "name": "Rune Lord (Caster(2))",
                 "id": "9e6d-e8fb-0f6d-0253",
                 "hidden": false,
-                "targetId": "e7bb-c166-0f1f-fdd9",
+                "targetId": "2894-68c4-07c2-5297",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -1668,7 +1668,7 @@
                 "name": "Prospector (Spell Resistance Aura)",
                 "id": "11c5-6748-60a4-cfbf",
                 "hidden": false,
-                "targetId": "8d45-1814-0102-2372",
+                "targetId": "5709-78ba-ec6f-9e78",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -1683,7 +1683,7 @@
                 "name": "Artificer (Relentless Aura)",
                 "id": "daae-49d3-66f6-f81d",
                 "hidden": false,
-                "targetId": "34cc-a5a0-e162-dcbe",
+                "targetId": "e8e2-882a-c113-72a6",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -2709,7 +2709,7 @@
                 "name": "Iron Forger (Enhanced Sturdy Aura)",
                 "id": "43d4-f5c9-cd90-9087",
                 "hidden": false,
-                "targetId": "39f2-695e-498d-d0f9",
+                "targetId": "1cf1-b550-beb4-e764",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2724,7 +2724,7 @@
                 "name": "Army Standard Bearer (Fear(2))",
                 "id": "fcb6-7698-fffd-107c",
                 "hidden": false,
-                "targetId": "4da5-e5c1-3094-8d8b",
+                "targetId": "ccd7-988c-c6d7-775a",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2739,7 +2739,7 @@
                 "name": "Pathfinder (Swift Aura)",
                 "id": "813e-0284-ffc2-250e",
                 "hidden": false,
-                "targetId": "66ad-580f-02a8-52d1",
+                "targetId": "741e-c501-30ca-bc8c",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2754,7 +2754,7 @@
                 "name": "Rune Lord (Caster(2))",
                 "id": "378c-bc2b-d243-f19e",
                 "hidden": false,
-                "targetId": "e7bb-c166-0f1f-fdd9",
+                "targetId": "2894-68c4-07c2-5297",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -2778,7 +2778,7 @@
                 "name": "Artificer (Relentless Aura)",
                 "id": "d5e2-7217-4470-f812",
                 "hidden": false,
-                "targetId": "34cc-a5a0-e162-dcbe",
+                "targetId": "e8e2-882a-c113-72a6",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -2793,7 +2793,7 @@
                 "name": "Warden (Rending in Melee Aura)",
                 "id": "3d0b-c99d-3b99-1657",
                 "hidden": false,
-                "targetId": "ce3c-cd3d-8015-86af",
+                "targetId": "9783-b84a-b7f3-8af0",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -2826,7 +2826,7 @@
                 "name": "Rune of Power (Precision Frenzy)",
                 "id": "53bd-0c2b-5613-690b",
                 "hidden": false,
-                "targetId": "75e8-9c3a-cc96-71cb",
+                "targetId": "8f59-6188-9db0-7260",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2856,7 +2856,7 @@
                 "name": "Ranger (Scout)",
                 "id": "1d03-d029-0a5d-60a8",
                 "hidden": false,
-                "targetId": "c72a-63ea-022b-7fa3",
+                "targetId": "4767-234f-77af-56fe",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2871,7 +2871,7 @@
                 "name": "Mining Gear (Infiltrate)",
                 "id": "07f8-48dc-1e1d-b513",
                 "hidden": false,
-                "targetId": "174a-69d3-446e-4ba8",
+                "targetId": "4543-c964-90fe-2338",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -3403,7 +3403,7 @@
                 "name": "Iron Forger (Enhanced Sturdy Aura)",
                 "id": "9ce2-e0e0-48f0-078b",
                 "hidden": false,
-                "targetId": "39f2-695e-498d-d0f9",
+                "targetId": "1cf1-b550-beb4-e764",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3418,7 +3418,7 @@
                 "name": "Pathfinder (Swift Aura)",
                 "id": "ded1-108d-f089-2929",
                 "hidden": false,
-                "targetId": "66ad-580f-02a8-52d1",
+                "targetId": "741e-c501-30ca-bc8c",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -3433,7 +3433,7 @@
                 "name": "Rune Lord (Caster(2))",
                 "id": "20d7-ed50-f1ce-ef60",
                 "hidden": false,
-                "targetId": "e7bb-c166-0f1f-fdd9",
+                "targetId": "2894-68c4-07c2-5297",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -3457,7 +3457,7 @@
                 "name": "Prospector (Spell Resistance Aura)",
                 "id": "59ea-75a4-fefc-9856",
                 "hidden": false,
-                "targetId": "8d45-1814-0102-2372",
+                "targetId": "5709-78ba-ec6f-9e78",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -3472,7 +3472,7 @@
                 "name": "Warden (Rending in Melee Aura)",
                 "id": "b10f-055f-9b4d-8b5a",
                 "hidden": false,
-                "targetId": "ce3c-cd3d-8015-86af",
+                "targetId": "9783-b84a-b7f3-8af0",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -3505,7 +3505,7 @@
                 "name": "Rune of Power (Precision Frenzy)",
                 "id": "5beb-8531-d106-fe66",
                 "hidden": false,
-                "targetId": "75e8-9c3a-cc96-71cb",
+                "targetId": "8f59-6188-9db0-7260",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4046,7 +4046,7 @@
                 "name": "Rune of Power (Precision Frenzy)",
                 "id": "64ce-17dc-a636-ec53",
                 "hidden": false,
-                "targetId": "75e8-9c3a-cc96-71cb",
+                "targetId": "8f59-6188-9db0-7260",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4646,7 +4646,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "5154-56d6-ff4b-391c",
+                    "targetId": "eab6-88a2-d8d7-682a",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -4835,7 +4835,7 @@
                 "name": "Rune of Power (Precision Frenzy)",
                 "id": "6fdf-d841-6623-9c88",
                 "hidden": false,
-                "targetId": "75e8-9c3a-cc96-71cb",
+                "targetId": "8f59-6188-9db0-7260",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -7315,7 +7315,7 @@
                 "name": "Rune of Power (Precision Frenzy)",
                 "id": "bfed-0891-e7e7-4335",
                 "hidden": false,
-                "targetId": "75e8-9c3a-cc96-71cb",
+                "targetId": "8f59-6188-9db0-7260",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -8198,7 +8198,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "a540-ac61-2cd1-1080",
+                    "targetId": "c63a-0636-35dd-80dd",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -8614,7 +8614,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 3,
-                    "targetId": "a540-ac61-2cd1-1080",
+                    "targetId": "c63a-0636-35dd-80dd",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -10032,7 +10032,7 @@
                 "name": "Rune of Power (Precision Frenzy)",
                 "id": "b65d-8606-cf25-c44c",
                 "hidden": false,
-                "targetId": "75e8-9c3a-cc96-71cb",
+                "targetId": "8f59-6188-9db0-7260",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -11326,7 +11326,7 @@
                 "name": "Rune of Power (Precision Frenzy)",
                 "id": "1d77-bdd7-507f-9757",
                 "hidden": false,
-                "targetId": "75e8-9c3a-cc96-71cb",
+                "targetId": "8f59-6188-9db0-7260",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -12318,7 +12318,7 @@
                 "name": "Rune of Slowing (Speed Debuff)",
                 "id": "1afb-6f2b-831d-0938",
                 "hidden": false,
-                "targetId": "8985-f6cd-7f31-4810",
+                "targetId": "dcb7-084e-a009-88f3",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -12601,7 +12601,7 @@
                 "name": "Rune of Slowing (Speed Debuff)",
                 "id": "3eab-7652-da59-1b8c",
                 "hidden": false,
-                "targetId": "8985-f6cd-7f31-4810",
+                "targetId": "dcb7-084e-a009-88f3",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -12616,7 +12616,7 @@
                 "name": "First to Battle (Vanguard)",
                 "id": "3214-7274-4634-f472",
                 "hidden": false,
-                "targetId": "271a-e7fb-98fc-c9ed",
+                "targetId": "1465-0c28-7fe8-45c7",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -13595,6 +13595,13 @@
                 "hidden": false,
                 "targetId": "gD2_znglqhNw",
                 "type": "profile"
+              },
+              {
+                "name": "Tough (+24)",
+                "id": "7992-6329-2732-c012",
+                "hidden": false,
+                "targetId": "168c-b259-7bc4-4970",
+                "type": "profile"
               }
             ]
           }
@@ -13792,7 +13799,7 @@
                 "name": "Attack Cargo-Bay (Spawn(Attack Helicopter [1]))",
                 "id": "2ef6-6226-d819-87f2",
                 "hidden": false,
-                "targetId": "8aa2-3781-39af-4f8b",
+                "targetId": "b8cb-fe3a-9b18-eef1",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -13807,7 +13814,7 @@
                 "name": "Bomber Cargo-Bay (Spawn(Bomber Helicopter [1]))",
                 "id": "004e-49a7-98d7-a479",
                 "hidden": false,
-                "targetId": "3dda-e943-9537-2d1d",
+                "targetId": "d4af-fa70-f412-bf28",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -13863,6 +13870,13 @@
                 "id": "bc63-20bf-e7b4-2cef",
                 "hidden": false,
                 "targetId": "Ldhtmr4H8b6G",
+                "type": "profile"
+              },
+              {
+                "name": "Tough (+24)",
+                "id": "3cd5-7a60-0fd5-f129",
+                "hidden": false,
+                "targetId": "168c-b259-7bc4-4970",
                 "type": "profile"
               },
               {

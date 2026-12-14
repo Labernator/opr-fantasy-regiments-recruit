@@ -4,6 +4,7 @@ import type { IOprItemGain, IOprRuleGain, IOprWeaponGain } from "../opr/types";
 import { GameSystemFiles } from "../project/files";
 import { makeId } from "../nr/ids";
 import { isItemSection } from "./unit-items";
+import { isWeapon } from "../opr/guards";
 import { normalizeName } from "../opr/labels";
 
 interface IReplaceEntry {
@@ -158,13 +159,23 @@ export const formatWeaponOptions = (unit: INrEnhancedUnit): IReplaceGroup[] => {
     // sections that only replace items become "Items" groups (unit-items.ts)
     const itemNames = unit.items.map((item) => formatItem(item).profileName.trim());
     const sections = (unit.replaceOptions ?? []).filter((section) => !isItemSection(section, itemNames));
+    // weapons that come with a mount the unit can take ("Ice Mammoth": Heavy Tusks)
+    const mountWeaponNames = new Set(unit.upgrades
+        .flatMap((section) => section.options.flatMap((option) => option.gains))
+        .filter((gain): gain is IOprItemGain => gain.type === "ArmyBookItem")
+        .flatMap((item) => item.content.filter(isWeapon).map((weapon) => normalize(weapon.name))));
     // collect gained weapons
     for (const section of sections) {
+        const missing = section.targets.filter((target) => !gainedWeapons.some((gain) => normalize(gain.profileName) === normalize(target)));
+        if (missing.length > 0 && missing.every((target) => mountWeaponNames.has(normalize(target)))) {
+            console.warn(`${unit.army} / ${unit.name}: "${section.label}" replaces a weapon of a mount. Not supported yet, skipped.`);
+            continue;
+        }
         const targets: IReplaceEntry[] = [];
         for (const target of section.targets) {
             const foundTarget = gainedWeapons.find((gain) => normalize(gain.profileName) === normalize(target));
             if (!foundTarget) {
-                throw new Error(`No target found with name ${target}`);
+                throw new Error(`${unit.army} / ${unit.name}: no weapon or item "${target}" found for "${section.label}".`);
             }
             targets.push(foundTarget);
         }

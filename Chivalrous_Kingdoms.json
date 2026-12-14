@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 11,
+    "revision": 12,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -1429,7 +1429,7 @@
                 "name": "Captain (Melee Shrouding Aura)",
                 "id": "1a1a-4d11-c4c3-2847",
                 "hidden": false,
-                "targetId": "476e-b34d-a96c-2ceb",
+                "targetId": "fb74-b920-39d1-d4c7",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -1444,7 +1444,7 @@
                 "name": "Crusader (Enhanced Vale Oath Aura)",
                 "id": "ea5f-3605-1e43-cf67",
                 "hidden": false,
-                "targetId": "c141-17fe-74b1-d0df",
+                "targetId": "668e-3b58-e088-925a",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -1459,7 +1459,7 @@
                 "name": "Vanguard Master (Rapid Rush Aura)",
                 "id": "c49a-d543-82dc-5b1d",
                 "hidden": false,
-                "targetId": "c2d2-0234-daf6-4d16",
+                "targetId": "c09e-d7d5-438c-fcfd",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -1474,7 +1474,7 @@
                 "name": "Army Standard Bearer (Fear(2))",
                 "id": "9b90-6bcb-5ced-5f62",
                 "hidden": false,
-                "targetId": "4da5-e5c1-3094-8d8b",
+                "targetId": "ccd7-988c-c6d7-775a",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -1489,7 +1489,7 @@
                 "name": "Paladin (Furious Aura)",
                 "id": "4b38-05e6-9e7c-adea",
                 "hidden": false,
-                "targetId": "7f3e-68be-a724-5497",
+                "targetId": "45a3-3940-258c-2600",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -1522,7 +1522,7 @@
                 "name": "Foot Knight (Melee Slayer)",
                 "id": "1d2c-8ead-3051-8aa0",
                 "hidden": false,
-                "targetId": "56d6-d7a9-cf77-b78c",
+                "targetId": "328a-93ea-913a-469b",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2419,7 +2419,7 @@
                 "name": "Captain (Melee Shrouding Aura)",
                 "id": "1a9b-4de4-436c-a83d",
                 "hidden": false,
-                "targetId": "476e-b34d-a96c-2ceb",
+                "targetId": "fb74-b920-39d1-d4c7",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2434,7 +2434,7 @@
                 "name": "Crusader (Enhanced Vale Oath Aura)",
                 "id": "56d7-ffa3-d7e1-0962",
                 "hidden": false,
-                "targetId": "c141-17fe-74b1-d0df",
+                "targetId": "668e-3b58-e088-925a",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2449,7 +2449,7 @@
                 "name": "Monster Hunter (Ranged Slayer Aura)",
                 "id": "952e-e10d-5627-a224",
                 "hidden": false,
-                "targetId": "8078-596e-7631-82b5",
+                "targetId": "3eed-e327-ead9-99eb",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2464,7 +2464,7 @@
                 "name": "Paladin (Furious Aura)",
                 "id": "26cb-6d6d-8e90-720e",
                 "hidden": false,
-                "targetId": "7f3e-68be-a724-5497",
+                "targetId": "45a3-3940-258c-2600",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -2479,7 +2479,7 @@
                 "name": "Enchanter (Caster(2))",
                 "id": "21ce-5a42-e74a-396f",
                 "hidden": false,
-                "targetId": "c97c-86df-acd2-6074",
+                "targetId": "5875-3ae8-a0ac-008d",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -2936,7 +2936,7 @@
                 "name": "Peasant's Oath (Precision Growth)",
                 "id": "048d-1c7f-d814-cdb3",
                 "hidden": false,
-                "targetId": "ceba-8859-4535-7128",
+                "targetId": "bddb-717c-b71d-67c4",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4459,7 +4459,7 @@
                 "name": "Defensive Stakes (Brace in Melee)",
                 "id": "07d9-c7c0-9e14-d032",
                 "hidden": false,
-                "targetId": "2e44-20a9-f44d-a7ba",
+                "targetId": "d319-5df0-c5ee-6efb",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4492,7 +4492,7 @@
                 "name": "Fire Braziers (Bane when Shooting)",
                 "id": "c41a-c686-fcb4-db7c",
                 "hidden": false,
-                "targetId": "a7a3-a8d6-1aca-3675",
+                "targetId": "0ac2-fc1c-111b-9c71",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -4525,7 +4525,7 @@
                 "name": "Peasant's Oath (Precision Growth)",
                 "id": "40c3-7280-c2f7-ffb5",
                 "hidden": false,
-                "targetId": "ceba-8859-4535-7128",
+                "targetId": "bddb-717c-b71d-67c4",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -5017,7 +5017,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "f575-d91e-e6ee-8566",
+                    "targetId": "a39e-16f4-43e2-9cb1",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -9484,7 +9484,7 @@
                 "name": "Peasant's Oath (Precision Growth)",
                 "id": "8944-c0d2-ab36-1bef",
                 "hidden": false,
-                "targetId": "ceba-8859-4535-7128",
+                "targetId": "bddb-717c-b71d-67c4",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -9514,7 +9514,7 @@
                 "name": "Knight's Oath (Surge Mark)",
                 "id": "0048-b858-33cb-b324",
                 "hidden": false,
-                "targetId": "a0d8-5901-0e60-b7c6",
+                "targetId": "73dc-4789-ecdd-a700",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -9797,7 +9797,7 @@
                 "name": "Knight's Oath (Surge Mark)",
                 "id": "fc05-20dd-0fe5-3f28",
                 "hidden": false,
-                "targetId": "a0d8-5901-0e60-b7c6",
+                "targetId": "73dc-4789-ecdd-a700",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [

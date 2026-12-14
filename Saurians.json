@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19,
+    "revision": 20,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -1079,7 +1079,7 @@
                         "value": "3",
                         "conditions": [
                           {
-                            "childId": "c1ca-9a3a-8043-5c7e",
+                            "childId": "c044-2367-f342-abec",
                             "childName": "Ancient Palanquin (Magic Pulse (A3, Unstoppable), Caster(1), Tough(3))",
                             "field": "selections",
                             "includeChildSelections": true,
@@ -1548,7 +1548,7 @@
                 "name": "Holy Spawn (Rapid Charge Aura)",
                 "id": "68dc-2a9e-db85-2712",
                 "hidden": false,
-                "targetId": "4b45-6655-8e98-af52",
+                "targetId": "58a2-b126-8243-871d",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -1563,7 +1563,7 @@
                 "name": "Enlightened Mage (Caster(1))",
                 "id": "9201-f0b2-5895-f7de",
                 "hidden": false,
-                "targetId": "aadb-e1d7-d315-c8d8",
+                "targetId": "e8e2-cc4b-a0f4-49dd",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -1578,7 +1578,7 @@
                 "name": "Primal Guidance (Enhanced Primal Buff)",
                 "id": "0044-c0fe-0285-fd7d",
                 "hidden": false,
-                "targetId": "11df-76c5-be5b-8f92",
+                "targetId": "c34c-2c12-e306-61c0",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -1593,7 +1593,7 @@
                 "name": "Temple Guardian (Counter in Melee Aura)",
                 "id": "7216-eef7-0509-08b9",
                 "hidden": false,
-                "targetId": "5185-05e2-b54a-515a",
+                "targetId": "1482-ea01-cb96-7733",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -1626,7 +1626,7 @@
                 "name": "Sacred Destiny (Protection Feat)",
                 "id": "f982-8efb-d4ed-9d23",
                 "hidden": false,
-                "targetId": "d5b3-36ea-5776-ea7e",
+                "targetId": "52f9-8ba6-335e-efa8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -1641,7 +1641,7 @@
                 "name": "Ancient Palanquin (Magic Pulse (A3, Unstoppable), Caster(1), Tough(3))",
                 "id": "0466-0ef3-0510-5e7c",
                 "hidden": false,
-                "targetId": "c1ca-9a3a-8043-5c7e",
+                "targetId": "c044-2367-f342-abec",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2253,7 +2253,7 @@
                 "name": "Holy Spawn (Rapid Charge Aura)",
                 "id": "f526-fce6-3e9e-6ae9",
                 "hidden": false,
-                "targetId": "4b45-6655-8e98-af52",
+                "targetId": "58a2-b126-8243-871d",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2268,7 +2268,7 @@
                 "name": "Primal Roar (Enhanced Primal Buff)",
                 "id": "3ffe-5cb2-d0ba-19e3",
                 "hidden": false,
-                "targetId": "56cf-beb6-7b59-6903",
+                "targetId": "1811-d863-4dd8-0f92",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2283,7 +2283,7 @@
                 "name": "Temple Guardian (Counter in Melee Aura)",
                 "id": "0411-72d7-dc9b-be59",
                 "hidden": false,
-                "targetId": "5185-05e2-b54a-515a",
+                "targetId": "1482-ea01-cb96-7733",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2316,7 +2316,7 @@
                 "name": "Sacred Destiny (Protection Feat)",
                 "id": "020a-c3d3-f2f6-15cd",
                 "hidden": false,
-                "targetId": "d5b3-36ea-5776-ea7e",
+                "targetId": "52f9-8ba6-335e-efa8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2984,7 +2984,7 @@
                 "name": "Holy Spawn (Rapid Charge Aura)",
                 "id": "9408-d7d7-1c7a-2816",
                 "hidden": false,
-                "targetId": "4b45-6655-8e98-af52",
+                "targetId": "58a2-b126-8243-871d",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2999,7 +2999,7 @@
                 "name": "Army Standard Bearer (Fear(2))",
                 "id": "a234-9cad-a8bd-fc4c",
                 "hidden": false,
-                "targetId": "4da5-e5c1-3094-8d8b",
+                "targetId": "ccd7-988c-c6d7-775a",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -3014,7 +3014,7 @@
                 "name": "Temple Guardian (Counter in Melee Aura)",
                 "id": "4d95-5c52-632b-80fb",
                 "hidden": false,
-                "targetId": "5185-05e2-b54a-515a",
+                "targetId": "1482-ea01-cb96-7733",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -3029,7 +3029,7 @@
                 "name": "Chief (Rending in Melee Aura)",
                 "id": "8424-9c4c-2bfb-03ff",
                 "hidden": false,
-                "targetId": "c7db-26f5-e132-1347",
+                "targetId": "f449-a5b3-40aa-40dc",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -3062,7 +3062,7 @@
                 "name": "Sacred Destiny (Protection Feat)",
                 "id": "44ba-7426-5551-e79e",
                 "hidden": false,
-                "targetId": "d5b3-36ea-5776-ea7e",
+                "targetId": "52f9-8ba6-335e-efa8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3789,7 +3789,7 @@
                 "name": "Skirmisher (Hit & Run Shooter Aura)",
                 "id": "c923-eb97-be9e-c944",
                 "hidden": false,
-                "targetId": "d688-2f18-ae97-bc7b",
+                "targetId": "7ce3-fcf1-5119-90d7",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3804,7 +3804,7 @@
                 "name": "Primal Hunter (Enhanced Primal Buff)",
                 "id": "21cf-5501-479c-3cb0",
                 "hidden": false,
-                "targetId": "58aa-d5a3-6994-237b",
+                "targetId": "caa0-ef3e-9826-26b6",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -3819,7 +3819,7 @@
                 "name": "Temple Guardian (Counter in Melee Aura)",
                 "id": "2641-d7e0-c0a7-2dbb",
                 "hidden": false,
-                "targetId": "5185-05e2-b54a-515a",
+                "targetId": "1482-ea01-cb96-7733",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -3834,7 +3834,7 @@
                 "name": "Priest (Caster(2))",
                 "id": "479c-c915-6c8a-233b",
                 "hidden": false,
-                "targetId": "7c19-998d-1d73-d882",
+                "targetId": "f06b-a92b-a46d-f234",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -3858,7 +3858,7 @@
                 "name": "Chief (Rending in Melee Aura)",
                 "id": "3b90-983a-2ecd-c97e",
                 "hidden": false,
-                "targetId": "c7db-26f5-e132-1347",
+                "targetId": "f449-a5b3-40aa-40dc",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -3891,7 +3891,7 @@
                 "name": "Sacred Destiny (Protection Feat)",
                 "id": "e341-6284-2ec3-c412",
                 "hidden": false,
-                "targetId": "d5b3-36ea-5776-ea7e",
+                "targetId": "52f9-8ba6-335e-efa8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3921,7 +3921,7 @@
                 "name": "Chameleon Breed (Evasive, Good Shot, Scout)",
                 "id": "3505-2703-8d56-03ea",
                 "hidden": false,
-                "targetId": "f4c2-fef8-8bb9-008d",
+                "targetId": "62df-1837-2178-cecd",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -4492,7 +4492,7 @@
                 "name": "Sacred Destiny (Protection Feat)",
                 "id": "bfd6-f01e-effe-9a98",
                 "hidden": false,
-                "targetId": "d5b3-36ea-5776-ea7e",
+                "targetId": "52f9-8ba6-335e-efa8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -5385,7 +5385,7 @@
                 "name": "Sacred Destiny (Protection Feat)",
                 "id": "d87d-402b-dfe8-0bc6",
                 "hidden": false,
-                "targetId": "d5b3-36ea-5776-ea7e",
+                "targetId": "52f9-8ba6-335e-efa8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -6094,7 +6094,7 @@
                 "name": "Sacred Destiny (Protection Feat)",
                 "id": "2e17-7fad-33fa-b53d",
                 "hidden": false,
-                "targetId": "d5b3-36ea-5776-ea7e",
+                "targetId": "52f9-8ba6-335e-efa8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -7023,7 +7023,7 @@
                 "name": "Sacred Destiny (Protection Feat)",
                 "id": "3bb6-9037-f0b2-6a3a",
                 "hidden": false,
-                "targetId": "d5b3-36ea-5776-ea7e",
+                "targetId": "52f9-8ba6-335e-efa8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -8642,7 +8642,7 @@
                 "name": "Hunting Bait (Precision Target(1))",
                 "id": "2de6-f1e5-7797-240b",
                 "hidden": false,
-                "targetId": "3abe-c711-3336-052b",
+                "targetId": "8671-d713-c8a3-c0df",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -9561,7 +9561,7 @@
                 "name": "Pathfinder Beast Handlers (Vanguard)",
                 "id": "5d17-7eed-d52c-f33c",
                 "hidden": false,
-                "targetId": "42d0-20b9-8bc4-770e",
+                "targetId": "16c6-fe34-6b66-1bc6",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -9594,7 +9594,7 @@
                 "name": "Combat Beast Handlers (Unpredictable Fighter)",
                 "id": "7257-5d25-2cfd-69b0",
                 "hidden": false,
-                "targetId": "4c52-87f9-56fe-a42b",
+                "targetId": "3c64-c2e7-4451-1df5",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -9911,7 +9911,7 @@
                 "name": "Pathfinder Beast Handlers (Vanguard)",
                 "id": "8243-3510-fab3-1c58",
                 "hidden": false,
-                "targetId": "42d0-20b9-8bc4-770e",
+                "targetId": "16c6-fe34-6b66-1bc6",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -9944,7 +9944,7 @@
                 "name": "Combat Beast Handlers (Unpredictable Fighter)",
                 "id": "f38b-0718-719b-c191",
                 "hidden": false,
-                "targetId": "4c52-87f9-56fe-a42b",
+                "targetId": "3c64-c2e7-4451-1df5",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -10218,7 +10218,7 @@
                 "name": "Combat Lizard Handlers (Relentless)",
                 "id": "b5da-2e69-b7e6-c7f6",
                 "hidden": false,
-                "targetId": "6804-98be-3dd7-07a2",
+                "targetId": "b46b-4cef-655f-580c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10233,7 +10233,7 @@
                 "name": "Vanguard Lizard Handlers (Scout)",
                 "id": "e2c0-f87d-cde0-b1a4",
                 "hidden": false,
-                "targetId": "f1b6-f584-6856-e7e6",
+                "targetId": "db53-b827-1e41-aa5f",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -10489,7 +10489,7 @@
                 "name": "Combat Lizard Handlers (Relentless)",
                 "id": "d4d3-db75-2435-3900",
                 "hidden": false,
-                "targetId": "6804-98be-3dd7-07a2",
+                "targetId": "b46b-4cef-655f-580c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10504,7 +10504,7 @@
                 "name": "Vanguard Lizard Handlers (Scout)",
                 "id": "b7b5-21fb-b5d5-cc9e",
                 "hidden": false,
-                "targetId": "f1b6-f584-6856-e7e6",
+                "targetId": "db53-b827-1e41-aa5f",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -10768,7 +10768,7 @@
                 "name": "Primal Roar (Enhanced Primal Buff)",
                 "id": "57e8-b56b-7834-2be0",
                 "hidden": false,
-                "targetId": "56cf-beb6-7b59-6903",
+                "targetId": "1811-d863-4dd8-0f92",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -10783,7 +10783,7 @@
                 "name": "Priest Rider (Caster(2))",
                 "id": "d17a-cfad-72e4-e88e",
                 "hidden": false,
-                "targetId": "0111-77a1-93ec-ddca",
+                "targetId": "c226-8433-3de9-82d8",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -11502,7 +11502,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 3,
-                    "targetId": "b0ce-8841-f6ca-314a",
+                    "targetId": "1f52-4ac1-4df1-dd6d",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -11555,7 +11555,7 @@
                 "name": "Brutal Charge (Heavy Impact(3))",
                 "id": "179d-ef27-d9de-381b",
                 "hidden": false,
-                "targetId": "136e-85ff-347b-b0dd",
+                "targetId": "8c75-e8e1-ab4f-1d15",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -11860,7 +11860,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 3,
-                    "targetId": "2d98-1670-aa9c-d181",
+                    "targetId": "3b66-48b2-c052-1b5d",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -11973,7 +11973,7 @@
                 "name": "Prophetic Vision (Shred Mark)",
                 "id": "6593-802e-4c1d-fd26",
                 "hidden": false,
-                "targetId": "af79-e5dc-9133-bde7",
+                "targetId": "986d-d9f1-3b1b-0350",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -12863,7 +12863,7 @@
                 "name": "Snakespawn Potion (Spawn(Snake Swarms [3]))",
                 "id": "c485-43c4-2175-dad1",
                 "hidden": false,
-                "targetId": "78e3-dba3-1216-e422",
+                "targetId": "6773-2840-94cf-7d2d",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -13667,7 +13667,7 @@
                 "name": "Hana, Deadly Sniper (Takedown when Shooting)",
                 "id": "1c58-fbee-5c9f-d7cf",
                 "hidden": false,
-                "targetId": "99ce-8b11-b065-4da3",
+                "targetId": "0b76-29fd-d023-94cb",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -13682,7 +13682,7 @@
                 "name": "Haki, Patient Spotter (Precision Spotter)",
                 "id": "9d9d-317e-f5f3-4f06",
                 "hidden": false,
-                "targetId": "2347-fbdf-f66d-4697",
+                "targetId": "6998-3cc6-f7e9-9c81",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [

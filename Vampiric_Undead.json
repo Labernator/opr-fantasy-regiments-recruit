@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 16,
+    "revision": 17,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -2807,7 +2807,7 @@
                 "name": "King's Gift Bearer (Enhanced Cursed Undead Buff)",
                 "id": "5773-2a49-8bda-0968",
                 "hidden": false,
-                "targetId": "07ef-2ff9-4a0a-a3de",
+                "targetId": "21fe-922f-474f-1d2b",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2822,7 +2822,7 @@
                 "name": "Night Bringer (Stealth Aura)",
                 "id": "7f8b-8d52-b3ee-b10c",
                 "hidden": false,
-                "targetId": "10c7-aae6-a0f2-36fb",
+                "targetId": "148d-5ce3-7623-4e19",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2837,7 +2837,7 @@
                 "name": "Aspiring Lord (Shred in Melee Aura)",
                 "id": "3da7-99d9-2a98-5001",
                 "hidden": false,
-                "targetId": "4970-c7e1-8e8c-4814",
+                "targetId": "926b-a86c-e8b5-618d",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2852,7 +2852,7 @@
                 "name": "Commander (No Retreat Aura)",
                 "id": "4163-5f80-4f2e-b1ea",
                 "hidden": false,
-                "targetId": "8d74-f051-b1d3-c043",
+                "targetId": "fe68-aff3-6ada-2f8c",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -3778,7 +3778,7 @@
                 "name": "King's Gift Bearer (Enhanced Cursed Undead Buff)",
                 "id": "58b3-e9bd-38b7-7b30",
                 "hidden": false,
-                "targetId": "07ef-2ff9-4a0a-a3de",
+                "targetId": "21fe-922f-474f-1d2b",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3793,7 +3793,7 @@
                 "name": "Night Bringer (Stealth Aura)",
                 "id": "767f-5a01-3d9d-74b6",
                 "hidden": false,
-                "targetId": "10c7-aae6-a0f2-36fb",
+                "targetId": "148d-5ce3-7623-4e19",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -3808,7 +3808,7 @@
                 "name": "Lord (Shred in Melee Aura)",
                 "id": "2b0f-795a-a0f9-b169",
                 "hidden": false,
-                "targetId": "e216-b2cc-6d18-32a8",
+                "targetId": "5810-9d2a-f8d3-1c93",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -3823,7 +3823,7 @@
                 "name": "Commander (No Retreat Aura)",
                 "id": "1aac-597b-28ba-dc77",
                 "hidden": false,
-                "targetId": "8d74-f051-b1d3-c043",
+                "targetId": "fe68-aff3-6ada-2f8c",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -3838,7 +3838,7 @@
                 "name": "Count (Scout Aura)",
                 "id": "7292-f435-680e-686c",
                 "hidden": false,
-                "targetId": "e7c8-f290-075c-e985",
+                "targetId": "4218-12c2-5a6f-db3f",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -3853,7 +3853,7 @@
                 "name": "Necromancer (Caster(2))",
                 "id": "5883-4769-3d4d-9cc1",
                 "hidden": false,
-                "targetId": "070f-5208-8ffa-6470",
+                "targetId": "e242-da57-a761-feac",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -3877,7 +3877,7 @@
                 "name": "Master Necromancer (Caster(3))",
                 "id": "3dbe-1e45-1fad-36d7",
                 "hidden": false,
-                "targetId": "cc91-398e-032d-9208",
+                "targetId": "60b5-abda-da2a-399a",
                 "type": "selectionEntry",
                 "sortIndex": 7,
                 "costs": [
@@ -3919,7 +3919,7 @@
                 "name": "Hunting Pet (Repel Ambushers)",
                 "id": "fe73-7381-6789-5ff8",
                 "hidden": false,
-                "targetId": "7be1-d948-7dac-7001",
+                "targetId": "8ffc-ff05-b1d7-66f8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4042,7 +4042,7 @@
                 "name": "Twisted Seduction (Mind Control)",
                 "id": "18e7-7024-0661-5bb8",
                 "hidden": false,
-                "targetId": "9860-c67d-5bf5-5843",
+                "targetId": "cf2c-ff63-3510-1eb4",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4631,7 +4631,7 @@
                 "name": "Magic Attuned (Caster(1))",
                 "id": "d41c-18c2-80bb-767d",
                 "hidden": false,
-                "targetId": "a062-344c-a7c9-3b88",
+                "targetId": "669a-495d-4d2b-aaba",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4655,7 +4655,7 @@
                 "name": "Grave Digger (Enhanced Cursed Undead Buff)",
                 "id": "c8f6-d82c-7374-2225",
                 "hidden": false,
-                "targetId": "8893-92c1-6aae-826f",
+                "targetId": "ed16-2354-79e4-278b",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -4670,7 +4670,7 @@
                 "name": "Night Bringer (Stealth Aura)",
                 "id": "435c-5b4d-aa47-99f0",
                 "hidden": false,
-                "targetId": "10c7-aae6-a0f2-36fb",
+                "targetId": "148d-5ce3-7623-4e19",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -4685,7 +4685,7 @@
                 "name": "Superior (Shred in Melee Aura)",
                 "id": "2f54-0c19-d335-0e8f",
                 "hidden": false,
-                "targetId": "3f2a-fd4e-4988-63e5",
+                "targetId": "4c34-fbe5-9bf9-87d1",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -4700,7 +4700,7 @@
                 "name": "Hunt Master (Piercing Marksman Aura)",
                 "id": "ef15-ff10-2539-937e",
                 "hidden": false,
-                "targetId": "6ff3-53a7-0907-be0f",
+                "targetId": "ee9f-7f50-f68a-387c",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -4733,7 +4733,7 @@
                 "name": "Wings (Flying)",
                 "id": "6cc3-06d5-c442-3ed5",
                 "hidden": false,
-                "targetId": "8a29-524a-c2c4-a254",
+                "targetId": "ec47-f12e-1689-c8e4",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4748,7 +4748,7 @@
                 "name": "Raider Wings (Ambush, Flying)",
                 "id": "05de-bb49-6057-96de",
                 "hidden": false,
-                "targetId": "4cc9-f52f-73e8-5c4c",
+                "targetId": "9b07-4476-72d0-a569",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -5628,7 +5628,7 @@
                 "name": "Army Standard Bearer (Fear(2))",
                 "id": "4d0a-6e9e-4e92-b23f",
                 "hidden": false,
-                "targetId": "4da5-e5c1-3094-8d8b",
+                "targetId": "ccd7-988c-c6d7-775a",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -5643,7 +5643,7 @@
                 "name": "Night Bringer (Stealth Aura)",
                 "id": "8e20-71b1-fe12-336c",
                 "hidden": false,
-                "targetId": "10c7-aae6-a0f2-36fb",
+                "targetId": "148d-5ce3-7623-4e19",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -5658,7 +5658,7 @@
                 "name": "Awakened Lord (Shred in Melee Aura)",
                 "id": "768a-6a16-e803-637f",
                 "hidden": false,
-                "targetId": "9b53-b0b0-6b82-fcb8",
+                "targetId": "f762-1314-84df-01ff",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -5673,7 +5673,7 @@
                 "name": "Hunt Master (Piercing Marksman Aura)",
                 "id": "4ebe-d70f-7409-48bf",
                 "hidden": false,
-                "targetId": "6ff3-53a7-0907-be0f",
+                "targetId": "ee9f-7f50-f68a-387c",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -5688,7 +5688,7 @@
                 "name": "Commander (No Retreat Aura)",
                 "id": "1875-d9e6-23bb-5e42",
                 "hidden": false,
-                "targetId": "8d74-f051-b1d3-c043",
+                "targetId": "fe68-aff3-6ada-2f8c",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -5703,7 +5703,7 @@
                 "name": "Ancient Count (Scout Aura)",
                 "id": "3c6e-9c3a-638c-0af6",
                 "hidden": false,
-                "targetId": "46da-f81a-b21e-daf1",
+                "targetId": "6193-8b36-9318-17d2",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -6456,7 +6456,7 @@
                 "name": "Corpse Master (Enhanced Cursed Undead Buff)",
                 "id": "078e-3f19-d472-f80b",
                 "hidden": false,
-                "targetId": "8446-9440-5493-c092",
+                "targetId": "de5b-b86b-a6bd-3fbf",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -6471,7 +6471,7 @@
                 "name": "Night Bringer (Stealth Aura)",
                 "id": "63a8-5b2e-f482-4518",
                 "hidden": false,
-                "targetId": "10c7-aae6-a0f2-36fb",
+                "targetId": "148d-5ce3-7623-4e19",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -6486,7 +6486,7 @@
                 "name": "Hunt Master (Piercing Marksman Aura)",
                 "id": "6b89-e191-20f5-505f",
                 "hidden": false,
-                "targetId": "6ff3-53a7-0907-be0f",
+                "targetId": "ee9f-7f50-f68a-387c",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -6501,7 +6501,7 @@
                 "name": "Great Corpse Master (Reanimation Aura)",
                 "id": "2a94-7224-c543-fdb4",
                 "hidden": false,
-                "targetId": "0d4a-3e86-ce50-a025",
+                "targetId": "d24e-9dca-9ede-bd49",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -6516,7 +6516,7 @@
                 "name": "Village Chief (Scout Aura)",
                 "id": "ac82-fd80-fbab-a6f3",
                 "hidden": false,
-                "targetId": "d1c2-1f56-8e1a-2d3d",
+                "targetId": "31fe-9105-1203-7142",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -6531,7 +6531,7 @@
                 "name": "Necromancer (Caster(2))",
                 "id": "522b-e7a4-f113-8eb8",
                 "hidden": false,
-                "targetId": "070f-5208-8ffa-6470",
+                "targetId": "e242-da57-a761-feac",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -6555,7 +6555,7 @@
                 "name": "Master Necromancer (Caster(3))",
                 "id": "2ed4-f883-c163-405a",
                 "hidden": false,
-                "targetId": "cc91-398e-032d-9208",
+                "targetId": "60b5-abda-da2a-399a",
                 "type": "selectionEntry",
                 "sortIndex": 7,
                 "costs": [
@@ -6597,7 +6597,7 @@
                 "name": "Pet Ghoul (Repel Ambushers)",
                 "id": "838e-f60c-57d7-eecd",
                 "hidden": false,
-                "targetId": "c274-3d4a-218d-d56b",
+                "targetId": "5ffe-dc8f-4982-2c31",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -7130,7 +7130,7 @@
                 "name": "The Rising Dead (Infiltrate)",
                 "id": "685b-5f2a-06a4-8edc",
                 "hidden": false,
-                "targetId": "2da3-8947-9ef7-16ee",
+                "targetId": "f251-f1c1-d63e-c231",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -8669,7 +8669,7 @@
                 "name": "Defensive Stakes (Brace in Melee)",
                 "id": "7f84-6fec-30ef-0c62",
                 "hidden": false,
-                "targetId": "2e44-20a9-f44d-a7ba",
+                "targetId": "d319-5df0-c5ee-6efb",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -8702,7 +8702,7 @@
                 "name": "Fire Braziers (Bane when Shooting)",
                 "id": "8716-4b0e-fc46-6543",
                 "hidden": false,
-                "targetId": "a7a3-a8d6-1aca-3675",
+                "targetId": "0ac2-fc1c-111b-9c71",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -13146,7 +13146,7 @@
                 "name": "Sky Raider (Ambush)",
                 "id": "d6e0-25c4-0098-c77a",
                 "hidden": false,
-                "targetId": "2308-c3ad-3fd4-9aca",
+                "targetId": "218a-742f-6f99-4eb5",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -14973,7 +14973,7 @@
                 "name": "Sky Raider (Ambush)",
                 "id": "ccd2-8193-3ba7-1564",
                 "hidden": false,
-                "targetId": "2308-c3ad-3fd4-9aca",
+                "targetId": "218a-742f-6f99-4eb5",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -15619,7 +15619,7 @@
                 "name": "Wings (Flying)",
                 "id": "192f-68c6-1dac-aeff",
                 "hidden": false,
-                "targetId": "8a29-524a-c2c4-a254",
+                "targetId": "ec47-f12e-1689-c8e4",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -15634,7 +15634,7 @@
                 "name": "Raider Wings (Ambush, Flying)",
                 "id": "7be6-c17e-33ca-75b4",
                 "hidden": false,
-                "targetId": "4cc9-f52f-73e8-5c4c",
+                "targetId": "9b07-4476-72d0-a569",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -15903,7 +15903,7 @@
                 "name": "Cursed Monolith (Casting Buff)",
                 "id": "661f-a60d-01d5-2777",
                 "hidden": false,
-                "targetId": "f3fc-9a40-a4dc-bb41",
+                "targetId": "0330-ff83-8e34-58d8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -15918,7 +15918,7 @@
                 "name": "Unholy Brazier (Spell Resistance)",
                 "id": "0913-40e9-7139-55e8",
                 "hidden": false,
-                "targetId": "e919-4ec9-8b81-748f",
+                "targetId": "0586-80a2-502d-dbd5",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -15933,7 +15933,7 @@
                 "name": "Corpse Pile (Spawn(Stitched Zombies [10]))",
                 "id": "4cc6-9d4d-77fe-581b",
                 "hidden": false,
-                "targetId": "a8e2-6f9d-0bfb-ac89",
+                "targetId": "df4a-9acf-ba2e-76b3",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -17066,7 +17066,7 @@
                 "name": "Vampire Lord Rider (Mind Control)",
                 "id": "c753-6942-afb3-b02f",
                 "hidden": false,
-                "targetId": "6105-166d-c767-06d9",
+                "targetId": "aea0-7b1e-860f-4f1c",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -17356,7 +17356,7 @@
                 "name": "Sky Raider (Ambush)",
                 "id": "907b-7870-dead-e99c",
                 "hidden": false,
-                "targetId": "2308-c3ad-3fd4-9aca",
+                "targetId": "218a-742f-6f99-4eb5",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -18160,7 +18160,7 @@
                 "name": "Endless Horde (Spawn(Stitched Zombies [10]))",
                 "id": "4a79-e0d5-f680-8365",
                 "hidden": false,
-                "targetId": "0999-f7a7-cc60-d706",
+                "targetId": "2d15-b656-5edb-7e1c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [

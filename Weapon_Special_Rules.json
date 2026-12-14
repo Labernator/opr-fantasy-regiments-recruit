@@ -6,7 +6,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 2,
+    "revision": 4,
     "type": "catalogue",
     "sharedProfiles": [
       {
@@ -144,7 +144,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Enemies charging this unit get -1 total 'Impact' rolls per model with this rule in the two front rows if charging in the front, unless this unit is Fatigued.",
+            "$text": "Enemies charging this unit get -1 total Impact rolls per model with this rule in the two front rows if charging in the front, unless this unit is Fatigued.",
             "typeId": "6fe7-c31b-ee10-2876"
           }
         ]
@@ -242,7 +242,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "When this unit takes hits in melee from enemies charging it in the front, roll 3 dice per model with this rule in it, or up to as many dice as hits taken. For each 6+ one hit is ignored (defender picks which).\n\n\n\n",
+            "$text": "When this unit takes hits in melee from enemies charging it in the front, roll 3 dice per model with this rule in it, up to as many dice as hits taken. For each 6+ one hit is ignored (defender picks which).",
             "typeId": "6fe7-c31b-ee10-2876"
           }
         ]
@@ -298,7 +298,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "When this unit takes hits in melee from enemies charging it in the front, roll 1 dice per model with this rule in it, or up to as many dice as hits taken. For each 6+ one hit is ignored (defender picks which).\n\n\n\n",
+            "$text": "When this unit takes hits in melee from enemies charging it in the front, roll 1 dice per model with this rule in it, up to as many dice as hits taken. For each 6+ one hit is ignored (defender picks which).",
             "typeId": "6fe7-c31b-ee10-2876"
           }
         ]
@@ -593,6 +593,20 @@
           {
             "name": "Description",
             "$text": "AP(1)",
+            "typeId": "6fe7-c31b-ee10-2876"
+          }
+        ]
+      },
+      {
+        "name": "Parry(6)",
+        "id": "d763-4df1-463f-2182",
+        "hidden": false,
+        "typeId": "16b9-5fbc-9708-1125",
+        "typeName": "Weapon Special Rule",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "When this unit takes hits in melee from enemies charging it in the front, roll 6 dice per model with this rule in it, up to as many dice as hits taken. For each 6+ one hit is ignored (defender picks which).",
             "typeId": "6fe7-c31b-ee10-2876"
           }
         ]

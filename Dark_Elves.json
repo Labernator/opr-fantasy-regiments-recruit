@@ -10,7 +10,7 @@
     "gameSystemRevision": 1,
     "library": false,
     "readme": "official OPR support can be found on https://army-forge.onepagerules.com/",
-    "revision": 13,
+    "revision": 14,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -1177,7 +1177,7 @@
                         "hidden": false,
                         "import": true,
                         "sortIndex": 1,
-                        "targetId": "b686-d080-3f55-d45c",
+                        "targetId": "c8c7-a603-8f67-7549",
                         "type": "selectionEntry",
                         "costs": [
                           {
@@ -1229,7 +1229,7 @@
                         "hidden": false,
                         "import": true,
                         "sortIndex": 3,
-                        "targetId": "05c6-f2a3-801d-e58a",
+                        "targetId": "6002-ef75-38d2-1f11",
                         "type": "selectionEntry",
                         "costs": [
                           {
@@ -1512,7 +1512,7 @@
                 "name": "Quartermaster (Melee Shrouding Aura)",
                 "id": "7c61-7944-1923-e972",
                 "hidden": false,
-                "targetId": "9660-f280-8531-a94e",
+                "targetId": "6dd5-45e1-b1fe-a66c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -1527,7 +1527,7 @@
                 "name": "Dark Tyrant (Rapid Charge Aura)",
                 "id": "5e76-a33b-1f50-12da",
                 "hidden": false,
-                "targetId": "ae3a-8f42-3b28-07cf",
+                "targetId": "8bf0-c481-3bbc-0ce3",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -1542,7 +1542,7 @@
                 "name": "Freebooter Captain (Quick Shot Aura)",
                 "id": "59ff-6d48-6b7f-6071",
                 "hidden": false,
-                "targetId": "06ce-ee0c-4b66-e4e5",
+                "targetId": "c6a8-37b3-8c00-665a",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -1557,7 +1557,7 @@
                 "name": "Boarding Expert (Enhanced Harassing Aura)",
                 "id": "f707-1536-5db6-37b9",
                 "hidden": false,
-                "targetId": "c3a1-ab32-c2eb-6cec",
+                "targetId": "ee6c-26be-9be6-8019",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -1572,7 +1572,7 @@
                 "name": "Sorcerer (Caster(2))",
                 "id": "b8b3-0041-133d-f9a4",
                 "hidden": false,
-                "targetId": "13d5-7f96-db60-8a14",
+                "targetId": "ac11-6a44-8fe0-4668",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -1596,7 +1596,7 @@
                 "name": "Master Sorcerer (Caster(3))",
                 "id": "e9e9-b69f-d359-6b89",
                 "hidden": false,
-                "targetId": "b477-d50b-eca3-3035",
+                "targetId": "5930-d949-ed94-f5b3",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -2574,7 +2574,7 @@
                 "name": "Dark Tyrant (Rapid Charge Aura)",
                 "id": "355a-e159-6524-11c3",
                 "hidden": false,
-                "targetId": "ae3a-8f42-3b28-07cf",
+                "targetId": "8bf0-c481-3bbc-0ce3",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2589,7 +2589,7 @@
                 "name": "Freebooter Captain (Quick Shot Aura)",
                 "id": "1274-0d0c-ddbd-b33b",
                 "hidden": false,
-                "targetId": "06ce-ee0c-4b66-e4e5",
+                "targetId": "c6a8-37b3-8c00-665a",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2604,7 +2604,7 @@
                 "name": "Boarding Expert (Enhanced Harassing Aura)",
                 "id": "d485-cd6d-3c5a-7f45",
                 "hidden": false,
-                "targetId": "c3a1-ab32-c2eb-6cec",
+                "targetId": "ee6c-26be-9be6-8019",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2619,7 +2619,7 @@
                 "name": "Shade Assassin (Takedown Strike(1))",
                 "id": "b6a5-b771-f2a6-89db",
                 "hidden": false,
-                "targetId": "2fb4-884c-40bb-871e",
+                "targetId": "f232-79f2-57b0-e536",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -2634,7 +2634,7 @@
                 "name": "Army Standard Bearer (Fear(2))",
                 "id": "be24-373e-562e-8cdd",
                 "hidden": false,
-                "targetId": "4da5-e5c1-3094-8d8b",
+                "targetId": "ccd7-988c-c6d7-775a",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -2649,7 +2649,7 @@
                 "name": "Fleet Master (Ambush Aura)",
                 "id": "e510-dedc-9414-db0e",
                 "hidden": false,
-                "targetId": "5566-5204-745e-c237",
+                "targetId": "494b-8c86-70e5-1f75",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -2682,7 +2682,7 @@
                 "name": "Looting Frenzy (Piercing Frenzy)",
                 "id": "2b64-26f8-400c-5354",
                 "hidden": false,
-                "targetId": "a27e-0e06-975e-09ff",
+                "targetId": "68bf-fe89-75f5-0ad1",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2697,7 +2697,7 @@
                 "name": "Slaughter Master (Dodge, Strider)",
                 "id": "3cc1-8c92-f246-6101",
                 "hidden": false,
-                "targetId": "d980-9e84-0207-0edc",
+                "targetId": "5d10-15e0-c14f-f68f",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2727,7 +2727,7 @@
                 "name": "Shade Cloak (Scout, Stealth)",
                 "id": "a7d1-af11-e3c9-955a",
                 "hidden": false,
-                "targetId": "1189-8c26-47de-4458",
+                "targetId": "778e-0079-9413-72c1",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -2835,7 +2835,7 @@
                 "name": "Boarding Attack (Retreating Strike(3))",
                 "id": "733b-357b-6889-6bea",
                 "hidden": false,
-                "targetId": "390d-3fe0-3f94-b20b",
+                "targetId": "13da-2b79-be9e-4ef8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3769,7 +3769,7 @@
                 "name": "Quartermaster (Melee Shrouding Aura)",
                 "id": "f4a6-566b-87a2-5b3e",
                 "hidden": false,
-                "targetId": "9660-f280-8531-a94e",
+                "targetId": "6dd5-45e1-b1fe-a66c",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3784,7 +3784,7 @@
                 "name": "Freebooter Captain (Quick Shot Aura)",
                 "id": "4486-74c8-c265-6cf1",
                 "hidden": false,
-                "targetId": "06ce-ee0c-4b66-e4e5",
+                "targetId": "c6a8-37b3-8c00-665a",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -3799,7 +3799,7 @@
                 "name": "Boarding Expert (Enhanced Harassing Aura)",
                 "id": "6055-726b-ef04-b9c9",
                 "hidden": false,
-                "targetId": "c3a1-ab32-c2eb-6cec",
+                "targetId": "ee6c-26be-9be6-8019",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -3814,7 +3814,7 @@
                 "name": "Sorcerer (Caster(2))",
                 "id": "1162-a88f-188e-97a0",
                 "hidden": false,
-                "targetId": "13d5-7f96-db60-8a14",
+                "targetId": "ac11-6a44-8fe0-4668",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -3838,7 +3838,7 @@
                 "name": "Fleet Master (Ambush Aura)",
                 "id": "25eb-c36a-9f30-3a29",
                 "hidden": false,
-                "targetId": "5566-5204-745e-c237",
+                "targetId": "494b-8c86-70e5-1f75",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -3853,7 +3853,7 @@
                 "name": "Master Sorcerer (Caster(3))",
                 "id": "f86a-138f-547f-d2f8",
                 "hidden": false,
-                "targetId": "b477-d50b-eca3-3035",
+                "targetId": "5930-d949-ed94-f5b3",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -3895,7 +3895,7 @@
                 "name": "Looting Frenzy (Piercing Frenzy)",
                 "id": "3b35-3e1a-5924-7204",
                 "hidden": false,
-                "targetId": "a27e-0e06-975e-09ff",
+                "targetId": "68bf-fe89-75f5-0ad1",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3910,7 +3910,7 @@
                 "name": "Witch Master (Furious)",
                 "id": "c627-1f48-f645-0292",
                 "hidden": false,
-                "targetId": "ea66-480c-eebc-20ec",
+                "targetId": "1758-d228-48e8-bc4a",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -3925,7 +3925,7 @@
                 "name": "Master Corsair (Stealth)",
                 "id": "6e04-868b-9036-5fc8",
                 "hidden": false,
-                "targetId": "4958-ad4a-a84c-2a6a",
+                "targetId": "ffea-c907-c8a4-83d9",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -4018,7 +4018,7 @@
                 "name": "Boarding Attack (Retreating Strike(3))",
                 "id": "81d3-c9b4-f699-cb39",
                 "hidden": false,
-                "targetId": "390d-3fe0-3f94-b20b",
+                "targetId": "13da-2b79-be9e-4ef8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4605,7 +4605,7 @@
                 "name": "Boarding Attack (Retreating Strike(1))",
                 "id": "a168-fc26-03cc-e58e",
                 "hidden": false,
-                "targetId": "aa58-ab07-37a5-b806",
+                "targetId": "19e5-74f9-e771-c934",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -5160,7 +5160,7 @@
                 "name": "Boarding Attack (Retreating Strike(1))",
                 "id": "8949-79cb-31fb-5eee",
                 "hidden": false,
-                "targetId": "aa58-ab07-37a5-b806",
+                "targetId": "19e5-74f9-e771-c934",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -5193,7 +5193,7 @@
                 "name": "Looting Frenzy (Piercing Frenzy)",
                 "id": "ebe1-25a1-6490-fce5",
                 "hidden": false,
-                "targetId": "a27e-0e06-975e-09ff",
+                "targetId": "68bf-fe89-75f5-0ad1",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -5610,7 +5610,7 @@
                 "name": "Boarding Attack (Retreating Strike(1))",
                 "id": "6ce4-d7f4-9a01-c817",
                 "hidden": false,
-                "targetId": "aa58-ab07-37a5-b806",
+                "targetId": "19e5-74f9-e771-c934",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -6099,7 +6099,7 @@
                 "name": "Sky Raider (Ambush)",
                 "id": "f58d-8cb8-c438-399c",
                 "hidden": false,
-                "targetId": "2308-c3ad-3fd4-9aca",
+                "targetId": "218a-742f-6f99-4eb5",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -6784,7 +6784,7 @@
                 "name": "Boarding Attack (Retreating Strike(1))",
                 "id": "3954-38b0-db29-f2a9",
                 "hidden": false,
-                "targetId": "aa58-ab07-37a5-b806",
+                "targetId": "19e5-74f9-e771-c934",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -6817,7 +6817,7 @@
                 "name": "Looting Frenzy (Piercing Frenzy)",
                 "id": "ce4b-a7ee-01f7-468a",
                 "hidden": false,
-                "targetId": "a27e-0e06-975e-09ff",
+                "targetId": "68bf-fe89-75f5-0ad1",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -7447,7 +7447,7 @@
                 "name": "Boarding Attack (Retreating Strike(1))",
                 "id": "6277-3bdd-3063-fe01",
                 "hidden": false,
-                "targetId": "aa58-ab07-37a5-b806",
+                "targetId": "19e5-74f9-e771-c934",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -8009,7 +8009,7 @@
                 "name": "Boarding Attack (Retreating Strike(1))",
                 "id": "60e4-28e7-a8f8-1274",
                 "hidden": false,
-                "targetId": "aa58-ab07-37a5-b806",
+                "targetId": "19e5-74f9-e771-c934",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -8573,7 +8573,7 @@
                 "name": "Boarding Attack (Retreating Strike(1))",
                 "id": "4674-0488-f4ad-d8d7",
                 "hidden": false,
-                "targetId": "aa58-ab07-37a5-b806",
+                "targetId": "19e5-74f9-e771-c934",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -11192,7 +11192,7 @@
                 "name": "Apprentice Sorcerer (Caster(1))",
                 "id": "4289-ffae-2293-c20a",
                 "hidden": false,
-                "targetId": "a373-44de-47f1-1b91",
+                "targetId": "0a91-3071-ad8d-1469",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -12637,7 +12637,7 @@
                 "name": "Boarding Attack (Retreating Strike(1))",
                 "id": "497f-45d8-9eb3-efa6",
                 "hidden": false,
-                "targetId": "aa58-ab07-37a5-b806",
+                "targetId": "19e5-74f9-e771-c934",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -13411,7 +13411,7 @@
                 "name": "Boarding Attack (Retreating Strike(8))",
                 "id": "967f-1758-f8d4-3135",
                 "hidden": false,
-                "targetId": "f8a7-f5d9-d33c-e862",
+                "targetId": "fee5-45fb-471d-12e2",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -13426,7 +13426,7 @@
                 "name": "Beast Master (Unpredictable Fighter)",
                 "id": "0418-0ae8-42f9-9d41",
                 "hidden": false,
-                "targetId": "fe08-b707-a02e-a8c2",
+                "targetId": "5f0f-1609-581f-9944",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -13682,7 +13682,7 @@
                 "name": "Boarding Attack (Retreating Strike(8))",
                 "id": "10ea-5050-e665-abc4",
                 "hidden": false,
-                "targetId": "f8a7-f5d9-d33c-e862",
+                "targetId": "fee5-45fb-471d-12e2",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -13697,7 +13697,7 @@
                 "name": "Beast Master (Unpredictable Fighter)",
                 "id": "8016-b9ec-ddcb-4793",
                 "hidden": false,
-                "targetId": "fe08-b707-a02e-a8c2",
+                "targetId": "5f0f-1609-581f-9944",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -14132,7 +14132,7 @@
                 "name": "Swashbuckling Menace (Rapid Charge Mark)",
                 "id": "ecf6-6e9f-ca8f-f756",
                 "hidden": false,
-                "targetId": "e94a-37e8-6e25-5d31",
+                "targetId": "ee19-6ed2-086a-0490",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -14585,7 +14585,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "624b-63c5-9554-bccd",
+                    "targetId": "c57d-e4eb-8e02-9067",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -14638,7 +14638,7 @@
                 "name": "Swashbuckling Menace (Rapid Charge Mark)",
                 "id": "d2b7-2cb0-6c9b-a000",
                 "hidden": false,
-                "targetId": "e94a-37e8-6e25-5d31",
+                "targetId": "ee19-6ed2-086a-0490",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -14701,6 +14701,13 @@
                 "id": "a5a6-a504-e950-4fb3",
                 "hidden": false,
                 "targetId": "JoOCVPx1xT1G",
+                "type": "profile"
+              },
+              {
+                "name": "Tough (+9)",
+                "id": "5253-bd87-e891-efe3",
+                "hidden": false,
+                "targetId": "8007-48c6-4d36-7fef",
                 "type": "profile"
               },
               {

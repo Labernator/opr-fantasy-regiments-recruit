@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -34,7 +34,7 @@
     "sharedSelectionEntries": [
       {
         "name": "Beast Companion (Repel Ambushers)",
-        "id": "2b09-31da-17fa-14e1",
+        "id": "62eb-97ca-d332-3e0d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -50,7 +50,7 @@
       },
       {
         "name": "Raider Cloak (Stealth)",
-        "id": "1e2d-96cd-cca8-cacc",
+        "id": "f7f6-8f7e-680d-6c05",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -66,7 +66,7 @@
       },
       {
         "name": "Brute Charge (Ravage(6))",
-        "id": "a39f-fa21-d403-602e",
+        "id": "e656-3417-d358-9a9b",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -82,7 +82,7 @@
       },
       {
         "name": "Brute Charge (Ravage(2))",
-        "id": "37c8-8fe0-4331-d7bb",
+        "id": "5883-493b-80ac-0d92",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -98,7 +98,7 @@
       },
       {
         "name": "Pursuit Predator (Fast)",
-        "id": "73c6-f194-7686-894e",
+        "id": "00f9-17a6-ec3f-6e03",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -114,7 +114,7 @@
       },
       {
         "name": "Wandering Shaman (Caster(1))",
-        "id": "0b8d-7906-29af-0394",
+        "id": "0e9f-6ed7-c0cd-4ca8",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -130,14 +130,14 @@
       },
       {
         "name": "Chariot Shock (Impact(4))",
-        "id": "c327-8041-84fd-d8c5",
+        "id": "6692-b125-3a00-fb9c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Impact (4)",
-            "id": "1320-8136-2407-6c72",
+            "id": "2861-a2af-6d34-758d",
             "hidden": false,
             "targetId": "28fa-b612-c03e-6061",
             "type": "profile"
@@ -146,14 +146,14 @@
       },
       {
         "name": "Coordinated Hunt (Precision Tag(2))",
-        "id": "830d-36b6-c9d1-ac3b",
+        "id": "0f64-7b76-bc66-460a",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Precision Tag (2)",
-            "id": "25f9-5888-e961-273a",
+            "id": "5635-ac31-e7b6-49a8",
             "hidden": false,
             "targetId": "ac96-fc5f-c53b-cc0e",
             "type": "profile"
@@ -162,14 +162,14 @@
       },
       {
         "name": "Terrifying Roar (Morale Debuff)",
-        "id": "3b2f-fa93-6d42-e513",
+        "id": "1c42-e9db-e0ea-6080",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Morale Debuff",
-            "id": "e88f-34ab-ba37-0984",
+            "id": "5f01-ee94-861d-f981",
             "hidden": false,
             "targetId": "f953-f828-58c4-7e7c",
             "type": "profile"
@@ -178,7 +178,7 @@
       },
       {
         "name": "Sense Magic (Spell Drain)",
-        "id": "e679-0683-d656-71cb",
+        "id": "d81f-77d8-be04-14b8",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -194,14 +194,14 @@
       },
       {
         "name": "Beast Tamer (Unpredictable Fighter)",
-        "id": "0378-3538-48ba-c051",
+        "id": "2113-b58b-36f7-a078",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Unpredictable Fighter",
-            "id": "3df4-6f17-a12c-8d39",
+            "id": "c337-522e-e805-2e74",
             "hidden": false,
             "targetId": "3c56-1e99-8606-9686",
             "type": "profile"
@@ -210,7 +210,7 @@
       },
       {
         "name": "Brute Charge (Ravage(8))",
-        "id": "9471-07a5-ddbf-7e0c",
+        "id": "a9b4-f1b9-583b-341f",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -226,7 +226,7 @@
       },
       {
         "name": "Sabertooth Titan (Ravage(16), Scout, Strider)",
-        "id": "1421-b9a7-5fa0-2421",
+        "id": "f467-9d7d-ab9a-2fc1",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -256,7 +256,7 @@
       },
       {
         "name": "Shaman Titan (Caster(4), Spell Resistance)",
-        "id": "a95e-fba7-56bd-08bb",
+        "id": "7e89-0e7c-2cf3-378e",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -279,21 +279,21 @@
       },
       {
         "name": "Great Despoiler (Piercing Charge Aura)",
-        "id": "0ef5-c0ae-f270-8671",
+        "id": "8b4d-eb16-3456-19b7",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Piercing Charge Aura",
-            "id": "7934-eba7-3763-8412",
+            "id": "ec7a-b995-6347-e915",
             "hidden": false,
             "targetId": "L--qMjlm2g4Q",
             "type": "profile"
           },
           {
             "name": "Piercing Charge",
-            "id": "4a16-f8c4-7a6c-d5df",
+            "id": "fff6-218c-60c1-2566",
             "hidden": false,
             "targetId": "DhLjIDRrWz6-",
             "type": "profile"
@@ -302,21 +302,21 @@
       },
       {
         "name": "Pride Captain (Enhanced Bestial Aura)",
-        "id": "3f5d-0aab-586b-fdb7",
+        "id": "07da-436b-321b-4b68",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Enhanced Bestial Aura",
-            "id": "df81-e643-18c5-7bc9",
+            "id": "4bf4-1279-bbf7-1ad0",
             "hidden": false,
             "targetId": "n66zmAJyCcKF",
             "type": "profile"
           },
           {
             "name": "Enhanced Bestial",
-            "id": "1d1a-0971-3029-b843",
+            "id": "8a1d-2239-7e5b-eed4",
             "hidden": false,
             "targetId": "zUTRifMzhyrR",
             "type": "profile"
@@ -325,14 +325,14 @@
       },
       {
         "name": "Holy Tree's Avenger (Precision Shooter Aura)",
-        "id": "dae3-1664-f383-3226",
+        "id": "1aad-c58f-ed16-5aff",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Precision Shooter Aura",
-            "id": "7880-17ed-8323-450c",
+            "id": "2d99-34d8-ed10-8fee",
             "hidden": false,
             "targetId": "ovMK8gJ26T0s",
             "type": "profile"
@@ -341,21 +341,21 @@
       },
       {
         "name": "Pathfinder (Ambush Aura)",
-        "id": "039b-763e-84ff-dd38",
+        "id": "44e0-174b-b999-9e6b",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Ambush Aura",
-            "id": "ac34-1079-99a1-3545",
+            "id": "2566-e48c-23d4-670e",
             "hidden": false,
             "targetId": "b1af-48a7-b5dd-44b6",
             "type": "profile"
           },
           {
             "name": "Ambush",
-            "id": "c629-ee01-50f6-a489",
+            "id": "ed50-62df-47ce-6a38",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
@@ -364,14 +364,14 @@
       },
       {
         "name": "Shaman (Caster(2))",
-        "id": "37ec-69fc-9d18-5633",
+        "id": "d819-98aa-cec2-f122",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "edb4-6b6f-2b7e-eb61",
+            "id": "4b27-e212-28dc-8810",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -380,14 +380,14 @@
       },
       {
         "name": "Master Shaman (Caster(3))",
-        "id": "9848-746c-034b-ad4a",
+        "id": "0cfd-a6b1-ed12-aed3",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "87e2-15fa-be37-22b6",
+            "id": "d0d2-f2ea-0949-7d09",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -396,7 +396,7 @@
       },
       {
         "name": "Spread Madness (Mind Control)",
-        "id": "8c90-58cf-4842-5f6d",
+        "id": "57fb-4d24-bc7c-7277",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -412,21 +412,21 @@
       },
       {
         "name": "Legacy Defender (Melee Evasion Aura)",
-        "id": "71b7-7f62-bb37-0757",
+        "id": "7c0b-35f8-35e8-2f23",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Melee Evasion Aura",
-            "id": "20fd-cb53-c470-2b11",
+            "id": "e3f9-f37f-9d4e-7eee",
             "hidden": false,
             "targetId": "fOIa9S1t0q7S",
             "type": "profile"
           },
           {
             "name": "Melee Evasion",
-            "id": "9d42-de34-0d09-c658",
+            "id": "fede-cf4e-abd0-1bca",
             "hidden": false,
             "targetId": "EgdF_3MSddXR",
             "type": "profile"
@@ -435,14 +435,14 @@
       },
       {
         "name": "Army Standard Bearer (Fear(2))",
-        "id": "4da5-e5c1-3094-8d8b",
+        "id": "ccd7-988c-c6d7-775a",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Fear (2)",
-            "id": "8d78-789e-94fc-f8a7",
+            "id": "9be3-6cbe-8040-be1f",
             "hidden": false,
             "targetId": "5bfc-de6a-c079-cefe",
             "type": "profile"
@@ -451,7 +451,7 @@
       },
       {
         "name": "Buried Hatred - Leader (Furious Aura)",
-        "id": "ecef-1925-7519-b746",
+        "id": "1f32-6949-6f29-bac0",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -474,7 +474,7 @@
       },
       {
         "name": "Foot Knight (Melee Slayer)",
-        "id": "56d6-d7a9-cf77-b78c",
+        "id": "328a-93ea-913a-469b",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -490,14 +490,14 @@
       },
       {
         "name": "Defensive Stakes (Brace in Melee)",
-        "id": "2e44-20a9-f44d-a7ba",
+        "id": "d319-5df0-c5ee-6efb",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Brace in Melee",
-            "id": "ca76-19be-c6d3-f7bd",
+            "id": "13c0-a29d-c454-b24a",
             "hidden": false,
             "targetId": "156f-c8b5-ee33-8bf1",
             "type": "profile"
@@ -506,14 +506,14 @@
       },
       {
         "name": "Fire Braziers (Bane when Shooting)",
-        "id": "a7a3-a8d6-1aca-3675",
+        "id": "0ac2-fc1c-111b-9c71",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Bane when Shooting",
-            "id": "f92d-dce3-8dbe-cc7e",
+            "id": "02b5-58df-042d-a8b0",
             "hidden": false,
             "targetId": "4e63-489d-43cd-8b64",
             "type": "profile"
@@ -522,14 +522,14 @@
       },
       {
         "name": "Peasant's Oath (Precision Growth)",
-        "id": "ceba-8859-4535-7128",
+        "id": "bddb-717c-b71d-67c4",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Precision Growth",
-            "id": "35aa-da13-f6b3-1d88",
+            "id": "853f-d4ac-b31b-83c7",
             "hidden": false,
             "targetId": "W3hSISDGStUH",
             "type": "profile"
@@ -538,14 +538,14 @@
       },
       {
         "name": "Trample (Impact(1))",
-        "id": "f575-d91e-e6ee-8566",
+        "id": "a39e-16f4-43e2-9cb1",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Impact (1)",
-            "id": "a58b-b862-b10a-7355",
+            "id": "81eb-cff7-c957-1db5",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -554,14 +554,14 @@
       },
       {
         "name": "Knight's Oath (Surge Mark)",
-        "id": "a0d8-5901-0e60-b7c6",
+        "id": "73dc-4789-ecdd-a700",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Surge Mark",
-            "id": "5a1f-c5ca-189b-8fc1",
+            "id": "54fe-2c3c-c283-230a",
             "hidden": false,
             "targetId": "VrsRCvbVMmNX",
             "type": "profile"
@@ -570,21 +570,21 @@
       },
       {
         "name": "Captain (Melee Shrouding Aura)",
-        "id": "476e-b34d-a96c-2ceb",
+        "id": "fb74-b920-39d1-d4c7",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Melee Shrouding Aura",
-            "id": "cc2e-5c2b-1168-af37",
+            "id": "21c7-333c-98ab-b641",
             "hidden": false,
             "targetId": "8e87-954c-9d7d-bc19",
             "type": "profile"
           },
           {
             "name": "Melee Shrouding",
-            "id": "114f-cbd4-d037-eb5e",
+            "id": "65bf-18a2-24d7-9c35",
             "hidden": false,
             "targetId": "22d6-085b-479b-b226",
             "type": "profile"
@@ -593,21 +593,21 @@
       },
       {
         "name": "Crusader (Enhanced Vale Oath Aura)",
-        "id": "c141-17fe-74b1-d0df",
+        "id": "668e-3b58-e088-925a",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Enhanced Vale Oath Aura",
-            "id": "117c-3d80-b344-017b",
+            "id": "4f37-a360-d320-96af",
             "hidden": false,
             "targetId": "LebZIo_V_Ujj",
             "type": "profile"
           },
           {
             "name": "Enhanced Vale Oath",
-            "id": "2fb3-b63a-e9a8-5c1f",
+            "id": "c440-b687-5545-c220",
             "hidden": false,
             "targetId": "KF5_wYjteGg8",
             "type": "profile"
@@ -616,7 +616,7 @@
       },
       {
         "name": "Vanguard Master (Rapid Rush Aura)",
-        "id": "c2d2-0234-daf6-4d16",
+        "id": "c09e-d7d5-438c-fcfd",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -639,21 +639,21 @@
       },
       {
         "name": "Paladin (Furious Aura)",
-        "id": "7f3e-68be-a724-5497",
+        "id": "45a3-3940-258c-2600",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Furious Aura",
-            "id": "acf4-c279-072a-0abf",
+            "id": "a23b-e822-7cb2-1090",
             "hidden": false,
             "targetId": "CK9TIa7vdehO",
             "type": "profile"
           },
           {
             "name": "Furious",
-            "id": "47fb-8df9-3c10-0eb1",
+            "id": "cb32-4d93-72ef-cbcf",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -662,7 +662,7 @@
       },
       {
         "name": "Monster Hunter (Ranged Slayer Aura)",
-        "id": "8078-596e-7631-82b5",
+        "id": "3eed-e327-ead9-99eb",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -685,7 +685,7 @@
       },
       {
         "name": "Enchanter (Caster(2))",
-        "id": "c97c-86df-acd2-6074",
+        "id": "5875-3ae8-a0ac-008d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -701,14 +701,14 @@
       },
       {
         "name": "Looting Frenzy (Piercing Frenzy)",
-        "id": "a27e-0e06-975e-09ff",
+        "id": "68bf-fe89-75f5-0ad1",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Piercing Frenzy",
-            "id": "9e47-28d7-c9cf-2998",
+            "id": "fcd5-e06f-5758-3c90",
             "hidden": false,
             "targetId": "72d1-46f7-583b-a836",
             "type": "profile"
@@ -717,7 +717,7 @@
       },
       {
         "name": "Slaughter Master (Dodge, Strider)",
-        "id": "d980-9e84-0207-0edc",
+        "id": "5d10-15e0-c14f-f68f",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -740,7 +740,7 @@
       },
       {
         "name": "Shade Cloak (Scout, Stealth)",
-        "id": "1189-8c26-47de-4458",
+        "id": "778e-0079-9413-72c1",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -763,7 +763,7 @@
       },
       {
         "name": "Medusa Mask (Death Stare (9\", A3, Assault, Unstoppable))",
-        "id": "b686-d080-3f55-d45c",
+        "id": "c8c7-a603-8f67-7549",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -771,7 +771,7 @@
       },
       {
         "name": "Medusa Mask (Petrifying Stare (9\", A1, AP(2), Deadly(3), Assault, Takedown))",
-        "id": "05c6-f2a3-801d-e58a",
+        "id": "6002-ef75-38d2-1f11",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -779,7 +779,7 @@
       },
       {
         "name": "Witch Master (Furious)",
-        "id": "ea66-480c-eebc-20ec",
+        "id": "1758-d228-48e8-bc4a",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -795,7 +795,7 @@
       },
       {
         "name": "Master Corsair (Stealth)",
-        "id": "4958-ad4a-a84c-2a6a",
+        "id": "ffea-c907-c8a4-83d9",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -811,14 +811,14 @@
       },
       {
         "name": "Sky Raider (Ambush)",
-        "id": "2308-c3ad-3fd4-9aca",
+        "id": "218a-742f-6f99-4eb5",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Ambush",
-            "id": "cb44-d903-90d8-47b5",
+            "id": "50ef-8976-fe4e-ff4a",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
@@ -827,7 +827,7 @@
       },
       {
         "name": "Apprentice Sorcerer (Caster(1))",
-        "id": "a373-44de-47f1-1b91",
+        "id": "0a91-3071-ad8d-1469",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -843,7 +843,7 @@
       },
       {
         "name": "Boarding Attack (Retreating Strike(8))",
-        "id": "f8a7-f5d9-d33c-e862",
+        "id": "fee5-45fb-471d-12e2",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -859,7 +859,7 @@
       },
       {
         "name": "Beast Master (Unpredictable Fighter)",
-        "id": "fe08-b707-a02e-a8c2",
+        "id": "5f0f-1609-581f-9944",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -875,7 +875,7 @@
       },
       {
         "name": "Raptor Charge (Impact(4))",
-        "id": "624b-63c5-9554-bccd",
+        "id": "c57d-e4eb-8e02-9067",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -891,14 +891,14 @@
       },
       {
         "name": "Boarding Attack (Retreating Strike(1))",
-        "id": "aa58-ab07-37a5-b806",
+        "id": "19e5-74f9-e771-c934",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Retreating Strike (1)",
-            "id": "8d10-762b-436d-548b",
+            "id": "2742-4a7a-81a9-475a",
             "hidden": false,
             "targetId": "9874-0c1b-b3d3-cb30",
             "type": "profile"
@@ -907,21 +907,21 @@
       },
       {
         "name": "Quartermaster (Melee Shrouding Aura)",
-        "id": "9660-f280-8531-a94e",
+        "id": "6dd5-45e1-b1fe-a66c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Melee Shrouding Aura",
-            "id": "2de2-c9a4-80ed-8892",
+            "id": "d7d6-11bb-7502-3894",
             "hidden": false,
             "targetId": "8e87-954c-9d7d-bc19",
             "type": "profile"
           },
           {
             "name": "Melee Shrouding",
-            "id": "9adb-b535-53dc-8da8",
+            "id": "10b0-52c3-548c-d36e",
             "hidden": false,
             "targetId": "22d6-085b-479b-b226",
             "type": "profile"
@@ -930,21 +930,21 @@
       },
       {
         "name": "Dark Tyrant (Rapid Charge Aura)",
-        "id": "ae3a-8f42-3b28-07cf",
+        "id": "8bf0-c481-3bbc-0ce3",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Rapid Charge Aura",
-            "id": "cfec-3c99-9e8e-97c8",
+            "id": "1430-a4a7-2f0f-36cf",
             "hidden": false,
             "targetId": "cf81-eb9c-7ed7-d3cb",
             "type": "profile"
           },
           {
             "name": "Rapid Charge",
-            "id": "ae13-a4ad-3793-9b0e",
+            "id": "3806-1ec2-0827-5d03",
             "hidden": false,
             "targetId": "f28e-3205-7c74-bfa5",
             "type": "profile"
@@ -953,21 +953,21 @@
       },
       {
         "name": "Freebooter Captain (Quick Shot Aura)",
-        "id": "06ce-ee0c-4b66-e4e5",
+        "id": "c6a8-37b3-8c00-665a",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Quick Shot Aura",
-            "id": "c0a8-75a4-48b5-20e4",
+            "id": "07f2-4fc5-2895-2474",
             "hidden": false,
             "targetId": "8c8f-fede-aadd-5b7f",
             "type": "profile"
           },
           {
             "name": "Quick Shot",
-            "id": "0954-0fc9-f42c-01e1",
+            "id": "5146-d63f-eb39-73eb",
             "hidden": false,
             "targetId": "dd07-de12-37c7-a831",
             "type": "profile"
@@ -976,21 +976,21 @@
       },
       {
         "name": "Boarding Expert (Enhanced Harassing Aura)",
-        "id": "c3a1-ab32-c2eb-6cec",
+        "id": "ee6c-26be-9be6-8019",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Enhanced Harassing Aura",
-            "id": "ff43-bb2d-4dd9-b37d",
+            "id": "142a-0c12-4b0f-24de",
             "hidden": false,
             "targetId": "RUS7R0SwaBUj",
             "type": "profile"
           },
           {
             "name": "Enhanced Harassing",
-            "id": "6014-ff97-2f95-84cc",
+            "id": "4d6c-8be9-d3f0-b14b",
             "hidden": false,
             "targetId": "UrbEF2kpIjYH",
             "type": "profile"
@@ -999,14 +999,14 @@
       },
       {
         "name": "Sorcerer (Caster(2))",
-        "id": "13d5-7f96-db60-8a14",
+        "id": "ac11-6a44-8fe0-4668",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "fbe9-0656-0ad6-13a1",
+            "id": "d0bf-0bdd-99ac-55f0",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -1015,14 +1015,14 @@
       },
       {
         "name": "Master Sorcerer (Caster(3))",
-        "id": "b477-d50b-eca3-3035",
+        "id": "5930-d949-ed94-f5b3",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "a904-e004-7417-6c9a",
+            "id": "4fd2-72bf-044f-d3dc",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -1031,7 +1031,7 @@
       },
       {
         "name": "Shade Assassin (Takedown Strike(1))",
-        "id": "2fb4-884c-40bb-871e",
+        "id": "f232-79f2-57b0-e536",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1047,21 +1047,21 @@
       },
       {
         "name": "Fleet Master (Ambush Aura)",
-        "id": "5566-5204-745e-c237",
+        "id": "494b-8c86-70e5-1f75",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Ambush Aura",
-            "id": "cc2f-fdb3-8da7-4223",
+            "id": "6ce5-6f88-1cce-753a",
             "hidden": false,
             "targetId": "b1af-48a7-b5dd-44b6",
             "type": "profile"
           },
           {
             "name": "Ambush",
-            "id": "6226-249f-fc40-d69e",
+            "id": "9c1a-1ff7-c4ab-9a27",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
@@ -1070,7 +1070,7 @@
       },
       {
         "name": "Beast Master Rider (Rapid Dark Handbow (12\", A3, Assault, Lacerate))",
-        "id": "32f7-9a6e-81d3-c003",
+        "id": "1505-4e1c-c5bc-ebe4",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1078,7 +1078,7 @@
       },
       {
         "name": "Swashbuckling Menace (Rapid Charge Mark)",
-        "id": "e94a-37e8-6e25-5d31",
+        "id": "ee19-6ed2-086a-0490",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1094,7 +1094,7 @@
       },
       {
         "name": "Boarding Attack (Retreating Strike(3))",
-        "id": "390d-3fe0-3f94-b20b",
+        "id": "13da-2b79-be9e-4ef8",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1110,7 +1110,7 @@
       },
       {
         "name": "War Master (Melee Slayer Aura)",
-        "id": "41bc-cea6-113c-09c2",
+        "id": "04c0-f903-b00a-8ddb",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1133,21 +1133,21 @@
       },
       {
         "name": "Blood-Keeper (Enhanced Royal Warrior Aura)",
-        "id": "9a2b-bc5c-e473-a358",
+        "id": "ead7-03e6-f619-bb22",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Enhanced Royal Warrior Aura",
-            "id": "e283-a6d3-a768-9d7b",
+            "id": "14e9-1515-203a-7bf4",
             "hidden": false,
             "targetId": "9e36-7a23-6019-487c",
             "type": "profile"
           },
           {
             "name": "Enhanced Royal Warrior",
-            "id": "9cb1-8d9e-99eb-f17a",
+            "id": "aed0-3d07-3e9b-0b3b",
             "hidden": false,
             "targetId": "cdd8-b0b6-3141-09a9",
             "type": "profile"
@@ -1156,21 +1156,21 @@
       },
       {
         "name": "Artificer (Unpredictable Shooter Aura)",
-        "id": "4e95-c1a8-d2b2-94e6",
+        "id": "56c0-7a95-7c34-8364",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Unpredictable Shooter Aura",
-            "id": "9271-a67d-6123-73ed",
+            "id": "4a3b-2e08-ece2-98da",
             "hidden": false,
             "targetId": "Ql2vwvAiWaor",
             "type": "profile"
           },
           {
             "name": "Unpredictable Shooter",
-            "id": "9281-2fb3-de33-3240",
+            "id": "bde7-b24e-ce09-a372",
             "hidden": false,
             "targetId": "9ab5-1723-6ef6-2fa1",
             "type": "profile"
@@ -1179,14 +1179,14 @@
       },
       {
         "name": "Spirit Host (Caster(2))",
-        "id": "770b-ab99-d007-3f13",
+        "id": "3714-fa0d-35f5-7c70",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "22f2-b0c7-0435-202c",
+            "id": "12b2-0687-946c-c627",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -1195,7 +1195,7 @@
       },
       {
         "name": "Master Spirit Host (Caster(3))",
-        "id": "fc47-f692-cdd3-f5e7",
+        "id": "54fb-4aad-2d2b-591d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1211,14 +1211,14 @@
       },
       {
         "name": "Bastion Guardian (Re-Deployment)",
-        "id": "bd8d-5bae-969a-4aff",
+        "id": "6632-5d27-f180-fe78",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Re-Deployment",
-            "id": "526f-122c-25e3-3fea",
+            "id": "4ff2-6bd5-e26e-6602",
             "hidden": false,
             "targetId": "zjzB46LX-QDg",
             "type": "profile"
@@ -1227,7 +1227,7 @@
       },
       {
         "name": "Pet Myth-Lizard (Repel Ambushers)",
-        "id": "9e0f-0f82-db55-1393",
+        "id": "2153-1490-c9b1-db6a",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1243,14 +1243,14 @@
       },
       {
         "name": "Reinforced Clay (Armor(5))",
-        "id": "f644-2b54-f8a2-6445",
+        "id": "9a60-d873-daa2-1e11",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Armor (5+)",
-            "id": "200c-3af1-517f-d897",
+            "id": "143b-1481-4293-838d",
             "hidden": false,
             "targetId": "1546-713f-ce8e-9747",
             "type": "profile"
@@ -1259,14 +1259,14 @@
       },
       {
         "name": "Spirit Armor (Spell Resistance)",
-        "id": "1588-333e-1cfa-5167",
+        "id": "a5be-4e1b-3311-6163",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Spell Resistance",
-            "id": "069b-73ce-cb65-ebf3",
+            "id": "9b14-9dce-7e52-6414",
             "hidden": false,
             "targetId": "6496-56bd-6e9e-4678",
             "type": "profile"
@@ -1275,7 +1275,7 @@
       },
       {
         "name": "Forward Deployment (Scout)",
-        "id": "6fea-36ee-a7c2-b5bb",
+        "id": "88fa-569b-b982-50c1",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1291,14 +1291,14 @@
       },
       {
         "name": "Spirit Guidance (Indirect Mark)",
-        "id": "2763-cc3f-19d6-7b94",
+        "id": "6796-44b9-3922-7bfb",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Indirect Mark",
-            "id": "5949-72be-47fc-8d69",
+            "id": "6d5f-9f26-719c-6e24",
             "hidden": false,
             "targetId": "b02f-8935-5b83-09dd",
             "type": "profile"
@@ -1307,7 +1307,7 @@
       },
       {
         "name": "Great War Drum (Fear(2), Precision Fighter Buff)",
-        "id": "e95c-ea1a-7f7e-d146",
+        "id": "70ab-11d7-b817-bc87",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1330,7 +1330,7 @@
       },
       {
         "name": "Spirit Balance (Vengeance)",
-        "id": "8305-0575-af51-bb18",
+        "id": "b401-80bd-f693-458c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1346,7 +1346,7 @@
       },
       {
         "name": "Ceramicist (Shielded Aura)",
-        "id": "8a77-b0be-2e01-3c56",
+        "id": "821c-1c6d-ddaf-4ba2",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1369,7 +1369,7 @@
       },
       {
         "name": "Reinforced Clay (Armor(4))",
-        "id": "836c-bad4-e5e6-aeb8",
+        "id": "7283-f97a-61d6-1c53",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1385,7 +1385,7 @@
       },
       {
         "name": "Raven Assault (Scout)",
-        "id": "e440-ebc6-da11-4df9",
+        "id": "7386-be70-125e-a376",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1401,7 +1401,7 @@
       },
       {
         "name": "Pavise Shield (Armor(4), Slow)",
-        "id": "fa09-5b77-aec2-b80b",
+        "id": "6ad8-5e7a-1f33-e216",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1424,7 +1424,7 @@
       },
       {
         "name": "Spirit Blizzard (Precision Debuff)",
-        "id": "8ff6-2f5d-4177-d908",
+        "id": "30d9-3aa6-d2b5-df7c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1440,7 +1440,7 @@
       },
       {
         "name": "War Drum (Precision Fighter Buff)",
-        "id": "3736-e05c-7986-d49f",
+        "id": "6428-47be-5486-f0ee",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1456,7 +1456,7 @@
       },
       {
         "name": "Reinforced Clay (Armor(2))",
-        "id": "364e-4523-3137-440d",
+        "id": "9466-6974-a9f2-8a7d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1472,14 +1472,14 @@
       },
       {
         "name": "Rune of Power (Precision Frenzy)",
-        "id": "75e8-9c3a-cc96-71cb",
+        "id": "8f59-6188-9db0-7260",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Precision Frenzy",
-            "id": "e4e1-1d62-fb62-c747",
+            "id": "3e57-cd07-16e0-743c",
             "hidden": false,
             "targetId": "p3ql9lJcL-vw",
             "type": "profile"
@@ -1488,7 +1488,7 @@
       },
       {
         "name": "Ranger (Scout)",
-        "id": "c72a-63ea-022b-7fa3",
+        "id": "4767-234f-77af-56fe",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1504,7 +1504,7 @@
       },
       {
         "name": "Mining Gear (Infiltrate)",
-        "id": "174a-69d3-446e-4ba8",
+        "id": "4543-c964-90fe-2338",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1520,7 +1520,7 @@
       },
       {
         "name": "Blaster (Quick Throw)",
-        "id": "5154-56d6-ff4b-391c",
+        "id": "eab6-88a2-d8d7-682a",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1536,14 +1536,14 @@
       },
       {
         "name": "Heavy Shield (Fortified)",
-        "id": "a540-ac61-2cd1-1080",
+        "id": "c63a-0636-35dd-80dd",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Fortified",
-            "id": "a640-1071-4e34-c970",
+            "id": "739a-e389-7438-b173",
             "hidden": false,
             "targetId": "IyLY1212wacW",
             "type": "profile"
@@ -1552,14 +1552,14 @@
       },
       {
         "name": "Rune of Slowing (Speed Debuff)",
-        "id": "8985-f6cd-7f31-4810",
+        "id": "dcb7-084e-a009-88f3",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Speed Debuff",
-            "id": "a611-c426-9f3a-f518",
+            "id": "f7b6-913c-9a78-d6f4",
             "hidden": false,
             "targetId": "r4zhsx3_3tKJ",
             "type": "profile"
@@ -1568,7 +1568,7 @@
       },
       {
         "name": "First to Battle (Vanguard)",
-        "id": "271a-e7fb-98fc-c9ed",
+        "id": "1465-0c28-7fe8-45c7",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1584,21 +1584,21 @@
       },
       {
         "name": "Iron Forger (Enhanced Sturdy Aura)",
-        "id": "39f2-695e-498d-d0f9",
+        "id": "1cf1-b550-beb4-e764",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Enhanced Sturdy Aura",
-            "id": "2c27-6d62-77d0-5892",
+            "id": "c1b6-bd46-e1f9-ab86",
             "hidden": false,
             "targetId": "BOSZqK98Ncka",
             "type": "profile"
           },
           {
             "name": "Enhanced Sturdy",
-            "id": "2028-dd34-0509-5198",
+            "id": "4d0c-8da9-b626-ea34",
             "hidden": false,
             "targetId": "rMKm6JKLIxgn",
             "type": "profile"
@@ -1607,21 +1607,21 @@
       },
       {
         "name": "Pathfinder (Swift Aura)",
-        "id": "66ad-580f-02a8-52d1",
+        "id": "741e-c501-30ca-bc8c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Swift Aura",
-            "id": "420b-73f6-ab71-7a8a",
+            "id": "4d66-0f74-41b1-3924",
             "hidden": false,
             "targetId": "amQphBHWOeJs",
             "type": "profile"
           },
           {
             "name": "Swift",
-            "id": "791f-fe0e-63f0-296f",
+            "id": "c00a-6180-e8bc-314d",
             "hidden": false,
             "targetId": "leFm23MTiJxO",
             "type": "profile"
@@ -1630,14 +1630,14 @@
       },
       {
         "name": "Rune Lord (Caster(2))",
-        "id": "e7bb-c166-0f1f-fdd9",
+        "id": "2894-68c4-07c2-5297",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "23c2-4b7d-3f23-0e67",
+            "id": "e818-bf5e-b0d9-6722",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -1646,21 +1646,21 @@
       },
       {
         "name": "Prospector (Spell Resistance Aura)",
-        "id": "8d45-1814-0102-2372",
+        "id": "5709-78ba-ec6f-9e78",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Spell Resistance Aura",
-            "id": "8682-df55-2340-759a",
+            "id": "5035-f802-f693-62b0",
             "hidden": false,
             "targetId": "b7V48Z1W-EfP",
             "type": "profile"
           },
           {
             "name": "Spell Resistance",
-            "id": "10a8-2a49-836e-738a",
+            "id": "83d4-bf6d-8de0-98c2",
             "hidden": false,
             "targetId": "6496-56bd-6e9e-4678",
             "type": "profile"
@@ -1669,21 +1669,21 @@
       },
       {
         "name": "Artificer (Relentless Aura)",
-        "id": "34cc-a5a0-e162-dcbe",
+        "id": "e8e2-882a-c113-72a6",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Relentless Aura",
-            "id": "65f9-ec34-f66d-4ba2",
+            "id": "26e8-bc57-1789-35d1",
             "hidden": false,
             "targetId": "75e0-b9e6-b71d-52fa",
             "type": "profile"
           },
           {
             "name": "Relentless",
-            "id": "0fc7-f940-7ae2-4b3e",
+            "id": "6802-5bbe-8742-d55b",
             "hidden": false,
             "targetId": "H9E9PIWpGRdw",
             "type": "profile"
@@ -1692,21 +1692,21 @@
       },
       {
         "name": "Warden (Rending in Melee Aura)",
-        "id": "ce3c-cd3d-8015-86af",
+        "id": "9783-b84a-b7f3-8af0",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Rending in Melee Aura",
-            "id": "fb1e-367f-7d8c-e893",
+            "id": "e58d-44c9-1d85-ea5b",
             "hidden": false,
             "targetId": "-05w6vRgH2k9",
             "type": "profile"
           },
           {
             "name": "Rending in Melee",
-            "id": "8f70-6d3d-5e33-de5f",
+            "id": "5268-f777-1fc5-9463",
             "hidden": false,
             "targetId": "1eda-3a64-9178-344a",
             "type": "profile"
@@ -1715,7 +1715,7 @@
       },
       {
         "name": "Attack Cargo-Bay (Spawn(Attack Helicopter [1]))",
-        "id": "8aa2-3781-39af-4f8b",
+        "id": "b8cb-fe3a-9b18-eef1",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1731,7 +1731,7 @@
       },
       {
         "name": "Bomber Cargo-Bay (Spawn(Bomber Helicopter [1]))",
-        "id": "3dda-e943-9537-2d1d",
+        "id": "d4af-fa70-f412-bf28",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1747,7 +1747,7 @@
       },
       {
         "name": "Loyalist Guard - Leader (Precision Charge Aura)",
-        "id": "44d1-75a1-14fe-dba4",
+        "id": "133c-f5d6-2da9-59c9",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1770,14 +1770,14 @@
       },
       {
         "name": "Bat Clan (Furious)",
-        "id": "6ef6-b6ce-aa2d-e82d",
+        "id": "04b9-506c-c468-a733",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Furious",
-            "id": "4827-eeea-e728-54ef",
+            "id": "48fb-6c1b-4223-b47c",
             "hidden": false,
             "targetId": "JoOCVPx1xT1G",
             "type": "profile"
@@ -1786,14 +1786,14 @@
       },
       {
         "name": "Wolf Clan (Fearless)",
-        "id": "b43d-5030-1bbc-c994",
+        "id": "fc9a-9c4e-4802-217b",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Fearless",
-            "id": "b771-0c0a-799e-52e5",
+            "id": "b876-26e6-2657-6aa9",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
@@ -1802,7 +1802,7 @@
       },
       {
         "name": "Pet Cave-Beast (Repel Ambushers)",
-        "id": "be34-c3bd-424f-5d33",
+        "id": "f379-fc7a-5ab2-fe3f",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1818,14 +1818,14 @@
       },
       {
         "name": "Forest Tribe (Strider)",
-        "id": "5c78-558d-f3a6-a89a",
+        "id": "1636-0475-12b0-8dea",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Strider",
-            "id": "ffd6-d89e-766a-040e",
+            "id": "0a5c-d40f-00e7-b026",
             "hidden": false,
             "targetId": "JSKVyurtWIyW",
             "type": "profile"
@@ -1834,14 +1834,14 @@
       },
       {
         "name": "Stone Tribe (Fearless)",
-        "id": "162d-4ca6-b9ae-7c87",
+        "id": "9441-42eb-52ed-e9f7",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Fearless",
-            "id": "d20c-8739-37d2-4e7d",
+            "id": "0ebd-fe79-7dd7-078d",
             "hidden": false,
             "targetId": "2atvlmICQSCV",
             "type": "profile"
@@ -1850,7 +1850,7 @@
       },
       {
         "name": "Goblin Herder (Unpredictable Fighter)",
-        "id": "ceaf-3274-aebb-6b74",
+        "id": "c521-6e92-45e8-ce36",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1866,7 +1866,7 @@
       },
       {
         "name": "Wolf Mount (Heavy Bites (A1, AP(1)), Fast, Fearless)",
-        "id": "db92-17d0-95b1-0108",
+        "id": "763b-9ba4-2aae-3fcb",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1889,7 +1889,7 @@
       },
       {
         "name": "Cave-Beast Mount (Sharp Teeth (A1, Rending), Bounding, Furious)",
-        "id": "14fd-0518-8f30-5482",
+        "id": "71e5-f3bf-7ae5-d5e6",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1912,7 +1912,7 @@
       },
       {
         "name": "Cave Tribe (Furious)",
-        "id": "a919-0eb6-4a03-fa8b",
+        "id": "cf8e-4016-30e5-f2e4",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1928,7 +1928,7 @@
       },
       {
         "name": "Roller Shock (Heavy Impact(4))",
-        "id": "8b53-ff47-accd-fe49",
+        "id": "adfe-0288-e0ad-fddc",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1944,7 +1944,7 @@
       },
       {
         "name": "Nasty Ambush (Surprise Attack(1))",
-        "id": "9dc3-180f-bb95-6d4a",
+        "id": "43c7-6555-3b1c-1a81",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1960,7 +1960,7 @@
       },
       {
         "name": "Headhunter (Takedown Strike(1))",
-        "id": "2cee-55d2-d2d8-79d1",
+        "id": "b706-1f3d-2a14-0e73",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1976,7 +1976,7 @@
       },
       {
         "name": "Power Shrooms (Precision Fighter Buff)",
-        "id": "6cb1-968d-d152-09da",
+        "id": "ebd9-af2f-c6d9-4ff5",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -1992,21 +1992,21 @@
       },
       {
         "name": "Trailmaster (Rapid Charge Aura)",
-        "id": "3caa-86b7-5f67-62de",
+        "id": "c585-b870-5d26-cd8c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Rapid Charge Aura",
-            "id": "890a-4394-d85a-f766",
+            "id": "a903-5121-581b-4f8d",
             "hidden": false,
             "targetId": "cf81-eb9c-7ed7-d3cb",
             "type": "profile"
           },
           {
             "name": "Rapid Charge",
-            "id": "c301-ba38-c923-c486",
+            "id": "dd3b-152d-e084-5a04",
             "hidden": false,
             "targetId": "f28e-3205-7c74-bfa5",
             "type": "profile"
@@ -2015,7 +2015,7 @@
       },
       {
         "name": "Skirmisher (Quick Shot Aura)",
-        "id": "8da9-922a-21e9-4179",
+        "id": "d820-e196-426f-6d2d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2038,21 +2038,21 @@
       },
       {
         "name": "Brewer (Melee Evasion Aura)",
-        "id": "66ce-a1ca-f1c8-b8ef",
+        "id": "0aea-03b2-5123-5483",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Melee Evasion Aura",
-            "id": "f60a-06bb-3aa5-58c6",
+            "id": "142c-b2cb-c6d8-acdf",
             "hidden": false,
             "targetId": "fOIa9S1t0q7S",
             "type": "profile"
           },
           {
             "name": "Melee Evasion",
-            "id": "83b1-61c1-14b3-dd38",
+            "id": "7d71-46ed-a39a-bf72",
             "hidden": false,
             "targetId": "EgdF_3MSddXR",
             "type": "profile"
@@ -2061,21 +2061,21 @@
       },
       {
         "name": "Big Boss (Thrust in Melee Aura)",
-        "id": "a436-9a20-3254-84fd",
+        "id": "083a-6435-06b7-cd80",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Thrust in Melee Aura",
-            "id": "9b4b-a004-51e8-fde6",
+            "id": "3274-1e2d-e941-6f51",
             "hidden": false,
             "targetId": "0f42-b266-c58e-57e4",
             "type": "profile"
           },
           {
             "name": "Thrust in Melee",
-            "id": "32dd-a9f2-3c12-a626",
+            "id": "a149-a125-e224-539a",
             "hidden": false,
             "targetId": "08d3-75cf-b4df-a79e",
             "type": "profile"
@@ -2084,7 +2084,7 @@
       },
       {
         "name": "Mob Madness (Instinctive)",
-        "id": "90ab-c424-4be5-41ab",
+        "id": "1bdf-625d-a48e-f0f5",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2100,7 +2100,7 @@
       },
       {
         "name": "Instigator (Enhanced Mischievous Aura)",
-        "id": "92b2-79fc-864e-efeb",
+        "id": "23c6-a843-ce03-6f97",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2123,7 +2123,7 @@
       },
       {
         "name": "Fighter Plane (Volley Gun (18\", A6, Ignores Cover, Surge))",
-        "id": "f45f-47aa-ac30-c393",
+        "id": "7e42-39bc-8b40-692f",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2131,7 +2131,7 @@
       },
       {
         "name": "Sniff Out Threats (Piercing Fighting Mark)",
-        "id": "89f4-55d0-3693-e3e7",
+        "id": "3cf4-cf40-8737-4157",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2146,8 +2146,336 @@
         ]
       },
       {
+        "name": "Wings (Flying)",
+        "id": "ec47-f12e-1689-c8e4",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Flying",
+            "id": "ba6e-4ccb-86f6-f2c8",
+            "hidden": false,
+            "targetId": "-QJdqJEKjIpE",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Daemonic Incursion (Ambush)",
+        "id": "d570-588f-fc0d-c539",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Ambush",
+            "id": "e576-0ddd-a617-f05f",
+            "hidden": false,
+            "targetId": "6mJw5IdqSqNC",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Lore of Havoc (Caster(3))",
+        "id": "7947-1fb8-6df0-8d6c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Caster (3)",
+            "id": "df3e-06f8-19d6-8e1b",
+            "hidden": false,
+            "targetId": "75d3-109b-cf0e-7712",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Heavy Trample (Heavy Impact(3))",
+        "id": "906a-e52c-f860-f01d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy Impact (3)",
+            "id": "8edc-4ba4-6f59-f0d3",
+            "hidden": false,
+            "targetId": "d128-bd45-f243-2d19",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Malicious Predator (Fast)",
+        "id": "a0f4-5d52-e59f-2951",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "eba0-4a0b-5523-2269",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Summoned Tendrils (Dangerous Terrain Debuff)",
+        "id": "e201-c81b-62bd-bc66",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Dangerous Terrain Debuff",
+            "id": "3204-44e5-097b-9bef",
+            "hidden": false,
+            "targetId": "979c-726b-7c77-0100",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Battle Aura (Precision Fighter Buff)",
+        "id": "1b8a-f1dd-f191-323e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Precision Fighter Buff",
+            "id": "649e-1719-59ac-26b8",
+            "hidden": false,
+            "targetId": "7ec7-c259-e32a-300f",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Great Beast (Fear(1), Heavy Impact(6))",
+        "id": "c5ae-5fdf-d557-9404",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (1)",
+            "id": "6559-6edc-95e8-23e1",
+            "hidden": false,
+            "targetId": "cff7-d636-3c78-4b5c",
+            "type": "profile"
+          },
+          {
+            "name": "Heavy Impact (6)",
+            "id": "c3bc-81c3-6a30-991e",
+            "hidden": false,
+            "targetId": "d659-651e-b877-6f35",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Lord of Havoc (Enhanced Havocbound Aura)",
+        "id": "d214-b076-a482-3704",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Enhanced Havocbound Aura",
+            "id": "1aed-31a6-8c72-726e",
+            "hidden": false,
+            "targetId": "3159-8069-19f4-5756",
+            "type": "profile"
+          },
+          {
+            "name": "Enhanced Havocbound",
+            "id": "2d76-d36c-f6e1-d9fa",
+            "hidden": false,
+            "targetId": "bd73-6562-7aac-56dd",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Marauder (Unpredictable Fighter Aura)",
+        "id": "f6e3-5857-3c16-5d18",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Unpredictable Fighter Aura",
+            "id": "81b2-12bc-7914-3748",
+            "hidden": false,
+            "targetId": "4af1-9c05-0cd4-abb6",
+            "type": "profile"
+          },
+          {
+            "name": "Unpredictable Fighter",
+            "id": "a208-0784-aa01-abb9",
+            "hidden": false,
+            "targetId": "3c56-1e99-8606-9686",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Conqueror (Scout Aura)",
+        "id": "30cd-47d7-cd2f-4ab7",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Scout Aura",
+            "id": "1ca4-8bc5-9746-2ac1",
+            "hidden": false,
+            "targetId": "4499-acb8-9659-0303",
+            "type": "profile"
+          },
+          {
+            "name": "Scout",
+            "id": "8f03-f624-a6ab-627e",
+            "hidden": false,
+            "targetId": "FAMbscK5vhSu",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Warlock (Ranged Shrouding Aura)",
+        "id": "5330-7863-cd2f-8cb3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Ranged Shrouding Aura",
+            "id": "8e56-3478-b131-0401",
+            "hidden": false,
+            "targetId": "b90b-b52c-6eff-d098",
+            "type": "profile"
+          },
+          {
+            "name": "Ranged Shrouding",
+            "id": "b886-e15b-77bf-ad43",
+            "hidden": false,
+            "targetId": "2399-c1fb-f110-7a79",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Havoc Favour (Steadfast Aura)",
+        "id": "3c6f-58e9-fc99-26fb",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Steadfast Aura",
+            "id": "83cd-e339-5c74-631e",
+            "hidden": false,
+            "targetId": "5ac0-ac0c-b53e-65f1",
+            "type": "profile"
+          },
+          {
+            "name": "Steadfast",
+            "id": "eec7-629d-ac2d-94f0",
+            "hidden": false,
+            "targetId": "j93FkLXMCk8v",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Icon of Havoc (Versatile Defense Aura)",
+        "id": "b13a-72ef-4c74-2089",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Versatile Defense Aura",
+            "id": "cb59-2c23-dc00-57c3",
+            "hidden": false,
+            "targetId": "cd7b-d7ea-156c-d236",
+            "type": "profile"
+          },
+          {
+            "name": "Versatile Defense",
+            "id": "cbe9-cc1c-aab0-84d3",
+            "hidden": false,
+            "targetId": "5654-9d07-ebde-50f6",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Sorcerer  (Caster(2))",
+        "id": "8dc7-0c4c-f6de-c40e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Caster (2)",
+            "id": "fbe9-0656-0ad6-13a1",
+            "hidden": false,
+            "targetId": "92ca-0db8-a57b-43c4",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Herald (Shred when Shooting Aura)",
+        "id": "42b8-b38d-532f-37fe",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Shred when Shooting Aura",
+            "id": "52c7-4b55-4a6f-1e6e",
+            "hidden": false,
+            "targetId": "c049-4517-b53b-d30a",
+            "type": "profile"
+          },
+          {
+            "name": "Shred when Shooting",
+            "id": "0905-e315-40ce-5c1d",
+            "hidden": false,
+            "targetId": "dfa4-e50b-c9b3-8e7e",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Relentless Assault (Unpredictable Fighter)",
+        "id": "fb76-04aa-57c5-ca68",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Unpredictable Fighter",
+            "id": "3714-fd9d-4c1b-bc2b",
+            "hidden": false,
+            "targetId": "3c56-1e99-8606-9686",
+            "type": "profile"
+          }
+        ]
+      },
+      {
         "name": "Weapon Master (Furious)",
-        "id": "9492-8d26-43f6-c4b4",
+        "id": "fce9-2e26-437f-20fc",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2163,7 +2491,7 @@
       },
       {
         "name": "Phoenix Warrior (Regeneration)",
-        "id": "952f-6835-1731-9bb9",
+        "id": "3037-f00a-fc7f-3363",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2179,21 +2507,21 @@
       },
       {
         "name": "Beast Mount (Bounding, Vanguard)",
-        "id": "f881-9ce4-8eff-f1f0",
+        "id": "261f-82c4-9c86-57b6",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Bounding",
-            "id": "115f-8399-0487-b2a1",
+            "id": "2583-317e-688a-d4fd",
             "hidden": false,
             "targetId": "8f3d-e73f-55b5-5227",
             "type": "profile"
           },
           {
             "name": "Vanguard",
-            "id": "cf01-38bc-6bc3-1449",
+            "id": "5b93-f7e5-a966-8a00",
             "hidden": false,
             "targetId": "ead9-4c4a-cfae-964e",
             "type": "profile"
@@ -2202,7 +2530,7 @@
       },
       {
         "name": "Lion Warrior (Fearless, Spell Resistance)",
-        "id": "6f02-108b-6638-339d",
+        "id": "6472-51a9-3027-a3b6",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2225,21 +2553,21 @@
       },
       {
         "name": "Combat Steed (Fast, Impact(1))",
-        "id": "5d5c-24ea-67aa-3543",
+        "id": "5fd1-44b7-4033-7ec1",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Fast",
-            "id": "bf46-0bd8-05a6-8c45",
+            "id": "69d7-cb2a-c09e-4308",
             "hidden": false,
             "targetId": "KdgwlPb8LuD2",
             "type": "profile"
           },
           {
             "name": "Impact (1)",
-            "id": "4515-eab1-9b71-ef48",
+            "id": "643c-2071-e9c3-9260",
             "hidden": false,
             "targetId": "d97e-d864-a8f5-f584",
             "type": "profile"
@@ -2248,7 +2576,7 @@
       },
       {
         "name": "Spell Master (Caster(1))",
-        "id": "206b-cab9-576d-5160",
+        "id": "8c6f-eec8-bc73-71cd",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2264,21 +2592,21 @@
       },
       {
         "name": "Commander (Enhanced Highborn Aura)",
-        "id": "67b2-846c-6a8b-b530",
+        "id": "ef2f-be4f-dadf-5e3f",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Enhanced Highborn Aura",
-            "id": "a6e2-95b6-7f24-e91f",
+            "id": "828f-0ecf-b90e-33b2",
             "hidden": false,
             "targetId": "UVyi54SgbOoz",
             "type": "profile"
           },
           {
             "name": "Enhanced Highborn",
-            "id": "9903-10ac-cbdb-af74",
+            "id": "0025-a91d-f6dc-73b1",
             "hidden": false,
             "targetId": "6Nn0oPQN3TZc",
             "type": "profile"
@@ -2287,21 +2615,21 @@
       },
       {
         "name": "Coast Warden (Shielded Aura)",
-        "id": "52a7-2581-f5c3-2fc7",
+        "id": "894e-98a4-c3a5-6432",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Shielded Aura",
-            "id": "2b09-281e-408d-4c7c",
+            "id": "7030-409b-5023-a5c6",
             "hidden": false,
             "targetId": "f88a-fb9d-de4e-40b4",
             "type": "profile"
           },
           {
             "name": "Shielded",
-            "id": "5dda-062c-2200-870f",
+            "id": "dfbb-7410-ac4d-8768",
             "hidden": false,
             "targetId": "wsqfB0fq69eG",
             "type": "profile"
@@ -2310,7 +2638,7 @@
       },
       {
         "name": "War Prince (Shred in Melee Aura)",
-        "id": "ffab-15aa-5ce6-3fcf",
+        "id": "3116-0c67-4fad-6a47",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2333,14 +2661,14 @@
       },
       {
         "name": "Mage (Caster(2))",
-        "id": "9efc-cf03-b0c8-a272",
+        "id": "410f-0583-5304-45f2",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "0101-af30-730a-65a7",
+            "id": "d1c1-b2a4-d053-0144",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -2349,21 +2677,21 @@
       },
       {
         "name": "High Merchant (Relentless Aura)",
-        "id": "5cd6-f0bc-f2e4-68b5",
+        "id": "fe1f-1819-f4cd-7714",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Relentless Aura",
-            "id": "e874-d80b-4cc4-c124",
+            "id": "4669-a2ac-577d-e624",
             "hidden": false,
             "targetId": "75e0-b9e6-b71d-52fa",
             "type": "profile"
           },
           {
             "name": "Relentless",
-            "id": "7c66-b5d5-47e0-1c40",
+            "id": "88a1-527e-6798-f3b7",
             "hidden": false,
             "targetId": "H9E9PIWpGRdw",
             "type": "profile"
@@ -2372,14 +2700,14 @@
       },
       {
         "name": "Master Mage (Caster(3))",
-        "id": "bd5e-14ee-3818-5161",
+        "id": "8c58-52ce-fed4-643b",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "c828-0d4f-a6dc-a7f4",
+            "id": "bb18-5191-b4e6-76f9",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -2388,7 +2716,7 @@
       },
       {
         "name": "Light-Beacon Conjurer (Piercing Tag(2))",
-        "id": "1a04-a468-bd77-2586",
+        "id": "a033-7f7c-4cb4-b1cb",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2404,7 +2732,7 @@
       },
       {
         "name": "Mage Acolyte (Spell Conduit)",
-        "id": "924a-171d-c961-d179",
+        "id": "9eff-54d1-2f61-4152",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2420,7 +2748,7 @@
       },
       {
         "name": "Ambassador (Fearless Aura)",
-        "id": "7d3c-5c47-c511-efa2",
+        "id": "8442-7512-9550-0382",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2443,7 +2771,7 @@
       },
       {
         "name": "Silver Steed (Fast, Impact(1))",
-        "id": "3392-157c-3421-5b63",
+        "id": "162f-b5ce-e315-ba07",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2466,7 +2794,7 @@
       },
       {
         "name": "Dragon Steed (Fast, Impact(1))",
-        "id": "1a04-395f-43f0-e10d",
+        "id": "24b7-ac9f-060d-ed7c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2489,7 +2817,7 @@
       },
       {
         "name": "Coastal Warding (Precision Shooting Mark)",
-        "id": "a7d1-005a-8995-c1d8",
+        "id": "0f37-2a5a-6639-af72",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2505,7 +2833,7 @@
       },
       {
         "name": "Fast as the Wind (Hit & Run)",
-        "id": "93d1-f2bc-52fa-603f",
+        "id": "5434-c708-79a2-06a9",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2521,7 +2849,7 @@
       },
       {
         "name": "Monster Hunter (Slayer)",
-        "id": "7b01-d375-8036-40a9",
+        "id": "9fc3-2d47-6f31-c7c7",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2537,14 +2865,14 @@
       },
       {
         "name": "Heavy Armor (Armor(3))",
-        "id": "5b52-aaee-2727-1951",
+        "id": "8274-fb10-6c1a-01de",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Armor (3+)",
-            "id": "3987-17a8-f310-a92f",
+            "id": "f9e1-c632-7954-de74",
             "hidden": false,
             "targetId": "723a-0229-174e-910a",
             "type": "profile"
@@ -2553,7 +2881,7 @@
       },
       {
         "name": "Dune Hunter (Fast)",
-        "id": "f6ce-86b5-ebab-cf88",
+        "id": "9687-c18d-099e-e73b",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2569,14 +2897,14 @@
       },
       {
         "name": "Burrower (Ambush)",
-        "id": "41db-a7a7-dbb1-aeac",
+        "id": "d1fa-0770-eb84-db2c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Ambush",
-            "id": "ed0c-85a9-4686-224d",
+            "id": "2e5b-bba4-48ce-06ed",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
@@ -2585,7 +2913,7 @@
       },
       {
         "name": "Royal Vanguard (Vanguard)",
-        "id": "e6da-b675-35d0-802e",
+        "id": "f59b-2a9b-acbe-38c8",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2601,7 +2929,7 @@
       },
       {
         "name": "Stone Shaper (Fortified Aura)",
-        "id": "b774-97fb-0df4-77d5",
+        "id": "86b2-5c57-9044-9980",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2624,14 +2952,14 @@
       },
       {
         "name": "Stone Shaper (Fortified)",
-        "id": "2733-8060-c74e-a944",
+        "id": "bbce-b132-42c1-c596",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Fortified",
-            "id": "20dc-61dc-361f-381c",
+            "id": "388d-d66c-90c9-0acb",
             "hidden": false,
             "targetId": "IyLY1212wacW",
             "type": "profile"
@@ -2639,24 +2967,8 @@
         ]
       },
       {
-        "name": "Wings (Flying)",
-        "id": "8a29-524a-c2c4-a254",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "infoLinks": [
-          {
-            "name": "Flying",
-            "id": "fbeb-c263-d786-daee",
-            "hidden": false,
-            "targetId": "-QJdqJEKjIpE",
-            "type": "profile"
-          }
-        ]
-      },
-      {
         "name": "Scorpion Titan (Ambush, Bane in Melee)",
-        "id": "18cd-7aa9-8a38-4541",
+        "id": "7b97-41a1-6389-e40b",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2679,7 +2991,7 @@
       },
       {
         "name": "Skeleton Titan (Surprise Attack(8))",
-        "id": "f76c-5e1b-73ba-b646",
+        "id": "3c62-9094-fde3-ab6d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2695,21 +3007,21 @@
       },
       {
         "name": "Venom Expert (Bane in Melee Aura)",
-        "id": "13f2-8f4a-af63-49f2",
+        "id": "d721-a3b4-71b7-0219",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Bane in Melee Aura",
-            "id": "63be-08f0-7060-8ea9",
+            "id": "878f-957a-5365-8686",
             "hidden": false,
             "targetId": "XoDRL2xVEnVf",
             "type": "profile"
           },
           {
             "name": "Bane in Melee",
-            "id": "fdb3-af7a-f1ce-336d",
+            "id": "70da-56a1-3c5a-eb75",
             "hidden": false,
             "targetId": "7d9yvTiP6UR5",
             "type": "profile"
@@ -2718,7 +3030,7 @@
       },
       {
         "name": "Nomad Hunter (Indirect when Shooting Aura)",
-        "id": "9539-8dea-ebce-c148",
+        "id": "55f2-f4ba-1b2e-5e9c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2741,21 +3053,21 @@
       },
       {
         "name": "Soul-Gem Keeper (Spell Resistance Aura)",
-        "id": "3f74-8755-a95d-6a54",
+        "id": "ea6c-0e37-14d1-16e1",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Spell Resistance Aura",
-            "id": "4f67-563a-0237-cbfd",
+            "id": "dd58-b662-bce4-4069",
             "hidden": false,
             "targetId": "b7V48Z1W-EfP",
             "type": "profile"
           },
           {
             "name": "Spell Resistance",
-            "id": "d032-5491-1f61-aa72",
+            "id": "2797-a3a6-ac24-6a01",
             "hidden": false,
             "targetId": "6496-56bd-6e9e-4678",
             "type": "profile"
@@ -2764,21 +3076,21 @@
       },
       {
         "name": "Herald (Scout Aura)",
-        "id": "8372-edf5-002c-61fc",
+        "id": "5c46-5f72-dae9-0bcd",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Scout Aura",
-            "id": "2ef1-794e-af16-6f77",
+            "id": "5e57-9e70-c9c3-dce6",
             "hidden": false,
             "targetId": "4499-acb8-9659-0303",
             "type": "profile"
           },
           {
             "name": "Scout",
-            "id": "f044-cdb2-3217-0a65",
+            "id": "1fe6-96b3-bd26-99e0",
             "hidden": false,
             "targetId": "FAMbscK5vhSu",
             "type": "profile"
@@ -2787,14 +3099,14 @@
       },
       {
         "name": "Priest (Caster(2))",
-        "id": "7c19-998d-1d73-d882",
+        "id": "f06b-a92b-a46d-f234",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "fc20-9851-7d10-cb21",
+            "id": "9b78-9501-be57-2550",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -2803,7 +3115,7 @@
       },
       {
         "name": "Master Stone Shaper (Mend)",
-        "id": "9d12-56fe-df37-901e",
+        "id": "10da-f933-9ac4-1a25",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2819,14 +3131,14 @@
       },
       {
         "name": "Master Priest (Caster(3))",
-        "id": "a680-f357-c15c-a5f7",
+        "id": "a448-3841-784b-5be6",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "b102-2f42-8214-40cb",
+            "id": "3986-f797-77f2-1ef7",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -2835,7 +3147,7 @@
       },
       {
         "name": "Tomb Queen Icon Bearer (Enhanced Royal Legion Aura)",
-        "id": "f825-5fcb-7a3c-4cd6",
+        "id": "5791-0496-5883-748d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2858,7 +3170,7 @@
       },
       {
         "name": "Monarch (No Retreat Aura)",
-        "id": "4388-5f94-2d3d-ae0e",
+        "id": "63bb-9fbb-fba2-1acb",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2881,7 +3193,7 @@
       },
       {
         "name": "Spotting Vulture (Piercing Spotter)",
-        "id": "f87e-829f-17c0-4dac",
+        "id": "fed8-a26a-5212-0c13",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2897,7 +3209,7 @@
       },
       {
         "name": "Curse of Sand (Difficult Terrain Debuff)",
-        "id": "570e-a65b-2054-a796",
+        "id": "72cc-0a8d-ad62-9f9d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2913,7 +3225,7 @@
       },
       {
         "name": "Gleaming Armour - Leader (Fortified Aura)",
-        "id": "e528-6cd0-e5cc-4904",
+        "id": "0d1d-78b2-279b-f515",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2936,7 +3248,7 @@
       },
       {
         "name": "Heavy Snake Charge (Impact(3))",
-        "id": "e09e-27fc-7243-d639",
+        "id": "4116-cc5c-5afb-524b",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2951,15 +3263,813 @@
         ]
       },
       {
+        "name": "Mountain Strider (Stealth, Strider)",
+        "id": "d79e-868f-0efe-fcd4",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Stealth",
+            "id": "567c-37d9-f957-b4c3",
+            "hidden": false,
+            "targetId": "9jyvRoBODD-O",
+            "type": "profile"
+          },
+          {
+            "name": "Strider",
+            "id": "f240-fb91-abc1-ad52",
+            "hidden": false,
+            "targetId": "JSKVyurtWIyW",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Wall Crusher (Fast, Furious)",
+        "id": "fb72-9bc5-052c-3baa",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "4e52-462a-6322-7d0c",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Furious",
+            "id": "9798-23a1-2087-1325",
+            "hidden": false,
+            "targetId": "JoOCVPx1xT1G",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Death Cheater (Fearless, Regeneration)",
+        "id": "4910-68d8-0e79-72cc",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fearless",
+            "id": "018e-7b97-4db9-ae35",
+            "hidden": false,
+            "targetId": "2atvlmICQSCV",
+            "type": "profile"
+          },
+          {
+            "name": "Regeneration",
+            "id": "c9ca-5abd-b2e5-efc1",
+            "hidden": false,
+            "targetId": "8KujvrTG8k9p",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Blood Seeker (Fear(2), Scout)",
+        "id": "ec3d-8f3d-27dc-01e5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (2)",
+            "id": "a8f3-a216-9d2f-6b6f",
+            "hidden": false,
+            "targetId": "5bfc-de6a-c079-cefe",
+            "type": "profile"
+          },
+          {
+            "name": "Scout",
+            "id": "d6ad-eb0b-ef31-179c",
+            "hidden": false,
+            "targetId": "FAMbscK5vhSu",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Hunter (Ambush, Melee Slayer, Strider)",
+        "id": "62cd-95e4-2e83-2f34",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Ambush",
+            "id": "6dea-34b9-66f4-c5e9",
+            "hidden": false,
+            "targetId": "6mJw5IdqSqNC",
+            "type": "profile"
+          },
+          {
+            "name": "Melee Slayer",
+            "id": "7d97-6c99-6474-aacc",
+            "hidden": false,
+            "targetId": "4d46-1a1c-32b9-1b5a",
+            "type": "profile"
+          },
+          {
+            "name": "Strider",
+            "id": "aee4-6b73-bfc9-e210",
+            "hidden": false,
+            "targetId": "JSKVyurtWIyW",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Gore Seer (Caster Group)",
+        "id": "4dbf-eae7-d90e-f6a8",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Caster Group",
+            "id": "7ccc-47c0-0553-2968",
+            "hidden": false,
+            "targetId": "181b-11a9-cbe8-051f",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Blood Seeker (Fear(1), Scout)",
+        "id": "465c-a703-093a-cbbf",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fear (1)",
+            "id": "dfc4-e880-8e67-b1b0",
+            "hidden": false,
+            "targetId": "cff7-d636-3c78-4b5c",
+            "type": "profile"
+          },
+          {
+            "name": "Scout",
+            "id": "9a1a-0136-ca5a-d8e1",
+            "hidden": false,
+            "targetId": "FAMbscK5vhSu",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Trample (Impact(4))",
+        "id": "da19-886a-e511-6baf",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Impact (4)",
+            "id": "bf82-66f9-a521-ff34",
+            "hidden": false,
+            "targetId": "28fa-b612-c03e-6061",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Intimidating Maw (Unwieldy Debuff)",
+        "id": "257d-e7bd-4377-c03d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Unwieldy Debuff",
+            "id": "5cc6-3afe-609c-2547",
+            "hidden": false,
+            "targetId": "b456-f9e8-db01-e276",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Ice Conduit (Melee Evasion Buff)",
+        "id": "6708-ad06-f0e4-a2cc",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Melee Evasion Buff",
+            "id": "7c23-393e-fc90-b025",
+            "hidden": false,
+            "targetId": "815b-4d82-ffaa-dce0",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Chariot Shock (Heavy Impact(4))",
+        "id": "562d-539b-6b1a-39a9",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy Impact (4)",
+            "id": "cdc5-03e5-7571-3ba4",
+            "hidden": false,
+            "targetId": "b6d9-0487-7931-f0f1",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "War Chief (Bravery Aura)",
+        "id": "5bdb-efd8-c891-233b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Bravery Aura",
+            "id": "8f9b-a965-cb9a-231b",
+            "hidden": false,
+            "targetId": "72ac-3060-6f0f-3b94",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Great Devourer (Enhanced Destroyer Aura)",
+        "id": "d2e0-286c-3eec-4f01",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Enhanced Destroyer Aura",
+            "id": "f990-24ab-34b2-aec9",
+            "hidden": false,
+            "targetId": "35d4-1eb2-2471-07c4",
+            "type": "profile"
+          },
+          {
+            "name": "Enhanced Destroyer",
+            "id": "95d1-cc46-a297-3b25",
+            "hidden": false,
+            "targetId": "973c-764a-ad9b-b66f",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Hunt Master (Unstoppable when Shooting Aura)",
+        "id": "a340-73dd-b3ff-9dab",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Unstoppable when Shooting Aura",
+            "id": "2640-d7b4-936b-4444",
+            "hidden": false,
+            "targetId": "850a-d658-2b35-5e2e",
+            "type": "profile"
+          },
+          {
+            "name": "Unstoppable when Shooting",
+            "id": "842d-c248-7ee2-506a",
+            "hidden": false,
+            "targetId": "bc79-cb85-4a9c-9510",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Instigator (Unpredictable Fighter Aura)",
+        "id": "65ba-0907-338c-fc35",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Unpredictable Fighter Aura",
+            "id": "eed7-1b46-e85b-ca6f",
+            "hidden": false,
+            "targetId": "4af1-9c05-0cd4-abb6",
+            "type": "profile"
+          },
+          {
+            "name": "Unpredictable Fighter",
+            "id": "28a4-8448-5704-590a",
+            "hidden": false,
+            "targetId": "3c56-1e99-8606-9686",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Fire Eater (Spit Flames (6\", A1, Blast(3), Limited, Reliable, Assault))",
+        "id": "e301-0053-aca1-9126",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": []
+      },
+      {
+        "name": "Blessed One (Fortified Aura)",
+        "id": "61aa-c0a9-c398-dec5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fortified Aura",
+            "id": "afe1-455e-7ea0-119c",
+            "hidden": false,
+            "targetId": "B-9jnnFp54f9",
+            "type": "profile"
+          },
+          {
+            "name": "Fortified",
+            "id": "656e-b698-6e9c-591c",
+            "hidden": false,
+            "targetId": "IyLY1212wacW",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Executioner (Takedown Strike(1))",
+        "id": "d537-2541-2d6c-e279",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Takedown Strike (1)",
+            "id": "17a6-7b82-e9f6-9680",
+            "hidden": false,
+            "targetId": "02f3-ae11-09c8-cf04",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Doom of Kingdoms (Piercing Feat)",
+        "id": "e056-0704-0316-3682",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Piercing Feat",
+            "id": "426f-bca8-3455-47de",
+            "hidden": false,
+            "targetId": "cef9-25b0-8e64-7893",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Bone Master (Strider)",
+        "id": "bb87-fd57-d1c4-3463",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Strider",
+            "id": "129d-43b3-a8ab-85f7",
+            "hidden": false,
+            "targetId": "JSKVyurtWIyW",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Scary Shield (Dodge)",
+        "id": "d2e9-0cac-780b-bd37",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Dodge",
+            "id": "c7c8-c0e9-08c7-b856",
+            "hidden": false,
+            "targetId": "719a-a50e-6ba9-5180",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Tusk-Beast (Fast, Impact(1), Ravage(1))",
+        "id": "b5bb-74a6-f048-f36b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "622d-9c16-0252-16ad",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (1)",
+            "id": "4d0b-8ce0-8625-a1bf",
+            "hidden": false,
+            "targetId": "d97e-d864-a8f5-f584",
+            "type": "profile"
+          },
+          {
+            "name": "Ravage (1)",
+            "id": "a590-101a-64ab-fa0c",
+            "hidden": false,
+            "targetId": "e34b-5b1c-6673-802e",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Fang-Beast (Sharp Claws (A3, Rending), Fast, Tough(3))",
+        "id": "41de-b366-b089-4c7e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Fast",
+            "id": "8c64-b90b-c9ff-0467",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+3)",
+            "id": "6270-f2f6-3e1b-4420",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Tusk-Beast Chariot (Tusks (A2, AP(1)), Defense(3), Fast, Impact(4), Tough(6))",
+        "id": "7319-e3ef-866a-d0cd",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Defense (3)",
+            "id": "91a3-83ae-2b1b-6f59",
+            "hidden": false,
+            "targetId": "2cd8-f00d-bcf8-7ee9",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "662c-3fdd-b93b-0879",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Impact (4)",
+            "id": "eaf9-fd4e-79af-50fe",
+            "hidden": false,
+            "targetId": "28fa-b612-c03e-6061",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "2611-b009-e3b0-d3b5",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Fang-Beast Chariot (Sharp Claws (A6, Rending), Defense(3), Fast, Tough(6))",
+        "id": "ae14-0578-169d-993a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Defense (3)",
+            "id": "84b1-cf96-6a11-e63f",
+            "hidden": false,
+            "targetId": "2cd8-f00d-bcf8-7ee9",
+            "type": "profile"
+          },
+          {
+            "name": "Fast",
+            "id": "5b54-c771-e551-8390",
+            "hidden": false,
+            "targetId": "KdgwlPb8LuD2",
+            "type": "profile"
+          },
+          {
+            "name": "Tough (+6)",
+            "id": "86e5-17e4-4f98-2a49",
+            "hidden": false,
+            "targetId": "7430-8da5-d855-b627",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Scary Shields (Dodge)",
+        "id": "21ca-337d-8f24-0e2f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Dodge",
+            "id": "92fa-ff29-1d72-a229",
+            "hidden": false,
+            "targetId": "719a-a50e-6ba9-5180",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "War Drummer (Speed Feat Aura)",
+        "id": "d5c4-d047-d13e-ecff",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Speed Feat Aura",
+            "id": "22c3-831b-2f79-3be4",
+            "hidden": false,
+            "targetId": "db18-7fa9-b5a3-b971",
+            "type": "profile"
+          },
+          {
+            "name": "Speed Feat",
+            "id": "c73a-b16f-31a0-cd5c",
+            "hidden": false,
+            "targetId": "dfdc-4d25-81f7-a1f1",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Iron Banner (Ravage Aura)",
+        "id": "1336-ef3e-5759-6075",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Ravage Aura",
+            "id": "a300-9a00-026e-4597",
+            "hidden": false,
+            "targetId": "359c-0289-2600-076a",
+            "type": "profile"
+          },
+          {
+            "name": "Ravage",
+            "id": "8739-49e3-e915-1236",
+            "hidden": false,
+            "targetId": "hnsVQyx3ylMf",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Heavy Trample (Impact(3))",
+        "id": "ef88-cb85-51fd-8c55",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Impact (3)",
+            "id": "1129-08d3-d1a1-4bdf",
+            "hidden": false,
+            "targetId": "e687-0411-f2e7-e2e3",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Iron Guard Crew (Great Weapon Crew (A3, AP(2)), Tough(3))",
+        "id": "21e3-12a4-4ca5-e337",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Tough (+3)",
+            "id": "fbab-c0cc-72a1-8db0",
+            "hidden": false,
+            "targetId": "8d31-03c5-361a-3006",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Iron Banner (Ravage(6))",
+        "id": "6e2d-688b-4011-6b9e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Ravage (6)",
+            "id": "38f8-db3f-ba24-b3f5",
+            "hidden": false,
+            "targetId": "17ed-7b5d-e928-8218",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Bone Banner (Rending Mark)",
+        "id": "37cc-2461-fb27-cf8f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Rending Mark",
+            "id": "d274-b4bb-e620-f7fb",
+            "hidden": false,
+            "targetId": "a5e7-534d-305e-07b1",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Trailblazer (Hit & Run Fighter Aura)",
+        "id": "777c-5d53-b5d3-8dff",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Hit & Run Fighter Aura",
+            "id": "a1cf-00e4-5aa8-f4c0",
+            "hidden": false,
+            "targetId": "1b24-3cfc-9494-30fa",
+            "type": "profile"
+          },
+          {
+            "name": "Hit & Run Fighter",
+            "id": "6af5-17cb-ffdf-72e8",
+            "hidden": false,
+            "targetId": "6426-1764-ad0c-92d9",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Chanter (Melee Shrouding Aura)",
+        "id": "df1b-f8db-9b65-8c74",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Melee Shrouding Aura",
+            "id": "dd82-ffb2-542f-2de4",
+            "hidden": false,
+            "targetId": "8e87-954c-9d7d-bc19",
+            "type": "profile"
+          },
+          {
+            "name": "Melee Shrouding",
+            "id": "af63-d523-864e-18fb",
+            "hidden": false,
+            "targetId": "22d6-085b-479b-b226",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Chieftain (Enhanced Ferocious Aura)",
+        "id": "4b1b-7a8f-3db6-10b3",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Enhanced Ferocious Aura",
+            "id": "de42-a08a-cf01-2e69",
+            "hidden": false,
+            "targetId": "64d2-0cec-a2e7-1ca3",
+            "type": "profile"
+          },
+          {
+            "name": "Enhanced Ferocious",
+            "id": "cd27-03a4-80d4-f1cd",
+            "hidden": false,
+            "targetId": "d8db-1945-7215-0478",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Trapper (Piercing Marksman Aura)",
+        "id": "62ee-f73b-2830-465e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Piercing Marksman Aura",
+            "id": "aa34-0ae5-e72c-2e08",
+            "hidden": false,
+            "targetId": "317f-63d9-772b-1b50",
+            "type": "profile"
+          },
+          {
+            "name": "Piercing Marksman",
+            "id": "220b-36b2-7bee-1406",
+            "hidden": false,
+            "targetId": "d5c0-f09d-bdf0-cc00",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Iron Banner (Ravage(4))",
+        "id": "18a7-eec6-6936-d4ae",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Ravage (4)",
+            "id": "18e5-14a1-1542-d52e",
+            "hidden": false,
+            "targetId": "60aa-074c-29e4-b946",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Master Keeper (Piercing Charge Aura)",
+        "id": "7814-84a6-93c9-2ba0",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Piercing Charge Aura",
+            "id": "0aae-5a16-a395-b46a",
+            "hidden": false,
+            "targetId": "L--qMjlm2g4Q",
+            "type": "profile"
+          },
+          {
+            "name": "Piercing Charge",
+            "id": "3fea-9375-f2fc-4541",
+            "hidden": false,
+            "targetId": "DhLjIDRrWz6-",
+            "type": "profile"
+          }
+        ]
+      },
+      {
+        "name": "Great Roar (Piercing Charge Buff)",
+        "id": "bf58-ad64-efe8-9073",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Piercing Charge Buff",
+            "id": "187e-db47-efc6-dec5",
+            "hidden": false,
+            "targetId": "ce77-0022-1b0a-2819",
+            "type": "profile"
+          }
+        ]
+      },
+      {
         "name": "Sacred Destiny (Protection Feat)",
-        "id": "d5b3-36ea-5776-ea7e",
+        "id": "52f9-8ba6-335e-efa8",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Protection Feat",
-            "id": "1ccf-40ed-78f3-b123",
+            "id": "4b3e-1659-0bad-e850",
             "hidden": false,
             "targetId": "TU7fkKrcAvop",
             "type": "profile"
@@ -2968,7 +4078,7 @@
       },
       {
         "name": "Ancient Palanquin (Magic Pulse (A3, Unstoppable), Caster(1), Tough(3))",
-        "id": "c1ca-9a3a-8043-5c7e",
+        "id": "c044-2367-f342-abec",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -2991,7 +4101,7 @@
       },
       {
         "name": "Chameleon Breed (Evasive, Good Shot, Scout)",
-        "id": "f4c2-fef8-8bb9-008d",
+        "id": "62df-1837-2178-cecd",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3021,7 +4131,7 @@
       },
       {
         "name": "Vanguard Lizard Handlers (Scout)",
-        "id": "f1b6-f584-6856-e7e6",
+        "id": "db53-b827-1e41-aa5f",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3037,7 +4147,7 @@
       },
       {
         "name": "Combat Lizard Handlers (Relentless)",
-        "id": "6804-98be-3dd7-07a2",
+        "id": "b46b-4cef-655f-580c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3053,14 +4163,14 @@
       },
       {
         "name": "Prophetic Vision (Shred Mark)",
-        "id": "af79-e5dc-9133-bde7",
+        "id": "986d-d9f1-3b1b-0350",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Shred Mark",
-            "id": "6c6a-f68d-676f-8caa",
+            "id": "25b5-a846-aa58-b769",
             "hidden": false,
             "targetId": "WtjO7i-CTM1B",
             "type": "profile"
@@ -3069,14 +4179,14 @@
       },
       {
         "name": "Primal Roar (Enhanced Primal Buff)",
-        "id": "56cf-beb6-7b59-6903",
+        "id": "1811-d863-4dd8-0f92",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Enhanced Primal Buff",
-            "id": "44e2-ab14-8931-bff2",
+            "id": "f92d-e5a5-c365-1d0c",
             "hidden": false,
             "targetId": "0B7GlGWBl7FF",
             "type": "profile"
@@ -3085,7 +4195,7 @@
       },
       {
         "name": "Priest Rider (Caster(2))",
-        "id": "0111-77a1-93ec-ddca",
+        "id": "c226-8433-3de9-82d8",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3101,7 +4211,7 @@
       },
       {
         "name": "Godly Altar (Caster(2))",
-        "id": "b0ce-8841-f6ca-314a",
+        "id": "1f52-4ac1-4df1-dd6d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3117,7 +4227,7 @@
       },
       {
         "name": "Brutal Charge (Heavy Impact(3))",
-        "id": "136e-85ff-347b-b0dd",
+        "id": "8c75-e8e1-ab4f-1d15",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3133,7 +4243,7 @@
       },
       {
         "name": "Serpent Ark (Spawn(Snake Swarms [3]))",
-        "id": "2d98-1670-aa9c-d181",
+        "id": "3b66-48b2-c052-1b5d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3149,7 +4259,7 @@
       },
       {
         "name": "Dread Pterodactyl (Drop Rocks (A2, AP(1), Blast(3), Crossing Strike), Caster(2), Flying)",
-        "id": "339b-c530-3783-6497",
+        "id": "7c02-676f-6e17-552f",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3172,7 +4282,7 @@
       },
       {
         "name": "Dread Behemoth Fighter (Behemoth Strike (A6, Shred), Tough(6))",
-        "id": "7ef6-db25-0e0d-6ff6",
+        "id": "cd24-b822-fed5-d8fc",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3188,7 +4298,7 @@
       },
       {
         "name": "Dread Behemoth Carrier (Tough(6), Transport(21))",
-        "id": "762d-c9ec-bf12-2f2a",
+        "id": "06dd-425a-189c-94fa",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3211,7 +4321,7 @@
       },
       {
         "name": "Hunting Bait (Precision Target(1))",
-        "id": "3abe-c711-3336-052b",
+        "id": "8671-d713-c8a3-c0df",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3227,7 +4337,7 @@
       },
       {
         "name": "Skirmisher (Hit & Run Shooter Aura)",
-        "id": "d688-2f18-ae97-bc7b",
+        "id": "7ce3-fcf1-5119-90d7",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3250,7 +4360,7 @@
       },
       {
         "name": "Primal Hunter (Enhanced Primal Buff)",
-        "id": "58aa-d5a3-6994-237b",
+        "id": "caa0-ef3e-9826-26b6",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3266,21 +4376,21 @@
       },
       {
         "name": "Temple Guardian (Counter in Melee Aura)",
-        "id": "5185-05e2-b54a-515a",
+        "id": "1482-ea01-cb96-7733",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Counter in Melee Aura",
-            "id": "04b2-bdc3-51f1-2289",
+            "id": "415b-0bea-227b-8c4b",
             "hidden": false,
             "targetId": "Aw2kbPkBywee",
             "type": "profile"
           },
           {
             "name": "Counter in Melee",
-            "id": "e373-7b31-8211-3879",
+            "id": "d998-87dc-09ea-5dfa",
             "hidden": false,
             "targetId": "bec7-98e3-e7e7-6a88",
             "type": "profile"
@@ -3289,21 +4399,21 @@
       },
       {
         "name": "Chief (Rending in Melee Aura)",
-        "id": "c7db-26f5-e132-1347",
+        "id": "f449-a5b3-40aa-40dc",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Rending in Melee Aura",
-            "id": "0be6-b8f9-d0a3-d9d8",
+            "id": "0f76-b89f-e69c-642f",
             "hidden": false,
             "targetId": "-05w6vRgH2k9",
             "type": "profile"
           },
           {
             "name": "Rending in Melee",
-            "id": "eff3-be5b-fe85-25e3",
+            "id": "cf72-3b00-4492-ceea",
             "hidden": false,
             "targetId": "1eda-3a64-9178-344a",
             "type": "profile"
@@ -3312,21 +4422,21 @@
       },
       {
         "name": "Holy Spawn (Rapid Charge Aura)",
-        "id": "4b45-6655-8e98-af52",
+        "id": "58a2-b126-8243-871d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Rapid Charge Aura",
-            "id": "20ef-9f68-6f69-391a",
+            "id": "e467-905f-3abf-f175",
             "hidden": false,
             "targetId": "cf81-eb9c-7ed7-d3cb",
             "type": "profile"
           },
           {
             "name": "Rapid Charge",
-            "id": "e070-b8ce-5fa5-5aa0",
+            "id": "8f28-30ab-2e9d-f319",
             "hidden": false,
             "targetId": "f28e-3205-7c74-bfa5",
             "type": "profile"
@@ -3335,7 +4445,7 @@
       },
       {
         "name": "Enlightened Mage (Caster(1))",
-        "id": "aadb-e1d7-d315-c8d8",
+        "id": "e8e2-cc4b-a0f4-49dd",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3351,7 +4461,7 @@
       },
       {
         "name": "Primal Guidance (Enhanced Primal Buff)",
-        "id": "11df-76c5-be5b-8f92",
+        "id": "c34c-2c12-e306-61c0",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3367,7 +4477,7 @@
       },
       {
         "name": "Pathfinder Beast Handlers (Vanguard)",
-        "id": "42d0-20b9-8bc4-770e",
+        "id": "16c6-fe34-6b66-1bc6",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3383,7 +4493,7 @@
       },
       {
         "name": "Combat Beast Handlers (Unpredictable Fighter)",
-        "id": "4c52-87f9-56fe-a42b",
+        "id": "3c64-c2e7-4451-1df5",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3399,7 +4509,7 @@
       },
       {
         "name": "Scarred Veteran - Leader (Versatile Warrior Aura)",
-        "id": "819e-82d0-c71e-8f07",
+        "id": "a8a1-0f52-d3a5-4500",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3422,7 +4532,7 @@
       },
       {
         "name": "Twin Serpent Totems - Leader (Regeneration Aura)",
-        "id": "50b6-0a69-f1b5-629d",
+        "id": "6c11-45de-69b3-6250",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3445,7 +4555,7 @@
       },
       {
         "name": "Hana, Deadly Sniper (Takedown when Shooting)",
-        "id": "99ce-8b11-b065-4da3",
+        "id": "0b76-29fd-d023-94cb",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3461,7 +4571,7 @@
       },
       {
         "name": "Haki, Patient Spotter (Precision Spotter)",
-        "id": "2347-fbdf-f66d-4697",
+        "id": "6998-3cc6-f7e9-9c81",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3477,7 +4587,7 @@
       },
       {
         "name": "Snakespawn Potion (Spawn(Snake Swarms [3]))",
-        "id": "78e3-dba3-1216-e422",
+        "id": "6773-2840-94cf-7d2d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3493,7 +4603,7 @@
       },
       {
         "name": "Hunting Pet (Repel Ambushers)",
-        "id": "7be1-d948-7dac-7001",
+        "id": "8ffc-ff05-b1d7-66f8",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3509,21 +4619,21 @@
       },
       {
         "name": "Raider Wings (Ambush, Flying)",
-        "id": "4cc9-f52f-73e8-5c4c",
+        "id": "9b07-4476-72d0-a569",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Ambush",
-            "id": "58f4-5577-42f6-0eec",
+            "id": "8214-1d50-6be8-5d19",
             "hidden": false,
             "targetId": "6mJw5IdqSqNC",
             "type": "profile"
           },
           {
             "name": "Flying",
-            "id": "4516-2987-4b25-165f",
+            "id": "43eb-760b-2c2e-83de",
             "hidden": false,
             "targetId": "-QJdqJEKjIpE",
             "type": "profile"
@@ -3532,7 +4642,7 @@
       },
       {
         "name": "Cursed Monolith (Casting Buff)",
-        "id": "f3fc-9a40-a4dc-bb41",
+        "id": "0330-ff83-8e34-58d8",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3548,7 +4658,7 @@
       },
       {
         "name": "Unholy Brazier (Spell Resistance)",
-        "id": "e919-4ec9-8b81-748f",
+        "id": "0586-80a2-502d-dbd5",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3564,7 +4674,7 @@
       },
       {
         "name": "Corpse Pile (Spawn(Stitched Zombies [10]))",
-        "id": "a8e2-6f9d-0bfb-ac89",
+        "id": "df4a-9acf-ba2e-76b3",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3580,7 +4690,7 @@
       },
       {
         "name": "Pet Ghoul (Repel Ambushers)",
-        "id": "c274-3d4a-218d-d56b",
+        "id": "5ffe-dc8f-4982-2c31",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3596,14 +4706,14 @@
       },
       {
         "name": "King's Gift Bearer (Enhanced Cursed Undead Buff)",
-        "id": "07ef-2ff9-4a0a-a3de",
+        "id": "21fe-922f-474f-1d2b",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Enhanced Cursed Undead Buff",
-            "id": "8594-d384-c17e-8d12",
+            "id": "d09a-d40c-e9c8-6f85",
             "hidden": false,
             "targetId": "8189-c80d-2e5e-d887",
             "type": "profile"
@@ -3612,21 +4722,21 @@
       },
       {
         "name": "Night Bringer (Stealth Aura)",
-        "id": "10c7-aae6-a0f2-36fb",
+        "id": "148d-5ce3-7623-4e19",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Stealth Aura",
-            "id": "6faa-41bb-9dd8-9a82",
+            "id": "787b-268a-a76b-d2a0",
             "hidden": false,
             "targetId": "1759-b201-d09b-6f13",
             "type": "profile"
           },
           {
             "name": "Stealth",
-            "id": "51fe-7e66-bec0-7322",
+            "id": "546c-a186-f56c-ef80",
             "hidden": false,
             "targetId": "9jyvRoBODD-O",
             "type": "profile"
@@ -3635,7 +4745,7 @@
       },
       {
         "name": "Lord (Shred in Melee Aura)",
-        "id": "e216-b2cc-6d18-32a8",
+        "id": "5810-9d2a-f8d3-1c93",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3658,21 +4768,21 @@
       },
       {
         "name": "Commander (No Retreat Aura)",
-        "id": "8d74-f051-b1d3-c043",
+        "id": "fe68-aff3-6ada-2f8c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "No Retreat Aura",
-            "id": "9a10-07c4-cafd-6eec",
+            "id": "b210-d425-123a-4508",
             "hidden": false,
             "targetId": "QMU04E_1bAVC",
             "type": "profile"
           },
           {
             "name": "No Retreat",
-            "id": "f0e4-cd1b-1d41-bcff",
+            "id": "c021-40a6-d0b4-ec6b",
             "hidden": false,
             "targetId": "f9b4-8c96-4b21-dc84",
             "type": "profile"
@@ -3681,7 +4791,7 @@
       },
       {
         "name": "Count (Scout Aura)",
-        "id": "e7c8-f290-075c-e985",
+        "id": "4218-12c2-5a6f-db3f",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3704,14 +4814,14 @@
       },
       {
         "name": "Necromancer (Caster(2))",
-        "id": "070f-5208-8ffa-6470",
+        "id": "e242-da57-a761-feac",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (2)",
-            "id": "cca6-a9f6-51c0-0557",
+            "id": "55a4-2317-56de-bc05",
             "hidden": false,
             "targetId": "92ca-0db8-a57b-43c4",
             "type": "profile"
@@ -3720,14 +4830,14 @@
       },
       {
         "name": "Master Necromancer (Caster(3))",
-        "id": "cc91-398e-032d-9208",
+        "id": "60b5-abda-da2a-399a",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Caster (3)",
-            "id": "bdaf-7599-6dcc-7ee8",
+            "id": "f17d-19ec-271e-d20a",
             "hidden": false,
             "targetId": "75d3-109b-cf0e-7712",
             "type": "profile"
@@ -3736,7 +4846,7 @@
       },
       {
         "name": "Twisted Seduction (Mind Control)",
-        "id": "9860-c67d-5bf5-5843",
+        "id": "cf2c-ff63-3510-1eb4",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3752,7 +4862,7 @@
       },
       {
         "name": "Vampire Lord Rider (Mind Control)",
-        "id": "6105-166d-c767-06d9",
+        "id": "aea0-7b1e-860f-4f1c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3768,7 +4878,7 @@
       },
       {
         "name": "The Rising Dead (Infiltrate)",
-        "id": "2da3-8947-9ef7-16ee",
+        "id": "f251-f1c1-d63e-c231",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3784,7 +4894,7 @@
       },
       {
         "name": "Corpse Master (Enhanced Cursed Undead Buff)",
-        "id": "8446-9440-5493-c092",
+        "id": "de5b-b86b-a6bd-3fbf",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3800,21 +4910,21 @@
       },
       {
         "name": "Hunt Master (Piercing Marksman Aura)",
-        "id": "6ff3-53a7-0907-be0f",
+        "id": "ee9f-7f50-f68a-387c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
         "infoLinks": [
           {
             "name": "Piercing Marksman Aura",
-            "id": "11f3-0b9a-58d3-12ad",
+            "id": "0848-12f7-7c0d-0aa3",
             "hidden": false,
             "targetId": "317f-63d9-772b-1b50",
             "type": "profile"
           },
           {
             "name": "Piercing Marksman",
-            "id": "79d0-d4cb-5671-0e42",
+            "id": "0376-34ac-c55a-4e14",
             "hidden": false,
             "targetId": "d5c0-f09d-bdf0-cc00",
             "type": "profile"
@@ -3823,7 +4933,7 @@
       },
       {
         "name": "Great Corpse Master (Reanimation Aura)",
-        "id": "0d4a-3e86-ce50-a025",
+        "id": "d24e-9dca-9ede-bd49",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3846,7 +4956,7 @@
       },
       {
         "name": "Village Chief (Scout Aura)",
-        "id": "d1c2-1f56-8e1a-2d3d",
+        "id": "31fe-9105-1203-7142",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3869,7 +4979,7 @@
       },
       {
         "name": "Magic Attuned (Caster(1))",
-        "id": "a062-344c-a7c9-3b88",
+        "id": "669a-495d-4d2b-aaba",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3885,7 +4995,7 @@
       },
       {
         "name": "Grave Digger (Enhanced Cursed Undead Buff)",
-        "id": "8893-92c1-6aae-826f",
+        "id": "ed16-2354-79e4-278b",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3901,7 +5011,7 @@
       },
       {
         "name": "Superior (Shred in Melee Aura)",
-        "id": "3f2a-fd4e-4988-63e5",
+        "id": "4c34-fbe5-9bf9-87d1",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3924,7 +5034,7 @@
       },
       {
         "name": "Awakened Lord (Shred in Melee Aura)",
-        "id": "9b53-b0b0-6b82-fcb8",
+        "id": "f762-1314-84df-01ff",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3947,7 +5057,7 @@
       },
       {
         "name": "Ancient Count (Scout Aura)",
-        "id": "46da-f81a-b21e-daf1",
+        "id": "6193-8b36-9318-17d2",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3970,7 +5080,7 @@
       },
       {
         "name": "Aspiring Lord (Shred in Melee Aura)",
-        "id": "4970-c7e1-8e8c-4814",
+        "id": "926b-a86c-e8b5-618d",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -3993,7 +5103,7 @@
       },
       {
         "name": "Territorial Beast (Scout)",
-        "id": "717a-6d3c-d333-e6a9",
+        "id": "765d-c4ae-cace-6e8a",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -4009,7 +5119,7 @@
       },
       {
         "name": "Greedy Pirate - Leader (Fast Aura)",
-        "id": "e56f-3b76-6bd9-7cbb",
+        "id": "d789-3daa-09f1-0714",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -4032,7 +5142,7 @@
       },
       {
         "name": "Hunting Tactics - Leader (Ambush Aura)",
-        "id": "bffe-f673-761a-2cc5",
+        "id": "27bf-f54b-a678-8693",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -4055,7 +5165,7 @@
       },
       {
         "name": "Endless Horde (Spawn(Stitched Zombies [10]))",
-        "id": "0999-f7a7-cc60-d706",
+        "id": "2d15-b656-5edb-7e1c",
         "hidden": false,
         "import": true,
         "type": "upgrade",
@@ -4071,7 +5181,7 @@
       },
       {
         "name": "Tyrant of Svalidraz - Leader (Fearless Aura)",
-        "id": "b47e-8777-f7b6-2b2b",
+        "id": "3683-272a-0d66-35b8",
         "hidden": false,
         "import": true,
         "type": "upgrade",

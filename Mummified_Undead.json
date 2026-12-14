@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 18,
+    "revision": 19,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -1877,7 +1877,7 @@
                 "name": "Tomb Queen Icon Bearer (Enhanced Royal Legion Aura)",
                 "id": "d33c-634a-360f-dafc",
                 "hidden": false,
-                "targetId": "f825-5fcb-7a3c-4cd6",
+                "targetId": "5791-0496-5883-748d",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -1892,7 +1892,7 @@
                 "name": "Venom Expert (Bane in Melee Aura)",
                 "id": "832d-c6f8-5e3e-0be5",
                 "hidden": false,
-                "targetId": "13f2-8f4a-af63-49f2",
+                "targetId": "d721-a3b4-71b7-0219",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -1907,7 +1907,7 @@
                 "name": "Army Standard Bearer (Fear(2))",
                 "id": "4f2a-6148-cc19-8077",
                 "hidden": false,
-                "targetId": "4da5-e5c1-3094-8d8b",
+                "targetId": "ccd7-988c-c6d7-775a",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -1922,7 +1922,7 @@
                 "name": "Soul-Gem Keeper (Spell Resistance Aura)",
                 "id": "8551-fc49-4262-fdbd",
                 "hidden": false,
-                "targetId": "3f74-8755-a95d-6a54",
+                "targetId": "ea6c-0e37-14d1-16e1",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -1937,7 +1937,7 @@
                 "name": "Monarch (No Retreat Aura)",
                 "id": "04c8-6fc7-1a21-ef6d",
                 "hidden": false,
-                "targetId": "4388-5f94-2d3d-ae0e",
+                "targetId": "63bb-9fbb-fba2-1acb",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -1952,7 +1952,7 @@
                 "name": "Herald (Scout Aura)",
                 "id": "12f3-bb22-a310-e418",
                 "hidden": false,
-                "targetId": "8372-edf5-002c-61fc",
+                "targetId": "5c46-5f72-dae9-0bcd",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -1967,7 +1967,7 @@
                 "name": "Priest (Caster(2))",
                 "id": "0af1-34c3-3fdb-222c",
                 "hidden": false,
-                "targetId": "7c19-998d-1d73-d882",
+                "targetId": "f06b-a92b-a46d-f234",
                 "type": "selectionEntry",
                 "sortIndex": 7,
                 "costs": [
@@ -1991,7 +1991,7 @@
                 "name": "Master Priest (Caster(3))",
                 "id": "da84-3ea0-949b-d292",
                 "hidden": false,
-                "targetId": "a680-f357-c15c-a5f7",
+                "targetId": "a448-3841-784b-5be6",
                 "type": "selectionEntry",
                 "sortIndex": 8,
                 "costs": [
@@ -2141,7 +2141,7 @@
                 "name": "Heavy Armor (Armor(3))",
                 "id": "a140-4f94-78bd-388e",
                 "hidden": false,
-                "targetId": "5b52-aaee-2727-1951",
+                "targetId": "8274-fb10-6c1a-01de",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2156,7 +2156,7 @@
                 "name": "Dune Hunter (Fast)",
                 "id": "5957-91b2-d583-bedc",
                 "hidden": false,
-                "targetId": "f6ce-86b5-ebab-cf88",
+                "targetId": "9687-c18d-099e-e73b",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2171,7 +2171,7 @@
                 "name": "Burrower (Ambush)",
                 "id": "a7a1-fa07-a57f-a300",
                 "hidden": false,
-                "targetId": "41db-a7a7-dbb1-aeac",
+                "targetId": "d1fa-0770-eb84-db2c",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2944,7 +2944,7 @@
                 "name": "Venom Expert (Bane in Melee Aura)",
                 "id": "89de-a7ef-de35-74c4",
                 "hidden": false,
-                "targetId": "13f2-8f4a-af63-49f2",
+                "targetId": "d721-a3b4-71b7-0219",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2959,7 +2959,7 @@
                 "name": "Nomad Hunter (Indirect when Shooting Aura)",
                 "id": "b0c1-c6f2-d551-8818",
                 "hidden": false,
-                "targetId": "9539-8dea-ebce-c148",
+                "targetId": "55f2-f4ba-1b2e-5e9c",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2974,7 +2974,7 @@
                 "name": "Soul-Gem Keeper (Spell Resistance Aura)",
                 "id": "86f3-1992-fd8a-d619",
                 "hidden": false,
-                "targetId": "3f74-8755-a95d-6a54",
+                "targetId": "ea6c-0e37-14d1-16e1",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2989,7 +2989,7 @@
                 "name": "Herald (Scout Aura)",
                 "id": "d78f-e9e0-70d7-32cf",
                 "hidden": false,
-                "targetId": "8372-edf5-002c-61fc",
+                "targetId": "5c46-5f72-dae9-0bcd",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -3004,7 +3004,7 @@
                 "name": "Priest (Caster(2))",
                 "id": "3f47-8176-b775-aa6b",
                 "hidden": false,
-                "targetId": "7c19-998d-1d73-d882",
+                "targetId": "f06b-a92b-a46d-f234",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -3028,7 +3028,7 @@
                 "name": "Master Stone Shaper (Mend)",
                 "id": "5b4b-d055-bf22-54a2",
                 "hidden": false,
-                "targetId": "9d12-56fe-df37-901e",
+                "targetId": "10da-f933-9ac4-1a25",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -3043,7 +3043,7 @@
                 "name": "Master Priest (Caster(3))",
                 "id": "d06a-af00-c23c-5156",
                 "hidden": false,
-                "targetId": "a680-f357-c15c-a5f7",
+                "targetId": "a448-3841-784b-5be6",
                 "type": "selectionEntry",
                 "sortIndex": 7,
                 "costs": [
@@ -4520,7 +4520,7 @@
                 "name": "Spotting Vulture (Piercing Spotter)",
                 "id": "b09b-8974-c2b1-1e92",
                 "hidden": false,
-                "targetId": "f87e-829f-17c0-4dac",
+                "targetId": "fed8-a26a-5212-0c13",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -5012,7 +5012,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "f575-d91e-e6ee-8566",
+                    "targetId": "a39e-16f4-43e2-9cb1",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -5220,7 +5220,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 2,
-                    "targetId": "f575-d91e-e6ee-8566",
+                    "targetId": "a39e-16f4-43e2-9cb1",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -5617,7 +5617,7 @@
                 "name": "Royal Vanguard (Vanguard)",
                 "id": "2fd0-1a59-62bc-3906",
                 "hidden": false,
-                "targetId": "e6da-b675-35d0-802e",
+                "targetId": "f59b-2a9b-acbe-38c8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -6744,7 +6744,7 @@
                 "name": "Spotting Vulture (Piercing Spotter)",
                 "id": "2007-72fa-3258-4416",
                 "hidden": false,
-                "targetId": "f87e-829f-17c0-4dac",
+                "targetId": "fed8-a26a-5212-0c13",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -7440,7 +7440,7 @@
                 "name": "Spotting Vulture (Piercing Spotter)",
                 "id": "b4e7-3d32-3f2d-d5f8",
                 "hidden": false,
-                "targetId": "f87e-829f-17c0-4dac",
+                "targetId": "fed8-a26a-5212-0c13",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -9116,7 +9116,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "e09e-27fc-7243-d639",
+                    "targetId": "4116-cc5c-5afb-524b",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -10279,7 +10279,7 @@
                 "name": "Stone Shaper (Fortified Aura)",
                 "id": "9d2e-ba8d-c252-7604",
                 "hidden": false,
-                "targetId": "b774-97fb-0df4-77d5",
+                "targetId": "86b2-5c57-9044-9980",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -11147,7 +11147,7 @@
                 "name": "Curse of Sand (Difficult Terrain Debuff)",
                 "id": "2d12-5643-ef1c-a5c9",
                 "hidden": false,
-                "targetId": "570e-a65b-2054-a796",
+                "targetId": "72cc-0a8d-ad62-9f9d",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -11847,7 +11847,7 @@
                 "name": "Curse of Sand (Difficult Terrain Debuff)",
                 "id": "60ea-402d-f03a-4440",
                 "hidden": false,
-                "targetId": "570e-a65b-2054-a796",
+                "targetId": "72cc-0a8d-ad62-9f9d",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -12753,7 +12753,7 @@
                 "name": "Stone Shaper (Fortified)",
                 "id": "41c2-0cdb-b0a4-a840",
                 "hidden": false,
-                "targetId": "2733-8060-c74e-a944",
+                "targetId": "bbce-b132-42c1-c596",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -13385,6 +13385,13 @@
                 "type": "profile"
               },
               {
+                "name": "Tough (+24)",
+                "id": "4da4-980c-4c33-b2ee",
+                "hidden": false,
+                "targetId": "168c-b259-7bc4-4970",
+                "type": "profile"
+              },
+              {
                 "name": "Royal Legion",
                 "id": "664a-a35f-81dd-d11d",
                 "hidden": false,
@@ -13846,6 +13853,13 @@
                 "id": "aa1b-2e42-7ac1-e518",
                 "hidden": false,
                 "targetId": "-QJdqJEKjIpE",
+                "type": "profile"
+              },
+              {
+                "name": "Tough (+24)",
+                "id": "1e71-0996-8bd5-a265",
+                "hidden": false,
+                "targetId": "168c-b259-7bc4-4970",
                 "type": "profile"
               },
               {

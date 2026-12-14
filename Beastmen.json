@@ -9,7 +9,7 @@
     "gameSystemId": "sys-1c44-ba44-55bb-92fa",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 17,
+    "revision": 18,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -1549,7 +1549,7 @@
                 "name": "Great Despoiler (Piercing Charge Aura)",
                 "id": "4e22-69ec-ba0f-f13b",
                 "hidden": false,
-                "targetId": "0ef5-c0ae-f270-8671",
+                "targetId": "8b4d-eb16-3456-19b7",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -1564,7 +1564,7 @@
                 "name": "Pride Captain (Enhanced Bestial Aura)",
                 "id": "03f1-d6ef-c8ce-7499",
                 "hidden": false,
-                "targetId": "3f5d-0aab-586b-fdb7",
+                "targetId": "07da-436b-321b-4b68",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -1579,7 +1579,7 @@
                 "name": "Legacy Defender (Melee Evasion Aura)",
                 "id": "b1fa-cf5f-a885-3d23",
                 "hidden": false,
-                "targetId": "71b7-7f62-bb37-0757",
+                "targetId": "7c0b-35f8-35e8-2f23",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -1612,7 +1612,7 @@
                 "name": "Brute Charge (Ravage(6))",
                 "id": "d21e-0496-e813-003d",
                 "hidden": false,
-                "targetId": "a39f-fa21-d403-602e",
+                "targetId": "e656-3417-d358-9a9b",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2336,7 +2336,7 @@
                 "name": "Army Standard Bearer (Fear(2))",
                 "id": "bd84-de20-ad48-fd52",
                 "hidden": false,
-                "targetId": "4da5-e5c1-3094-8d8b",
+                "targetId": "ccd7-988c-c6d7-775a",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -2351,7 +2351,7 @@
                 "name": "Great Despoiler (Piercing Charge Aura)",
                 "id": "d17a-316a-d0d1-6cc7",
                 "hidden": false,
-                "targetId": "0ef5-c0ae-f270-8671",
+                "targetId": "8b4d-eb16-3456-19b7",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -2366,7 +2366,7 @@
                 "name": "Pride Captain (Enhanced Bestial Aura)",
                 "id": "be10-7d76-b164-6d25",
                 "hidden": false,
-                "targetId": "3f5d-0aab-586b-fdb7",
+                "targetId": "07da-436b-321b-4b68",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -2381,7 +2381,7 @@
                 "name": "Legacy Defender (Melee Evasion Aura)",
                 "id": "fc8b-af20-7b46-4678",
                 "hidden": false,
-                "targetId": "71b7-7f62-bb37-0757",
+                "targetId": "7c0b-35f8-35e8-2f23",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -2396,7 +2396,7 @@
                 "name": "Pathfinder (Ambush Aura)",
                 "id": "ef04-fcea-3c20-39d5",
                 "hidden": false,
-                "targetId": "039b-763e-84ff-dd38",
+                "targetId": "44e0-174b-b999-9e6b",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -2429,7 +2429,7 @@
                 "name": "Beast Companion (Repel Ambushers)",
                 "id": "57d3-0982-5384-8a97",
                 "hidden": false,
-                "targetId": "2b09-31da-17fa-14e1",
+                "targetId": "62eb-97ca-d332-3e0d",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3095,7 +3095,7 @@
                 "name": "Pride Captain (Enhanced Bestial Aura)",
                 "id": "5f94-e70b-03c9-5b93",
                 "hidden": false,
-                "targetId": "3f5d-0aab-586b-fdb7",
+                "targetId": "07da-436b-321b-4b68",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3110,7 +3110,7 @@
                 "name": "Legacy Defender (Melee Evasion Aura)",
                 "id": "ed72-b4c1-5078-26a1",
                 "hidden": false,
-                "targetId": "71b7-7f62-bb37-0757",
+                "targetId": "7c0b-35f8-35e8-2f23",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -3125,7 +3125,7 @@
                 "name": "Holy Tree's Avenger (Precision Shooter Aura)",
                 "id": "0b67-c977-136f-4e73",
                 "hidden": false,
-                "targetId": "dae3-1664-f383-3226",
+                "targetId": "1aad-c58f-ed16-5aff",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -3140,7 +3140,7 @@
                 "name": "Pathfinder (Ambush Aura)",
                 "id": "5d7a-cdfb-0f5b-36bd",
                 "hidden": false,
-                "targetId": "039b-763e-84ff-dd38",
+                "targetId": "44e0-174b-b999-9e6b",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -3155,7 +3155,7 @@
                 "name": "Shaman (Caster(2))",
                 "id": "922c-9ad5-48ac-ca1e",
                 "hidden": false,
-                "targetId": "37ec-69fc-9d18-5633",
+                "targetId": "d819-98aa-cec2-f122",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -3179,7 +3179,7 @@
                 "name": "Master Shaman (Caster(3))",
                 "id": "f738-75d8-4a60-5514",
                 "hidden": false,
-                "targetId": "9848-746c-034b-ad4a",
+                "targetId": "0cfd-a6b1-ed12-aed3",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -3962,7 +3962,7 @@
                 "name": "Great Despoiler (Piercing Charge Aura)",
                 "id": "9e8f-a709-2709-5f1d",
                 "hidden": false,
-                "targetId": "0ef5-c0ae-f270-8671",
+                "targetId": "8b4d-eb16-3456-19b7",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -3977,7 +3977,7 @@
                 "name": "Pride Captain (Enhanced Bestial Aura)",
                 "id": "8b35-6f77-b2a3-25f6",
                 "hidden": false,
-                "targetId": "3f5d-0aab-586b-fdb7",
+                "targetId": "07da-436b-321b-4b68",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -3992,7 +3992,7 @@
                 "name": "Holy Tree's Avenger (Precision Shooter Aura)",
                 "id": "2854-06b1-3d47-e61c",
                 "hidden": false,
-                "targetId": "dae3-1664-f383-3226",
+                "targetId": "1aad-c58f-ed16-5aff",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -4007,7 +4007,7 @@
                 "name": "Pathfinder (Ambush Aura)",
                 "id": "01f5-c274-aaca-0863",
                 "hidden": false,
-                "targetId": "039b-763e-84ff-dd38",
+                "targetId": "44e0-174b-b999-9e6b",
                 "type": "selectionEntry",
                 "sortIndex": 4,
                 "costs": [
@@ -4022,7 +4022,7 @@
                 "name": "Shaman (Caster(2))",
                 "id": "0d26-3a13-7c68-b3a8",
                 "hidden": false,
-                "targetId": "37ec-69fc-9d18-5633",
+                "targetId": "d819-98aa-cec2-f122",
                 "type": "selectionEntry",
                 "sortIndex": 5,
                 "costs": [
@@ -4046,7 +4046,7 @@
                 "name": "Master Shaman (Caster(3))",
                 "id": "33fc-60e7-ac86-33d1",
                 "hidden": false,
-                "targetId": "9848-746c-034b-ad4a",
+                "targetId": "0cfd-a6b1-ed12-aed3",
                 "type": "selectionEntry",
                 "sortIndex": 6,
                 "costs": [
@@ -4088,7 +4088,7 @@
                 "name": "Raider Cloak (Stealth)",
                 "id": "67f3-14c7-c9d6-3346",
                 "hidden": false,
-                "targetId": "1e2d-96cd-cca8-cacc",
+                "targetId": "f7f6-8f7e-680d-6c05",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -4629,7 +4629,7 @@
                 "name": "Coordinated Hunt (Precision Tag(2))",
                 "id": "b88e-0aa0-fa2c-1c87",
                 "hidden": false,
-                "targetId": "830d-36b6-c9d1-ac3b",
+                "targetId": "0f64-7b76-bc66-460a",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -5673,7 +5673,7 @@
                 "name": "Coordinated Hunt (Precision Tag(2))",
                 "id": "a122-c420-107e-25f5",
                 "hidden": false,
-                "targetId": "830d-36b6-c9d1-ac3b",
+                "targetId": "0f64-7b76-bc66-460a",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -7516,7 +7516,7 @@
                 "name": "Coordinated Hunt (Precision Tag(2))",
                 "id": "0adb-1ac3-de2f-f155",
                 "hidden": false,
-                "targetId": "830d-36b6-c9d1-ac3b",
+                "targetId": "0f64-7b76-bc66-460a",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -8142,7 +8142,7 @@
                 "name": "Wandering Shaman (Caster(1))",
                 "id": "544a-bf49-17d7-6032",
                 "hidden": false,
-                "targetId": "0b8d-7906-29af-0394",
+                "targetId": "0e9f-6ed7-c0cd-4ca8",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -9363,7 +9363,7 @@
                 "name": "Brute Charge (Ravage(2))",
                 "id": "8cd2-1c41-8c71-332f",
                 "hidden": false,
-                "targetId": "37c8-8fe0-4331-d7bb",
+                "targetId": "5883-493b-80ac-0d92",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -9682,7 +9682,7 @@
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
-                    "targetId": "c327-8041-84fd-d8c5",
+                    "targetId": "6692-b125-3a00-fb9c",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -9735,7 +9735,7 @@
                 "name": "Coordinated Hunt (Precision Tag(2))",
                 "id": "8357-341e-fc5d-80c2",
                 "hidden": false,
-                "targetId": "830d-36b6-c9d1-ac3b",
+                "targetId": "0f64-7b76-bc66-460a",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10321,7 +10321,7 @@
                 "name": "Terrifying Roar (Morale Debuff)",
                 "id": "6983-bd79-3904-a3a5",
                 "hidden": false,
-                "targetId": "3b2f-fa93-6d42-e513",
+                "targetId": "1c42-e9db-e0ea-6080",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10336,7 +10336,7 @@
                 "name": "Beast Tamer (Unpredictable Fighter)",
                 "id": "44a7-f07a-7a36-e52b",
                 "hidden": false,
-                "targetId": "0378-3538-48ba-c051",
+                "targetId": "2113-b58b-36f7-a078",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -10351,7 +10351,7 @@
                 "name": "Brute Charge (Ravage(8))",
                 "id": "86ff-b3de-101a-b8f5",
                 "hidden": false,
-                "targetId": "9471-07a5-ddbf-7e0c",
+                "targetId": "a9b4-f1b9-583b-341f",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -10665,7 +10665,7 @@
                 "name": "Terrifying Roar (Morale Debuff)",
                 "id": "32ce-ad3e-8c76-287b",
                 "hidden": false,
-                "targetId": "3b2f-fa93-6d42-e513",
+                "targetId": "1c42-e9db-e0ea-6080",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -10680,7 +10680,7 @@
                 "name": "Sense Magic (Spell Drain)",
                 "id": "3a13-c496-dd24-d356",
                 "hidden": false,
-                "targetId": "e679-0683-d656-71cb",
+                "targetId": "d81f-77d8-be04-14b8",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -10695,7 +10695,7 @@
                 "name": "Beast Tamer (Unpredictable Fighter)",
                 "id": "69e1-2784-0b9f-c925",
                 "hidden": false,
-                "targetId": "0378-3538-48ba-c051",
+                "targetId": "2113-b58b-36f7-a078",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -11038,7 +11038,7 @@
                 "name": "Terrifying Roar (Morale Debuff)",
                 "id": "9253-b561-bd15-6a30",
                 "hidden": false,
-                "targetId": "3b2f-fa93-6d42-e513",
+                "targetId": "1c42-e9db-e0ea-6080",
                 "type": "selectionEntry",
                 "sortIndex": 1,
                 "costs": [
@@ -11053,7 +11053,7 @@
                 "name": "Beast Tamer (Unpredictable Fighter)",
                 "id": "04bc-3c4a-5a05-e014",
                 "hidden": false,
-                "targetId": "0378-3538-48ba-c051",
+                "targetId": "2113-b58b-36f7-a078",
                 "type": "selectionEntry",
                 "sortIndex": 2,
                 "costs": [
@@ -11068,7 +11068,7 @@
                 "name": "Spread Madness (Mind Control)",
                 "id": "9b3d-d40c-033c-5b86",
                 "hidden": false,
-                "targetId": "8c90-58cf-4842-5f6d",
+                "targetId": "57fb-4d24-bc7c-7277",
                 "type": "selectionEntry",
                 "sortIndex": 3,
                 "costs": [
@@ -11124,6 +11124,13 @@
                 "id": "60a5-662d-b0ef-5762",
                 "hidden": false,
                 "targetId": "ad03-cc92-3f79-51d9",
+                "type": "profile"
+              },
+              {
+                "name": "Tough (+24)",
+                "id": "f2c2-e6f7-e1f7-fc55",
+                "hidden": false,
+                "targetId": "168c-b259-7bc4-4970",
                 "type": "profile"
               },
               {
